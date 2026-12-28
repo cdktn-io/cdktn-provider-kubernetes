@@ -4,7 +4,9 @@
 
 ### EphemeralKubernetesTokenRequestV1 <a name="EphemeralKubernetesTokenRequestV1" id="@cdktn/provider-kubernetes.ephemeralKubernetesTokenRequestV1.EphemeralKubernetesTokenRequestV1"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/ephemeral-resources/token_request_v1 kubernetes_token_request_v1}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformEphemeralResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/ephemeral-resources/token_request_v1 | kubernetes_token_request_v1}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.ephemeralKubernetesTokenRequestV1.EphemeralKubernetesTokenRequestV1.Initializer"></a>
 
@@ -759,7 +761,7 @@ public EphemeralKubernetesTokenRequestV1Metadata Metadata { get; set; }
 
 metadata block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/ephemeral-resources/token_request_v1#metadata EphemeralKubernetesTokenRequestV1#metadata}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/ephemeral-resources/token_request_v1#metadata | EphemeralKubernetesTokenRequestV1#metadata}
 
 ---
 
@@ -773,7 +775,7 @@ public string ExpirationTimestamp { get; set; }
 
 ExpirationTimestamp is the time of expiration of the returned token.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/ephemeral-resources/token_request_v1#expiration_timestamp EphemeralKubernetesTokenRequestV1#expiration_timestamp}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/ephemeral-resources/token_request_v1#expiration_timestamp | EphemeralKubernetesTokenRequestV1#expiration_timestamp}
 
 ---
 
@@ -787,7 +789,7 @@ public EphemeralKubernetesTokenRequestV1Spec Spec { get; set; }
 
 spec block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/ephemeral-resources/token_request_v1#spec EphemeralKubernetesTokenRequestV1#spec}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/ephemeral-resources/token_request_v1#spec | EphemeralKubernetesTokenRequestV1#spec}
 
 ---
 
@@ -801,7 +803,7 @@ public string Token { get; set; }
 
 Token is the opaque bearer token.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/ephemeral-resources/token_request_v1#token EphemeralKubernetesTokenRequestV1#token}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/ephemeral-resources/token_request_v1#token | EphemeralKubernetesTokenRequestV1#token}
 
 ---
 
@@ -839,7 +841,7 @@ Name must be unique within a namespace.
 
 Is required when creating resources, although some resources may allow a client to request the generation of an appropriate name automatically. Name is primarily intended for creation idempotence and configuration definition. Cannot be updated. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names#names
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/ephemeral-resources/token_request_v1#name EphemeralKubernetesTokenRequestV1#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/ephemeral-resources/token_request_v1#name | EphemeralKubernetesTokenRequestV1#name}
 
 ---
 
@@ -857,7 +859,7 @@ An empty namespace is equivalent to the "default" namespace, but "default" is th
 
 Must be a DNS_LABEL. Cannot be updated. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/namespaces
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/ephemeral-resources/token_request_v1#namespace EphemeralKubernetesTokenRequestV1#namespace}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/ephemeral-resources/token_request_v1#namespace | EphemeralKubernetesTokenRequestV1#namespace}
 
 ---
 
@@ -897,7 +899,7 @@ Audiences are the intendend audiences of the token.
 
 A recipient of a token must identify themself with an identifier in the list of audiences of the token, and otherwise should reject the token. A token issued for multiple audiences may be used to authenticate against any of the audiences listed but implies a high degree of trust between the target audiences.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/ephemeral-resources/token_request_v1#audiences EphemeralKubernetesTokenRequestV1#audiences}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/ephemeral-resources/token_request_v1#audiences | EphemeralKubernetesTokenRequestV1#audiences}
 
 ---
 
@@ -911,7 +913,7 @@ public EphemeralKubernetesTokenRequestV1SpecBoundObjectRef BoundObjectRef { get;
 
 bound_object_ref block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/ephemeral-resources/token_request_v1#bound_object_ref EphemeralKubernetesTokenRequestV1#bound_object_ref}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/ephemeral-resources/token_request_v1#bound_object_ref | EphemeralKubernetesTokenRequestV1#bound_object_ref}
 
 ---
 
@@ -927,7 +929,7 @@ ExpirationSeconds is the requested duration of validity of the request.
 
 The token issuer may return a token with a different validity duration so a client needs to check the 'expiration' field in a response.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/ephemeral-resources/token_request_v1#expiration_seconds EphemeralKubernetesTokenRequestV1#expiration_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/ephemeral-resources/token_request_v1#expiration_seconds | EphemeralKubernetesTokenRequestV1#expiration_seconds}
 
 ---
 
@@ -967,7 +969,7 @@ public string ApiVersion { get; set; }
 
 API version of the referent.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/ephemeral-resources/token_request_v1#api_version EphemeralKubernetesTokenRequestV1#api_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/ephemeral-resources/token_request_v1#api_version | EphemeralKubernetesTokenRequestV1#api_version}
 
 ---
 
@@ -981,7 +983,7 @@ public string Kind { get; set; }
 
 Kind of the referent. Valid kinds are 'Pod' and 'Secret'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/ephemeral-resources/token_request_v1#kind EphemeralKubernetesTokenRequestV1#kind}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/ephemeral-resources/token_request_v1#kind | EphemeralKubernetesTokenRequestV1#kind}
 
 ---
 
@@ -995,7 +997,7 @@ public string Name { get; set; }
 
 Name of the referent.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/ephemeral-resources/token_request_v1#name EphemeralKubernetesTokenRequestV1#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/ephemeral-resources/token_request_v1#name | EphemeralKubernetesTokenRequestV1#name}
 
 ---
 
@@ -1009,13 +1011,15 @@ public string Uid { get; set; }
 
 UID of the referent.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/ephemeral-resources/token_request_v1#uid EphemeralKubernetesTokenRequestV1#uid}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/ephemeral-resources/token_request_v1#uid | EphemeralKubernetesTokenRequestV1#uid}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### EphemeralKubernetesTokenRequestV1MetadataOutputReference <a name="EphemeralKubernetesTokenRequestV1MetadataOutputReference" id="@cdktn/provider-kubernetes.ephemeralKubernetesTokenRequestV1.EphemeralKubernetesTokenRequestV1MetadataOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.ephemeralKubernetesTokenRequestV1.EphemeralKubernetesTokenRequestV1MetadataOutputReference.Initializer"></a>
 
@@ -1309,6 +1313,8 @@ public IResolvable|EphemeralKubernetesTokenRequestV1Metadata InternalValue { get
 
 
 ### EphemeralKubernetesTokenRequestV1SpecBoundObjectRefOutputReference <a name="EphemeralKubernetesTokenRequestV1SpecBoundObjectRefOutputReference" id="@cdktn/provider-kubernetes.ephemeralKubernetesTokenRequestV1.EphemeralKubernetesTokenRequestV1SpecBoundObjectRefOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.ephemeralKubernetesTokenRequestV1.EphemeralKubernetesTokenRequestV1SpecBoundObjectRefOutputReference.Initializer"></a>
 
@@ -1674,6 +1680,8 @@ public IResolvable|EphemeralKubernetesTokenRequestV1SpecBoundObjectRef InternalV
 
 
 ### EphemeralKubernetesTokenRequestV1SpecOutputReference <a name="EphemeralKubernetesTokenRequestV1SpecOutputReference" id="@cdktn/provider-kubernetes.ephemeralKubernetesTokenRequestV1.EphemeralKubernetesTokenRequestV1SpecOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.ephemeralKubernetesTokenRequestV1.EphemeralKubernetesTokenRequestV1SpecOutputReference.Initializer"></a>
 

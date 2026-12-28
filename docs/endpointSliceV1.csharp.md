@@ -4,7 +4,9 @@
 
 ### EndpointSliceV1 <a name="EndpointSliceV1" id="@cdktn/provider-kubernetes.endpointSliceV1.EndpointSliceV1"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/endpoint_slice_v1 kubernetes_endpoint_slice_v1}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/endpoint_slice_v1 | kubernetes_endpoint_slice_v1}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.endpointSliceV1.EndpointSliceV1.Initializer"></a>
 
@@ -570,7 +572,7 @@ The construct id used in the generated config for the EndpointSliceV1 to import.
 
 The id of the existing EndpointSliceV1 that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/endpoint_slice_v1#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/endpoint_slice_v1#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -913,7 +915,7 @@ new EndpointSliceV1Config {
 | <code><a href="#@cdktn/provider-kubernetes.endpointSliceV1.EndpointSliceV1Config.property.endpoint">Endpoint</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-kubernetes.endpointSliceV1.EndpointSliceV1Endpoint">EndpointSliceV1Endpoint</a>[]</code> | endpoint block. |
 | <code><a href="#@cdktn/provider-kubernetes.endpointSliceV1.EndpointSliceV1Config.property.metadata">Metadata</a></code> | <code><a href="#@cdktn/provider-kubernetes.endpointSliceV1.EndpointSliceV1Metadata">EndpointSliceV1Metadata</a></code> | metadata block. |
 | <code><a href="#@cdktn/provider-kubernetes.endpointSliceV1.EndpointSliceV1Config.property.port">Port</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-kubernetes.endpointSliceV1.EndpointSliceV1Port">EndpointSliceV1Port</a>[]</code> | port block. |
-| <code><a href="#@cdktn/provider-kubernetes.endpointSliceV1.EndpointSliceV1Config.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/endpoint_slice_v1#id EndpointSliceV1#id}. |
+| <code><a href="#@cdktn/provider-kubernetes.endpointSliceV1.EndpointSliceV1Config.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/endpoint_slice_v1#id \| EndpointSliceV1#id}. |
 
 ---
 
@@ -999,7 +1001,7 @@ address_type specifies the type of address carried by this EndpointSlice.
 
 All addresses in this slice must be the same type. This field is immutable after creation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/endpoint_slice_v1#address_type EndpointSliceV1#address_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/endpoint_slice_v1#address_type | EndpointSliceV1#address_type}
 
 ---
 
@@ -1013,7 +1015,7 @@ public IResolvable|EndpointSliceV1Endpoint[] Endpoint { get; set; }
 
 endpoint block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/endpoint_slice_v1#endpoint EndpointSliceV1#endpoint}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/endpoint_slice_v1#endpoint | EndpointSliceV1#endpoint}
 
 ---
 
@@ -1027,7 +1029,7 @@ public EndpointSliceV1Metadata Metadata { get; set; }
 
 metadata block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/endpoint_slice_v1#metadata EndpointSliceV1#metadata}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/endpoint_slice_v1#metadata | EndpointSliceV1#metadata}
 
 ---
 
@@ -1041,7 +1043,7 @@ public IResolvable|EndpointSliceV1Port[] Port { get; set; }
 
 port block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/endpoint_slice_v1#port EndpointSliceV1#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/endpoint_slice_v1#port | EndpointSliceV1#port}
 
 ---
 
@@ -1053,7 +1055,7 @@ public string Id { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/endpoint_slice_v1#id EndpointSliceV1#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/endpoint_slice_v1#id | EndpointSliceV1#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1100,7 +1102,7 @@ public string[] Addresses { get; set; }
 
 addresses of this endpoint. The contents of this field are interpreted according to the corresponding EndpointSlice addressType field.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/endpoint_slice_v1#addresses EndpointSliceV1#addresses}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/endpoint_slice_v1#addresses | EndpointSliceV1#addresses}
 
 ---
 
@@ -1114,7 +1116,7 @@ public EndpointSliceV1EndpointCondition Condition { get; set; }
 
 condition block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/endpoint_slice_v1#condition EndpointSliceV1#condition}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/endpoint_slice_v1#condition | EndpointSliceV1#condition}
 
 ---
 
@@ -1128,7 +1130,7 @@ public string Hostname { get; set; }
 
 hostname of this endpoint. This field may be used by consumers of endpoints to distinguish endpoints from each other.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/endpoint_slice_v1#hostname EndpointSliceV1#hostname}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/endpoint_slice_v1#hostname | EndpointSliceV1#hostname}
 
 ---
 
@@ -1144,7 +1146,7 @@ nodeName represents the name of the Node hosting this endpoint.
 
 This can be used to determine endpoints local to a Node.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/endpoint_slice_v1#node_name EndpointSliceV1#node_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/endpoint_slice_v1#node_name | EndpointSliceV1#node_name}
 
 ---
 
@@ -1158,7 +1160,7 @@ public EndpointSliceV1EndpointTargetRef TargetRef { get; set; }
 
 target_ref block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/endpoint_slice_v1#target_ref EndpointSliceV1#target_ref}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/endpoint_slice_v1#target_ref | EndpointSliceV1#target_ref}
 
 ---
 
@@ -1172,7 +1174,7 @@ public string Zone { get; set; }
 
 zone is the name of the Zone this endpoint exists in.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/endpoint_slice_v1#zone EndpointSliceV1#zone}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/endpoint_slice_v1#zone | EndpointSliceV1#zone}
 
 ---
 
@@ -1210,7 +1212,7 @@ public bool|IResolvable Ready { get; set; }
 
 ready indicates that this endpoint is prepared to receive traffic, according to whatever system is managing the endpoint.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/endpoint_slice_v1#ready EndpointSliceV1#ready}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/endpoint_slice_v1#ready | EndpointSliceV1#ready}
 
 ---
 
@@ -1224,7 +1226,7 @@ public bool|IResolvable Serving { get; set; }
 
 serving is identical to ready except that it is set regardless of the terminating state of endpoints.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/endpoint_slice_v1#serving EndpointSliceV1#serving}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/endpoint_slice_v1#serving | EndpointSliceV1#serving}
 
 ---
 
@@ -1238,7 +1240,7 @@ public bool|IResolvable Terminating { get; set; }
 
 terminating indicates that this endpoint is terminating.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/endpoint_slice_v1#terminating EndpointSliceV1#terminating}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/endpoint_slice_v1#terminating | EndpointSliceV1#terminating}
 
 ---
 
@@ -1280,7 +1282,7 @@ public string Name { get; set; }
 
 Name of the referent.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/endpoint_slice_v1#name EndpointSliceV1#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/endpoint_slice_v1#name | EndpointSliceV1#name}
 
 ---
 
@@ -1294,7 +1296,7 @@ public string FieldPath { get; set; }
 
 If referring to a piece of an object instead of an entire object, this string should contain a valid JSON/Go field access statement, such as desiredState.manifest.containers[2].
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/endpoint_slice_v1#field_path EndpointSliceV1#field_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/endpoint_slice_v1#field_path | EndpointSliceV1#field_path}
 
 ---
 
@@ -1308,7 +1310,7 @@ public string Namespace { get; set; }
 
 Namespace of the referent.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/endpoint_slice_v1#namespace EndpointSliceV1#namespace}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/endpoint_slice_v1#namespace | EndpointSliceV1#namespace}
 
 ---
 
@@ -1322,7 +1324,7 @@ public string ResourceVersion { get; set; }
 
 Specific resourceVersion to which this reference is made, if any.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/endpoint_slice_v1#resource_version EndpointSliceV1#resource_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/endpoint_slice_v1#resource_version | EndpointSliceV1#resource_version}
 
 ---
 
@@ -1336,7 +1338,7 @@ public string Uid { get; set; }
 
 If referring to a piece of an object instead of an entire object, this string should contain a valid JSON/Go field access statement, such as desiredState.manifest.containers[2].
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/endpoint_slice_v1#uid EndpointSliceV1#uid}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/endpoint_slice_v1#uid | EndpointSliceV1#uid}
 
 ---
 
@@ -1380,7 +1382,7 @@ An unstructured key value map stored with the endpoint_slice that may be used to
 
 More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/annotations/
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/endpoint_slice_v1#annotations EndpointSliceV1#annotations}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/endpoint_slice_v1#annotations | EndpointSliceV1#annotations}
 
 ---
 
@@ -1396,7 +1398,7 @@ Prefix, used by the server, to generate a unique name ONLY IF the `name` field h
 
 This value will also be combined with a unique suffix. More info: https://github.com/kubernetes/community/blob/master/contributors/devel/sig-architecture/api-conventions.md#idempotency
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/endpoint_slice_v1#generate_name EndpointSliceV1#generate_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/endpoint_slice_v1#generate_name | EndpointSliceV1#generate_name}
 
 ---
 
@@ -1412,7 +1414,7 @@ Map of string keys and values that can be used to organize and categorize (scope
 
 May match selectors of replication controllers and services. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/labels/
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/endpoint_slice_v1#labels EndpointSliceV1#labels}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/endpoint_slice_v1#labels | EndpointSliceV1#labels}
 
 ---
 
@@ -1426,7 +1428,7 @@ public string Name { get; set; }
 
 Name of the endpoint_slice, must be unique. Cannot be updated. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/endpoint_slice_v1#name EndpointSliceV1#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/endpoint_slice_v1#name | EndpointSliceV1#name}
 
 ---
 
@@ -1440,7 +1442,7 @@ public string Namespace { get; set; }
 
 Namespace defines the space within which name of the endpoint_slice must be unique.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/endpoint_slice_v1#namespace EndpointSliceV1#namespace}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/endpoint_slice_v1#namespace | EndpointSliceV1#namespace}
 
 ---
 
@@ -1482,7 +1484,7 @@ The application protocol for this port.
 
 This is used as a hint for implementations to offer richer behavior for protocols that they understand.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/endpoint_slice_v1#app_protocol EndpointSliceV1#app_protocol}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/endpoint_slice_v1#app_protocol | EndpointSliceV1#app_protocol}
 
 ---
 
@@ -1496,7 +1498,7 @@ public string Port { get; set; }
 
 port represents the port number of the endpoint.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/endpoint_slice_v1#port EndpointSliceV1#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/endpoint_slice_v1#port | EndpointSliceV1#port}
 
 ---
 
@@ -1510,7 +1512,7 @@ public string Name { get; set; }
 
 name represents the name of this port. All ports in an EndpointSlice must have a unique name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/endpoint_slice_v1#name EndpointSliceV1#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/endpoint_slice_v1#name | EndpointSliceV1#name}
 
 ---
 
@@ -1524,13 +1526,15 @@ public string Protocol { get; set; }
 
 protocol represents the IP protocol for this port. Must be UDP, TCP, or SCTP. Default is TCP.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/endpoint_slice_v1#protocol EndpointSliceV1#protocol}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/endpoint_slice_v1#protocol | EndpointSliceV1#protocol}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### EndpointSliceV1EndpointConditionOutputReference <a name="EndpointSliceV1EndpointConditionOutputReference" id="@cdktn/provider-kubernetes.endpointSliceV1.EndpointSliceV1EndpointConditionOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.endpointSliceV1.EndpointSliceV1EndpointConditionOutputReference.Initializer"></a>
 
@@ -1868,6 +1872,8 @@ public EndpointSliceV1EndpointCondition InternalValue { get; }
 
 ### EndpointSliceV1EndpointList <a name="EndpointSliceV1EndpointList" id="@cdktn/provider-kubernetes.endpointSliceV1.EndpointSliceV1EndpointList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.endpointSliceV1.EndpointSliceV1EndpointList.Initializer"></a>
 
 ```csharp
@@ -2027,6 +2033,8 @@ public IResolvable|EndpointSliceV1Endpoint[] InternalValue { get; }
 
 
 ### EndpointSliceV1EndpointOutputReference <a name="EndpointSliceV1EndpointOutputReference" id="@cdktn/provider-kubernetes.endpointSliceV1.EndpointSliceV1EndpointOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.endpointSliceV1.EndpointSliceV1EndpointOutputReference.Initializer"></a>
 
@@ -2488,6 +2496,8 @@ public IResolvable|EndpointSliceV1Endpoint InternalValue { get; }
 
 ### EndpointSliceV1EndpointTargetRefOutputReference <a name="EndpointSliceV1EndpointTargetRefOutputReference" id="@cdktn/provider-kubernetes.endpointSliceV1.EndpointSliceV1EndpointTargetRefOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.endpointSliceV1.EndpointSliceV1EndpointTargetRefOutputReference.Initializer"></a>
 
 ```csharp
@@ -2874,6 +2884,8 @@ public EndpointSliceV1EndpointTargetRef InternalValue { get; }
 
 
 ### EndpointSliceV1MetadataOutputReference <a name="EndpointSliceV1MetadataOutputReference" id="@cdktn/provider-kubernetes.endpointSliceV1.EndpointSliceV1MetadataOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.endpointSliceV1.EndpointSliceV1MetadataOutputReference.Initializer"></a>
 
@@ -3302,6 +3314,8 @@ public EndpointSliceV1Metadata InternalValue { get; }
 
 ### EndpointSliceV1PortList <a name="EndpointSliceV1PortList" id="@cdktn/provider-kubernetes.endpointSliceV1.EndpointSliceV1PortList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.endpointSliceV1.EndpointSliceV1PortList.Initializer"></a>
 
 ```csharp
@@ -3461,6 +3475,8 @@ public IResolvable|EndpointSliceV1Port[] InternalValue { get; }
 
 
 ### EndpointSliceV1PortOutputReference <a name="EndpointSliceV1PortOutputReference" id="@cdktn/provider-kubernetes.endpointSliceV1.EndpointSliceV1PortOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.endpointSliceV1.EndpointSliceV1PortOutputReference.Initializer"></a>
 

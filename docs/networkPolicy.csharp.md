@@ -4,7 +4,9 @@
 
 ### NetworkPolicy <a name="NetworkPolicy" id="@cdktn/provider-kubernetes.networkPolicy.NetworkPolicy"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/network_policy kubernetes_network_policy}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/network_policy | kubernetes_network_policy}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.networkPolicy.NetworkPolicy.Initializer"></a>
 
@@ -557,7 +559,7 @@ The construct id used in the generated config for the NetworkPolicy to import.
 
 The id of the existing NetworkPolicy that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/network_policy#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/network_policy#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -852,7 +854,7 @@ new NetworkPolicyConfig {
 | <code><a href="#@cdktn/provider-kubernetes.networkPolicy.NetworkPolicyConfig.property.provisioners">Provisioners</a></code> | <code>Io.Cdktn.FileProvisioner\|Io.Cdktn.LocalExecProvisioner\|Io.Cdktn.RemoteExecProvisioner[]</code> | *No description.* |
 | <code><a href="#@cdktn/provider-kubernetes.networkPolicy.NetworkPolicyConfig.property.metadata">Metadata</a></code> | <code><a href="#@cdktn/provider-kubernetes.networkPolicy.NetworkPolicyMetadata">NetworkPolicyMetadata</a></code> | metadata block. |
 | <code><a href="#@cdktn/provider-kubernetes.networkPolicy.NetworkPolicyConfig.property.spec">Spec</a></code> | <code><a href="#@cdktn/provider-kubernetes.networkPolicy.NetworkPolicySpec">NetworkPolicySpec</a></code> | spec block. |
-| <code><a href="#@cdktn/provider-kubernetes.networkPolicy.NetworkPolicyConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/network_policy#id NetworkPolicy#id}. |
+| <code><a href="#@cdktn/provider-kubernetes.networkPolicy.NetworkPolicyConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/network_policy#id \| NetworkPolicy#id}. |
 
 ---
 
@@ -936,7 +938,7 @@ public NetworkPolicyMetadata Metadata { get; set; }
 
 metadata block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/network_policy#metadata NetworkPolicy#metadata}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/network_policy#metadata | NetworkPolicy#metadata}
 
 ---
 
@@ -950,7 +952,7 @@ public NetworkPolicySpec Spec { get; set; }
 
 spec block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/network_policy#spec NetworkPolicy#spec}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/network_policy#spec | NetworkPolicy#spec}
 
 ---
 
@@ -962,7 +964,7 @@ public string Id { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/network_policy#id NetworkPolicy#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/network_policy#id | NetworkPolicy#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1009,7 +1011,7 @@ An unstructured key value map stored with the network policy that may be used to
 
 More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/annotations/
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/network_policy#annotations NetworkPolicy#annotations}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/network_policy#annotations | NetworkPolicy#annotations}
 
 ---
 
@@ -1025,7 +1027,7 @@ Prefix, used by the server, to generate a unique name ONLY IF the `name` field h
 
 This value will also be combined with a unique suffix. More info: https://github.com/kubernetes/community/blob/master/contributors/devel/sig-architecture/api-conventions.md#idempotency
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/network_policy#generate_name NetworkPolicy#generate_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/network_policy#generate_name | NetworkPolicy#generate_name}
 
 ---
 
@@ -1041,7 +1043,7 @@ Map of string keys and values that can be used to organize and categorize (scope
 
 May match selectors of replication controllers and services. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/labels/
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/network_policy#labels NetworkPolicy#labels}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/network_policy#labels | NetworkPolicy#labels}
 
 ---
 
@@ -1055,7 +1057,7 @@ public string Name { get; set; }
 
 Name of the network policy, must be unique. Cannot be updated. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/network_policy#name NetworkPolicy#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/network_policy#name | NetworkPolicy#name}
 
 ---
 
@@ -1069,7 +1071,7 @@ public string Namespace { get; set; }
 
 Namespace defines the space within which name of the network policy must be unique.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/network_policy#namespace NetworkPolicy#namespace}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/network_policy#namespace | NetworkPolicy#namespace}
 
 ---
 
@@ -1109,7 +1111,7 @@ public NetworkPolicySpecPodSelector PodSelector { get; set; }
 
 pod_selector block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/network_policy#pod_selector NetworkPolicy#pod_selector}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/network_policy#pod_selector | NetworkPolicy#pod_selector}
 
 ---
 
@@ -1125,7 +1127,7 @@ policyTypes is a list of rule types that the NetworkPolicy relates to.
 
 Valid options are ["Ingress"], ["Egress"], or ["Ingress", "Egress"]. If this field is not specified, it will default based on the existence of ingress or egress rules; policies that contain an egress section are assumed to affect egress, and all policies (whether or not they contain an ingress section) are assumed to affect ingress. If you want to write an egress-only policy, you must explicitly specify policyTypes [ "Egress" ]. Likewise, if you want to write a policy that specifies that no egress is allowed, you must specify a policyTypes value that include "Egress" (since such a policy would not include an egress section and would otherwise default to just [ "Ingress" ]). This field is beta-level in 1.8
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/network_policy#policy_types NetworkPolicy#policy_types}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/network_policy#policy_types | NetworkPolicy#policy_types}
 
 ---
 
@@ -1139,7 +1141,7 @@ public IResolvable|NetworkPolicySpecEgress[] Egress { get; set; }
 
 egress block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/network_policy#egress NetworkPolicy#egress}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/network_policy#egress | NetworkPolicy#egress}
 
 ---
 
@@ -1153,7 +1155,7 @@ public IResolvable|NetworkPolicySpecIngress[] Ingress { get; set; }
 
 ingress block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/network_policy#ingress NetworkPolicy#ingress}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/network_policy#ingress | NetworkPolicy#ingress}
 
 ---
 
@@ -1189,7 +1191,7 @@ public IResolvable|NetworkPolicySpecEgressPorts[] Ports { get; set; }
 
 ports block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/network_policy#ports NetworkPolicy#ports}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/network_policy#ports | NetworkPolicy#ports}
 
 ---
 
@@ -1203,7 +1205,7 @@ public IResolvable|NetworkPolicySpecEgressTo[] To { get; set; }
 
 to block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/network_policy#to NetworkPolicy#to}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/network_policy#to | NetworkPolicy#to}
 
 ---
 
@@ -1243,7 +1245,7 @@ endPort indicates that the range of ports from port to endPort if set, inclusive
 
 This field cannot be defined if the port field is not defined or if the port field is defined as a named (string) port. The endPort must be equal or greater than port.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/network_policy#end_port NetworkPolicy#end_port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/network_policy#end_port | NetworkPolicy#end_port}
 
 ---
 
@@ -1259,7 +1261,7 @@ port represents the port on the given protocol.
 
 This can either be a numerical or named port on a pod. If this field is not provided, this matches all port names and numbers. If present, only traffic on the specified protocol AND port will be matched.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/network_policy#port NetworkPolicy#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/network_policy#port | NetworkPolicy#port}
 
 ---
 
@@ -1275,7 +1277,7 @@ protocol represents the protocol (TCP, UDP, or SCTP) which traffic must match.
 
 If not specified, this field defaults to TCP.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/network_policy#protocol NetworkPolicy#protocol}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/network_policy#protocol | NetworkPolicy#protocol}
 
 ---
 
@@ -1313,7 +1315,7 @@ public NetworkPolicySpecEgressToIpBlock IpBlock { get; set; }
 
 ip_block block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/network_policy#ip_block NetworkPolicy#ip_block}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/network_policy#ip_block | NetworkPolicy#ip_block}
 
 ---
 
@@ -1327,7 +1329,7 @@ public NetworkPolicySpecEgressToNamespaceSelector NamespaceSelector { get; set; 
 
 namespace_selector block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/network_policy#namespace_selector NetworkPolicy#namespace_selector}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/network_policy#namespace_selector | NetworkPolicy#namespace_selector}
 
 ---
 
@@ -1341,7 +1343,7 @@ public NetworkPolicySpecEgressToPodSelector PodSelector { get; set; }
 
 pod_selector block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/network_policy#pod_selector NetworkPolicy#pod_selector}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/network_policy#pod_selector | NetworkPolicy#pod_selector}
 
 ---
 
@@ -1377,7 +1379,7 @@ public string Cidr { get; set; }
 
 cidr is a string representing the IPBlock Valid examples are "192.168.1.0/24" or "2001:db8::/64".
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/network_policy#cidr NetworkPolicy#cidr}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/network_policy#cidr | NetworkPolicy#cidr}
 
 ---
 
@@ -1391,7 +1393,7 @@ public string[] Except { get; set; }
 
 except is a slice of CIDRs that should not be included within an IPBlock Valid examples are "192.168.1.0/24" or "2001:db8::/64" Except values will be rejected if they are outside the cidr range.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/network_policy#except NetworkPolicy#except}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/network_policy#except | NetworkPolicy#except}
 
 ---
 
@@ -1427,7 +1429,7 @@ public IResolvable|NetworkPolicySpecEgressToNamespaceSelectorMatchExpressions[] 
 
 match_expressions block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/network_policy#match_expressions NetworkPolicy#match_expressions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/network_policy#match_expressions | NetworkPolicy#match_expressions}
 
 ---
 
@@ -1443,7 +1445,7 @@ A map of {key,value} pairs.
 
 A single {key,value} in the matchLabels map is equivalent to an element of `match_expressions`, whose key field is "key", the operator is "In", and the values array contains only "value". The requirements are ANDed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/network_policy#match_labels NetworkPolicy#match_labels}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/network_policy#match_labels | NetworkPolicy#match_labels}
 
 ---
 
@@ -1481,7 +1483,7 @@ public string Key { get; set; }
 
 The label key that the selector applies to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/network_policy#key NetworkPolicy#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/network_policy#key | NetworkPolicy#key}
 
 ---
 
@@ -1495,7 +1497,7 @@ public string Operator { get; set; }
 
 A key's relationship to a set of values. Valid operators ard `In`, `NotIn`, `Exists` and `DoesNotExist`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/network_policy#operator NetworkPolicy#operator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/network_policy#operator | NetworkPolicy#operator}
 
 ---
 
@@ -1511,7 +1513,7 @@ An array of string values.
 
 If the operator is `In` or `NotIn`, the values array must be non-empty. If the operator is `Exists` or `DoesNotExist`, the values array must be empty. This array is replaced during a strategic merge patch.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/network_policy#values NetworkPolicy#values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/network_policy#values | NetworkPolicy#values}
 
 ---
 
@@ -1547,7 +1549,7 @@ public IResolvable|NetworkPolicySpecEgressToPodSelectorMatchExpressions[] MatchE
 
 match_expressions block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/network_policy#match_expressions NetworkPolicy#match_expressions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/network_policy#match_expressions | NetworkPolicy#match_expressions}
 
 ---
 
@@ -1563,7 +1565,7 @@ A map of {key,value} pairs.
 
 A single {key,value} in the matchLabels map is equivalent to an element of `match_expressions`, whose key field is "key", the operator is "In", and the values array contains only "value". The requirements are ANDed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/network_policy#match_labels NetworkPolicy#match_labels}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/network_policy#match_labels | NetworkPolicy#match_labels}
 
 ---
 
@@ -1601,7 +1603,7 @@ public string Key { get; set; }
 
 The label key that the selector applies to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/network_policy#key NetworkPolicy#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/network_policy#key | NetworkPolicy#key}
 
 ---
 
@@ -1615,7 +1617,7 @@ public string Operator { get; set; }
 
 A key's relationship to a set of values. Valid operators ard `In`, `NotIn`, `Exists` and `DoesNotExist`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/network_policy#operator NetworkPolicy#operator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/network_policy#operator | NetworkPolicy#operator}
 
 ---
 
@@ -1631,7 +1633,7 @@ An array of string values.
 
 If the operator is `In` or `NotIn`, the values array must be non-empty. If the operator is `Exists` or `DoesNotExist`, the values array must be empty. This array is replaced during a strategic merge patch.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/network_policy#values NetworkPolicy#values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/network_policy#values | NetworkPolicy#values}
 
 ---
 
@@ -1667,7 +1669,7 @@ public IResolvable|NetworkPolicySpecIngressFrom[] From { get; set; }
 
 from block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/network_policy#from NetworkPolicy#from}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/network_policy#from | NetworkPolicy#from}
 
 ---
 
@@ -1681,7 +1683,7 @@ public IResolvable|NetworkPolicySpecIngressPorts[] Ports { get; set; }
 
 ports block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/network_policy#ports NetworkPolicy#ports}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/network_policy#ports | NetworkPolicy#ports}
 
 ---
 
@@ -1719,7 +1721,7 @@ public NetworkPolicySpecIngressFromIpBlock IpBlock { get; set; }
 
 ip_block block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/network_policy#ip_block NetworkPolicy#ip_block}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/network_policy#ip_block | NetworkPolicy#ip_block}
 
 ---
 
@@ -1733,7 +1735,7 @@ public NetworkPolicySpecIngressFromNamespaceSelector NamespaceSelector { get; se
 
 namespace_selector block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/network_policy#namespace_selector NetworkPolicy#namespace_selector}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/network_policy#namespace_selector | NetworkPolicy#namespace_selector}
 
 ---
 
@@ -1747,7 +1749,7 @@ public NetworkPolicySpecIngressFromPodSelector PodSelector { get; set; }
 
 pod_selector block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/network_policy#pod_selector NetworkPolicy#pod_selector}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/network_policy#pod_selector | NetworkPolicy#pod_selector}
 
 ---
 
@@ -1783,7 +1785,7 @@ public string Cidr { get; set; }
 
 cidr is a string representing the IPBlock Valid examples are "192.168.1.0/24" or "2001:db8::/64".
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/network_policy#cidr NetworkPolicy#cidr}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/network_policy#cidr | NetworkPolicy#cidr}
 
 ---
 
@@ -1797,7 +1799,7 @@ public string[] Except { get; set; }
 
 except is a slice of CIDRs that should not be included within an IPBlock Valid examples are "192.168.1.0/24" or "2001:db8::/64" Except values will be rejected if they are outside the cidr range.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/network_policy#except NetworkPolicy#except}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/network_policy#except | NetworkPolicy#except}
 
 ---
 
@@ -1833,7 +1835,7 @@ public IResolvable|NetworkPolicySpecIngressFromNamespaceSelectorMatchExpressions
 
 match_expressions block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/network_policy#match_expressions NetworkPolicy#match_expressions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/network_policy#match_expressions | NetworkPolicy#match_expressions}
 
 ---
 
@@ -1849,7 +1851,7 @@ A map of {key,value} pairs.
 
 A single {key,value} in the matchLabels map is equivalent to an element of `match_expressions`, whose key field is "key", the operator is "In", and the values array contains only "value". The requirements are ANDed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/network_policy#match_labels NetworkPolicy#match_labels}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/network_policy#match_labels | NetworkPolicy#match_labels}
 
 ---
 
@@ -1887,7 +1889,7 @@ public string Key { get; set; }
 
 The label key that the selector applies to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/network_policy#key NetworkPolicy#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/network_policy#key | NetworkPolicy#key}
 
 ---
 
@@ -1901,7 +1903,7 @@ public string Operator { get; set; }
 
 A key's relationship to a set of values. Valid operators ard `In`, `NotIn`, `Exists` and `DoesNotExist`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/network_policy#operator NetworkPolicy#operator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/network_policy#operator | NetworkPolicy#operator}
 
 ---
 
@@ -1917,7 +1919,7 @@ An array of string values.
 
 If the operator is `In` or `NotIn`, the values array must be non-empty. If the operator is `Exists` or `DoesNotExist`, the values array must be empty. This array is replaced during a strategic merge patch.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/network_policy#values NetworkPolicy#values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/network_policy#values | NetworkPolicy#values}
 
 ---
 
@@ -1953,7 +1955,7 @@ public IResolvable|NetworkPolicySpecIngressFromPodSelectorMatchExpressions[] Mat
 
 match_expressions block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/network_policy#match_expressions NetworkPolicy#match_expressions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/network_policy#match_expressions | NetworkPolicy#match_expressions}
 
 ---
 
@@ -1969,7 +1971,7 @@ A map of {key,value} pairs.
 
 A single {key,value} in the matchLabels map is equivalent to an element of `match_expressions`, whose key field is "key", the operator is "In", and the values array contains only "value". The requirements are ANDed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/network_policy#match_labels NetworkPolicy#match_labels}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/network_policy#match_labels | NetworkPolicy#match_labels}
 
 ---
 
@@ -2007,7 +2009,7 @@ public string Key { get; set; }
 
 The label key that the selector applies to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/network_policy#key NetworkPolicy#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/network_policy#key | NetworkPolicy#key}
 
 ---
 
@@ -2021,7 +2023,7 @@ public string Operator { get; set; }
 
 A key's relationship to a set of values. Valid operators ard `In`, `NotIn`, `Exists` and `DoesNotExist`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/network_policy#operator NetworkPolicy#operator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/network_policy#operator | NetworkPolicy#operator}
 
 ---
 
@@ -2037,7 +2039,7 @@ An array of string values.
 
 If the operator is `In` or `NotIn`, the values array must be non-empty. If the operator is `Exists` or `DoesNotExist`, the values array must be empty. This array is replaced during a strategic merge patch.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/network_policy#values NetworkPolicy#values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/network_policy#values | NetworkPolicy#values}
 
 ---
 
@@ -2077,7 +2079,7 @@ endPort indicates that the range of ports from port to endPort if set, inclusive
 
 This field cannot be defined if the port field is not defined or if the port field is defined as a named (string) port. The endPort must be equal or greater than port.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/network_policy#end_port NetworkPolicy#end_port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/network_policy#end_port | NetworkPolicy#end_port}
 
 ---
 
@@ -2093,7 +2095,7 @@ port represents the port on the given protocol.
 
 This can either be a numerical or named port on a pod. If this field is not provided, this matches all port names and numbers. If present, only traffic on the specified protocol AND port will be matched.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/network_policy#port NetworkPolicy#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/network_policy#port | NetworkPolicy#port}
 
 ---
 
@@ -2109,7 +2111,7 @@ protocol represents the protocol (TCP, UDP, or SCTP) which traffic must match.
 
 If not specified, this field defaults to TCP.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/network_policy#protocol NetworkPolicy#protocol}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/network_policy#protocol | NetworkPolicy#protocol}
 
 ---
 
@@ -2145,7 +2147,7 @@ public IResolvable|NetworkPolicySpecPodSelectorMatchExpressions[] MatchExpressio
 
 match_expressions block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/network_policy#match_expressions NetworkPolicy#match_expressions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/network_policy#match_expressions | NetworkPolicy#match_expressions}
 
 ---
 
@@ -2161,7 +2163,7 @@ A map of {key,value} pairs.
 
 A single {key,value} in the matchLabels map is equivalent to an element of `match_expressions`, whose key field is "key", the operator is "In", and the values array contains only "value". The requirements are ANDed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/network_policy#match_labels NetworkPolicy#match_labels}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/network_policy#match_labels | NetworkPolicy#match_labels}
 
 ---
 
@@ -2199,7 +2201,7 @@ public string Key { get; set; }
 
 The label key that the selector applies to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/network_policy#key NetworkPolicy#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/network_policy#key | NetworkPolicy#key}
 
 ---
 
@@ -2213,7 +2215,7 @@ public string Operator { get; set; }
 
 A key's relationship to a set of values. Valid operators ard `In`, `NotIn`, `Exists` and `DoesNotExist`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/network_policy#operator NetworkPolicy#operator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/network_policy#operator | NetworkPolicy#operator}
 
 ---
 
@@ -2229,13 +2231,15 @@ An array of string values.
 
 If the operator is `In` or `NotIn`, the values array must be non-empty. If the operator is `Exists` or `DoesNotExist`, the values array must be empty. This array is replaced during a strategic merge patch.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/network_policy#values NetworkPolicy#values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/network_policy#values | NetworkPolicy#values}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### NetworkPolicyMetadataOutputReference <a name="NetworkPolicyMetadataOutputReference" id="@cdktn/provider-kubernetes.networkPolicy.NetworkPolicyMetadataOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.networkPolicy.NetworkPolicyMetadataOutputReference.Initializer"></a>
 
@@ -2664,6 +2668,8 @@ public NetworkPolicyMetadata InternalValue { get; }
 
 ### NetworkPolicySpecEgressList <a name="NetworkPolicySpecEgressList" id="@cdktn/provider-kubernetes.networkPolicy.NetworkPolicySpecEgressList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.networkPolicy.NetworkPolicySpecEgressList.Initializer"></a>
 
 ```csharp
@@ -2823,6 +2829,8 @@ public IResolvable|NetworkPolicySpecEgress[] InternalValue { get; }
 
 
 ### NetworkPolicySpecEgressOutputReference <a name="NetworkPolicySpecEgressOutputReference" id="@cdktn/provider-kubernetes.networkPolicy.NetworkPolicySpecEgressOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.networkPolicy.NetworkPolicySpecEgressOutputReference.Initializer"></a>
 
@@ -3175,6 +3183,8 @@ public IResolvable|NetworkPolicySpecEgress InternalValue { get; }
 
 ### NetworkPolicySpecEgressPortsList <a name="NetworkPolicySpecEgressPortsList" id="@cdktn/provider-kubernetes.networkPolicy.NetworkPolicySpecEgressPortsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.networkPolicy.NetworkPolicySpecEgressPortsList.Initializer"></a>
 
 ```csharp
@@ -3334,6 +3344,8 @@ public IResolvable|NetworkPolicySpecEgressPorts[] InternalValue { get; }
 
 
 ### NetworkPolicySpecEgressPortsOutputReference <a name="NetworkPolicySpecEgressPortsOutputReference" id="@cdktn/provider-kubernetes.networkPolicy.NetworkPolicySpecEgressPortsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.networkPolicy.NetworkPolicySpecEgressPortsOutputReference.Initializer"></a>
 
@@ -3689,6 +3701,8 @@ public IResolvable|NetworkPolicySpecEgressPorts InternalValue { get; }
 
 ### NetworkPolicySpecEgressToIpBlockOutputReference <a name="NetworkPolicySpecEgressToIpBlockOutputReference" id="@cdktn/provider-kubernetes.networkPolicy.NetworkPolicySpecEgressToIpBlockOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.networkPolicy.NetworkPolicySpecEgressToIpBlockOutputReference.Initializer"></a>
 
 ```csharp
@@ -3996,6 +4010,8 @@ public NetworkPolicySpecEgressToIpBlock InternalValue { get; }
 
 ### NetworkPolicySpecEgressToList <a name="NetworkPolicySpecEgressToList" id="@cdktn/provider-kubernetes.networkPolicy.NetworkPolicySpecEgressToList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.networkPolicy.NetworkPolicySpecEgressToList.Initializer"></a>
 
 ```csharp
@@ -4156,6 +4172,8 @@ public IResolvable|NetworkPolicySpecEgressTo[] InternalValue { get; }
 
 ### NetworkPolicySpecEgressToNamespaceSelectorMatchExpressionsList <a name="NetworkPolicySpecEgressToNamespaceSelectorMatchExpressionsList" id="@cdktn/provider-kubernetes.networkPolicy.NetworkPolicySpecEgressToNamespaceSelectorMatchExpressionsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.networkPolicy.NetworkPolicySpecEgressToNamespaceSelectorMatchExpressionsList.Initializer"></a>
 
 ```csharp
@@ -4315,6 +4333,8 @@ public IResolvable|NetworkPolicySpecEgressToNamespaceSelectorMatchExpressions[] 
 
 
 ### NetworkPolicySpecEgressToNamespaceSelectorMatchExpressionsOutputReference <a name="NetworkPolicySpecEgressToNamespaceSelectorMatchExpressionsOutputReference" id="@cdktn/provider-kubernetes.networkPolicy.NetworkPolicySpecEgressToNamespaceSelectorMatchExpressionsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.networkPolicy.NetworkPolicySpecEgressToNamespaceSelectorMatchExpressionsOutputReference.Initializer"></a>
 
@@ -4670,6 +4690,8 @@ public IResolvable|NetworkPolicySpecEgressToNamespaceSelectorMatchExpressions In
 
 ### NetworkPolicySpecEgressToNamespaceSelectorOutputReference <a name="NetworkPolicySpecEgressToNamespaceSelectorOutputReference" id="@cdktn/provider-kubernetes.networkPolicy.NetworkPolicySpecEgressToNamespaceSelectorOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.networkPolicy.NetworkPolicySpecEgressToNamespaceSelectorOutputReference.Initializer"></a>
 
 ```csharp
@@ -4989,6 +5011,8 @@ public NetworkPolicySpecEgressToNamespaceSelector InternalValue { get; }
 
 
 ### NetworkPolicySpecEgressToOutputReference <a name="NetworkPolicySpecEgressToOutputReference" id="@cdktn/provider-kubernetes.networkPolicy.NetworkPolicySpecEgressToOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.networkPolicy.NetworkPolicySpecEgressToOutputReference.Initializer"></a>
 
@@ -5383,6 +5407,8 @@ public IResolvable|NetworkPolicySpecEgressTo InternalValue { get; }
 
 ### NetworkPolicySpecEgressToPodSelectorMatchExpressionsList <a name="NetworkPolicySpecEgressToPodSelectorMatchExpressionsList" id="@cdktn/provider-kubernetes.networkPolicy.NetworkPolicySpecEgressToPodSelectorMatchExpressionsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.networkPolicy.NetworkPolicySpecEgressToPodSelectorMatchExpressionsList.Initializer"></a>
 
 ```csharp
@@ -5542,6 +5568,8 @@ public IResolvable|NetworkPolicySpecEgressToPodSelectorMatchExpressions[] Intern
 
 
 ### NetworkPolicySpecEgressToPodSelectorMatchExpressionsOutputReference <a name="NetworkPolicySpecEgressToPodSelectorMatchExpressionsOutputReference" id="@cdktn/provider-kubernetes.networkPolicy.NetworkPolicySpecEgressToPodSelectorMatchExpressionsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.networkPolicy.NetworkPolicySpecEgressToPodSelectorMatchExpressionsOutputReference.Initializer"></a>
 
@@ -5897,6 +5925,8 @@ public IResolvable|NetworkPolicySpecEgressToPodSelectorMatchExpressions Internal
 
 ### NetworkPolicySpecEgressToPodSelectorOutputReference <a name="NetworkPolicySpecEgressToPodSelectorOutputReference" id="@cdktn/provider-kubernetes.networkPolicy.NetworkPolicySpecEgressToPodSelectorOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.networkPolicy.NetworkPolicySpecEgressToPodSelectorOutputReference.Initializer"></a>
 
 ```csharp
@@ -6217,6 +6247,8 @@ public NetworkPolicySpecEgressToPodSelector InternalValue { get; }
 
 ### NetworkPolicySpecIngressFromIpBlockOutputReference <a name="NetworkPolicySpecIngressFromIpBlockOutputReference" id="@cdktn/provider-kubernetes.networkPolicy.NetworkPolicySpecIngressFromIpBlockOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.networkPolicy.NetworkPolicySpecIngressFromIpBlockOutputReference.Initializer"></a>
 
 ```csharp
@@ -6524,6 +6556,8 @@ public NetworkPolicySpecIngressFromIpBlock InternalValue { get; }
 
 ### NetworkPolicySpecIngressFromList <a name="NetworkPolicySpecIngressFromList" id="@cdktn/provider-kubernetes.networkPolicy.NetworkPolicySpecIngressFromList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.networkPolicy.NetworkPolicySpecIngressFromList.Initializer"></a>
 
 ```csharp
@@ -6684,6 +6718,8 @@ public IResolvable|NetworkPolicySpecIngressFrom[] InternalValue { get; }
 
 ### NetworkPolicySpecIngressFromNamespaceSelectorMatchExpressionsList <a name="NetworkPolicySpecIngressFromNamespaceSelectorMatchExpressionsList" id="@cdktn/provider-kubernetes.networkPolicy.NetworkPolicySpecIngressFromNamespaceSelectorMatchExpressionsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.networkPolicy.NetworkPolicySpecIngressFromNamespaceSelectorMatchExpressionsList.Initializer"></a>
 
 ```csharp
@@ -6843,6 +6879,8 @@ public IResolvable|NetworkPolicySpecIngressFromNamespaceSelectorMatchExpressions
 
 
 ### NetworkPolicySpecIngressFromNamespaceSelectorMatchExpressionsOutputReference <a name="NetworkPolicySpecIngressFromNamespaceSelectorMatchExpressionsOutputReference" id="@cdktn/provider-kubernetes.networkPolicy.NetworkPolicySpecIngressFromNamespaceSelectorMatchExpressionsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.networkPolicy.NetworkPolicySpecIngressFromNamespaceSelectorMatchExpressionsOutputReference.Initializer"></a>
 
@@ -7198,6 +7236,8 @@ public IResolvable|NetworkPolicySpecIngressFromNamespaceSelectorMatchExpressions
 
 ### NetworkPolicySpecIngressFromNamespaceSelectorOutputReference <a name="NetworkPolicySpecIngressFromNamespaceSelectorOutputReference" id="@cdktn/provider-kubernetes.networkPolicy.NetworkPolicySpecIngressFromNamespaceSelectorOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.networkPolicy.NetworkPolicySpecIngressFromNamespaceSelectorOutputReference.Initializer"></a>
 
 ```csharp
@@ -7517,6 +7557,8 @@ public NetworkPolicySpecIngressFromNamespaceSelector InternalValue { get; }
 
 
 ### NetworkPolicySpecIngressFromOutputReference <a name="NetworkPolicySpecIngressFromOutputReference" id="@cdktn/provider-kubernetes.networkPolicy.NetworkPolicySpecIngressFromOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.networkPolicy.NetworkPolicySpecIngressFromOutputReference.Initializer"></a>
 
@@ -7911,6 +7953,8 @@ public IResolvable|NetworkPolicySpecIngressFrom InternalValue { get; }
 
 ### NetworkPolicySpecIngressFromPodSelectorMatchExpressionsList <a name="NetworkPolicySpecIngressFromPodSelectorMatchExpressionsList" id="@cdktn/provider-kubernetes.networkPolicy.NetworkPolicySpecIngressFromPodSelectorMatchExpressionsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.networkPolicy.NetworkPolicySpecIngressFromPodSelectorMatchExpressionsList.Initializer"></a>
 
 ```csharp
@@ -8070,6 +8114,8 @@ public IResolvable|NetworkPolicySpecIngressFromPodSelectorMatchExpressions[] Int
 
 
 ### NetworkPolicySpecIngressFromPodSelectorMatchExpressionsOutputReference <a name="NetworkPolicySpecIngressFromPodSelectorMatchExpressionsOutputReference" id="@cdktn/provider-kubernetes.networkPolicy.NetworkPolicySpecIngressFromPodSelectorMatchExpressionsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.networkPolicy.NetworkPolicySpecIngressFromPodSelectorMatchExpressionsOutputReference.Initializer"></a>
 
@@ -8425,6 +8471,8 @@ public IResolvable|NetworkPolicySpecIngressFromPodSelectorMatchExpressions Inter
 
 ### NetworkPolicySpecIngressFromPodSelectorOutputReference <a name="NetworkPolicySpecIngressFromPodSelectorOutputReference" id="@cdktn/provider-kubernetes.networkPolicy.NetworkPolicySpecIngressFromPodSelectorOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.networkPolicy.NetworkPolicySpecIngressFromPodSelectorOutputReference.Initializer"></a>
 
 ```csharp
@@ -8745,6 +8793,8 @@ public NetworkPolicySpecIngressFromPodSelector InternalValue { get; }
 
 ### NetworkPolicySpecIngressList <a name="NetworkPolicySpecIngressList" id="@cdktn/provider-kubernetes.networkPolicy.NetworkPolicySpecIngressList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.networkPolicy.NetworkPolicySpecIngressList.Initializer"></a>
 
 ```csharp
@@ -8904,6 +8954,8 @@ public IResolvable|NetworkPolicySpecIngress[] InternalValue { get; }
 
 
 ### NetworkPolicySpecIngressOutputReference <a name="NetworkPolicySpecIngressOutputReference" id="@cdktn/provider-kubernetes.networkPolicy.NetworkPolicySpecIngressOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.networkPolicy.NetworkPolicySpecIngressOutputReference.Initializer"></a>
 
@@ -9256,6 +9308,8 @@ public IResolvable|NetworkPolicySpecIngress InternalValue { get; }
 
 ### NetworkPolicySpecIngressPortsList <a name="NetworkPolicySpecIngressPortsList" id="@cdktn/provider-kubernetes.networkPolicy.NetworkPolicySpecIngressPortsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.networkPolicy.NetworkPolicySpecIngressPortsList.Initializer"></a>
 
 ```csharp
@@ -9415,6 +9469,8 @@ public IResolvable|NetworkPolicySpecIngressPorts[] InternalValue { get; }
 
 
 ### NetworkPolicySpecIngressPortsOutputReference <a name="NetworkPolicySpecIngressPortsOutputReference" id="@cdktn/provider-kubernetes.networkPolicy.NetworkPolicySpecIngressPortsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.networkPolicy.NetworkPolicySpecIngressPortsOutputReference.Initializer"></a>
 
@@ -9769,6 +9825,8 @@ public IResolvable|NetworkPolicySpecIngressPorts InternalValue { get; }
 
 
 ### NetworkPolicySpecOutputReference <a name="NetworkPolicySpecOutputReference" id="@cdktn/provider-kubernetes.networkPolicy.NetworkPolicySpecOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.networkPolicy.NetworkPolicySpecOutputReference.Initializer"></a>
 
@@ -10160,6 +10218,8 @@ public NetworkPolicySpec InternalValue { get; }
 
 ### NetworkPolicySpecPodSelectorMatchExpressionsList <a name="NetworkPolicySpecPodSelectorMatchExpressionsList" id="@cdktn/provider-kubernetes.networkPolicy.NetworkPolicySpecPodSelectorMatchExpressionsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.networkPolicy.NetworkPolicySpecPodSelectorMatchExpressionsList.Initializer"></a>
 
 ```csharp
@@ -10319,6 +10379,8 @@ public IResolvable|NetworkPolicySpecPodSelectorMatchExpressions[] InternalValue 
 
 
 ### NetworkPolicySpecPodSelectorMatchExpressionsOutputReference <a name="NetworkPolicySpecPodSelectorMatchExpressionsOutputReference" id="@cdktn/provider-kubernetes.networkPolicy.NetworkPolicySpecPodSelectorMatchExpressionsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.networkPolicy.NetworkPolicySpecPodSelectorMatchExpressionsOutputReference.Initializer"></a>
 
@@ -10673,6 +10735,8 @@ public IResolvable|NetworkPolicySpecPodSelectorMatchExpressions InternalValue { 
 
 
 ### NetworkPolicySpecPodSelectorOutputReference <a name="NetworkPolicySpecPodSelectorOutputReference" id="@cdktn/provider-kubernetes.networkPolicy.NetworkPolicySpecPodSelectorOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.networkPolicy.NetworkPolicySpecPodSelectorOutputReference.Initializer"></a>
 

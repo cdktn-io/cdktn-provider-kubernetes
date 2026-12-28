@@ -4,7 +4,9 @@
 
 ### SecretV1Data <a name="SecretV1Data" id="@cdktn/provider-kubernetes.secretV1Data.SecretV1Data"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/secret_v1_data kubernetes_secret_v1_data}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/secret_v1_data | kubernetes_secret_v1_data}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.secretV1Data.SecretV1Data.Initializer"></a>
 
@@ -42,7 +44,7 @@ SecretV1Data.Builder.create(Construct scope, java.lang.String id)
 | <code><a href="#@cdktn/provider-kubernetes.secretV1Data.SecretV1Data.Initializer.parameter.metadata">metadata</a></code> | <code><a href="#@cdktn/provider-kubernetes.secretV1Data.SecretV1DataMetadata">SecretV1DataMetadata</a></code> | metadata block. |
 | <code><a href="#@cdktn/provider-kubernetes.secretV1Data.SecretV1Data.Initializer.parameter.fieldManager">fieldManager</a></code> | <code>java.lang.String</code> | Set the name of the field manager for the specified labels. |
 | <code><a href="#@cdktn/provider-kubernetes.secretV1Data.SecretV1Data.Initializer.parameter.force">force</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | Flag to force updates to the Kubernetes Secret. |
-| <code><a href="#@cdktn/provider-kubernetes.secretV1Data.SecretV1Data.Initializer.parameter.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/secret_v1_data#id SecretV1Data#id}. |
+| <code><a href="#@cdktn/provider-kubernetes.secretV1Data.SecretV1Data.Initializer.parameter.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/secret_v1_data#id \| SecretV1Data#id}. |
 
 ---
 
@@ -112,7 +114,7 @@ Must be unique amongst siblings in the same scope
 
 Data to be stored in the Kubernetes Secret.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/secret_v1_data#data SecretV1Data#data}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/secret_v1_data#data | SecretV1Data#data}
 
 ---
 
@@ -122,7 +124,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 metadata block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/secret_v1_data#metadata SecretV1Data#metadata}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/secret_v1_data#metadata | SecretV1Data#metadata}
 
 ---
 
@@ -132,7 +134,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Set the name of the field manager for the specified labels.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/secret_v1_data#field_manager SecretV1Data#field_manager}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/secret_v1_data#field_manager | SecretV1Data#field_manager}
 
 ---
 
@@ -142,7 +144,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Flag to force updates to the Kubernetes Secret.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/secret_v1_data#force SecretV1Data#force}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/secret_v1_data#force | SecretV1Data#force}
 
 ---
 
@@ -150,7 +152,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/secret_v1_data#id SecretV1Data#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/secret_v1_data#id | SecretV1Data#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -671,7 +673,7 @@ The construct id used in the generated config for the SecretV1Data to import.
 
 The id of the existing SecretV1Data that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/secret_v1_data#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/secret_v1_data#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1014,7 +1016,7 @@ SecretV1DataConfig.builder()
 | <code><a href="#@cdktn/provider-kubernetes.secretV1Data.SecretV1DataConfig.property.metadata">metadata</a></code> | <code><a href="#@cdktn/provider-kubernetes.secretV1Data.SecretV1DataMetadata">SecretV1DataMetadata</a></code> | metadata block. |
 | <code><a href="#@cdktn/provider-kubernetes.secretV1Data.SecretV1DataConfig.property.fieldManager">fieldManager</a></code> | <code>java.lang.String</code> | Set the name of the field manager for the specified labels. |
 | <code><a href="#@cdktn/provider-kubernetes.secretV1Data.SecretV1DataConfig.property.force">force</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | Flag to force updates to the Kubernetes Secret. |
-| <code><a href="#@cdktn/provider-kubernetes.secretV1Data.SecretV1DataConfig.property.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/secret_v1_data#id SecretV1Data#id}. |
+| <code><a href="#@cdktn/provider-kubernetes.secretV1Data.SecretV1DataConfig.property.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/secret_v1_data#id \| SecretV1Data#id}. |
 
 ---
 
@@ -1098,7 +1100,7 @@ public java.util.Map<java.lang.String, java.lang.String> getData();
 
 Data to be stored in the Kubernetes Secret.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/secret_v1_data#data SecretV1Data#data}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/secret_v1_data#data | SecretV1Data#data}
 
 ---
 
@@ -1112,7 +1114,7 @@ public SecretV1DataMetadata getMetadata();
 
 metadata block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/secret_v1_data#metadata SecretV1Data#metadata}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/secret_v1_data#metadata | SecretV1Data#metadata}
 
 ---
 
@@ -1126,7 +1128,7 @@ public java.lang.String getFieldManager();
 
 Set the name of the field manager for the specified labels.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/secret_v1_data#field_manager SecretV1Data#field_manager}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/secret_v1_data#field_manager | SecretV1Data#field_manager}
 
 ---
 
@@ -1140,7 +1142,7 @@ public java.lang.Boolean|IResolvable getForce();
 
 Flag to force updates to the Kubernetes Secret.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/secret_v1_data#force SecretV1Data#force}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/secret_v1_data#force | SecretV1Data#force}
 
 ---
 
@@ -1152,7 +1154,7 @@ public java.lang.String getId();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/secret_v1_data#id SecretV1Data#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/secret_v1_data#id | SecretV1Data#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1191,7 +1193,7 @@ public java.lang.String getName();
 
 The name of the Secret.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/secret_v1_data#name SecretV1Data#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/secret_v1_data#name | SecretV1Data#name}
 
 ---
 
@@ -1205,13 +1207,15 @@ public java.lang.String getNamespace();
 
 The namespace of the Secret.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/secret_v1_data#namespace SecretV1Data#namespace}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/secret_v1_data#namespace | SecretV1Data#namespace}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### SecretV1DataMetadataOutputReference <a name="SecretV1DataMetadataOutputReference" id="@cdktn/provider-kubernetes.secretV1Data.SecretV1DataMetadataOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.secretV1Data.SecretV1DataMetadataOutputReference.Initializer"></a>
 

@@ -4,7 +4,9 @@
 
 ### SecretV1Data <a name="SecretV1Data" id="@cdktn/provider-kubernetes.secretV1Data.SecretV1Data"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/secret_v1_data kubernetes_secret_v1_data}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/secret_v1_data | kubernetes_secret_v1_data}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.secretV1Data.SecretV1Data.Initializer"></a>
 
@@ -558,7 +560,7 @@ The construct id used in the generated config for the SecretV1Data to import.
 
 The id of the existing SecretV1Data that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/secret_v1_data#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/secret_v1_data#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -888,7 +890,7 @@ const secretV1DataConfig: secretV1Data.SecretV1DataConfig = { ... }
 | <code><a href="#@cdktn/provider-kubernetes.secretV1Data.SecretV1DataConfig.property.metadata">metadata</a></code> | <code><a href="#@cdktn/provider-kubernetes.secretV1Data.SecretV1DataMetadata">SecretV1DataMetadata</a></code> | metadata block. |
 | <code><a href="#@cdktn/provider-kubernetes.secretV1Data.SecretV1DataConfig.property.fieldManager">fieldManager</a></code> | <code>string</code> | Set the name of the field manager for the specified labels. |
 | <code><a href="#@cdktn/provider-kubernetes.secretV1Data.SecretV1DataConfig.property.force">force</a></code> | <code>boolean \| cdktn.IResolvable</code> | Flag to force updates to the Kubernetes Secret. |
-| <code><a href="#@cdktn/provider-kubernetes.secretV1Data.SecretV1DataConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/secret_v1_data#id SecretV1Data#id}. |
+| <code><a href="#@cdktn/provider-kubernetes.secretV1Data.SecretV1DataConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/secret_v1_data#id \| SecretV1Data#id}. |
 
 ---
 
@@ -972,7 +974,7 @@ public readonly data: {[ key: string ]: string};
 
 Data to be stored in the Kubernetes Secret.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/secret_v1_data#data SecretV1Data#data}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/secret_v1_data#data | SecretV1Data#data}
 
 ---
 
@@ -986,7 +988,7 @@ public readonly metadata: SecretV1DataMetadata;
 
 metadata block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/secret_v1_data#metadata SecretV1Data#metadata}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/secret_v1_data#metadata | SecretV1Data#metadata}
 
 ---
 
@@ -1000,7 +1002,7 @@ public readonly fieldManager: string;
 
 Set the name of the field manager for the specified labels.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/secret_v1_data#field_manager SecretV1Data#field_manager}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/secret_v1_data#field_manager | SecretV1Data#field_manager}
 
 ---
 
@@ -1014,7 +1016,7 @@ public readonly force: boolean | IResolvable;
 
 Flag to force updates to the Kubernetes Secret.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/secret_v1_data#force SecretV1Data#force}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/secret_v1_data#force | SecretV1Data#force}
 
 ---
 
@@ -1026,7 +1028,7 @@ public readonly id: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/secret_v1_data#id SecretV1Data#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/secret_v1_data#id | SecretV1Data#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1062,7 +1064,7 @@ public readonly name: string;
 
 The name of the Secret.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/secret_v1_data#name SecretV1Data#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/secret_v1_data#name | SecretV1Data#name}
 
 ---
 
@@ -1076,13 +1078,15 @@ public readonly namespace: string;
 
 The namespace of the Secret.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/secret_v1_data#namespace SecretV1Data#namespace}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/secret_v1_data#namespace | SecretV1Data#namespace}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### SecretV1DataMetadataOutputReference <a name="SecretV1DataMetadataOutputReference" id="@cdktn/provider-kubernetes.secretV1Data.SecretV1DataMetadataOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.secretV1Data.SecretV1DataMetadataOutputReference.Initializer"></a>
 

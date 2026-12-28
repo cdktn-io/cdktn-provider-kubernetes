@@ -4,7 +4,9 @@
 
 ### Ingress <a name="Ingress" id="@cdktn/provider-kubernetes.ingress.Ingress"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/ingress kubernetes_ingress}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/ingress | kubernetes_ingress}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.ingress.Ingress.Initializer"></a>
 
@@ -564,7 +566,7 @@ The construct id used in the generated config for the Ingress to import.
 
 The id of the existing Ingress that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/ingress#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/ingress#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -893,7 +895,7 @@ new IngressConfig {
 | <code><a href="#@cdktn/provider-kubernetes.ingress.IngressConfig.property.provisioners">Provisioners</a></code> | <code>Io.Cdktn.FileProvisioner\|Io.Cdktn.LocalExecProvisioner\|Io.Cdktn.RemoteExecProvisioner[]</code> | *No description.* |
 | <code><a href="#@cdktn/provider-kubernetes.ingress.IngressConfig.property.metadata">Metadata</a></code> | <code><a href="#@cdktn/provider-kubernetes.ingress.IngressMetadata">IngressMetadata</a></code> | metadata block. |
 | <code><a href="#@cdktn/provider-kubernetes.ingress.IngressConfig.property.spec">Spec</a></code> | <code><a href="#@cdktn/provider-kubernetes.ingress.IngressSpec">IngressSpec</a></code> | spec block. |
-| <code><a href="#@cdktn/provider-kubernetes.ingress.IngressConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/ingress#id Ingress#id}. |
+| <code><a href="#@cdktn/provider-kubernetes.ingress.IngressConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/ingress#id \| Ingress#id}. |
 | <code><a href="#@cdktn/provider-kubernetes.ingress.IngressConfig.property.waitForLoadBalancer">WaitForLoadBalancer</a></code> | <code>bool\|Io.Cdktn.IResolvable</code> | Terraform will wait for the load balancer to have at least 1 endpoint before considering the resource created. |
 
 ---
@@ -978,7 +980,7 @@ public IngressMetadata Metadata { get; set; }
 
 metadata block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/ingress#metadata Ingress#metadata}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/ingress#metadata | Ingress#metadata}
 
 ---
 
@@ -992,7 +994,7 @@ public IngressSpec Spec { get; set; }
 
 spec block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/ingress#spec Ingress#spec}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/ingress#spec | Ingress#spec}
 
 ---
 
@@ -1004,7 +1006,7 @@ public string Id { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/ingress#id Ingress#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/ingress#id | Ingress#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1021,7 +1023,7 @@ public bool|IResolvable WaitForLoadBalancer { get; set; }
 
 Terraform will wait for the load balancer to have at least 1 endpoint before considering the resource created.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/ingress#wait_for_load_balancer Ingress#wait_for_load_balancer}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/ingress#wait_for_load_balancer | Ingress#wait_for_load_balancer}
 
 ---
 
@@ -1065,7 +1067,7 @@ An unstructured key value map stored with the ingress that may be used to store 
 
 More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/annotations/
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/ingress#annotations Ingress#annotations}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/ingress#annotations | Ingress#annotations}
 
 ---
 
@@ -1081,7 +1083,7 @@ Prefix, used by the server, to generate a unique name ONLY IF the `name` field h
 
 This value will also be combined with a unique suffix. More info: https://github.com/kubernetes/community/blob/master/contributors/devel/sig-architecture/api-conventions.md#idempotency
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/ingress#generate_name Ingress#generate_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/ingress#generate_name | Ingress#generate_name}
 
 ---
 
@@ -1097,7 +1099,7 @@ Map of string keys and values that can be used to organize and categorize (scope
 
 May match selectors of replication controllers and services. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/labels/
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/ingress#labels Ingress#labels}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/ingress#labels | Ingress#labels}
 
 ---
 
@@ -1111,7 +1113,7 @@ public string Name { get; set; }
 
 Name of the ingress, must be unique. Cannot be updated. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/ingress#name Ingress#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/ingress#name | Ingress#name}
 
 ---
 
@@ -1125,7 +1127,7 @@ public string Namespace { get; set; }
 
 Namespace defines the space within which name of the ingress must be unique.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/ingress#namespace Ingress#namespace}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/ingress#namespace | Ingress#namespace}
 
 ---
 
@@ -1165,7 +1167,7 @@ public IngressSpecBackend Backend { get; set; }
 
 backend block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/ingress#backend Ingress#backend}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/ingress#backend | Ingress#backend}
 
 ---
 
@@ -1181,7 +1183,7 @@ ingressClassName is the name of the IngressClass cluster resource.
 
 The associated IngressClass defines which controller will implement the resource. This replaces the deprecated `kubernetes.io/ingress.class` annotation. For backwards compatibility, when that annotation is set, it must be given precedence over this field. The controller may emit a warning if the field and annotation have different values. Implementations of this API should ignore Ingresses without a class specified. An IngressClass resource may be marked as default, which can be used to set a default value for this field. For more information, refer to the IngressClass documentation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/ingress#ingress_class_name Ingress#ingress_class_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/ingress#ingress_class_name | Ingress#ingress_class_name}
 
 ---
 
@@ -1195,7 +1197,7 @@ public IResolvable|IngressSpecRule[] Rule { get; set; }
 
 rule block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/ingress#rule Ingress#rule}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/ingress#rule | Ingress#rule}
 
 ---
 
@@ -1209,7 +1211,7 @@ public IResolvable|IngressSpecTls[] Tls { get; set; }
 
 tls block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/ingress#tls Ingress#tls}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/ingress#tls | Ingress#tls}
 
 ---
 
@@ -1245,7 +1247,7 @@ public string ServiceName { get; set; }
 
 Specifies the name of the referenced service.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/ingress#service_name Ingress#service_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/ingress#service_name | Ingress#service_name}
 
 ---
 
@@ -1259,7 +1261,7 @@ public string ServicePort { get; set; }
 
 Specifies the port of the referenced service.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/ingress#service_port Ingress#service_port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/ingress#service_port | Ingress#service_port}
 
 ---
 
@@ -1295,7 +1297,7 @@ public IngressSpecRuleHttp Http { get; set; }
 
 http block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/ingress#http Ingress#http}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/ingress#http | Ingress#http}
 
 ---
 
@@ -1318,7 +1320,7 @@ Both these may change in the future. Incoming requests are matched against the h
 
 host can be "precise" which is a domain name without the terminating dot of a network host (e.g. "foo.bar.com") or "wildcard", which is a domain name prefixed with a single wildcard label (e.g. "*.foo.com"). The wildcard character '*' must appear by itself as the first DNS label and matches only a single label. You cannot have a wildcard label by itself (e.g. Host == "*"). Requests will be matched against the Host field in the following way: 1. If Host is precise, the request matches this rule if the http host header is equal to Host. 2. If Host is a wildcard, then the request matches this rule if the http host header is to equal to the suffix (removing the first label) of the wildcard rule.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/ingress#host Ingress#host}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/ingress#host | Ingress#host}
 
 ---
 
@@ -1352,7 +1354,7 @@ public IResolvable|IngressSpecRuleHttpPath[] Path { get; set; }
 
 path block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/ingress#path Ingress#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/ingress#path | Ingress#path}
 
 ---
 
@@ -1388,7 +1390,7 @@ public IngressSpecRuleHttpPathBackend Backend { get; set; }
 
 backend block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/ingress#backend Ingress#backend}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/ingress#backend | Ingress#backend}
 
 ---
 
@@ -1404,7 +1406,7 @@ path is matched against the path of an incoming request.
 
 Currently it can contain characters disallowed from the conventional "path" part of a URL as defined by RFC 3986. Paths must begin with a '/' and must be present when using PathType with value "Exact" or "Prefix".
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/ingress#path Ingress#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/ingress#path | Ingress#path}
 
 ---
 
@@ -1440,7 +1442,7 @@ public string ServiceName { get; set; }
 
 Specifies the name of the referenced service.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/ingress#service_name Ingress#service_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/ingress#service_name | Ingress#service_name}
 
 ---
 
@@ -1454,7 +1456,7 @@ public string ServicePort { get; set; }
 
 Specifies the port of the referenced service.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/ingress#service_port Ingress#service_port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/ingress#service_port | Ingress#service_port}
 
 ---
 
@@ -1492,7 +1494,7 @@ hosts is a list of hosts included in the TLS certificate.
 
 The values in this list must match the name/s used in the tlsSecret. Defaults to the wildcard host setting for the loadbalancer controller fulfilling this Ingress, if left unspecified.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/ingress#hosts Ingress#hosts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/ingress#hosts | Ingress#hosts}
 
 ---
 
@@ -1508,7 +1510,7 @@ secretName is the name of the secret used to terminate TLS traffic on port 443.
 
 Field is left optional to allow TLS routing based on SNI hostname alone. If the SNI host in a listener conflicts with the "Host" header field used by an IngressRule, the SNI host is used for termination and value of the Host header is used for routing.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/ingress#secret_name Ingress#secret_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/ingress#secret_name | Ingress#secret_name}
 
 ---
 
@@ -1554,6 +1556,8 @@ new IngressStatusLoadBalancerIngress {
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### IngressMetadataOutputReference <a name="IngressMetadataOutputReference" id="@cdktn/provider-kubernetes.ingress.IngressMetadataOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.ingress.IngressMetadataOutputReference.Initializer"></a>
 
@@ -1982,6 +1986,8 @@ public IngressMetadata InternalValue { get; }
 
 ### IngressSpecBackendOutputReference <a name="IngressSpecBackendOutputReference" id="@cdktn/provider-kubernetes.ingress.IngressSpecBackendOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.ingress.IngressSpecBackendOutputReference.Initializer"></a>
 
 ```csharp
@@ -2288,6 +2294,8 @@ public IngressSpecBackend InternalValue { get; }
 
 
 ### IngressSpecOutputReference <a name="IngressSpecOutputReference" id="@cdktn/provider-kubernetes.ingress.IngressSpecOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.ingress.IngressSpecOutputReference.Initializer"></a>
 
@@ -2693,6 +2701,8 @@ public IngressSpec InternalValue { get; }
 
 ### IngressSpecRuleHttpOutputReference <a name="IngressSpecRuleHttpOutputReference" id="@cdktn/provider-kubernetes.ingress.IngressSpecRuleHttpOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.ingress.IngressSpecRuleHttpOutputReference.Initializer"></a>
 
 ```csharp
@@ -2976,6 +2986,8 @@ public IngressSpecRuleHttp InternalValue { get; }
 
 
 ### IngressSpecRuleHttpPathBackendOutputReference <a name="IngressSpecRuleHttpPathBackendOutputReference" id="@cdktn/provider-kubernetes.ingress.IngressSpecRuleHttpPathBackendOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.ingress.IngressSpecRuleHttpPathBackendOutputReference.Initializer"></a>
 
@@ -3284,6 +3296,8 @@ public IngressSpecRuleHttpPathBackend InternalValue { get; }
 
 ### IngressSpecRuleHttpPathList <a name="IngressSpecRuleHttpPathList" id="@cdktn/provider-kubernetes.ingress.IngressSpecRuleHttpPathList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.ingress.IngressSpecRuleHttpPathList.Initializer"></a>
 
 ```csharp
@@ -3443,6 +3457,8 @@ public IResolvable|IngressSpecRuleHttpPath[] InternalValue { get; }
 
 
 ### IngressSpecRuleHttpPathOutputReference <a name="IngressSpecRuleHttpPathOutputReference" id="@cdktn/provider-kubernetes.ingress.IngressSpecRuleHttpPathOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.ingress.IngressSpecRuleHttpPathOutputReference.Initializer"></a>
 
@@ -3782,6 +3798,8 @@ public IResolvable|IngressSpecRuleHttpPath InternalValue { get; }
 
 ### IngressSpecRuleList <a name="IngressSpecRuleList" id="@cdktn/provider-kubernetes.ingress.IngressSpecRuleList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.ingress.IngressSpecRuleList.Initializer"></a>
 
 ```csharp
@@ -3941,6 +3959,8 @@ public IResolvable|IngressSpecRule[] InternalValue { get; }
 
 
 ### IngressSpecRuleOutputReference <a name="IngressSpecRuleOutputReference" id="@cdktn/provider-kubernetes.ingress.IngressSpecRuleOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.ingress.IngressSpecRuleOutputReference.Initializer"></a>
 
@@ -4273,6 +4293,8 @@ public IResolvable|IngressSpecRule InternalValue { get; }
 
 ### IngressSpecTlsList <a name="IngressSpecTlsList" id="@cdktn/provider-kubernetes.ingress.IngressSpecTlsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.ingress.IngressSpecTlsList.Initializer"></a>
 
 ```csharp
@@ -4432,6 +4454,8 @@ public IResolvable|IngressSpecTls[] InternalValue { get; }
 
 
 ### IngressSpecTlsOutputReference <a name="IngressSpecTlsOutputReference" id="@cdktn/provider-kubernetes.ingress.IngressSpecTlsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.ingress.IngressSpecTlsOutputReference.Initializer"></a>
 
@@ -4758,6 +4782,8 @@ public IResolvable|IngressSpecTls InternalValue { get; }
 
 ### IngressStatusList <a name="IngressStatusList" id="@cdktn/provider-kubernetes.ingress.IngressStatusList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.ingress.IngressStatusList.Initializer"></a>
 
 ```csharp
@@ -4907,6 +4933,8 @@ public string Fqn { get; }
 
 ### IngressStatusLoadBalancerIngressList <a name="IngressStatusLoadBalancerIngressList" id="@cdktn/provider-kubernetes.ingress.IngressStatusLoadBalancerIngressList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.ingress.IngressStatusLoadBalancerIngressList.Initializer"></a>
 
 ```csharp
@@ -5055,6 +5083,8 @@ public string Fqn { get; }
 
 
 ### IngressStatusLoadBalancerIngressOutputReference <a name="IngressStatusLoadBalancerIngressOutputReference" id="@cdktn/provider-kubernetes.ingress.IngressStatusLoadBalancerIngressOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.ingress.IngressStatusLoadBalancerIngressOutputReference.Initializer"></a>
 
@@ -5345,6 +5375,8 @@ public IngressStatusLoadBalancerIngress InternalValue { get; }
 
 ### IngressStatusLoadBalancerList <a name="IngressStatusLoadBalancerList" id="@cdktn/provider-kubernetes.ingress.IngressStatusLoadBalancerList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.ingress.IngressStatusLoadBalancerList.Initializer"></a>
 
 ```csharp
@@ -5493,6 +5525,8 @@ public string Fqn { get; }
 
 
 ### IngressStatusLoadBalancerOutputReference <a name="IngressStatusLoadBalancerOutputReference" id="@cdktn/provider-kubernetes.ingress.IngressStatusLoadBalancerOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.ingress.IngressStatusLoadBalancerOutputReference.Initializer"></a>
 
@@ -5771,6 +5805,8 @@ public IngressStatusLoadBalancer InternalValue { get; }
 
 
 ### IngressStatusOutputReference <a name="IngressStatusOutputReference" id="@cdktn/provider-kubernetes.ingress.IngressStatusOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.ingress.IngressStatusOutputReference.Initializer"></a>
 

@@ -4,7 +4,9 @@
 
 ### ValidatingAdmissionPolicyV1 <a name="ValidatingAdmissionPolicyV1" id="@cdktn/provider-kubernetes.validatingAdmissionPolicyV1.ValidatingAdmissionPolicyV1"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/validating_admission_policy_v1 kubernetes_validating_admission_policy_v1}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/validating_admission_policy_v1 | kubernetes_validating_admission_policy_v1}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.validatingAdmissionPolicyV1.ValidatingAdmissionPolicyV1.Initializer"></a>
 
@@ -584,7 +586,7 @@ The construct id used in the generated config for the ValidatingAdmissionPolicyV
 
 The id of the existing ValidatingAdmissionPolicyV1 that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/validating_admission_policy_v1#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/validating_admission_policy_v1#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -987,7 +989,7 @@ public ValidatingAdmissionPolicyV1Spec Spec { get; set; }
 
 Rule defining a set of permissions for the role.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/validating_admission_policy_v1#spec ValidatingAdmissionPolicyV1#spec}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/validating_admission_policy_v1#spec | ValidatingAdmissionPolicyV1#spec}
 
 ---
 
@@ -1001,7 +1003,7 @@ public string Id { get; set; }
 
 The unique ID for this terraform resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/validating_admission_policy_v1#id ValidatingAdmissionPolicyV1#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/validating_admission_policy_v1#id | ValidatingAdmissionPolicyV1#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1018,7 +1020,7 @@ public ValidatingAdmissionPolicyV1Metadata Metadata { get; set; }
 
 Standard object's metadata. More info: https://git.k8s.io/community/contributors/devel/sig-architecture/api-conventions.md#metadata.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/validating_admission_policy_v1#metadata ValidatingAdmissionPolicyV1#metadata}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/validating_admission_policy_v1#metadata | ValidatingAdmissionPolicyV1#metadata}
 
 ---
 
@@ -1032,7 +1034,7 @@ public ValidatingAdmissionPolicyV1Timeouts Timeouts { get; set; }
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/validating_admission_policy_v1#timeouts ValidatingAdmissionPolicyV1#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/validating_admission_policy_v1#timeouts | ValidatingAdmissionPolicyV1#timeouts}
 
 ---
 
@@ -1082,7 +1084,7 @@ Annotations is an unstructured key value map stored with a resource that may be 
 
 They are not queryable and should be preserved when modifying objects. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/annotations
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/validating_admission_policy_v1#annotations ValidatingAdmissionPolicyV1#annotations}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/validating_admission_policy_v1#annotations | ValidatingAdmissionPolicyV1#annotations}
 
 ---
 
@@ -1100,7 +1102,7 @@ If this field is used, the name returned to the client will be different than th
 If this field is specified and the generated name exists, the server will return a 409.
 Applied only if Name is not specified. More info: https://git.k8s.io/community/contributors/devel/sig-architecture/api-conventions.md#idempotency
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/validating_admission_policy_v1#generate_name ValidatingAdmissionPolicyV1#generate_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/validating_admission_policy_v1#generate_name | ValidatingAdmissionPolicyV1#generate_name}
 
 ---
 
@@ -1114,7 +1116,7 @@ public double Generation { get; set; }
 
 A sequence number representing a specific generation of the desired state. Populated by the system. Read-only.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/validating_admission_policy_v1#generation ValidatingAdmissionPolicyV1#generation}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/validating_admission_policy_v1#generation | ValidatingAdmissionPolicyV1#generation}
 
 ---
 
@@ -1130,7 +1132,7 @@ Map of string keys and values that can be used to organize and categorize (scope
 
 May match selectors of replication controllers and services. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/labels
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/validating_admission_policy_v1#labels ValidatingAdmissionPolicyV1#labels}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/validating_admission_policy_v1#labels | ValidatingAdmissionPolicyV1#labels}
 
 ---
 
@@ -1146,7 +1148,7 @@ Name must be unique within a namespace.
 
 Is required when creating resources, although some resources may allow a client to request the generation of an appropriate name automatically. Name is primarily intended for creation idempotence and configuration definition. Cannot be updated. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names#names
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/validating_admission_policy_v1#name ValidatingAdmissionPolicyV1#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/validating_admission_policy_v1#name | ValidatingAdmissionPolicyV1#name}
 
 ---
 
@@ -1163,7 +1165,7 @@ Namespace defines the space within which each name must be unique.
 An empty namespace is equivalent to the "default" namespace, but "default" is the canonical representation. Not all objects are required to be scoped to a namespace - the value of this field for those objects will be empty.
 Must be a DNS_LABEL. Cannot be updated. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/namespaces
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/validating_admission_policy_v1#namespace ValidatingAdmissionPolicyV1#namespace}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/validating_admission_policy_v1#namespace | ValidatingAdmissionPolicyV1#namespace}
 
 ---
 
@@ -1180,7 +1182,7 @@ An opaque value that represents the internal version of this object that can be 
 May be used for optimistic concurrency, change detection, and the watch operation on a resource or set of resources. Clients must treat these values as opaque and passed unmodified back to the server. They may only be valid for a particular resource or set of resources.
 Populated by the system. Read-only. Value must be treated as opaque by clients and . More info: https://git.k8s.io/community/contributors/devel/sig-architecture/api-conventions.md#concurrency-control-and-consistency
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/validating_admission_policy_v1#resource_version ValidatingAdmissionPolicyV1#resource_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/validating_admission_policy_v1#resource_version | ValidatingAdmissionPolicyV1#resource_version}
 
 ---
 
@@ -1197,7 +1199,7 @@ UID is the unique in time and space value for this object.
 It is typically generated by the server on successful creation of a resource and is not allowed to change on PUT operations.
 Populated by the system. Read-only. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names#uids
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/validating_admission_policy_v1#uid ValidatingAdmissionPolicyV1#uid}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/validating_admission_policy_v1#uid | ValidatingAdmissionPolicyV1#uid}
 
 ---
 
@@ -1243,7 +1245,7 @@ public IResolvable|ValidatingAdmissionPolicyV1SpecAuditAnnotations[] AuditAnnota
 
 auditAnnotations contains CEL expressions which are used to produce audit annotations for the audit event of the API request.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/validating_admission_policy_v1#audit_annotations ValidatingAdmissionPolicyV1#audit_annotations}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/validating_admission_policy_v1#audit_annotations | ValidatingAdmissionPolicyV1#audit_annotations}
 
 ---
 
@@ -1257,7 +1259,7 @@ public string FailurePolicy { get; set; }
 
 failurePolicy defines how to handle failures for the admission policy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/validating_admission_policy_v1#failure_policy ValidatingAdmissionPolicyV1#failure_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/validating_admission_policy_v1#failure_policy | ValidatingAdmissionPolicyV1#failure_policy}
 
 ---
 
@@ -1271,7 +1273,7 @@ public ValidatingAdmissionPolicyV1SpecMatchConstraints MatchConstraints { get; s
 
 MatchConstraints specifies what resources this policy is designed to validate.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/validating_admission_policy_v1#match_constraints ValidatingAdmissionPolicyV1#match_constraints}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/validating_admission_policy_v1#match_constraints | ValidatingAdmissionPolicyV1#match_constraints}
 
 ---
 
@@ -1285,7 +1287,7 @@ public IResolvable|ValidatingAdmissionPolicyV1SpecMatchConditions[] MatchConditi
 
 MatchConditions is a list of conditions that must be met for a request to be validated.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/validating_admission_policy_v1#match_conditions ValidatingAdmissionPolicyV1#match_conditions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/validating_admission_policy_v1#match_conditions | ValidatingAdmissionPolicyV1#match_conditions}
 
 ---
 
@@ -1299,7 +1301,7 @@ public ValidatingAdmissionPolicyV1SpecParamKind ParamKind { get; set; }
 
 ParamKind specifies the kind of resources used to parameterize this policy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/validating_admission_policy_v1#param_kind ValidatingAdmissionPolicyV1#param_kind}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/validating_admission_policy_v1#param_kind | ValidatingAdmissionPolicyV1#param_kind}
 
 ---
 
@@ -1313,7 +1315,7 @@ public IResolvable|ValidatingAdmissionPolicyV1SpecValidations[] Validations { ge
 
 Validations contain CEL expressions which is used to apply the validation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/validating_admission_policy_v1#validations ValidatingAdmissionPolicyV1#validations}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/validating_admission_policy_v1#validations | ValidatingAdmissionPolicyV1#validations}
 
 ---
 
@@ -1327,7 +1329,7 @@ public IResolvable|ValidatingAdmissionPolicyV1SpecVariables[] Variables { get; s
 
 Variables contain definitions of variables that can be used in composition of other expressions.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/validating_admission_policy_v1#variables ValidatingAdmissionPolicyV1#variables}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/validating_admission_policy_v1#variables | ValidatingAdmissionPolicyV1#variables}
 
 ---
 
@@ -1363,7 +1365,7 @@ public string Key { get; set; }
 
 key specifies the audit annotation key.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/validating_admission_policy_v1#key ValidatingAdmissionPolicyV1#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/validating_admission_policy_v1#key | ValidatingAdmissionPolicyV1#key}
 
 ---
 
@@ -1377,7 +1379,7 @@ public string ValueExpression { get; set; }
 
 valueExpression represents the expression which is evaluated by CEL to produce an audit annotation value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/validating_admission_policy_v1#value_expression ValidatingAdmissionPolicyV1#value_expression}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/validating_admission_policy_v1#value_expression | ValidatingAdmissionPolicyV1#value_expression}
 
 ---
 
@@ -1413,7 +1415,7 @@ public string Expression { get; set; }
 
 Expression represents the expression which will be evaluated by CEL.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/validating_admission_policy_v1#expression ValidatingAdmissionPolicyV1#expression}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/validating_admission_policy_v1#expression | ValidatingAdmissionPolicyV1#expression}
 
 ---
 
@@ -1427,7 +1429,7 @@ public string Name { get; set; }
 
 Name is an identifier for this match condition, used for strategic merging of MatchConditions, as well as providing an identifier for logging purposes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/validating_admission_policy_v1#name ValidatingAdmissionPolicyV1#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/validating_admission_policy_v1#name | ValidatingAdmissionPolicyV1#name}
 
 ---
 
@@ -1469,7 +1471,7 @@ public IResolvable|ValidatingAdmissionPolicyV1SpecMatchConstraintsExcludeResourc
 
 ExcludeResourceRules describes what operations on what resources/subresources the ValidatingAdmissionPolicy should not care about.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/validating_admission_policy_v1#exclude_resource_rules ValidatingAdmissionPolicyV1#exclude_resource_rules}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/validating_admission_policy_v1#exclude_resource_rules | ValidatingAdmissionPolicyV1#exclude_resource_rules}
 
 ---
 
@@ -1483,7 +1485,7 @@ public string MatchPolicy { get; set; }
 
 matchPolicy defines how the MatchResources list is used to match incoming requests. Allowed values are Exact or Equivalent.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/validating_admission_policy_v1#match_policy ValidatingAdmissionPolicyV1#match_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/validating_admission_policy_v1#match_policy | ValidatingAdmissionPolicyV1#match_policy}
 
 ---
 
@@ -1497,7 +1499,7 @@ public ValidatingAdmissionPolicyV1SpecMatchConstraintsNamespaceSelector Namespac
 
 NamespaceSelector decides whether to run the admission control policy on an object based on whether the namespace for that object matches the selector.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/validating_admission_policy_v1#namespace_selector ValidatingAdmissionPolicyV1#namespace_selector}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/validating_admission_policy_v1#namespace_selector | ValidatingAdmissionPolicyV1#namespace_selector}
 
 ---
 
@@ -1511,7 +1513,7 @@ public ValidatingAdmissionPolicyV1SpecMatchConstraintsObjectSelector ObjectSelec
 
 ObjectSelector decides whether to run the validation based on if the object has matching labels.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/validating_admission_policy_v1#object_selector ValidatingAdmissionPolicyV1#object_selector}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/validating_admission_policy_v1#object_selector | ValidatingAdmissionPolicyV1#object_selector}
 
 ---
 
@@ -1525,7 +1527,7 @@ public IResolvable|ValidatingAdmissionPolicyV1SpecMatchConstraintsResourceRules[
 
 ResourceRules describes what operations on what resources/subresources the ValidatingAdmissionPolicy matches.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/validating_admission_policy_v1#resource_rules ValidatingAdmissionPolicyV1#resource_rules}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/validating_admission_policy_v1#resource_rules | ValidatingAdmissionPolicyV1#resource_rules}
 
 ---
 
@@ -1571,7 +1573,7 @@ APIGroups is the API groups the resources belong to.
 
 '*' is all groups. If '*' is present, the length of the slice must be one.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/validating_admission_policy_v1#api_groups ValidatingAdmissionPolicyV1#api_groups}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/validating_admission_policy_v1#api_groups | ValidatingAdmissionPolicyV1#api_groups}
 
 ---
 
@@ -1587,7 +1589,7 @@ APIVersions is the API versions the resources belong to.
 
 '*' is all versions. If '*' is present, the length of the slice must be one. Required.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/validating_admission_policy_v1#api_versions ValidatingAdmissionPolicyV1#api_versions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/validating_admission_policy_v1#api_versions | ValidatingAdmissionPolicyV1#api_versions}
 
 ---
 
@@ -1601,7 +1603,7 @@ public string[] Operations { get; set; }
 
 Operations is the operations the admission hook cares about - CREATE, UPDATE, DELETE, CONNECT or * for all of those operations and any future admission operations that are added.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/validating_admission_policy_v1#operations ValidatingAdmissionPolicyV1#operations}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/validating_admission_policy_v1#operations | ValidatingAdmissionPolicyV1#operations}
 
 ---
 
@@ -1615,7 +1617,7 @@ public string[] Resources { get; set; }
 
 Resources is a list of resources this rule applies to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/validating_admission_policy_v1#resources ValidatingAdmissionPolicyV1#resources}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/validating_admission_policy_v1#resources | ValidatingAdmissionPolicyV1#resources}
 
 ---
 
@@ -1631,7 +1633,7 @@ ResourceNames is an optional white list of names that the rule applies to.
 
 An empty set means that everything is allowed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/validating_admission_policy_v1#resource_names ValidatingAdmissionPolicyV1#resource_names}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/validating_admission_policy_v1#resource_names | ValidatingAdmissionPolicyV1#resource_names}
 
 ---
 
@@ -1645,7 +1647,7 @@ public string Scope { get; set; }
 
 scope specifies the scope of this rule.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/validating_admission_policy_v1#scope ValidatingAdmissionPolicyV1#scope}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/validating_admission_policy_v1#scope | ValidatingAdmissionPolicyV1#scope}
 
 ---
 
@@ -1681,7 +1683,7 @@ public IResolvable|ValidatingAdmissionPolicyV1SpecMatchConstraintsNamespaceSelec
 
 matchExpressions is a list of label selector requirements. The requirements are ANDed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/validating_admission_policy_v1#match_expressions ValidatingAdmissionPolicyV1#match_expressions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/validating_admission_policy_v1#match_expressions | ValidatingAdmissionPolicyV1#match_expressions}
 
 ---
 
@@ -1697,7 +1699,7 @@ matchLabels is a map of {key,value} pairs.
 
 A single {key,value} in the matchLabels map is equivalent to an element of matchExpressions, whose key field is "key", the operator is "In", and the values array contains only "value". The requirements are ANDed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/validating_admission_policy_v1#match_labels ValidatingAdmissionPolicyV1#match_labels}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/validating_admission_policy_v1#match_labels | ValidatingAdmissionPolicyV1#match_labels}
 
 ---
 
@@ -1735,7 +1737,7 @@ public string Key { get; set; }
 
 key is the label key that the selector applies to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/validating_admission_policy_v1#key ValidatingAdmissionPolicyV1#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/validating_admission_policy_v1#key | ValidatingAdmissionPolicyV1#key}
 
 ---
 
@@ -1749,7 +1751,7 @@ public string Operator { get; set; }
 
 operator represents a key's relationship to a set of values. Valid operators are In, NotIn, Exists and DoesNotExist.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/validating_admission_policy_v1#operator ValidatingAdmissionPolicyV1#operator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/validating_admission_policy_v1#operator | ValidatingAdmissionPolicyV1#operator}
 
 ---
 
@@ -1765,7 +1767,7 @@ values is an array of string values.
 
 If the operator is In or NotIn, the values array must be non-empty. If the operator is Exists or DoesNotExist, the values array must be empty. This array is replaced during a strategic merge patch.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/validating_admission_policy_v1#values ValidatingAdmissionPolicyV1#values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/validating_admission_policy_v1#values | ValidatingAdmissionPolicyV1#values}
 
 ---
 
@@ -1799,7 +1801,7 @@ public ValidatingAdmissionPolicyV1SpecMatchConstraintsObjectSelectorLabelSelecto
 
 A label query over a set of resources.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/validating_admission_policy_v1#label_selector ValidatingAdmissionPolicyV1#label_selector}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/validating_admission_policy_v1#label_selector | ValidatingAdmissionPolicyV1#label_selector}
 
 ---
 
@@ -1835,7 +1837,7 @@ public IResolvable|ValidatingAdmissionPolicyV1SpecMatchConstraintsObjectSelector
 
 matchExpressions is a list of label selector requirements. The requirements are ANDed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/validating_admission_policy_v1#match_expressions ValidatingAdmissionPolicyV1#match_expressions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/validating_admission_policy_v1#match_expressions | ValidatingAdmissionPolicyV1#match_expressions}
 
 ---
 
@@ -1851,7 +1853,7 @@ matchLabels is a map of {key,value} pairs.
 
 A single {key,value} in the matchLabels map is equivalent to an element of matchExpressions, whose key field is "key", the operator is "In", and the values array contains only "value". The requirements are ANDed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/validating_admission_policy_v1#match_labels ValidatingAdmissionPolicyV1#match_labels}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/validating_admission_policy_v1#match_labels | ValidatingAdmissionPolicyV1#match_labels}
 
 ---
 
@@ -1889,7 +1891,7 @@ public string Key { get; set; }
 
 key is the label key that the selector applies to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/validating_admission_policy_v1#key ValidatingAdmissionPolicyV1#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/validating_admission_policy_v1#key | ValidatingAdmissionPolicyV1#key}
 
 ---
 
@@ -1903,7 +1905,7 @@ public string Operator { get; set; }
 
 operator represents a key's relationship to a set of values. Valid operators are In, NotIn, Exists and DoesNotExist.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/validating_admission_policy_v1#operator ValidatingAdmissionPolicyV1#operator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/validating_admission_policy_v1#operator | ValidatingAdmissionPolicyV1#operator}
 
 ---
 
@@ -1919,7 +1921,7 @@ values is an array of string values.
 
 If the operator is In or NotIn, the values array must be non-empty. If the operator is Exists or DoesNotExist, the values array must be empty. This array is replaced during a strategic merge patch.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/validating_admission_policy_v1#values ValidatingAdmissionPolicyV1#values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/validating_admission_policy_v1#values | ValidatingAdmissionPolicyV1#values}
 
 ---
 
@@ -1965,7 +1967,7 @@ APIGroups is the API groups the resources belong to.
 
 '*' is all groups. If '*' is present, the length of the slice must be one.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/validating_admission_policy_v1#api_groups ValidatingAdmissionPolicyV1#api_groups}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/validating_admission_policy_v1#api_groups | ValidatingAdmissionPolicyV1#api_groups}
 
 ---
 
@@ -1981,7 +1983,7 @@ APIVersions is the API versions the resources belong to.
 
 '*' is all versions. If '*' is present, the length of the slice must be one. Required.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/validating_admission_policy_v1#api_versions ValidatingAdmissionPolicyV1#api_versions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/validating_admission_policy_v1#api_versions | ValidatingAdmissionPolicyV1#api_versions}
 
 ---
 
@@ -1995,7 +1997,7 @@ public string[] Operations { get; set; }
 
 Operations is the operations the admission hook cares about - CREATE, UPDATE, DELETE, CONNECT or * for all of those operations and any future admission operations that are added.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/validating_admission_policy_v1#operations ValidatingAdmissionPolicyV1#operations}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/validating_admission_policy_v1#operations | ValidatingAdmissionPolicyV1#operations}
 
 ---
 
@@ -2009,7 +2011,7 @@ public string[] Resources { get; set; }
 
 Resources is a list of resources this rule applies to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/validating_admission_policy_v1#resources ValidatingAdmissionPolicyV1#resources}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/validating_admission_policy_v1#resources | ValidatingAdmissionPolicyV1#resources}
 
 ---
 
@@ -2025,7 +2027,7 @@ ResourceNames is an optional white list of names that the rule applies to.
 
 An empty set means that everything is allowed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/validating_admission_policy_v1#resource_names ValidatingAdmissionPolicyV1#resource_names}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/validating_admission_policy_v1#resource_names | ValidatingAdmissionPolicyV1#resource_names}
 
 ---
 
@@ -2039,7 +2041,7 @@ public string Scope { get; set; }
 
 scope specifies the scope of this rule.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/validating_admission_policy_v1#scope ValidatingAdmissionPolicyV1#scope}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/validating_admission_policy_v1#scope | ValidatingAdmissionPolicyV1#scope}
 
 ---
 
@@ -2075,7 +2077,7 @@ public string ApiVersion { get; set; }
 
 APIVersion is the API group version the resources belong to. In format of "group/version".
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/validating_admission_policy_v1#api_version ValidatingAdmissionPolicyV1#api_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/validating_admission_policy_v1#api_version | ValidatingAdmissionPolicyV1#api_version}
 
 ---
 
@@ -2089,7 +2091,7 @@ public string Kind { get; set; }
 
 Kind is the API kind the resources belong to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/validating_admission_policy_v1#kind ValidatingAdmissionPolicyV1#kind}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/validating_admission_policy_v1#kind | ValidatingAdmissionPolicyV1#kind}
 
 ---
 
@@ -2129,7 +2131,7 @@ public string Expression { get; set; }
 
 Expression represents the expression which will be evaluated by CEL.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/validating_admission_policy_v1#expression ValidatingAdmissionPolicyV1#expression}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/validating_admission_policy_v1#expression | ValidatingAdmissionPolicyV1#expression}
 
 ---
 
@@ -2143,7 +2145,7 @@ public string Message { get; set; }
 
 Message represents the message displayed when validation fails.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/validating_admission_policy_v1#message ValidatingAdmissionPolicyV1#message}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/validating_admission_policy_v1#message | ValidatingAdmissionPolicyV1#message}
 
 ---
 
@@ -2157,7 +2159,7 @@ public string MessageExpression { get; set; }
 
 Message Expression declares a CEL expression that evaluates to the validation failure message that is returned when this rule fails.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/validating_admission_policy_v1#message_expression ValidatingAdmissionPolicyV1#message_expression}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/validating_admission_policy_v1#message_expression | ValidatingAdmissionPolicyV1#message_expression}
 
 ---
 
@@ -2171,7 +2173,7 @@ public string Reason { get; set; }
 
 Reason represents a machine-readable description of why this validation failed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/validating_admission_policy_v1#reason ValidatingAdmissionPolicyV1#reason}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/validating_admission_policy_v1#reason | ValidatingAdmissionPolicyV1#reason}
 
 ---
 
@@ -2207,7 +2209,7 @@ public string Expression { get; set; }
 
 Expression is the expression that will be evaluated as the value of the variable.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/validating_admission_policy_v1#expression ValidatingAdmissionPolicyV1#expression}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/validating_admission_policy_v1#expression | ValidatingAdmissionPolicyV1#expression}
 
 ---
 
@@ -2221,7 +2223,7 @@ public string Name { get; set; }
 
 Name is the name of the variable.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/validating_admission_policy_v1#name ValidatingAdmissionPolicyV1#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/validating_admission_policy_v1#name | ValidatingAdmissionPolicyV1#name}
 
 ---
 
@@ -2261,7 +2263,7 @@ public string Create { get; set; }
 
 A string that can be [parsed as a duration](https://pkg.go.dev/time#ParseDuration) consisting of numbers and unit suffixes, such as "30s" or "2h45m". Valid time units are "s" (seconds), "m" (minutes), "h" (hours).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/validating_admission_policy_v1#create ValidatingAdmissionPolicyV1#create}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/validating_admission_policy_v1#create | ValidatingAdmissionPolicyV1#create}
 
 ---
 
@@ -2275,7 +2277,7 @@ public string Delete { get; set; }
 
 A string that can be [parsed as a duration](https://pkg.go.dev/time#ParseDuration) consisting of numbers and unit suffixes, such as "30s" or "2h45m". Valid time units are "s" (seconds), "m" (minutes), "h" (hours). Setting a timeout for a Delete operation is only applicable if changes are saved into state before the destroy operation occurs.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/validating_admission_policy_v1#delete ValidatingAdmissionPolicyV1#delete}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/validating_admission_policy_v1#delete | ValidatingAdmissionPolicyV1#delete}
 
 ---
 
@@ -2289,7 +2291,7 @@ public string Read { get; set; }
 
 A string that can be [parsed as a duration](https://pkg.go.dev/time#ParseDuration) consisting of numbers and unit suffixes, such as "30s" or "2h45m". Valid time units are "s" (seconds), "m" (minutes), "h" (hours). Read operations occur during any refresh or planning operation when refresh is enabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/validating_admission_policy_v1#read ValidatingAdmissionPolicyV1#read}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/validating_admission_policy_v1#read | ValidatingAdmissionPolicyV1#read}
 
 ---
 
@@ -2303,13 +2305,15 @@ public string Update { get; set; }
 
 A string that can be [parsed as a duration](https://pkg.go.dev/time#ParseDuration) consisting of numbers and unit suffixes, such as "30s" or "2h45m". Valid time units are "s" (seconds), "m" (minutes), "h" (hours).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/validating_admission_policy_v1#update ValidatingAdmissionPolicyV1#update}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/validating_admission_policy_v1#update | ValidatingAdmissionPolicyV1#update}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### ValidatingAdmissionPolicyV1MetadataOutputReference <a name="ValidatingAdmissionPolicyV1MetadataOutputReference" id="@cdktn/provider-kubernetes.validatingAdmissionPolicyV1.ValidatingAdmissionPolicyV1MetadataOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.validatingAdmissionPolicyV1.ValidatingAdmissionPolicyV1MetadataOutputReference.Initializer"></a>
 
@@ -2792,6 +2796,8 @@ public IResolvable|ValidatingAdmissionPolicyV1Metadata InternalValue { get; }
 
 ### ValidatingAdmissionPolicyV1SpecAuditAnnotationsList <a name="ValidatingAdmissionPolicyV1SpecAuditAnnotationsList" id="@cdktn/provider-kubernetes.validatingAdmissionPolicyV1.ValidatingAdmissionPolicyV1SpecAuditAnnotationsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.validatingAdmissionPolicyV1.ValidatingAdmissionPolicyV1SpecAuditAnnotationsList.Initializer"></a>
 
 ```csharp
@@ -2951,6 +2957,8 @@ public IResolvable|ValidatingAdmissionPolicyV1SpecAuditAnnotations[] InternalVal
 
 
 ### ValidatingAdmissionPolicyV1SpecAuditAnnotationsOutputReference <a name="ValidatingAdmissionPolicyV1SpecAuditAnnotationsOutputReference" id="@cdktn/provider-kubernetes.validatingAdmissionPolicyV1.ValidatingAdmissionPolicyV1SpecAuditAnnotationsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.validatingAdmissionPolicyV1.ValidatingAdmissionPolicyV1SpecAuditAnnotationsOutputReference.Initializer"></a>
 
@@ -3263,6 +3271,8 @@ public IResolvable|ValidatingAdmissionPolicyV1SpecAuditAnnotations InternalValue
 
 ### ValidatingAdmissionPolicyV1SpecMatchConditionsList <a name="ValidatingAdmissionPolicyV1SpecMatchConditionsList" id="@cdktn/provider-kubernetes.validatingAdmissionPolicyV1.ValidatingAdmissionPolicyV1SpecMatchConditionsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.validatingAdmissionPolicyV1.ValidatingAdmissionPolicyV1SpecMatchConditionsList.Initializer"></a>
 
 ```csharp
@@ -3422,6 +3432,8 @@ public IResolvable|ValidatingAdmissionPolicyV1SpecMatchConditions[] InternalValu
 
 
 ### ValidatingAdmissionPolicyV1SpecMatchConditionsOutputReference <a name="ValidatingAdmissionPolicyV1SpecMatchConditionsOutputReference" id="@cdktn/provider-kubernetes.validatingAdmissionPolicyV1.ValidatingAdmissionPolicyV1SpecMatchConditionsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.validatingAdmissionPolicyV1.ValidatingAdmissionPolicyV1SpecMatchConditionsOutputReference.Initializer"></a>
 
@@ -3734,6 +3746,8 @@ public IResolvable|ValidatingAdmissionPolicyV1SpecMatchConditions InternalValue 
 
 ### ValidatingAdmissionPolicyV1SpecMatchConstraintsExcludeResourceRulesList <a name="ValidatingAdmissionPolicyV1SpecMatchConstraintsExcludeResourceRulesList" id="@cdktn/provider-kubernetes.validatingAdmissionPolicyV1.ValidatingAdmissionPolicyV1SpecMatchConstraintsExcludeResourceRulesList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.validatingAdmissionPolicyV1.ValidatingAdmissionPolicyV1SpecMatchConstraintsExcludeResourceRulesList.Initializer"></a>
 
 ```csharp
@@ -3893,6 +3907,8 @@ public IResolvable|ValidatingAdmissionPolicyV1SpecMatchConstraintsExcludeResourc
 
 
 ### ValidatingAdmissionPolicyV1SpecMatchConstraintsExcludeResourceRulesOutputReference <a name="ValidatingAdmissionPolicyV1SpecMatchConstraintsExcludeResourceRulesOutputReference" id="@cdktn/provider-kubernetes.validatingAdmissionPolicyV1.ValidatingAdmissionPolicyV1SpecMatchConstraintsExcludeResourceRulesOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.validatingAdmissionPolicyV1.ValidatingAdmissionPolicyV1SpecMatchConstraintsExcludeResourceRulesOutputReference.Initializer"></a>
 
@@ -4307,6 +4323,8 @@ public IResolvable|ValidatingAdmissionPolicyV1SpecMatchConstraintsExcludeResourc
 
 ### ValidatingAdmissionPolicyV1SpecMatchConstraintsNamespaceSelectorMatchExpressionsList <a name="ValidatingAdmissionPolicyV1SpecMatchConstraintsNamespaceSelectorMatchExpressionsList" id="@cdktn/provider-kubernetes.validatingAdmissionPolicyV1.ValidatingAdmissionPolicyV1SpecMatchConstraintsNamespaceSelectorMatchExpressionsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.validatingAdmissionPolicyV1.ValidatingAdmissionPolicyV1SpecMatchConstraintsNamespaceSelectorMatchExpressionsList.Initializer"></a>
 
 ```csharp
@@ -4466,6 +4484,8 @@ public IResolvable|ValidatingAdmissionPolicyV1SpecMatchConstraintsNamespaceSelec
 
 
 ### ValidatingAdmissionPolicyV1SpecMatchConstraintsNamespaceSelectorMatchExpressionsOutputReference <a name="ValidatingAdmissionPolicyV1SpecMatchConstraintsNamespaceSelectorMatchExpressionsOutputReference" id="@cdktn/provider-kubernetes.validatingAdmissionPolicyV1.ValidatingAdmissionPolicyV1SpecMatchConstraintsNamespaceSelectorMatchExpressionsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.validatingAdmissionPolicyV1.ValidatingAdmissionPolicyV1SpecMatchConstraintsNamespaceSelectorMatchExpressionsOutputReference.Initializer"></a>
 
@@ -4821,6 +4841,8 @@ public IResolvable|ValidatingAdmissionPolicyV1SpecMatchConstraintsNamespaceSelec
 
 ### ValidatingAdmissionPolicyV1SpecMatchConstraintsNamespaceSelectorOutputReference <a name="ValidatingAdmissionPolicyV1SpecMatchConstraintsNamespaceSelectorOutputReference" id="@cdktn/provider-kubernetes.validatingAdmissionPolicyV1.ValidatingAdmissionPolicyV1SpecMatchConstraintsNamespaceSelectorOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.validatingAdmissionPolicyV1.ValidatingAdmissionPolicyV1SpecMatchConstraintsNamespaceSelectorOutputReference.Initializer"></a>
 
 ```csharp
@@ -5141,6 +5163,8 @@ public IResolvable|ValidatingAdmissionPolicyV1SpecMatchConstraintsNamespaceSelec
 
 ### ValidatingAdmissionPolicyV1SpecMatchConstraintsObjectSelectorLabelSelectorMatchExpressionsList <a name="ValidatingAdmissionPolicyV1SpecMatchConstraintsObjectSelectorLabelSelectorMatchExpressionsList" id="@cdktn/provider-kubernetes.validatingAdmissionPolicyV1.ValidatingAdmissionPolicyV1SpecMatchConstraintsObjectSelectorLabelSelectorMatchExpressionsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.validatingAdmissionPolicyV1.ValidatingAdmissionPolicyV1SpecMatchConstraintsObjectSelectorLabelSelectorMatchExpressionsList.Initializer"></a>
 
 ```csharp
@@ -5300,6 +5324,8 @@ public IResolvable|ValidatingAdmissionPolicyV1SpecMatchConstraintsObjectSelector
 
 
 ### ValidatingAdmissionPolicyV1SpecMatchConstraintsObjectSelectorLabelSelectorMatchExpressionsOutputReference <a name="ValidatingAdmissionPolicyV1SpecMatchConstraintsObjectSelectorLabelSelectorMatchExpressionsOutputReference" id="@cdktn/provider-kubernetes.validatingAdmissionPolicyV1.ValidatingAdmissionPolicyV1SpecMatchConstraintsObjectSelectorLabelSelectorMatchExpressionsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.validatingAdmissionPolicyV1.ValidatingAdmissionPolicyV1SpecMatchConstraintsObjectSelectorLabelSelectorMatchExpressionsOutputReference.Initializer"></a>
 
@@ -5655,6 +5681,8 @@ public IResolvable|ValidatingAdmissionPolicyV1SpecMatchConstraintsObjectSelector
 
 ### ValidatingAdmissionPolicyV1SpecMatchConstraintsObjectSelectorLabelSelectorOutputReference <a name="ValidatingAdmissionPolicyV1SpecMatchConstraintsObjectSelectorLabelSelectorOutputReference" id="@cdktn/provider-kubernetes.validatingAdmissionPolicyV1.ValidatingAdmissionPolicyV1SpecMatchConstraintsObjectSelectorLabelSelectorOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.validatingAdmissionPolicyV1.ValidatingAdmissionPolicyV1SpecMatchConstraintsObjectSelectorLabelSelectorOutputReference.Initializer"></a>
 
 ```csharp
@@ -5975,6 +6003,8 @@ public IResolvable|ValidatingAdmissionPolicyV1SpecMatchConstraintsObjectSelector
 
 ### ValidatingAdmissionPolicyV1SpecMatchConstraintsObjectSelectorOutputReference <a name="ValidatingAdmissionPolicyV1SpecMatchConstraintsObjectSelectorOutputReference" id="@cdktn/provider-kubernetes.validatingAdmissionPolicyV1.ValidatingAdmissionPolicyV1SpecMatchConstraintsObjectSelectorOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.validatingAdmissionPolicyV1.ValidatingAdmissionPolicyV1SpecMatchConstraintsObjectSelectorOutputReference.Initializer"></a>
 
 ```csharp
@@ -6265,6 +6295,8 @@ public IResolvable|ValidatingAdmissionPolicyV1SpecMatchConstraintsObjectSelector
 
 
 ### ValidatingAdmissionPolicyV1SpecMatchConstraintsOutputReference <a name="ValidatingAdmissionPolicyV1SpecMatchConstraintsOutputReference" id="@cdktn/provider-kubernetes.validatingAdmissionPolicyV1.ValidatingAdmissionPolicyV1SpecMatchConstraintsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.validatingAdmissionPolicyV1.ValidatingAdmissionPolicyV1SpecMatchConstraintsOutputReference.Initializer"></a>
 
@@ -6712,6 +6744,8 @@ public IResolvable|ValidatingAdmissionPolicyV1SpecMatchConstraints InternalValue
 
 ### ValidatingAdmissionPolicyV1SpecMatchConstraintsResourceRulesList <a name="ValidatingAdmissionPolicyV1SpecMatchConstraintsResourceRulesList" id="@cdktn/provider-kubernetes.validatingAdmissionPolicyV1.ValidatingAdmissionPolicyV1SpecMatchConstraintsResourceRulesList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.validatingAdmissionPolicyV1.ValidatingAdmissionPolicyV1SpecMatchConstraintsResourceRulesList.Initializer"></a>
 
 ```csharp
@@ -6871,6 +6905,8 @@ public IResolvable|ValidatingAdmissionPolicyV1SpecMatchConstraintsResourceRules[
 
 
 ### ValidatingAdmissionPolicyV1SpecMatchConstraintsResourceRulesOutputReference <a name="ValidatingAdmissionPolicyV1SpecMatchConstraintsResourceRulesOutputReference" id="@cdktn/provider-kubernetes.validatingAdmissionPolicyV1.ValidatingAdmissionPolicyV1SpecMatchConstraintsResourceRulesOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.validatingAdmissionPolicyV1.ValidatingAdmissionPolicyV1SpecMatchConstraintsResourceRulesOutputReference.Initializer"></a>
 
@@ -7284,6 +7320,8 @@ public IResolvable|ValidatingAdmissionPolicyV1SpecMatchConstraintsResourceRules 
 
 
 ### ValidatingAdmissionPolicyV1SpecOutputReference <a name="ValidatingAdmissionPolicyV1SpecOutputReference" id="@cdktn/provider-kubernetes.validatingAdmissionPolicyV1.ValidatingAdmissionPolicyV1SpecOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.validatingAdmissionPolicyV1.ValidatingAdmissionPolicyV1SpecOutputReference.Initializer"></a>
 
@@ -7794,6 +7832,8 @@ public IResolvable|ValidatingAdmissionPolicyV1Spec InternalValue { get; }
 
 ### ValidatingAdmissionPolicyV1SpecParamKindOutputReference <a name="ValidatingAdmissionPolicyV1SpecParamKindOutputReference" id="@cdktn/provider-kubernetes.validatingAdmissionPolicyV1.ValidatingAdmissionPolicyV1SpecParamKindOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.validatingAdmissionPolicyV1.ValidatingAdmissionPolicyV1SpecParamKindOutputReference.Initializer"></a>
 
 ```csharp
@@ -8087,6 +8127,8 @@ public IResolvable|ValidatingAdmissionPolicyV1SpecParamKind InternalValue { get;
 
 ### ValidatingAdmissionPolicyV1SpecValidationsList <a name="ValidatingAdmissionPolicyV1SpecValidationsList" id="@cdktn/provider-kubernetes.validatingAdmissionPolicyV1.ValidatingAdmissionPolicyV1SpecValidationsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.validatingAdmissionPolicyV1.ValidatingAdmissionPolicyV1SpecValidationsList.Initializer"></a>
 
 ```csharp
@@ -8246,6 +8288,8 @@ public IResolvable|ValidatingAdmissionPolicyV1SpecValidations[] InternalValue { 
 
 
 ### ValidatingAdmissionPolicyV1SpecValidationsOutputReference <a name="ValidatingAdmissionPolicyV1SpecValidationsOutputReference" id="@cdktn/provider-kubernetes.validatingAdmissionPolicyV1.ValidatingAdmissionPolicyV1SpecValidationsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.validatingAdmissionPolicyV1.ValidatingAdmissionPolicyV1SpecValidationsOutputReference.Initializer"></a>
 
@@ -8616,6 +8660,8 @@ public IResolvable|ValidatingAdmissionPolicyV1SpecValidations InternalValue { ge
 
 ### ValidatingAdmissionPolicyV1SpecVariablesList <a name="ValidatingAdmissionPolicyV1SpecVariablesList" id="@cdktn/provider-kubernetes.validatingAdmissionPolicyV1.ValidatingAdmissionPolicyV1SpecVariablesList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.validatingAdmissionPolicyV1.ValidatingAdmissionPolicyV1SpecVariablesList.Initializer"></a>
 
 ```csharp
@@ -8775,6 +8821,8 @@ public IResolvable|ValidatingAdmissionPolicyV1SpecVariables[] InternalValue { ge
 
 
 ### ValidatingAdmissionPolicyV1SpecVariablesOutputReference <a name="ValidatingAdmissionPolicyV1SpecVariablesOutputReference" id="@cdktn/provider-kubernetes.validatingAdmissionPolicyV1.ValidatingAdmissionPolicyV1SpecVariablesOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.validatingAdmissionPolicyV1.ValidatingAdmissionPolicyV1SpecVariablesOutputReference.Initializer"></a>
 
@@ -9100,6 +9148,8 @@ public IResolvable|ValidatingAdmissionPolicyV1SpecVariables InternalValue { get;
 
 
 ### ValidatingAdmissionPolicyV1TimeoutsOutputReference <a name="ValidatingAdmissionPolicyV1TimeoutsOutputReference" id="@cdktn/provider-kubernetes.validatingAdmissionPolicyV1.ValidatingAdmissionPolicyV1TimeoutsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.validatingAdmissionPolicyV1.ValidatingAdmissionPolicyV1TimeoutsOutputReference.Initializer"></a>
 

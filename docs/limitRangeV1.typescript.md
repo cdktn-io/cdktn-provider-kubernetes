@@ -4,7 +4,9 @@
 
 ### LimitRangeV1 <a name="LimitRangeV1" id="@cdktn/provider-kubernetes.limitRangeV1.LimitRangeV1"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/limit_range_v1 kubernetes_limit_range_v1}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/limit_range_v1 | kubernetes_limit_range_v1}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.limitRangeV1.LimitRangeV1.Initializer"></a>
 
@@ -564,7 +566,7 @@ The construct id used in the generated config for the LimitRangeV1 to import.
 
 The id of the existing LimitRangeV1 that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/limit_range_v1#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/limit_range_v1#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -847,7 +849,7 @@ const limitRangeV1Config: limitRangeV1.LimitRangeV1Config = { ... }
 | <code><a href="#@cdktn/provider-kubernetes.limitRangeV1.LimitRangeV1Config.property.provider">provider</a></code> | <code>cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-kubernetes.limitRangeV1.LimitRangeV1Config.property.provisioners">provisioners</a></code> | <code>cdktn.FileProvisioner \| cdktn.LocalExecProvisioner \| cdktn.RemoteExecProvisioner[]</code> | *No description.* |
 | <code><a href="#@cdktn/provider-kubernetes.limitRangeV1.LimitRangeV1Config.property.metadata">metadata</a></code> | <code><a href="#@cdktn/provider-kubernetes.limitRangeV1.LimitRangeV1Metadata">LimitRangeV1Metadata</a></code> | metadata block. |
-| <code><a href="#@cdktn/provider-kubernetes.limitRangeV1.LimitRangeV1Config.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/limit_range_v1#id LimitRangeV1#id}. |
+| <code><a href="#@cdktn/provider-kubernetes.limitRangeV1.LimitRangeV1Config.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/limit_range_v1#id \| LimitRangeV1#id}. |
 | <code><a href="#@cdktn/provider-kubernetes.limitRangeV1.LimitRangeV1Config.property.spec">spec</a></code> | <code><a href="#@cdktn/provider-kubernetes.limitRangeV1.LimitRangeV1Spec">LimitRangeV1Spec</a></code> | spec block. |
 
 ---
@@ -932,7 +934,7 @@ public readonly metadata: LimitRangeV1Metadata;
 
 metadata block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/limit_range_v1#metadata LimitRangeV1#metadata}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/limit_range_v1#metadata | LimitRangeV1#metadata}
 
 ---
 
@@ -944,7 +946,7 @@ public readonly id: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/limit_range_v1#id LimitRangeV1#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/limit_range_v1#id | LimitRangeV1#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -961,7 +963,7 @@ public readonly spec: LimitRangeV1Spec;
 
 spec block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/limit_range_v1#spec LimitRangeV1#spec}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/limit_range_v1#spec | LimitRangeV1#spec}
 
 ---
 
@@ -999,7 +1001,7 @@ An unstructured key value map stored with the limit range that may be used to st
 
 More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/annotations/
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/limit_range_v1#annotations LimitRangeV1#annotations}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/limit_range_v1#annotations | LimitRangeV1#annotations}
 
 ---
 
@@ -1015,7 +1017,7 @@ Prefix, used by the server, to generate a unique name ONLY IF the `name` field h
 
 This value will also be combined with a unique suffix. More info: https://github.com/kubernetes/community/blob/master/contributors/devel/sig-architecture/api-conventions.md#idempotency
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/limit_range_v1#generate_name LimitRangeV1#generate_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/limit_range_v1#generate_name | LimitRangeV1#generate_name}
 
 ---
 
@@ -1031,7 +1033,7 @@ Map of string keys and values that can be used to organize and categorize (scope
 
 May match selectors of replication controllers and services. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/labels/
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/limit_range_v1#labels LimitRangeV1#labels}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/limit_range_v1#labels | LimitRangeV1#labels}
 
 ---
 
@@ -1045,7 +1047,7 @@ public readonly name: string;
 
 Name of the limit range, must be unique. Cannot be updated. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/limit_range_v1#name LimitRangeV1#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/limit_range_v1#name | LimitRangeV1#name}
 
 ---
 
@@ -1059,7 +1061,7 @@ public readonly namespace: string;
 
 Namespace defines the space within which name of the limit range must be unique.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/limit_range_v1#namespace LimitRangeV1#namespace}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/limit_range_v1#namespace | LimitRangeV1#namespace}
 
 ---
 
@@ -1091,7 +1093,7 @@ public readonly limit: IResolvable | LimitRangeV1SpecLimit[];
 
 limit block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/limit_range_v1#limit LimitRangeV1#limit}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/limit_range_v1#limit | LimitRangeV1#limit}
 
 ---
 
@@ -1128,7 +1130,7 @@ public readonly default: {[ key: string ]: string};
 
 Default resource requirement limit value by resource name if resource limit is omitted.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/limit_range_v1#default LimitRangeV1#default}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/limit_range_v1#default | LimitRangeV1#default}
 
 ---
 
@@ -1142,7 +1144,7 @@ public readonly defaultRequest: {[ key: string ]: string};
 
 The default resource requirement request value by resource name if resource request is omitted.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/limit_range_v1#default_request LimitRangeV1#default_request}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/limit_range_v1#default_request | LimitRangeV1#default_request}
 
 ---
 
@@ -1156,7 +1158,7 @@ public readonly max: {[ key: string ]: string};
 
 Max usage constraints on this kind by resource name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/limit_range_v1#max LimitRangeV1#max}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/limit_range_v1#max | LimitRangeV1#max}
 
 ---
 
@@ -1172,7 +1174,7 @@ The named resource must have a request and limit that are both non-zero where li
 
 this represents the max burst for the named resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/limit_range_v1#max_limit_request_ratio LimitRangeV1#max_limit_request_ratio}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/limit_range_v1#max_limit_request_ratio | LimitRangeV1#max_limit_request_ratio}
 
 ---
 
@@ -1186,7 +1188,7 @@ public readonly min: {[ key: string ]: string};
 
 Min usage constraints on this kind by resource name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/limit_range_v1#min LimitRangeV1#min}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/limit_range_v1#min | LimitRangeV1#min}
 
 ---
 
@@ -1200,13 +1202,15 @@ public readonly type: string;
 
 Type of resource that this limit applies to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/limit_range_v1#type LimitRangeV1#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/limit_range_v1#type | LimitRangeV1#type}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### LimitRangeV1MetadataOutputReference <a name="LimitRangeV1MetadataOutputReference" id="@cdktn/provider-kubernetes.limitRangeV1.LimitRangeV1MetadataOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.limitRangeV1.LimitRangeV1MetadataOutputReference.Initializer"></a>
 
@@ -1635,6 +1639,8 @@ public readonly internalValue: LimitRangeV1Metadata;
 
 ### LimitRangeV1SpecLimitList <a name="LimitRangeV1SpecLimitList" id="@cdktn/provider-kubernetes.limitRangeV1.LimitRangeV1SpecLimitList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.limitRangeV1.LimitRangeV1SpecLimitList.Initializer"></a>
 
 ```typescript
@@ -1794,6 +1800,8 @@ public readonly internalValue: IResolvable | LimitRangeV1SpecLimit[];
 
 
 ### LimitRangeV1SpecLimitOutputReference <a name="LimitRangeV1SpecLimitOutputReference" id="@cdktn/provider-kubernetes.limitRangeV1.LimitRangeV1SpecLimitOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.limitRangeV1.LimitRangeV1SpecLimitOutputReference.Initializer"></a>
 
@@ -2235,6 +2243,8 @@ public readonly internalValue: IResolvable | LimitRangeV1SpecLimit;
 
 
 ### LimitRangeV1SpecOutputReference <a name="LimitRangeV1SpecOutputReference" id="@cdktn/provider-kubernetes.limitRangeV1.LimitRangeV1SpecOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.limitRangeV1.LimitRangeV1SpecOutputReference.Initializer"></a>
 

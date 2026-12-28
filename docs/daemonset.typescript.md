@@ -4,7 +4,9 @@
 
 ### Daemonset <a name="Daemonset" id="@cdktn/provider-kubernetes.daemonset.Daemonset"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset kubernetes_daemonset}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset | kubernetes_daemonset}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.Daemonset.Initializer"></a>
 
@@ -584,7 +586,7 @@ The construct id used in the generated config for the Daemonset to import.
 
 The id of the existing Daemonset that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -912,7 +914,7 @@ const daemonsetConfig: daemonset.DaemonsetConfig = { ... }
 | <code><a href="#@cdktn/provider-kubernetes.daemonset.DaemonsetConfig.property.provisioners">provisioners</a></code> | <code>cdktn.FileProvisioner \| cdktn.LocalExecProvisioner \| cdktn.RemoteExecProvisioner[]</code> | *No description.* |
 | <code><a href="#@cdktn/provider-kubernetes.daemonset.DaemonsetConfig.property.metadata">metadata</a></code> | <code><a href="#@cdktn/provider-kubernetes.daemonset.DaemonsetMetadata">DaemonsetMetadata</a></code> | metadata block. |
 | <code><a href="#@cdktn/provider-kubernetes.daemonset.DaemonsetConfig.property.spec">spec</a></code> | <code><a href="#@cdktn/provider-kubernetes.daemonset.DaemonsetSpec">DaemonsetSpec</a></code> | spec block. |
-| <code><a href="#@cdktn/provider-kubernetes.daemonset.DaemonsetConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#id Daemonset#id}. |
+| <code><a href="#@cdktn/provider-kubernetes.daemonset.DaemonsetConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#id \| Daemonset#id}. |
 | <code><a href="#@cdktn/provider-kubernetes.daemonset.DaemonsetConfig.property.timeouts">timeouts</a></code> | <code><a href="#@cdktn/provider-kubernetes.daemonset.DaemonsetTimeouts">DaemonsetTimeouts</a></code> | timeouts block. |
 | <code><a href="#@cdktn/provider-kubernetes.daemonset.DaemonsetConfig.property.waitForRollout">waitForRollout</a></code> | <code>boolean \| cdktn.IResolvable</code> | Wait for the rollout of the deployment to complete. Defaults to true. |
 
@@ -998,7 +1000,7 @@ public readonly metadata: DaemonsetMetadata;
 
 metadata block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#metadata Daemonset#metadata}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#metadata | Daemonset#metadata}
 
 ---
 
@@ -1012,7 +1014,7 @@ public readonly spec: DaemonsetSpec;
 
 spec block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#spec Daemonset#spec}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#spec | Daemonset#spec}
 
 ---
 
@@ -1024,7 +1026,7 @@ public readonly id: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#id Daemonset#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#id | Daemonset#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1041,7 +1043,7 @@ public readonly timeouts: DaemonsetTimeouts;
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#timeouts Daemonset#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#timeouts | Daemonset#timeouts}
 
 ---
 
@@ -1055,7 +1057,7 @@ public readonly waitForRollout: boolean | IResolvable;
 
 Wait for the rollout of the deployment to complete. Defaults to true.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#wait_for_rollout Daemonset#wait_for_rollout}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#wait_for_rollout | Daemonset#wait_for_rollout}
 
 ---
 
@@ -1093,7 +1095,7 @@ An unstructured key value map stored with the daemonset that may be used to stor
 
 More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/annotations/
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#annotations Daemonset#annotations}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#annotations | Daemonset#annotations}
 
 ---
 
@@ -1109,7 +1111,7 @@ Prefix, used by the server, to generate a unique name ONLY IF the `name` field h
 
 This value will also be combined with a unique suffix. More info: https://github.com/kubernetes/community/blob/master/contributors/devel/sig-architecture/api-conventions.md#idempotency
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#generate_name Daemonset#generate_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#generate_name | Daemonset#generate_name}
 
 ---
 
@@ -1125,7 +1127,7 @@ Map of string keys and values that can be used to organize and categorize (scope
 
 May match selectors of replication controllers and services. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/labels/
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#labels Daemonset#labels}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#labels | Daemonset#labels}
 
 ---
 
@@ -1139,7 +1141,7 @@ public readonly name: string;
 
 Name of the daemonset, must be unique. Cannot be updated. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#name Daemonset#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#name | Daemonset#name}
 
 ---
 
@@ -1153,7 +1155,7 @@ public readonly namespace: string;
 
 Namespace defines the space within which name of the daemonset must be unique.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#namespace Daemonset#namespace}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#namespace | Daemonset#namespace}
 
 ---
 
@@ -1189,7 +1191,7 @@ public readonly template: DaemonsetSpecTemplate;
 
 template block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#template Daemonset#template}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#template | Daemonset#template}
 
 ---
 
@@ -1205,7 +1207,7 @@ Minimum number of seconds for which a newly created pod should be ready without 
 
 Defaults to 0 (pod will be considered available as soon as it is ready)
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#min_ready_seconds Daemonset#min_ready_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#min_ready_seconds | Daemonset#min_ready_seconds}
 
 ---
 
@@ -1221,7 +1223,7 @@ The number of old ReplicaSets to retain to allow rollback.
 
 This is a pointer to distinguish between explicit zero and not specified. Defaults to 10.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#revision_history_limit Daemonset#revision_history_limit}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#revision_history_limit | Daemonset#revision_history_limit}
 
 ---
 
@@ -1235,7 +1237,7 @@ public readonly selector: DaemonsetSpecSelector;
 
 selector block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#selector Daemonset#selector}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#selector | Daemonset#selector}
 
 ---
 
@@ -1249,7 +1251,7 @@ public readonly strategy: DaemonsetSpecStrategy;
 
 strategy block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#strategy Daemonset#strategy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#strategy | Daemonset#strategy}
 
 ---
 
@@ -1282,7 +1284,7 @@ public readonly matchExpressions: IResolvable | DaemonsetSpecSelectorMatchExpres
 
 match_expressions block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#match_expressions Daemonset#match_expressions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#match_expressions | Daemonset#match_expressions}
 
 ---
 
@@ -1298,7 +1300,7 @@ A map of {key,value} pairs.
 
 A single {key,value} in the matchLabels map is equivalent to an element of `match_expressions`, whose key field is "key", the operator is "In", and the values array contains only "value". The requirements are ANDed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#match_labels Daemonset#match_labels}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#match_labels | Daemonset#match_labels}
 
 ---
 
@@ -1332,7 +1334,7 @@ public readonly key: string;
 
 The label key that the selector applies to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#key Daemonset#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#key | Daemonset#key}
 
 ---
 
@@ -1346,7 +1348,7 @@ public readonly operator: string;
 
 A key's relationship to a set of values. Valid operators ard `In`, `NotIn`, `Exists` and `DoesNotExist`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#operator Daemonset#operator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#operator | Daemonset#operator}
 
 ---
 
@@ -1362,7 +1364,7 @@ An array of string values.
 
 If the operator is `In` or `NotIn`, the values array must be non-empty. If the operator is `Exists` or `DoesNotExist`, the values array must be empty. This array is replaced during a strategic merge patch.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#values Daemonset#values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#values | Daemonset#values}
 
 ---
 
@@ -1395,7 +1397,7 @@ public readonly rollingUpdate: DaemonsetSpecStrategyRollingUpdate;
 
 rolling_update block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#rolling_update Daemonset#rolling_update}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#rolling_update | Daemonset#rolling_update}
 
 ---
 
@@ -1409,7 +1411,7 @@ public readonly type: string;
 
 Type of deployment. Can be 'RollingUpdate' or 'OnDelete'. Default is RollingUpdate.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#type Daemonset#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#type | Daemonset#type}
 
 ---
 
@@ -1444,7 +1446,7 @@ The maximum number of nodes with an existing available DaemonSet pod that can ha
 
 Value can be an absolute number (ex: 5) or a percentage of desired pods (ex: 10%). This can not be 0 if MaxUnavailable is 0. Absolute number is calculated from percentage by rounding up to a minimum of 1. Default value is 0. Example: when this is set to 30%, at most 30% of the total number of nodes that should be running the daemon pod (i.e. status.desiredNumberScheduled) can have their a new pod created before the old pod is marked as deleted. The update starts by launching new pods on 30% of nodes. Once an updated pod is available (Ready for at least minReadySeconds) the old DaemonSet pod on that node is marked deleted. If the old pod becomes unavailable for any reason Ready transitions to false, is evicted, or is drained) an updated pod is immediatedly created on that node without considering surge limits. Allowing surge implies the possibility that the resources consumed by the daemonset on any given node can double if the readiness check fails, and so resource intensive daemonsets should take into account that they may cause evictionsduring disruption.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#max_surge Daemonset#max_surge}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#max_surge | Daemonset#max_surge}
 
 ---
 
@@ -1460,7 +1462,7 @@ The maximum number of DaemonSet pods that can be unavailable during the update.
 
 Value can be an absolute number (ex: 5) or a percentage of total number of DaemonSet pods at the start of the update (ex: 10%). Absolute number is calculated from percentage by rounding up. This cannot be 0 if MaxSurge is 0 Default value is 1. Example: when this is set to 30%, at most 30% of the total number of nodes that should be running the daemon pod (i.e. status.desiredNumberScheduled) can have their pods stopped for an update at any given time. The update starts by stopping at most 30% of those DaemonSet pods and then brings up new DaemonSet pods in their place. Once the new pods are available, it then proceeds onto other DaemonSet pods, thus ensuring that at least 70% of original number of DaemonSet pods are available at all times during the update.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#max_unavailable Daemonset#max_unavailable}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#max_unavailable | Daemonset#max_unavailable}
 
 ---
 
@@ -1493,7 +1495,7 @@ public readonly metadata: DaemonsetSpecTemplateMetadata;
 
 metadata block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#metadata Daemonset#metadata}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#metadata | Daemonset#metadata}
 
 ---
 
@@ -1507,7 +1509,7 @@ public readonly spec: DaemonsetSpecTemplateSpec;
 
 spec block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#spec Daemonset#spec}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#spec | Daemonset#spec}
 
 ---
 
@@ -1545,7 +1547,7 @@ An unstructured key value map stored with the daemon set that may be used to sto
 
 More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/annotations/
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#annotations Daemonset#annotations}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#annotations | Daemonset#annotations}
 
 ---
 
@@ -1561,7 +1563,7 @@ Prefix, used by the server, to generate a unique name ONLY IF the `name` field h
 
 This value will also be combined with a unique suffix. More info: https://github.com/kubernetes/community/blob/master/contributors/devel/sig-architecture/api-conventions.md#idempotency
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#generate_name Daemonset#generate_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#generate_name | Daemonset#generate_name}
 
 ---
 
@@ -1577,7 +1579,7 @@ Map of string keys and values that can be used to organize and categorize (scope
 
 May match selectors of replication controllers and services. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/labels/
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#labels Daemonset#labels}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#labels | Daemonset#labels}
 
 ---
 
@@ -1591,7 +1593,7 @@ public readonly name: string;
 
 Name of the daemon set, must be unique. Cannot be updated. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#name Daemonset#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#name | Daemonset#name}
 
 ---
 
@@ -1605,7 +1607,7 @@ public readonly namespace: string;
 
 Namespace defines the space within which name of the daemon set must be unique.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#namespace Daemonset#namespace}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#namespace | Daemonset#namespace}
 
 ---
 
@@ -1668,7 +1670,7 @@ Optional duration in seconds the pod may be active on the node relative to Start
 
 Value must be a positive integer.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#active_deadline_seconds Daemonset#active_deadline_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#active_deadline_seconds | Daemonset#active_deadline_seconds}
 
 ---
 
@@ -1682,7 +1684,7 @@ public readonly affinity: DaemonsetSpecTemplateSpecAffinity;
 
 affinity block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#affinity Daemonset#affinity}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#affinity | Daemonset#affinity}
 
 ---
 
@@ -1696,7 +1698,7 @@ public readonly automountServiceAccountToken: boolean | IResolvable;
 
 AutomountServiceAccountToken indicates whether a service account token should be automatically mounted.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#automount_service_account_token Daemonset#automount_service_account_token}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#automount_service_account_token | Daemonset#automount_service_account_token}
 
 ---
 
@@ -1710,7 +1712,7 @@ public readonly container: IResolvable | DaemonsetSpecTemplateSpecContainer[];
 
 container block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#container Daemonset#container}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#container | Daemonset#container}
 
 ---
 
@@ -1724,7 +1726,7 @@ public readonly dnsConfig: DaemonsetSpecTemplateSpecDnsConfig;
 
 dns_config block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#dns_config Daemonset#dns_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#dns_config | Daemonset#dns_config}
 
 ---
 
@@ -1740,7 +1742,7 @@ Set DNS policy for containers within the pod.
 
 Valid values are 'ClusterFirstWithHostNet', 'ClusterFirst', 'Default' or 'None'. DNS parameters given in DNSConfig will be merged with the policy selected with DNSPolicy. To have DNS options set along with hostNetwork, you have to specify DNS policy explicitly to 'ClusterFirstWithHostNet'. Defaults to 'ClusterFirst'. More info: https://kubernetes.io/docs/concepts/services-networking/dns-pod-service/#pod-s-dns-policy
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#dns_policy Daemonset#dns_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#dns_policy | Daemonset#dns_policy}
 
 ---
 
@@ -1754,7 +1756,7 @@ public readonly enableServiceLinks: boolean | IResolvable;
 
 Enables generating environment variables for service discovery. Defaults to true.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#enable_service_links Daemonset#enable_service_links}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#enable_service_links | Daemonset#enable_service_links}
 
 ---
 
@@ -1768,7 +1770,7 @@ public readonly hostAliases: IResolvable | DaemonsetSpecTemplateSpecHostAliases[
 
 host_aliases block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#host_aliases Daemonset#host_aliases}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#host_aliases | Daemonset#host_aliases}
 
 ---
 
@@ -1782,7 +1784,7 @@ public readonly hostIpc: boolean | IResolvable;
 
 Use the host's ipc namespace. Optional: Defaults to false.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#host_ipc Daemonset#host_ipc}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#host_ipc | Daemonset#host_ipc}
 
 ---
 
@@ -1796,7 +1798,7 @@ public readonly hostname: string;
 
 Specifies the hostname of the Pod If not specified, the pod's hostname will be set to a system-defined value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#hostname Daemonset#hostname}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#hostname | Daemonset#hostname}
 
 ---
 
@@ -1812,7 +1814,7 @@ Host networking requested for this pod.
 
 Use the host's network namespace. If this option is set, the ports that will be used must be specified.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#host_network Daemonset#host_network}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#host_network | Daemonset#host_network}
 
 ---
 
@@ -1826,7 +1828,7 @@ public readonly hostPid: boolean | IResolvable;
 
 Use the host's pid namespace.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#host_pid Daemonset#host_pid}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#host_pid | Daemonset#host_pid}
 
 ---
 
@@ -1840,7 +1842,7 @@ public readonly imagePullSecrets: IResolvable | DaemonsetSpecTemplateSpecImagePu
 
 image_pull_secrets block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#image_pull_secrets Daemonset#image_pull_secrets}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#image_pull_secrets | Daemonset#image_pull_secrets}
 
 ---
 
@@ -1854,7 +1856,7 @@ public readonly initContainer: IResolvable | DaemonsetSpecTemplateSpecInitContai
 
 init_container block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#init_container Daemonset#init_container}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#init_container | Daemonset#init_container}
 
 ---
 
@@ -1870,7 +1872,7 @@ NodeName is a request to schedule this pod onto a specific node.
 
 If it is non-empty, the scheduler simply schedules this pod onto that node, assuming that it fits resource requirements.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#node_name Daemonset#node_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#node_name | Daemonset#node_name}
 
 ---
 
@@ -1886,7 +1888,7 @@ NodeSelector is a selector which must be true for the pod to fit on a node.
 
 Selector which must match a node's labels for the pod to be scheduled on that node. More info: https://kubernetes.io/docs/concepts/configuration/assign-pod-node/.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#node_selector Daemonset#node_selector}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#node_selector | Daemonset#node_selector}
 
 ---
 
@@ -1900,7 +1902,7 @@ public readonly os: DaemonsetSpecTemplateSpecOs;
 
 os block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#os Daemonset#os}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#os | Daemonset#os}
 
 ---
 
@@ -1916,7 +1918,7 @@ If specified, indicates the pod's priority.
 
 "system-node-critical" and "system-cluster-critical" are two special keywords which indicate the highest priorities with the former being the highest priority. Any other name must be defined by creating a PriorityClass object with that name. If not specified, the pod priority will be default or zero if there is no default.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#priority_class_name Daemonset#priority_class_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#priority_class_name | Daemonset#priority_class_name}
 
 ---
 
@@ -1930,7 +1932,7 @@ public readonly readinessGate: IResolvable | DaemonsetSpecTemplateSpecReadinessG
 
 readiness_gate block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#readiness_gate Daemonset#readiness_gate}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#readiness_gate | Daemonset#readiness_gate}
 
 ---
 
@@ -1944,7 +1946,7 @@ public readonly restartPolicy: string;
 
 Restart policy for all containers within the pod. One of Always, OnFailure, Never. More info: https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/#restart-policy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#restart_policy Daemonset#restart_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#restart_policy | Daemonset#restart_policy}
 
 ---
 
@@ -1960,7 +1962,7 @@ RuntimeClassName is a feature for selecting the container runtime configuration.
 
 The container runtime configuration is used to run a Pod's containers. More info: https://kubernetes.io/docs/concepts/containers/runtime-class
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#runtime_class_name Daemonset#runtime_class_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#runtime_class_name | Daemonset#runtime_class_name}
 
 ---
 
@@ -1976,7 +1978,7 @@ If specified, the pod will be dispatched by specified scheduler.
 
 If not specified, the pod will be dispatched by default scheduler.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#scheduler_name Daemonset#scheduler_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#scheduler_name | Daemonset#scheduler_name}
 
 ---
 
@@ -1990,7 +1992,7 @@ public readonly securityContext: DaemonsetSpecTemplateSpecSecurityContext;
 
 security_context block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#security_context Daemonset#security_context}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#security_context | Daemonset#security_context}
 
 ---
 
@@ -2004,7 +2006,7 @@ public readonly serviceAccountName: string;
 
 ServiceAccountName is the name of the ServiceAccount to use to run this pod. More info: http://releases.k8s.io/HEAD/docs/design/service_accounts.md.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#service_account_name Daemonset#service_account_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#service_account_name | Daemonset#service_account_name}
 
 ---
 
@@ -2020,7 +2022,7 @@ Share a single process namespace between all of the containers in a pod.
 
 When this is set containers will be able to view and signal processes from other containers in the same pod, and the first process in each container will not be assigned PID 1. HostPID and ShareProcessNamespace cannot both be set. Optional: Defaults to false.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#share_process_namespace Daemonset#share_process_namespace}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#share_process_namespace | Daemonset#share_process_namespace}
 
 ---
 
@@ -2034,7 +2036,7 @@ public readonly subdomain: string;
 
 If specified, the fully qualified Pod hostname will be "...svc.". If not specified, the pod will not have a domainname at all..
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#subdomain Daemonset#subdomain}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#subdomain | Daemonset#subdomain}
 
 ---
 
@@ -2050,7 +2052,7 @@ Optional duration in seconds the pod needs to terminate gracefully.
 
 May be decreased in delete request. Value must be non-negative integer. The value zero indicates delete immediately. If this value is nil, the default grace period will be used instead. The grace period is the duration in seconds after the processes running in the pod are sent a termination signal and the time when the processes are forcibly halted with a kill signal. Set this value longer than the expected cleanup time for your process.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#termination_grace_period_seconds Daemonset#termination_grace_period_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#termination_grace_period_seconds | Daemonset#termination_grace_period_seconds}
 
 ---
 
@@ -2064,7 +2066,7 @@ public readonly toleration: IResolvable | DaemonsetSpecTemplateSpecToleration[];
 
 toleration block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#toleration Daemonset#toleration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#toleration | Daemonset#toleration}
 
 ---
 
@@ -2078,7 +2080,7 @@ public readonly topologySpreadConstraint: IResolvable | DaemonsetSpecTemplateSpe
 
 topology_spread_constraint block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#topology_spread_constraint Daemonset#topology_spread_constraint}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#topology_spread_constraint | Daemonset#topology_spread_constraint}
 
 ---
 
@@ -2092,7 +2094,7 @@ public readonly volume: IResolvable | DaemonsetSpecTemplateSpecVolume[];
 
 volume block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#volume Daemonset#volume}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#volume | Daemonset#volume}
 
 ---
 
@@ -2126,7 +2128,7 @@ public readonly nodeAffinity: DaemonsetSpecTemplateSpecAffinityNodeAffinity;
 
 node_affinity block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#node_affinity Daemonset#node_affinity}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#node_affinity | Daemonset#node_affinity}
 
 ---
 
@@ -2140,7 +2142,7 @@ public readonly podAffinity: DaemonsetSpecTemplateSpecAffinityPodAffinity;
 
 pod_affinity block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#pod_affinity Daemonset#pod_affinity}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#pod_affinity | Daemonset#pod_affinity}
 
 ---
 
@@ -2154,7 +2156,7 @@ public readonly podAntiAffinity: DaemonsetSpecTemplateSpecAffinityPodAntiAffinit
 
 pod_anti_affinity block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#pod_anti_affinity Daemonset#pod_anti_affinity}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#pod_anti_affinity | Daemonset#pod_anti_affinity}
 
 ---
 
@@ -2187,7 +2189,7 @@ public readonly preferredDuringSchedulingIgnoredDuringExecution: IResolvable | D
 
 preferred_during_scheduling_ignored_during_execution block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#preferred_during_scheduling_ignored_during_execution Daemonset#preferred_during_scheduling_ignored_during_execution}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#preferred_during_scheduling_ignored_during_execution | Daemonset#preferred_during_scheduling_ignored_during_execution}
 
 ---
 
@@ -2201,7 +2203,7 @@ public readonly requiredDuringSchedulingIgnoredDuringExecution: DaemonsetSpecTem
 
 required_during_scheduling_ignored_during_execution block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#required_during_scheduling_ignored_during_execution Daemonset#required_during_scheduling_ignored_during_execution}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#required_during_scheduling_ignored_during_execution | Daemonset#required_during_scheduling_ignored_during_execution}
 
 ---
 
@@ -2234,7 +2236,7 @@ public readonly preference: DaemonsetSpecTemplateSpecAffinityNodeAffinityPreferr
 
 preference block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#preference Daemonset#preference}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#preference | Daemonset#preference}
 
 ---
 
@@ -2248,7 +2250,7 @@ public readonly weight: number;
 
 weight is in the range 1-100.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#weight Daemonset#weight}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#weight | Daemonset#weight}
 
 ---
 
@@ -2281,7 +2283,7 @@ public readonly matchExpressions: IResolvable | DaemonsetSpecTemplateSpecAffinit
 
 match_expressions block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#match_expressions Daemonset#match_expressions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#match_expressions | Daemonset#match_expressions}
 
 ---
 
@@ -2295,7 +2297,7 @@ public readonly matchFields: IResolvable | DaemonsetSpecTemplateSpecAffinityNode
 
 match_fields block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#match_fields Daemonset#match_fields}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#match_fields | Daemonset#match_fields}
 
 ---
 
@@ -2329,7 +2331,7 @@ public readonly key: string;
 
 The label key that the selector applies to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#key Daemonset#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#key | Daemonset#key}
 
 ---
 
@@ -2345,7 +2347,7 @@ Operator represents a key's relationship to a set of values.
 
 Valid operators are In, NotIn, Exists, DoesNotExist. Gt, and Lt.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#operator Daemonset#operator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#operator | Daemonset#operator}
 
 ---
 
@@ -2361,7 +2363,7 @@ Values is an array of string values.
 
 If the operator is In or NotIn, the values array must be non-empty. If the operator is Exists or DoesNotExist, the values array must be empty. If the operator is Gt or Lt, the values array must have a single element, which will be interpreted as an integer. This array is replaced during a strategic merge patch.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#values Daemonset#values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#values | Daemonset#values}
 
 ---
 
@@ -2395,7 +2397,7 @@ public readonly key: string;
 
 The label key that the selector applies to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#key Daemonset#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#key | Daemonset#key}
 
 ---
 
@@ -2409,7 +2411,7 @@ public readonly operator: string;
 
 A key's relationship to a set of values. Valid operators ard `In`, `NotIn`, `Exists`, `DoesNotExist`, `Gt`, and `Lt`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#operator Daemonset#operator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#operator | Daemonset#operator}
 
 ---
 
@@ -2425,7 +2427,7 @@ An array of string values.
 
 If the operator is `In` or `NotIn`, the values array must be non-empty. If the operator is `Exists` or `DoesNotExist`, the values array must be empty. This array is replaced during a strategic merge patch.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#values Daemonset#values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#values | Daemonset#values}
 
 ---
 
@@ -2457,7 +2459,7 @@ public readonly nodeSelectorTerm: IResolvable | DaemonsetSpecTemplateSpecAffinit
 
 node_selector_term block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#node_selector_term Daemonset#node_selector_term}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#node_selector_term | Daemonset#node_selector_term}
 
 ---
 
@@ -2490,7 +2492,7 @@ public readonly matchExpressions: IResolvable | DaemonsetSpecTemplateSpecAffinit
 
 match_expressions block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#match_expressions Daemonset#match_expressions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#match_expressions | Daemonset#match_expressions}
 
 ---
 
@@ -2504,7 +2506,7 @@ public readonly matchFields: IResolvable | DaemonsetSpecTemplateSpecAffinityNode
 
 match_fields block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#match_fields Daemonset#match_fields}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#match_fields | Daemonset#match_fields}
 
 ---
 
@@ -2538,7 +2540,7 @@ public readonly key: string;
 
 The label key that the selector applies to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#key Daemonset#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#key | Daemonset#key}
 
 ---
 
@@ -2554,7 +2556,7 @@ Operator represents a key's relationship to a set of values.
 
 Valid operators are In, NotIn, Exists, DoesNotExist. Gt, and Lt.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#operator Daemonset#operator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#operator | Daemonset#operator}
 
 ---
 
@@ -2570,7 +2572,7 @@ Values is an array of string values.
 
 If the operator is In or NotIn, the values array must be non-empty. If the operator is Exists or DoesNotExist, the values array must be empty. If the operator is Gt or Lt, the values array must have a single element, which will be interpreted as an integer. This array is replaced during a strategic merge patch.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#values Daemonset#values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#values | Daemonset#values}
 
 ---
 
@@ -2604,7 +2606,7 @@ public readonly key: string;
 
 The label key that the selector applies to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#key Daemonset#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#key | Daemonset#key}
 
 ---
 
@@ -2618,7 +2620,7 @@ public readonly operator: string;
 
 A key's relationship to a set of values. Valid operators ard `In`, `NotIn`, `Exists`, `DoesNotExist`, `Gt`, and `Lt`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#operator Daemonset#operator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#operator | Daemonset#operator}
 
 ---
 
@@ -2634,7 +2636,7 @@ An array of string values.
 
 If the operator is `In` or `NotIn`, the values array must be non-empty. If the operator is `Exists` or `DoesNotExist`, the values array must be empty. This array is replaced during a strategic merge patch.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#values Daemonset#values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#values | Daemonset#values}
 
 ---
 
@@ -2667,7 +2669,7 @@ public readonly preferredDuringSchedulingIgnoredDuringExecution: IResolvable | D
 
 preferred_during_scheduling_ignored_during_execution block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#preferred_during_scheduling_ignored_during_execution Daemonset#preferred_during_scheduling_ignored_during_execution}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#preferred_during_scheduling_ignored_during_execution | Daemonset#preferred_during_scheduling_ignored_during_execution}
 
 ---
 
@@ -2681,7 +2683,7 @@ public readonly requiredDuringSchedulingIgnoredDuringExecution: IResolvable | Da
 
 required_during_scheduling_ignored_during_execution block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#required_during_scheduling_ignored_during_execution Daemonset#required_during_scheduling_ignored_during_execution}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#required_during_scheduling_ignored_during_execution | Daemonset#required_during_scheduling_ignored_during_execution}
 
 ---
 
@@ -2714,7 +2716,7 @@ public readonly podAffinityTerm: DaemonsetSpecTemplateSpecAffinityPodAffinityPre
 
 pod_affinity_term block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#pod_affinity_term Daemonset#pod_affinity_term}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#pod_affinity_term | Daemonset#pod_affinity_term}
 
 ---
 
@@ -2728,7 +2730,7 @@ public readonly weight: number;
 
 weight associated with matching the corresponding podAffinityTerm, in the range 1-100.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#weight Daemonset#weight}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#weight | Daemonset#weight}
 
 ---
 
@@ -2763,7 +2765,7 @@ public readonly topologyKey: string;
 
 empty topology key is interpreted by the scheduler as 'all topologies'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#topology_key Daemonset#topology_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#topology_key | Daemonset#topology_key}
 
 ---
 
@@ -2777,7 +2779,7 @@ public readonly labelSelector: IResolvable | DaemonsetSpecTemplateSpecAffinityPo
 
 label_selector block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#label_selector Daemonset#label_selector}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#label_selector | Daemonset#label_selector}
 
 ---
 
@@ -2791,7 +2793,7 @@ public readonly namespaces: string[];
 
 namespaces specifies which namespaces the labelSelector applies to (matches against); null or empty list means 'this pod's namespace'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#namespaces Daemonset#namespaces}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#namespaces | Daemonset#namespaces}
 
 ---
 
@@ -2805,7 +2807,7 @@ public readonly namespaceSelector: IResolvable | DaemonsetSpecTemplateSpecAffini
 
 namespace_selector block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#namespace_selector Daemonset#namespace_selector}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#namespace_selector | Daemonset#namespace_selector}
 
 ---
 
@@ -2838,7 +2840,7 @@ public readonly matchExpressions: IResolvable | DaemonsetSpecTemplateSpecAffinit
 
 match_expressions block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#match_expressions Daemonset#match_expressions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#match_expressions | Daemonset#match_expressions}
 
 ---
 
@@ -2854,7 +2856,7 @@ A map of {key,value} pairs.
 
 A single {key,value} in the matchLabels map is equivalent to an element of `match_expressions`, whose key field is "key", the operator is "In", and the values array contains only "value". The requirements are ANDed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#match_labels Daemonset#match_labels}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#match_labels | Daemonset#match_labels}
 
 ---
 
@@ -2888,7 +2890,7 @@ public readonly key: string;
 
 The label key that the selector applies to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#key Daemonset#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#key | Daemonset#key}
 
 ---
 
@@ -2902,7 +2904,7 @@ public readonly operator: string;
 
 A key's relationship to a set of values. Valid operators ard `In`, `NotIn`, `Exists` and `DoesNotExist`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#operator Daemonset#operator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#operator | Daemonset#operator}
 
 ---
 
@@ -2918,7 +2920,7 @@ An array of string values.
 
 If the operator is `In` or `NotIn`, the values array must be non-empty. If the operator is `Exists` or `DoesNotExist`, the values array must be empty. This array is replaced during a strategic merge patch.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#values Daemonset#values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#values | Daemonset#values}
 
 ---
 
@@ -2951,7 +2953,7 @@ public readonly matchExpressions: IResolvable | DaemonsetSpecTemplateSpecAffinit
 
 match_expressions block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#match_expressions Daemonset#match_expressions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#match_expressions | Daemonset#match_expressions}
 
 ---
 
@@ -2967,7 +2969,7 @@ A map of {key,value} pairs.
 
 A single {key,value} in the matchLabels map is equivalent to an element of `match_expressions`, whose key field is "key", the operator is "In", and the values array contains only "value". The requirements are ANDed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#match_labels Daemonset#match_labels}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#match_labels | Daemonset#match_labels}
 
 ---
 
@@ -3001,7 +3003,7 @@ public readonly key: string;
 
 The label key that the selector applies to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#key Daemonset#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#key | Daemonset#key}
 
 ---
 
@@ -3015,7 +3017,7 @@ public readonly operator: string;
 
 A key's relationship to a set of values. Valid operators ard `In`, `NotIn`, `Exists` and `DoesNotExist`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#operator Daemonset#operator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#operator | Daemonset#operator}
 
 ---
 
@@ -3031,7 +3033,7 @@ An array of string values.
 
 If the operator is `In` or `NotIn`, the values array must be non-empty. If the operator is `Exists` or `DoesNotExist`, the values array must be empty. This array is replaced during a strategic merge patch.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#values Daemonset#values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#values | Daemonset#values}
 
 ---
 
@@ -3066,7 +3068,7 @@ public readonly topologyKey: string;
 
 empty topology key is interpreted by the scheduler as 'all topologies'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#topology_key Daemonset#topology_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#topology_key | Daemonset#topology_key}
 
 ---
 
@@ -3080,7 +3082,7 @@ public readonly labelSelector: IResolvable | DaemonsetSpecTemplateSpecAffinityPo
 
 label_selector block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#label_selector Daemonset#label_selector}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#label_selector | Daemonset#label_selector}
 
 ---
 
@@ -3094,7 +3096,7 @@ public readonly namespaces: string[];
 
 namespaces specifies which namespaces the labelSelector applies to (matches against); null or empty list means 'this pod's namespace'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#namespaces Daemonset#namespaces}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#namespaces | Daemonset#namespaces}
 
 ---
 
@@ -3108,7 +3110,7 @@ public readonly namespaceSelector: IResolvable | DaemonsetSpecTemplateSpecAffini
 
 namespace_selector block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#namespace_selector Daemonset#namespace_selector}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#namespace_selector | Daemonset#namespace_selector}
 
 ---
 
@@ -3141,7 +3143,7 @@ public readonly matchExpressions: IResolvable | DaemonsetSpecTemplateSpecAffinit
 
 match_expressions block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#match_expressions Daemonset#match_expressions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#match_expressions | Daemonset#match_expressions}
 
 ---
 
@@ -3157,7 +3159,7 @@ A map of {key,value} pairs.
 
 A single {key,value} in the matchLabels map is equivalent to an element of `match_expressions`, whose key field is "key", the operator is "In", and the values array contains only "value". The requirements are ANDed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#match_labels Daemonset#match_labels}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#match_labels | Daemonset#match_labels}
 
 ---
 
@@ -3191,7 +3193,7 @@ public readonly key: string;
 
 The label key that the selector applies to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#key Daemonset#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#key | Daemonset#key}
 
 ---
 
@@ -3205,7 +3207,7 @@ public readonly operator: string;
 
 A key's relationship to a set of values. Valid operators ard `In`, `NotIn`, `Exists` and `DoesNotExist`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#operator Daemonset#operator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#operator | Daemonset#operator}
 
 ---
 
@@ -3221,7 +3223,7 @@ An array of string values.
 
 If the operator is `In` or `NotIn`, the values array must be non-empty. If the operator is `Exists` or `DoesNotExist`, the values array must be empty. This array is replaced during a strategic merge patch.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#values Daemonset#values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#values | Daemonset#values}
 
 ---
 
@@ -3254,7 +3256,7 @@ public readonly matchExpressions: IResolvable | DaemonsetSpecTemplateSpecAffinit
 
 match_expressions block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#match_expressions Daemonset#match_expressions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#match_expressions | Daemonset#match_expressions}
 
 ---
 
@@ -3270,7 +3272,7 @@ A map of {key,value} pairs.
 
 A single {key,value} in the matchLabels map is equivalent to an element of `match_expressions`, whose key field is "key", the operator is "In", and the values array contains only "value". The requirements are ANDed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#match_labels Daemonset#match_labels}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#match_labels | Daemonset#match_labels}
 
 ---
 
@@ -3304,7 +3306,7 @@ public readonly key: string;
 
 The label key that the selector applies to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#key Daemonset#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#key | Daemonset#key}
 
 ---
 
@@ -3318,7 +3320,7 @@ public readonly operator: string;
 
 A key's relationship to a set of values. Valid operators ard `In`, `NotIn`, `Exists` and `DoesNotExist`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#operator Daemonset#operator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#operator | Daemonset#operator}
 
 ---
 
@@ -3334,7 +3336,7 @@ An array of string values.
 
 If the operator is `In` or `NotIn`, the values array must be non-empty. If the operator is `Exists` or `DoesNotExist`, the values array must be empty. This array is replaced during a strategic merge patch.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#values Daemonset#values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#values | Daemonset#values}
 
 ---
 
@@ -3367,7 +3369,7 @@ public readonly preferredDuringSchedulingIgnoredDuringExecution: IResolvable | D
 
 preferred_during_scheduling_ignored_during_execution block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#preferred_during_scheduling_ignored_during_execution Daemonset#preferred_during_scheduling_ignored_during_execution}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#preferred_during_scheduling_ignored_during_execution | Daemonset#preferred_during_scheduling_ignored_during_execution}
 
 ---
 
@@ -3381,7 +3383,7 @@ public readonly requiredDuringSchedulingIgnoredDuringExecution: IResolvable | Da
 
 required_during_scheduling_ignored_during_execution block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#required_during_scheduling_ignored_during_execution Daemonset#required_during_scheduling_ignored_during_execution}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#required_during_scheduling_ignored_during_execution | Daemonset#required_during_scheduling_ignored_during_execution}
 
 ---
 
@@ -3414,7 +3416,7 @@ public readonly podAffinityTerm: DaemonsetSpecTemplateSpecAffinityPodAntiAffinit
 
 pod_affinity_term block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#pod_affinity_term Daemonset#pod_affinity_term}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#pod_affinity_term | Daemonset#pod_affinity_term}
 
 ---
 
@@ -3428,7 +3430,7 @@ public readonly weight: number;
 
 weight associated with matching the corresponding podAffinityTerm, in the range 1-100.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#weight Daemonset#weight}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#weight | Daemonset#weight}
 
 ---
 
@@ -3463,7 +3465,7 @@ public readonly topologyKey: string;
 
 empty topology key is interpreted by the scheduler as 'all topologies'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#topology_key Daemonset#topology_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#topology_key | Daemonset#topology_key}
 
 ---
 
@@ -3477,7 +3479,7 @@ public readonly labelSelector: IResolvable | DaemonsetSpecTemplateSpecAffinityPo
 
 label_selector block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#label_selector Daemonset#label_selector}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#label_selector | Daemonset#label_selector}
 
 ---
 
@@ -3491,7 +3493,7 @@ public readonly namespaces: string[];
 
 namespaces specifies which namespaces the labelSelector applies to (matches against); null or empty list means 'this pod's namespace'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#namespaces Daemonset#namespaces}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#namespaces | Daemonset#namespaces}
 
 ---
 
@@ -3505,7 +3507,7 @@ public readonly namespaceSelector: IResolvable | DaemonsetSpecTemplateSpecAffini
 
 namespace_selector block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#namespace_selector Daemonset#namespace_selector}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#namespace_selector | Daemonset#namespace_selector}
 
 ---
 
@@ -3538,7 +3540,7 @@ public readonly matchExpressions: IResolvable | DaemonsetSpecTemplateSpecAffinit
 
 match_expressions block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#match_expressions Daemonset#match_expressions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#match_expressions | Daemonset#match_expressions}
 
 ---
 
@@ -3554,7 +3556,7 @@ A map of {key,value} pairs.
 
 A single {key,value} in the matchLabels map is equivalent to an element of `match_expressions`, whose key field is "key", the operator is "In", and the values array contains only "value". The requirements are ANDed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#match_labels Daemonset#match_labels}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#match_labels | Daemonset#match_labels}
 
 ---
 
@@ -3588,7 +3590,7 @@ public readonly key: string;
 
 The label key that the selector applies to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#key Daemonset#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#key | Daemonset#key}
 
 ---
 
@@ -3602,7 +3604,7 @@ public readonly operator: string;
 
 A key's relationship to a set of values. Valid operators ard `In`, `NotIn`, `Exists` and `DoesNotExist`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#operator Daemonset#operator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#operator | Daemonset#operator}
 
 ---
 
@@ -3618,7 +3620,7 @@ An array of string values.
 
 If the operator is `In` or `NotIn`, the values array must be non-empty. If the operator is `Exists` or `DoesNotExist`, the values array must be empty. This array is replaced during a strategic merge patch.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#values Daemonset#values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#values | Daemonset#values}
 
 ---
 
@@ -3651,7 +3653,7 @@ public readonly matchExpressions: IResolvable | DaemonsetSpecTemplateSpecAffinit
 
 match_expressions block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#match_expressions Daemonset#match_expressions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#match_expressions | Daemonset#match_expressions}
 
 ---
 
@@ -3667,7 +3669,7 @@ A map of {key,value} pairs.
 
 A single {key,value} in the matchLabels map is equivalent to an element of `match_expressions`, whose key field is "key", the operator is "In", and the values array contains only "value". The requirements are ANDed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#match_labels Daemonset#match_labels}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#match_labels | Daemonset#match_labels}
 
 ---
 
@@ -3701,7 +3703,7 @@ public readonly key: string;
 
 The label key that the selector applies to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#key Daemonset#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#key | Daemonset#key}
 
 ---
 
@@ -3715,7 +3717,7 @@ public readonly operator: string;
 
 A key's relationship to a set of values. Valid operators ard `In`, `NotIn`, `Exists` and `DoesNotExist`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#operator Daemonset#operator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#operator | Daemonset#operator}
 
 ---
 
@@ -3731,7 +3733,7 @@ An array of string values.
 
 If the operator is `In` or `NotIn`, the values array must be non-empty. If the operator is `Exists` or `DoesNotExist`, the values array must be empty. This array is replaced during a strategic merge patch.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#values Daemonset#values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#values | Daemonset#values}
 
 ---
 
@@ -3766,7 +3768,7 @@ public readonly topologyKey: string;
 
 empty topology key is interpreted by the scheduler as 'all topologies'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#topology_key Daemonset#topology_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#topology_key | Daemonset#topology_key}
 
 ---
 
@@ -3780,7 +3782,7 @@ public readonly labelSelector: IResolvable | DaemonsetSpecTemplateSpecAffinityPo
 
 label_selector block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#label_selector Daemonset#label_selector}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#label_selector | Daemonset#label_selector}
 
 ---
 
@@ -3794,7 +3796,7 @@ public readonly namespaces: string[];
 
 namespaces specifies which namespaces the labelSelector applies to (matches against); null or empty list means 'this pod's namespace'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#namespaces Daemonset#namespaces}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#namespaces | Daemonset#namespaces}
 
 ---
 
@@ -3808,7 +3810,7 @@ public readonly namespaceSelector: IResolvable | DaemonsetSpecTemplateSpecAffini
 
 namespace_selector block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#namespace_selector Daemonset#namespace_selector}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#namespace_selector | Daemonset#namespace_selector}
 
 ---
 
@@ -3841,7 +3843,7 @@ public readonly matchExpressions: IResolvable | DaemonsetSpecTemplateSpecAffinit
 
 match_expressions block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#match_expressions Daemonset#match_expressions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#match_expressions | Daemonset#match_expressions}
 
 ---
 
@@ -3857,7 +3859,7 @@ A map of {key,value} pairs.
 
 A single {key,value} in the matchLabels map is equivalent to an element of `match_expressions`, whose key field is "key", the operator is "In", and the values array contains only "value". The requirements are ANDed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#match_labels Daemonset#match_labels}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#match_labels | Daemonset#match_labels}
 
 ---
 
@@ -3891,7 +3893,7 @@ public readonly key: string;
 
 The label key that the selector applies to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#key Daemonset#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#key | Daemonset#key}
 
 ---
 
@@ -3905,7 +3907,7 @@ public readonly operator: string;
 
 A key's relationship to a set of values. Valid operators ard `In`, `NotIn`, `Exists` and `DoesNotExist`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#operator Daemonset#operator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#operator | Daemonset#operator}
 
 ---
 
@@ -3921,7 +3923,7 @@ An array of string values.
 
 If the operator is `In` or `NotIn`, the values array must be non-empty. If the operator is `Exists` or `DoesNotExist`, the values array must be empty. This array is replaced during a strategic merge patch.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#values Daemonset#values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#values | Daemonset#values}
 
 ---
 
@@ -3954,7 +3956,7 @@ public readonly matchExpressions: IResolvable | DaemonsetSpecTemplateSpecAffinit
 
 match_expressions block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#match_expressions Daemonset#match_expressions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#match_expressions | Daemonset#match_expressions}
 
 ---
 
@@ -3970,7 +3972,7 @@ A map of {key,value} pairs.
 
 A single {key,value} in the matchLabels map is equivalent to an element of `match_expressions`, whose key field is "key", the operator is "In", and the values array contains only "value". The requirements are ANDed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#match_labels Daemonset#match_labels}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#match_labels | Daemonset#match_labels}
 
 ---
 
@@ -4004,7 +4006,7 @@ public readonly key: string;
 
 The label key that the selector applies to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#key Daemonset#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#key | Daemonset#key}
 
 ---
 
@@ -4018,7 +4020,7 @@ public readonly operator: string;
 
 A key's relationship to a set of values. Valid operators ard `In`, `NotIn`, `Exists` and `DoesNotExist`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#operator Daemonset#operator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#operator | Daemonset#operator}
 
 ---
 
@@ -4034,7 +4036,7 @@ An array of string values.
 
 If the operator is `In` or `NotIn`, the values array must be non-empty. If the operator is `Exists` or `DoesNotExist`, the values array must be empty. This array is replaced during a strategic merge patch.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#values Daemonset#values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#values | Daemonset#values}
 
 ---
 
@@ -4090,7 +4092,7 @@ Name of the container specified as a DNS_LABEL.
 
 Each container in a pod must have a unique name (DNS_LABEL). Cannot be updated.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#name Daemonset#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#name | Daemonset#name}
 
 ---
 
@@ -4106,7 +4108,7 @@ Arguments to the entrypoint.
 
 The docker image's CMD is used if this is not provided. Variable references $(VAR_NAME) are expanded using the container's environment. If a variable cannot be resolved, the reference in the input string will be unchanged. The $(VAR_NAME) syntax can be escaped with a double $$, ie: $$(VAR_NAME). Escaped references will never be expanded, regardless of whether the variable exists or not. Cannot be updated. More info: https://kubernetes.io/docs/tasks/inject-data-application/define-command-argument-container/#running-a-command-in-a-shell
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#args Daemonset#args}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#args | Daemonset#args}
 
 ---
 
@@ -4122,7 +4124,7 @@ Entrypoint array.
 
 Not executed within a shell. The docker image's ENTRYPOINT is used if this is not provided. Variable references $(VAR_NAME) are expanded using the container's environment. If a variable cannot be resolved, the reference in the input string will be unchanged. The $(VAR_NAME) syntax can be escaped with a double $$, ie: $$(VAR_NAME). Escaped references will never be expanded, regardless of whether the variable exists or not. Cannot be updated. More info: https://kubernetes.io/docs/tasks/inject-data-application/define-command-argument-container/#running-a-command-in-a-shell
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#command Daemonset#command}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#command | Daemonset#command}
 
 ---
 
@@ -4136,7 +4138,7 @@ public readonly env: IResolvable | DaemonsetSpecTemplateSpecContainerEnv[];
 
 env block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#env Daemonset#env}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#env | Daemonset#env}
 
 ---
 
@@ -4150,7 +4152,7 @@ public readonly envFrom: IResolvable | DaemonsetSpecTemplateSpecContainerEnvFrom
 
 env_from block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#env_from Daemonset#env_from}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#env_from | Daemonset#env_from}
 
 ---
 
@@ -4164,7 +4166,7 @@ public readonly image: string;
 
 Docker image name. More info: https://kubernetes.io/docs/concepts/containers/images/.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#image Daemonset#image}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#image | Daemonset#image}
 
 ---
 
@@ -4180,7 +4182,7 @@ Image pull policy.
 
 One of Always, Never, IfNotPresent. Defaults to Always if :latest tag is specified, or IfNotPresent otherwise. Cannot be updated. More info: https://kubernetes.io/docs/concepts/containers/images/#updating-images
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#image_pull_policy Daemonset#image_pull_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#image_pull_policy | Daemonset#image_pull_policy}
 
 ---
 
@@ -4194,7 +4196,7 @@ public readonly lifecycle: DaemonsetSpecTemplateSpecContainerLifecycle;
 
 lifecycle block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#lifecycle Daemonset#lifecycle}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#lifecycle | Daemonset#lifecycle}
 
 ---
 
@@ -4208,7 +4210,7 @@ public readonly livenessProbe: DaemonsetSpecTemplateSpecContainerLivenessProbe;
 
 liveness_probe block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#liveness_probe Daemonset#liveness_probe}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#liveness_probe | Daemonset#liveness_probe}
 
 ---
 
@@ -4222,7 +4224,7 @@ public readonly port: IResolvable | DaemonsetSpecTemplateSpecContainerPort[];
 
 port block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#port Daemonset#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#port | Daemonset#port}
 
 ---
 
@@ -4236,7 +4238,7 @@ public readonly readinessProbe: DaemonsetSpecTemplateSpecContainerReadinessProbe
 
 readiness_probe block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#readiness_probe Daemonset#readiness_probe}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#readiness_probe | Daemonset#readiness_probe}
 
 ---
 
@@ -4250,7 +4252,7 @@ public readonly resources: DaemonsetSpecTemplateSpecContainerResources;
 
 resources block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#resources Daemonset#resources}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#resources | Daemonset#resources}
 
 ---
 
@@ -4264,7 +4266,7 @@ public readonly restartPolicy: string;
 
 Restart policy for designating init container as a sidecar. Can only be `Always`. More info: https://kubernetes.io/docs/concepts/workloads/pods/sidecar-containers/#pod-sidecar-containers.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#restart_policy Daemonset#restart_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#restart_policy | Daemonset#restart_policy}
 
 ---
 
@@ -4278,7 +4280,7 @@ public readonly securityContext: DaemonsetSpecTemplateSpecContainerSecurityConte
 
 security_context block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#security_context Daemonset#security_context}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#security_context | Daemonset#security_context}
 
 ---
 
@@ -4292,7 +4294,7 @@ public readonly startupProbe: DaemonsetSpecTemplateSpecContainerStartupProbe;
 
 startup_probe block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#startup_probe Daemonset#startup_probe}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#startup_probe | Daemonset#startup_probe}
 
 ---
 
@@ -4308,7 +4310,7 @@ Whether this container should allocate a buffer for stdin in the container runti
 
 If this is not set, reads from stdin in the container will always result in EOF. 
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#stdin Daemonset#stdin}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#stdin | Daemonset#stdin}
 
 ---
 
@@ -4324,7 +4326,7 @@ Whether the container runtime should close the stdin channel after it has been o
 
 When stdin is true the stdin stream will remain open across multiple attach sessions. If stdinOnce is set to true, stdin is opened on container start, is empty until the first client attaches to stdin, and then remains open and accepts data until the client disconnects, at which time stdin is closed and remains closed until the container is restarted. If this flag is false, a container processes that reads from stdin will never receive an EOF.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#stdin_once Daemonset#stdin_once}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#stdin_once | Daemonset#stdin_once}
 
 ---
 
@@ -4340,7 +4342,7 @@ Optional: Path at which the file to which the container's termination message wi
 
 Message written is intended to be brief final status, such as an assertion failure message. Defaults to /dev/termination-log. Cannot be updated.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#termination_message_path Daemonset#termination_message_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#termination_message_path | Daemonset#termination_message_path}
 
 ---
 
@@ -4356,7 +4358,7 @@ Optional: Indicate how the termination message should be populated.
 
 File will use the contents of terminationMessagePath to populate the container status message on both success and failure. FallbackToLogsOnError will use the last chunk of container log output if the termination message file is empty and the container exited with an error. The log output is limited to 2048 bytes or 80 lines, whichever is smaller. Defaults to File. Cannot be updated.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#termination_message_policy Daemonset#termination_message_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#termination_message_policy | Daemonset#termination_message_policy}
 
 ---
 
@@ -4370,7 +4372,7 @@ public readonly tty: boolean | IResolvable;
 
 Whether this container should allocate a TTY for itself.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#tty Daemonset#tty}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#tty | Daemonset#tty}
 
 ---
 
@@ -4384,7 +4386,7 @@ public readonly volumeDevice: IResolvable | DaemonsetSpecTemplateSpecContainerVo
 
 volume_device block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#volume_device Daemonset#volume_device}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#volume_device | Daemonset#volume_device}
 
 ---
 
@@ -4398,7 +4400,7 @@ public readonly volumeMount: IResolvable | DaemonsetSpecTemplateSpecContainerVol
 
 volume_mount block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#volume_mount Daemonset#volume_mount}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#volume_mount | Daemonset#volume_mount}
 
 ---
 
@@ -4414,7 +4416,7 @@ Container's working directory.
 
 If not specified, the container runtime's default will be used, which might be configured in the container image. Cannot be updated.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#working_dir Daemonset#working_dir}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#working_dir | Daemonset#working_dir}
 
 ---
 
@@ -4448,7 +4450,7 @@ public readonly name: string;
 
 Name of the environment variable. Must be a C_IDENTIFIER.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#name Daemonset#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#name | Daemonset#name}
 
 ---
 
@@ -4464,7 +4466,7 @@ Variable references $(VAR_NAME) are expanded using the previous defined environm
 
 If a variable cannot be resolved, the reference in the input string will be unchanged. The $(VAR_NAME) syntax can be escaped with a double $$, ie: $$(VAR_NAME). Escaped references will never be expanded, regardless of whether the variable exists or not. Defaults to "".
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#value Daemonset#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#value | Daemonset#value}
 
 ---
 
@@ -4478,7 +4480,7 @@ public readonly valueFrom: DaemonsetSpecTemplateSpecContainerEnvValueFrom;
 
 value_from block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#value_from Daemonset#value_from}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#value_from | Daemonset#value_from}
 
 ---
 
@@ -4512,7 +4514,7 @@ public readonly configMapRef: DaemonsetSpecTemplateSpecContainerEnvFromConfigMap
 
 config_map_ref block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#config_map_ref Daemonset#config_map_ref}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#config_map_ref | Daemonset#config_map_ref}
 
 ---
 
@@ -4526,7 +4528,7 @@ public readonly prefix: string;
 
 An optional identifer to prepend to each key in the ConfigMap. Must be a C_IDENTIFIER.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#prefix Daemonset#prefix}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#prefix | Daemonset#prefix}
 
 ---
 
@@ -4540,7 +4542,7 @@ public readonly secretRef: DaemonsetSpecTemplateSpecContainerEnvFromSecretRef;
 
 secret_ref block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#secret_ref Daemonset#secret_ref}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#secret_ref | Daemonset#secret_ref}
 
 ---
 
@@ -4573,7 +4575,7 @@ public readonly name: string;
 
 Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#name Daemonset#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#name | Daemonset#name}
 
 ---
 
@@ -4587,7 +4589,7 @@ public readonly optional: boolean | IResolvable;
 
 Specify whether the ConfigMap must be defined.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#optional Daemonset#optional}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#optional | Daemonset#optional}
 
 ---
 
@@ -4620,7 +4622,7 @@ public readonly name: string;
 
 Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#name Daemonset#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#name | Daemonset#name}
 
 ---
 
@@ -4634,7 +4636,7 @@ public readonly optional: boolean | IResolvable;
 
 Specify whether the Secret must be defined.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#optional Daemonset#optional}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#optional | Daemonset#optional}
 
 ---
 
@@ -4669,7 +4671,7 @@ public readonly configMapKeyRef: DaemonsetSpecTemplateSpecContainerEnvValueFromC
 
 config_map_key_ref block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#config_map_key_ref Daemonset#config_map_key_ref}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#config_map_key_ref | Daemonset#config_map_key_ref}
 
 ---
 
@@ -4683,7 +4685,7 @@ public readonly fieldRef: DaemonsetSpecTemplateSpecContainerEnvValueFromFieldRef
 
 field_ref block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#field_ref Daemonset#field_ref}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#field_ref | Daemonset#field_ref}
 
 ---
 
@@ -4697,7 +4699,7 @@ public readonly resourceFieldRef: DaemonsetSpecTemplateSpecContainerEnvValueFrom
 
 resource_field_ref block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#resource_field_ref Daemonset#resource_field_ref}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#resource_field_ref | Daemonset#resource_field_ref}
 
 ---
 
@@ -4711,7 +4713,7 @@ public readonly secretKeyRef: DaemonsetSpecTemplateSpecContainerEnvValueFromSecr
 
 secret_key_ref block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#secret_key_ref Daemonset#secret_key_ref}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#secret_key_ref | Daemonset#secret_key_ref}
 
 ---
 
@@ -4745,7 +4747,7 @@ public readonly key: string;
 
 The key to select.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#key Daemonset#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#key | Daemonset#key}
 
 ---
 
@@ -4759,7 +4761,7 @@ public readonly name: string;
 
 Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#name Daemonset#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#name | Daemonset#name}
 
 ---
 
@@ -4773,7 +4775,7 @@ public readonly optional: boolean | IResolvable;
 
 Specify whether the ConfigMap or its key must be defined.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#optional Daemonset#optional}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#optional | Daemonset#optional}
 
 ---
 
@@ -4806,7 +4808,7 @@ public readonly apiVersion: string;
 
 Version of the schema the FieldPath is written in terms of, defaults to "v1".
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#api_version Daemonset#api_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#api_version | Daemonset#api_version}
 
 ---
 
@@ -4820,7 +4822,7 @@ public readonly fieldPath: string;
 
 Path of the field to select in the specified API version.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#field_path Daemonset#field_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#field_path | Daemonset#field_path}
 
 ---
 
@@ -4839,8 +4841,8 @@ const daemonsetSpecTemplateSpecContainerEnvValueFromResourceFieldRef: daemonset.
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
 | <code><a href="#@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerEnvValueFromResourceFieldRef.property.resource">resource</a></code> | <code>string</code> | Resource to select. |
-| <code><a href="#@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerEnvValueFromResourceFieldRef.property.containerName">containerName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#container_name Daemonset#container_name}. |
-| <code><a href="#@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerEnvValueFromResourceFieldRef.property.divisor">divisor</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#divisor Daemonset#divisor}. |
+| <code><a href="#@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerEnvValueFromResourceFieldRef.property.containerName">containerName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#container_name \| Daemonset#container_name}. |
+| <code><a href="#@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerEnvValueFromResourceFieldRef.property.divisor">divisor</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#divisor \| Daemonset#divisor}. |
 
 ---
 
@@ -4854,7 +4856,7 @@ public readonly resource: string;
 
 Resource to select.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#resource Daemonset#resource}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#resource | Daemonset#resource}
 
 ---
 
@@ -4866,7 +4868,7 @@ public readonly containerName: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#container_name Daemonset#container_name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#container_name | Daemonset#container_name}.
 
 ---
 
@@ -4878,7 +4880,7 @@ public readonly divisor: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#divisor Daemonset#divisor}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#divisor | Daemonset#divisor}.
 
 ---
 
@@ -4912,7 +4914,7 @@ public readonly key: string;
 
 The key of the secret to select from. Must be a valid secret key.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#key Daemonset#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#key | Daemonset#key}
 
 ---
 
@@ -4926,7 +4928,7 @@ public readonly name: string;
 
 Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#name Daemonset#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#name | Daemonset#name}
 
 ---
 
@@ -4940,7 +4942,7 @@ public readonly optional: boolean | IResolvable;
 
 Specify whether the Secret or its key must be defined.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#optional Daemonset#optional}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#optional | Daemonset#optional}
 
 ---
 
@@ -4973,7 +4975,7 @@ public readonly postStart: IResolvable | DaemonsetSpecTemplateSpecContainerLifec
 
 post_start block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#post_start Daemonset#post_start}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#post_start | Daemonset#post_start}
 
 ---
 
@@ -4987,7 +4989,7 @@ public readonly preStop: IResolvable | DaemonsetSpecTemplateSpecContainerLifecyc
 
 pre_stop block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#pre_stop Daemonset#pre_stop}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#pre_stop | Daemonset#pre_stop}
 
 ---
 
@@ -5021,7 +5023,7 @@ public readonly exec: DaemonsetSpecTemplateSpecContainerLifecyclePostStartExec;
 
 exec block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#exec Daemonset#exec}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#exec | Daemonset#exec}
 
 ---
 
@@ -5035,7 +5037,7 @@ public readonly httpGet: DaemonsetSpecTemplateSpecContainerLifecyclePostStartHtt
 
 http_get block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#http_get Daemonset#http_get}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#http_get | Daemonset#http_get}
 
 ---
 
@@ -5049,7 +5051,7 @@ public readonly tcpSocket: IResolvable | DaemonsetSpecTemplateSpecContainerLifec
 
 tcp_socket block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#tcp_socket Daemonset#tcp_socket}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#tcp_socket | Daemonset#tcp_socket}
 
 ---
 
@@ -5083,7 +5085,7 @@ Command is the command line to execute inside the container, the working directo
 
 The command is simply exec'd, it is not run inside a shell, so traditional shell instructions. To use a shell, you need to explicitly call out to that shell. Exit status of 0 is treated as live/healthy and non-zero is unhealthy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#command Daemonset#command}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#command | Daemonset#command}
 
 ---
 
@@ -5119,7 +5121,7 @@ public readonly host: string;
 
 Host name to connect to, defaults to the pod IP. You probably want to set "Host" in httpHeaders instead.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#host Daemonset#host}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#host | Daemonset#host}
 
 ---
 
@@ -5133,7 +5135,7 @@ public readonly httpHeader: IResolvable | DaemonsetSpecTemplateSpecContainerLife
 
 http_header block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#http_header Daemonset#http_header}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#http_header | Daemonset#http_header}
 
 ---
 
@@ -5147,7 +5149,7 @@ public readonly path: string;
 
 Path to access on the HTTP server.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#path Daemonset#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#path | Daemonset#path}
 
 ---
 
@@ -5163,7 +5165,7 @@ Name or number of the port to access on the container.
 
 Number must be in the range 1 to 65535. Name must be an IANA_SVC_NAME.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#port Daemonset#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#port | Daemonset#port}
 
 ---
 
@@ -5177,7 +5179,7 @@ public readonly scheme: string;
 
 Scheme to use for connecting to the host.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#scheme Daemonset#scheme}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#scheme | Daemonset#scheme}
 
 ---
 
@@ -5210,7 +5212,7 @@ public readonly name: string;
 
 The header field name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#name Daemonset#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#name | Daemonset#name}
 
 ---
 
@@ -5224,7 +5226,7 @@ public readonly value: string;
 
 The header field value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#value Daemonset#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#value | Daemonset#value}
 
 ---
 
@@ -5258,7 +5260,7 @@ Number or name of the port to access on the container.
 
 Number must be in the range 1 to 65535. Name must be an IANA_SVC_NAME.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#port Daemonset#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#port | Daemonset#port}
 
 ---
 
@@ -5292,7 +5294,7 @@ public readonly exec: DaemonsetSpecTemplateSpecContainerLifecyclePreStopExec;
 
 exec block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#exec Daemonset#exec}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#exec | Daemonset#exec}
 
 ---
 
@@ -5306,7 +5308,7 @@ public readonly httpGet: DaemonsetSpecTemplateSpecContainerLifecyclePreStopHttpG
 
 http_get block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#http_get Daemonset#http_get}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#http_get | Daemonset#http_get}
 
 ---
 
@@ -5320,7 +5322,7 @@ public readonly tcpSocket: IResolvable | DaemonsetSpecTemplateSpecContainerLifec
 
 tcp_socket block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#tcp_socket Daemonset#tcp_socket}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#tcp_socket | Daemonset#tcp_socket}
 
 ---
 
@@ -5354,7 +5356,7 @@ Command is the command line to execute inside the container, the working directo
 
 The command is simply exec'd, it is not run inside a shell, so traditional shell instructions. To use a shell, you need to explicitly call out to that shell. Exit status of 0 is treated as live/healthy and non-zero is unhealthy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#command Daemonset#command}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#command | Daemonset#command}
 
 ---
 
@@ -5390,7 +5392,7 @@ public readonly host: string;
 
 Host name to connect to, defaults to the pod IP. You probably want to set "Host" in httpHeaders instead.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#host Daemonset#host}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#host | Daemonset#host}
 
 ---
 
@@ -5404,7 +5406,7 @@ public readonly httpHeader: IResolvable | DaemonsetSpecTemplateSpecContainerLife
 
 http_header block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#http_header Daemonset#http_header}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#http_header | Daemonset#http_header}
 
 ---
 
@@ -5418,7 +5420,7 @@ public readonly path: string;
 
 Path to access on the HTTP server.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#path Daemonset#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#path | Daemonset#path}
 
 ---
 
@@ -5434,7 +5436,7 @@ Name or number of the port to access on the container.
 
 Number must be in the range 1 to 65535. Name must be an IANA_SVC_NAME.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#port Daemonset#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#port | Daemonset#port}
 
 ---
 
@@ -5448,7 +5450,7 @@ public readonly scheme: string;
 
 Scheme to use for connecting to the host.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#scheme Daemonset#scheme}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#scheme | Daemonset#scheme}
 
 ---
 
@@ -5481,7 +5483,7 @@ public readonly name: string;
 
 The header field name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#name Daemonset#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#name | Daemonset#name}
 
 ---
 
@@ -5495,7 +5497,7 @@ public readonly value: string;
 
 The header field value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#value Daemonset#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#value | Daemonset#value}
 
 ---
 
@@ -5529,7 +5531,7 @@ Number or name of the port to access on the container.
 
 Number must be in the range 1 to 65535. Name must be an IANA_SVC_NAME.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#port Daemonset#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#port | Daemonset#port}
 
 ---
 
@@ -5569,7 +5571,7 @@ public readonly exec: DaemonsetSpecTemplateSpecContainerLivenessProbeExec;
 
 exec block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#exec Daemonset#exec}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#exec | Daemonset#exec}
 
 ---
 
@@ -5583,7 +5585,7 @@ public readonly failureThreshold: number;
 
 Minimum consecutive failures for the probe to be considered failed after having succeeded.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#failure_threshold Daemonset#failure_threshold}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#failure_threshold | Daemonset#failure_threshold}
 
 ---
 
@@ -5597,7 +5599,7 @@ public readonly grpc: IResolvable | DaemonsetSpecTemplateSpecContainerLivenessPr
 
 grpc block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#grpc Daemonset#grpc}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#grpc | Daemonset#grpc}
 
 ---
 
@@ -5611,7 +5613,7 @@ public readonly httpGet: DaemonsetSpecTemplateSpecContainerLivenessProbeHttpGet;
 
 http_get block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#http_get Daemonset#http_get}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#http_get | Daemonset#http_get}
 
 ---
 
@@ -5625,7 +5627,7 @@ public readonly initialDelaySeconds: number;
 
 Number of seconds after the container has started before liveness probes are initiated. More info: https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/#container-probes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#initial_delay_seconds Daemonset#initial_delay_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#initial_delay_seconds | Daemonset#initial_delay_seconds}
 
 ---
 
@@ -5639,7 +5641,7 @@ public readonly periodSeconds: number;
 
 How often (in seconds) to perform the probe.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#period_seconds Daemonset#period_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#period_seconds | Daemonset#period_seconds}
 
 ---
 
@@ -5653,7 +5655,7 @@ public readonly successThreshold: number;
 
 Minimum consecutive successes for the probe to be considered successful after having failed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#success_threshold Daemonset#success_threshold}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#success_threshold | Daemonset#success_threshold}
 
 ---
 
@@ -5667,7 +5669,7 @@ public readonly tcpSocket: IResolvable | DaemonsetSpecTemplateSpecContainerLiven
 
 tcp_socket block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#tcp_socket Daemonset#tcp_socket}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#tcp_socket | Daemonset#tcp_socket}
 
 ---
 
@@ -5681,7 +5683,7 @@ public readonly timeoutSeconds: number;
 
 Number of seconds after which the probe times out. More info: https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/#container-probes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#timeout_seconds Daemonset#timeout_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#timeout_seconds | Daemonset#timeout_seconds}
 
 ---
 
@@ -5715,7 +5717,7 @@ Command is the command line to execute inside the container, the working directo
 
 The command is simply exec'd, it is not run inside a shell, so traditional shell instructions. To use a shell, you need to explicitly call out to that shell. Exit status of 0 is treated as live/healthy and non-zero is unhealthy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#command Daemonset#command}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#command | Daemonset#command}
 
 ---
 
@@ -5748,7 +5750,7 @@ public readonly port: number;
 
 Number of the port to access on the container. Number must be in the range 1 to 65535.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#port Daemonset#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#port | Daemonset#port}
 
 ---
 
@@ -5762,7 +5764,7 @@ public readonly service: string;
 
 Name of the service to place in the gRPC HealthCheckRequest (see https://github.com/grpc/grpc/blob/master/doc/health-checking.md). If this is not specified, the default behavior is defined by gRPC.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#service Daemonset#service}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#service | Daemonset#service}
 
 ---
 
@@ -5798,7 +5800,7 @@ public readonly host: string;
 
 Host name to connect to, defaults to the pod IP. You probably want to set "Host" in httpHeaders instead.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#host Daemonset#host}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#host | Daemonset#host}
 
 ---
 
@@ -5812,7 +5814,7 @@ public readonly httpHeader: IResolvable | DaemonsetSpecTemplateSpecContainerLive
 
 http_header block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#http_header Daemonset#http_header}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#http_header | Daemonset#http_header}
 
 ---
 
@@ -5826,7 +5828,7 @@ public readonly path: string;
 
 Path to access on the HTTP server.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#path Daemonset#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#path | Daemonset#path}
 
 ---
 
@@ -5842,7 +5844,7 @@ Name or number of the port to access on the container.
 
 Number must be in the range 1 to 65535. Name must be an IANA_SVC_NAME.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#port Daemonset#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#port | Daemonset#port}
 
 ---
 
@@ -5856,7 +5858,7 @@ public readonly scheme: string;
 
 Scheme to use for connecting to the host.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#scheme Daemonset#scheme}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#scheme | Daemonset#scheme}
 
 ---
 
@@ -5889,7 +5891,7 @@ public readonly name: string;
 
 The header field name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#name Daemonset#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#name | Daemonset#name}
 
 ---
 
@@ -5903,7 +5905,7 @@ public readonly value: string;
 
 The header field value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#value Daemonset#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#value | Daemonset#value}
 
 ---
 
@@ -5937,7 +5939,7 @@ Number or name of the port to access on the container.
 
 Number must be in the range 1 to 65535. Name must be an IANA_SVC_NAME.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#port Daemonset#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#port | Daemonset#port}
 
 ---
 
@@ -5975,7 +5977,7 @@ Number of port to expose on the pod's IP address.
 
 This must be a valid port number, 0 < x < 65536.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#container_port Daemonset#container_port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#container_port | Daemonset#container_port}
 
 ---
 
@@ -5989,7 +5991,7 @@ public readonly hostIp: string;
 
 What host IP to bind the external port to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#host_ip Daemonset#host_ip}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#host_ip | Daemonset#host_ip}
 
 ---
 
@@ -6005,7 +6007,7 @@ Number of port to expose on the host.
 
 If specified, this must be a valid port number, 0 < x < 65536. If HostNetwork is specified, this must match ContainerPort. Most containers do not need this.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#host_port Daemonset#host_port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#host_port | Daemonset#host_port}
 
 ---
 
@@ -6021,7 +6023,7 @@ If specified, this must be an IANA_SVC_NAME and unique within the pod.
 
 Each named port in a pod must have a unique name. Name for the port that can be referred to by services
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#name Daemonset#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#name | Daemonset#name}
 
 ---
 
@@ -6035,7 +6037,7 @@ public readonly protocol: string;
 
 Protocol for port. Must be UDP or TCP. Defaults to "TCP".
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#protocol Daemonset#protocol}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#protocol | Daemonset#protocol}
 
 ---
 
@@ -6075,7 +6077,7 @@ public readonly exec: DaemonsetSpecTemplateSpecContainerReadinessProbeExec;
 
 exec block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#exec Daemonset#exec}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#exec | Daemonset#exec}
 
 ---
 
@@ -6089,7 +6091,7 @@ public readonly failureThreshold: number;
 
 Minimum consecutive failures for the probe to be considered failed after having succeeded.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#failure_threshold Daemonset#failure_threshold}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#failure_threshold | Daemonset#failure_threshold}
 
 ---
 
@@ -6103,7 +6105,7 @@ public readonly grpc: IResolvable | DaemonsetSpecTemplateSpecContainerReadinessP
 
 grpc block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#grpc Daemonset#grpc}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#grpc | Daemonset#grpc}
 
 ---
 
@@ -6117,7 +6119,7 @@ public readonly httpGet: DaemonsetSpecTemplateSpecContainerReadinessProbeHttpGet
 
 http_get block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#http_get Daemonset#http_get}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#http_get | Daemonset#http_get}
 
 ---
 
@@ -6131,7 +6133,7 @@ public readonly initialDelaySeconds: number;
 
 Number of seconds after the container has started before liveness probes are initiated. More info: https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/#container-probes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#initial_delay_seconds Daemonset#initial_delay_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#initial_delay_seconds | Daemonset#initial_delay_seconds}
 
 ---
 
@@ -6145,7 +6147,7 @@ public readonly periodSeconds: number;
 
 How often (in seconds) to perform the probe.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#period_seconds Daemonset#period_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#period_seconds | Daemonset#period_seconds}
 
 ---
 
@@ -6159,7 +6161,7 @@ public readonly successThreshold: number;
 
 Minimum consecutive successes for the probe to be considered successful after having failed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#success_threshold Daemonset#success_threshold}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#success_threshold | Daemonset#success_threshold}
 
 ---
 
@@ -6173,7 +6175,7 @@ public readonly tcpSocket: IResolvable | DaemonsetSpecTemplateSpecContainerReadi
 
 tcp_socket block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#tcp_socket Daemonset#tcp_socket}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#tcp_socket | Daemonset#tcp_socket}
 
 ---
 
@@ -6187,7 +6189,7 @@ public readonly timeoutSeconds: number;
 
 Number of seconds after which the probe times out. More info: https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/#container-probes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#timeout_seconds Daemonset#timeout_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#timeout_seconds | Daemonset#timeout_seconds}
 
 ---
 
@@ -6221,7 +6223,7 @@ Command is the command line to execute inside the container, the working directo
 
 The command is simply exec'd, it is not run inside a shell, so traditional shell instructions. To use a shell, you need to explicitly call out to that shell. Exit status of 0 is treated as live/healthy and non-zero is unhealthy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#command Daemonset#command}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#command | Daemonset#command}
 
 ---
 
@@ -6254,7 +6256,7 @@ public readonly port: number;
 
 Number of the port to access on the container. Number must be in the range 1 to 65535.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#port Daemonset#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#port | Daemonset#port}
 
 ---
 
@@ -6268,7 +6270,7 @@ public readonly service: string;
 
 Name of the service to place in the gRPC HealthCheckRequest (see https://github.com/grpc/grpc/blob/master/doc/health-checking.md). If this is not specified, the default behavior is defined by gRPC.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#service Daemonset#service}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#service | Daemonset#service}
 
 ---
 
@@ -6304,7 +6306,7 @@ public readonly host: string;
 
 Host name to connect to, defaults to the pod IP. You probably want to set "Host" in httpHeaders instead.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#host Daemonset#host}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#host | Daemonset#host}
 
 ---
 
@@ -6318,7 +6320,7 @@ public readonly httpHeader: IResolvable | DaemonsetSpecTemplateSpecContainerRead
 
 http_header block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#http_header Daemonset#http_header}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#http_header | Daemonset#http_header}
 
 ---
 
@@ -6332,7 +6334,7 @@ public readonly path: string;
 
 Path to access on the HTTP server.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#path Daemonset#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#path | Daemonset#path}
 
 ---
 
@@ -6348,7 +6350,7 @@ Name or number of the port to access on the container.
 
 Number must be in the range 1 to 65535. Name must be an IANA_SVC_NAME.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#port Daemonset#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#port | Daemonset#port}
 
 ---
 
@@ -6362,7 +6364,7 @@ public readonly scheme: string;
 
 Scheme to use for connecting to the host.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#scheme Daemonset#scheme}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#scheme | Daemonset#scheme}
 
 ---
 
@@ -6395,7 +6397,7 @@ public readonly name: string;
 
 The header field name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#name Daemonset#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#name | Daemonset#name}
 
 ---
 
@@ -6409,7 +6411,7 @@ public readonly value: string;
 
 The header field value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#value Daemonset#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#value | Daemonset#value}
 
 ---
 
@@ -6443,7 +6445,7 @@ Number or name of the port to access on the container.
 
 Number must be in the range 1 to 65535. Name must be an IANA_SVC_NAME.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#port Daemonset#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#port | Daemonset#port}
 
 ---
 
@@ -6476,7 +6478,7 @@ public readonly limits: {[ key: string ]: string};
 
 Describes the maximum amount of compute resources allowed. More info: https://kubernetes.io/docs/concepts/configuration/manage-resources-containers/.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#limits Daemonset#limits}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#limits | Daemonset#limits}
 
 ---
 
@@ -6492,7 +6494,7 @@ Requests describes the minimum amount of compute resources required.
 
 If Requests is omitted for a container, it defaults to Limits if that is explicitly specified, otherwise to an implementation-defined value. More info: https://kubernetes.io/docs/concepts/configuration/manage-compute-resources-container/
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#requests Daemonset#requests}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#requests | Daemonset#requests}
 
 ---
 
@@ -6534,7 +6536,7 @@ AllowPrivilegeEscalation controls whether a process can gain more privileges tha
 
 This bool directly controls if the no_new_privs flag will be set on the container process. AllowPrivilegeEscalation is true always when the container is: 1) run as Privileged 2) has CAP_SYS_ADMIN
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#allow_privilege_escalation Daemonset#allow_privilege_escalation}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#allow_privilege_escalation | Daemonset#allow_privilege_escalation}
 
 ---
 
@@ -6548,7 +6550,7 @@ public readonly capabilities: DaemonsetSpecTemplateSpecContainerSecurityContextC
 
 capabilities block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#capabilities Daemonset#capabilities}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#capabilities | Daemonset#capabilities}
 
 ---
 
@@ -6564,7 +6566,7 @@ Run container in privileged mode.
 
 Processes in privileged containers are essentially equivalent to root on the host. Defaults to false.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#privileged Daemonset#privileged}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#privileged | Daemonset#privileged}
 
 ---
 
@@ -6578,7 +6580,7 @@ public readonly readOnlyRootFilesystem: boolean | IResolvable;
 
 Whether this container has a read-only root filesystem. Default is false.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#read_only_root_filesystem Daemonset#read_only_root_filesystem}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#read_only_root_filesystem | Daemonset#read_only_root_filesystem}
 
 ---
 
@@ -6594,7 +6596,7 @@ The GID to run the entrypoint of the container process.
 
 Uses runtime default if unset. May also be set in PodSecurityContext. If set in both SecurityContext and PodSecurityContext, the value specified in SecurityContext takes precedence.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#run_as_group Daemonset#run_as_group}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#run_as_group | Daemonset#run_as_group}
 
 ---
 
@@ -6610,7 +6612,7 @@ Indicates that the container must run as a non-root user.
 
 If true, the Kubelet will validate the image at runtime to ensure that it does not run as UID 0 (root) and fail to start the container if it does. If unset or false, no such validation will be performed. May also be set in PodSecurityContext. If set in both SecurityContext and PodSecurityContext, the value specified in SecurityContext takes precedence.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#run_as_non_root Daemonset#run_as_non_root}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#run_as_non_root | Daemonset#run_as_non_root}
 
 ---
 
@@ -6626,7 +6628,7 @@ The UID to run the entrypoint of the container process.
 
 Defaults to user specified in image metadata if unspecified. May also be set in PodSecurityContext. If set in both SecurityContext and PodSecurityContext, the value specified in SecurityContext takes precedence.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#run_as_user Daemonset#run_as_user}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#run_as_user | Daemonset#run_as_user}
 
 ---
 
@@ -6640,7 +6642,7 @@ public readonly seccompProfile: DaemonsetSpecTemplateSpecContainerSecurityContex
 
 seccomp_profile block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#seccomp_profile Daemonset#seccomp_profile}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#seccomp_profile | Daemonset#seccomp_profile}
 
 ---
 
@@ -6654,7 +6656,7 @@ public readonly seLinuxOptions: DaemonsetSpecTemplateSpecContainerSecurityContex
 
 se_linux_options block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#se_linux_options Daemonset#se_linux_options}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#se_linux_options | Daemonset#se_linux_options}
 
 ---
 
@@ -6687,7 +6689,7 @@ public readonly add: string[];
 
 Added capabilities.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#add Daemonset#add}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#add | Daemonset#add}
 
 ---
 
@@ -6701,7 +6703,7 @@ public readonly drop: string[];
 
 Removed capabilities.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#drop Daemonset#drop}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#drop | Daemonset#drop}
 
 ---
 
@@ -6736,7 +6738,7 @@ Localhost Profile indicates a profile defined in a file on the node should be us
 
 The profile must be preconfigured on the node to work.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#localhost_profile Daemonset#localhost_profile}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#localhost_profile | Daemonset#localhost_profile}
 
 ---
 
@@ -6750,7 +6752,7 @@ public readonly type: string;
 
 Type indicates which kind of seccomp profile will be applied. Valid options are: Localhost, RuntimeDefault, Unconfined.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#type Daemonset#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#type | Daemonset#type}
 
 ---
 
@@ -6785,7 +6787,7 @@ public readonly level: string;
 
 Level is SELinux level label that applies to the container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#level Daemonset#level}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#level | Daemonset#level}
 
 ---
 
@@ -6799,7 +6801,7 @@ public readonly role: string;
 
 Role is a SELinux role label that applies to the container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#role Daemonset#role}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#role | Daemonset#role}
 
 ---
 
@@ -6813,7 +6815,7 @@ public readonly type: string;
 
 Type is a SELinux type label that applies to the container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#type Daemonset#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#type | Daemonset#type}
 
 ---
 
@@ -6827,7 +6829,7 @@ public readonly user: string;
 
 User is a SELinux user label that applies to the container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#user Daemonset#user}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#user | Daemonset#user}
 
 ---
 
@@ -6867,7 +6869,7 @@ public readonly exec: DaemonsetSpecTemplateSpecContainerStartupProbeExec;
 
 exec block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#exec Daemonset#exec}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#exec | Daemonset#exec}
 
 ---
 
@@ -6881,7 +6883,7 @@ public readonly failureThreshold: number;
 
 Minimum consecutive failures for the probe to be considered failed after having succeeded.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#failure_threshold Daemonset#failure_threshold}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#failure_threshold | Daemonset#failure_threshold}
 
 ---
 
@@ -6895,7 +6897,7 @@ public readonly grpc: IResolvable | DaemonsetSpecTemplateSpecContainerStartupPro
 
 grpc block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#grpc Daemonset#grpc}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#grpc | Daemonset#grpc}
 
 ---
 
@@ -6909,7 +6911,7 @@ public readonly httpGet: DaemonsetSpecTemplateSpecContainerStartupProbeHttpGet;
 
 http_get block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#http_get Daemonset#http_get}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#http_get | Daemonset#http_get}
 
 ---
 
@@ -6923,7 +6925,7 @@ public readonly initialDelaySeconds: number;
 
 Number of seconds after the container has started before liveness probes are initiated. More info: https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/#container-probes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#initial_delay_seconds Daemonset#initial_delay_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#initial_delay_seconds | Daemonset#initial_delay_seconds}
 
 ---
 
@@ -6937,7 +6939,7 @@ public readonly periodSeconds: number;
 
 How often (in seconds) to perform the probe.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#period_seconds Daemonset#period_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#period_seconds | Daemonset#period_seconds}
 
 ---
 
@@ -6951,7 +6953,7 @@ public readonly successThreshold: number;
 
 Minimum consecutive successes for the probe to be considered successful after having failed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#success_threshold Daemonset#success_threshold}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#success_threshold | Daemonset#success_threshold}
 
 ---
 
@@ -6965,7 +6967,7 @@ public readonly tcpSocket: IResolvable | DaemonsetSpecTemplateSpecContainerStart
 
 tcp_socket block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#tcp_socket Daemonset#tcp_socket}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#tcp_socket | Daemonset#tcp_socket}
 
 ---
 
@@ -6979,7 +6981,7 @@ public readonly timeoutSeconds: number;
 
 Number of seconds after which the probe times out. More info: https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/#container-probes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#timeout_seconds Daemonset#timeout_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#timeout_seconds | Daemonset#timeout_seconds}
 
 ---
 
@@ -7013,7 +7015,7 @@ Command is the command line to execute inside the container, the working directo
 
 The command is simply exec'd, it is not run inside a shell, so traditional shell instructions. To use a shell, you need to explicitly call out to that shell. Exit status of 0 is treated as live/healthy and non-zero is unhealthy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#command Daemonset#command}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#command | Daemonset#command}
 
 ---
 
@@ -7046,7 +7048,7 @@ public readonly port: number;
 
 Number of the port to access on the container. Number must be in the range 1 to 65535.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#port Daemonset#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#port | Daemonset#port}
 
 ---
 
@@ -7060,7 +7062,7 @@ public readonly service: string;
 
 Name of the service to place in the gRPC HealthCheckRequest (see https://github.com/grpc/grpc/blob/master/doc/health-checking.md). If this is not specified, the default behavior is defined by gRPC.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#service Daemonset#service}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#service | Daemonset#service}
 
 ---
 
@@ -7096,7 +7098,7 @@ public readonly host: string;
 
 Host name to connect to, defaults to the pod IP. You probably want to set "Host" in httpHeaders instead.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#host Daemonset#host}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#host | Daemonset#host}
 
 ---
 
@@ -7110,7 +7112,7 @@ public readonly httpHeader: IResolvable | DaemonsetSpecTemplateSpecContainerStar
 
 http_header block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#http_header Daemonset#http_header}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#http_header | Daemonset#http_header}
 
 ---
 
@@ -7124,7 +7126,7 @@ public readonly path: string;
 
 Path to access on the HTTP server.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#path Daemonset#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#path | Daemonset#path}
 
 ---
 
@@ -7140,7 +7142,7 @@ Name or number of the port to access on the container.
 
 Number must be in the range 1 to 65535. Name must be an IANA_SVC_NAME.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#port Daemonset#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#port | Daemonset#port}
 
 ---
 
@@ -7154,7 +7156,7 @@ public readonly scheme: string;
 
 Scheme to use for connecting to the host.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#scheme Daemonset#scheme}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#scheme | Daemonset#scheme}
 
 ---
 
@@ -7187,7 +7189,7 @@ public readonly name: string;
 
 The header field name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#name Daemonset#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#name | Daemonset#name}
 
 ---
 
@@ -7201,7 +7203,7 @@ public readonly value: string;
 
 The header field value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#value Daemonset#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#value | Daemonset#value}
 
 ---
 
@@ -7235,7 +7237,7 @@ Number or name of the port to access on the container.
 
 Number must be in the range 1 to 65535. Name must be an IANA_SVC_NAME.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#port Daemonset#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#port | Daemonset#port}
 
 ---
 
@@ -7268,7 +7270,7 @@ public readonly devicePath: string;
 
 Path within the container at which the volume device should be attached. For example '/dev/xvda'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#device_path Daemonset#device_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#device_path | Daemonset#device_path}
 
 ---
 
@@ -7282,7 +7284,7 @@ public readonly name: string;
 
 This must match the Name of a PersistentVolumeClaim.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#name Daemonset#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#name | Daemonset#name}
 
 ---
 
@@ -7319,7 +7321,7 @@ public readonly mountPath: string;
 
 Path within the container at which the volume should be mounted. Must not contain ':'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#mount_path Daemonset#mount_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#mount_path | Daemonset#mount_path}
 
 ---
 
@@ -7333,7 +7335,7 @@ public readonly name: string;
 
 This must match the Name of a Volume.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#name Daemonset#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#name | Daemonset#name}
 
 ---
 
@@ -7349,7 +7351,7 @@ Mount propagation mode.
 
 mount_propagation determines how mounts are propagated from the host to container and the other way around. Valid values are None (default), HostToContainer and Bidirectional.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#mount_propagation Daemonset#mount_propagation}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#mount_propagation | Daemonset#mount_propagation}
 
 ---
 
@@ -7363,7 +7365,7 @@ public readonly readOnly: boolean | IResolvable;
 
 Mounted read-only if true, read-write otherwise (false or unspecified). Defaults to false.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#read_only Daemonset#read_only}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#read_only | Daemonset#read_only}
 
 ---
 
@@ -7377,7 +7379,7 @@ public readonly subPath: string;
 
 Path within the volume from which the container's volume should be mounted. Defaults to "" (volume's root).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#sub_path Daemonset#sub_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#sub_path | Daemonset#sub_path}
 
 ---
 
@@ -7391,7 +7393,7 @@ public readonly subPathExpr: string;
 
 Dynamic path within the volume from which the container's volume should be mounted. Defaults to "" (volume's root).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#sub_path_expr Daemonset#sub_path_expr}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#sub_path_expr | Daemonset#sub_path_expr}
 
 ---
 
@@ -7427,7 +7429,7 @@ A list of DNS name server IP addresses.
 
 This will be appended to the base nameservers generated from DNSPolicy. Duplicated nameservers will be removed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#nameservers Daemonset#nameservers}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#nameservers | Daemonset#nameservers}
 
 ---
 
@@ -7441,7 +7443,7 @@ public readonly option: IResolvable | DaemonsetSpecTemplateSpecDnsConfigOption[]
 
 option block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#option Daemonset#option}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#option | Daemonset#option}
 
 ---
 
@@ -7457,7 +7459,7 @@ A list of DNS search domains for host-name lookup.
 
 This will be appended to the base search paths generated from DNSPolicy. Duplicated search paths will be removed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#searches Daemonset#searches}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#searches | Daemonset#searches}
 
 ---
 
@@ -7490,7 +7492,7 @@ public readonly name: string;
 
 Name of the option.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#name Daemonset#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#name | Daemonset#name}
 
 ---
 
@@ -7504,7 +7506,7 @@ public readonly value: string;
 
 Value of the option. Optional: Defaults to empty.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#value Daemonset#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#value | Daemonset#value}
 
 ---
 
@@ -7537,7 +7539,7 @@ public readonly hostnames: string[];
 
 Hostnames for the IP address.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#hostnames Daemonset#hostnames}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#hostnames | Daemonset#hostnames}
 
 ---
 
@@ -7551,7 +7553,7 @@ public readonly ip: string;
 
 IP address of the host file entry.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#ip Daemonset#ip}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#ip | Daemonset#ip}
 
 ---
 
@@ -7583,7 +7585,7 @@ public readonly name: string;
 
 Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#name Daemonset#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#name | Daemonset#name}
 
 ---
 
@@ -7639,7 +7641,7 @@ Name of the container specified as a DNS_LABEL.
 
 Each container in a pod must have a unique name (DNS_LABEL). Cannot be updated.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#name Daemonset#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#name | Daemonset#name}
 
 ---
 
@@ -7655,7 +7657,7 @@ Arguments to the entrypoint.
 
 The docker image's CMD is used if this is not provided. Variable references $(VAR_NAME) are expanded using the container's environment. If a variable cannot be resolved, the reference in the input string will be unchanged. The $(VAR_NAME) syntax can be escaped with a double $$, ie: $$(VAR_NAME). Escaped references will never be expanded, regardless of whether the variable exists or not. Cannot be updated. More info: https://kubernetes.io/docs/tasks/inject-data-application/define-command-argument-container/#running-a-command-in-a-shell
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#args Daemonset#args}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#args | Daemonset#args}
 
 ---
 
@@ -7671,7 +7673,7 @@ Entrypoint array.
 
 Not executed within a shell. The docker image's ENTRYPOINT is used if this is not provided. Variable references $(VAR_NAME) are expanded using the container's environment. If a variable cannot be resolved, the reference in the input string will be unchanged. The $(VAR_NAME) syntax can be escaped with a double $$, ie: $$(VAR_NAME). Escaped references will never be expanded, regardless of whether the variable exists or not. Cannot be updated. More info: https://kubernetes.io/docs/tasks/inject-data-application/define-command-argument-container/#running-a-command-in-a-shell
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#command Daemonset#command}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#command | Daemonset#command}
 
 ---
 
@@ -7685,7 +7687,7 @@ public readonly env: IResolvable | DaemonsetSpecTemplateSpecInitContainerEnv[];
 
 env block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#env Daemonset#env}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#env | Daemonset#env}
 
 ---
 
@@ -7699,7 +7701,7 @@ public readonly envFrom: IResolvable | DaemonsetSpecTemplateSpecInitContainerEnv
 
 env_from block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#env_from Daemonset#env_from}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#env_from | Daemonset#env_from}
 
 ---
 
@@ -7713,7 +7715,7 @@ public readonly image: string;
 
 Docker image name. More info: https://kubernetes.io/docs/concepts/containers/images/.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#image Daemonset#image}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#image | Daemonset#image}
 
 ---
 
@@ -7729,7 +7731,7 @@ Image pull policy.
 
 One of Always, Never, IfNotPresent. Defaults to Always if :latest tag is specified, or IfNotPresent otherwise. Cannot be updated. More info: https://kubernetes.io/docs/concepts/containers/images/#updating-images
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#image_pull_policy Daemonset#image_pull_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#image_pull_policy | Daemonset#image_pull_policy}
 
 ---
 
@@ -7743,7 +7745,7 @@ public readonly lifecycle: DaemonsetSpecTemplateSpecInitContainerLifecycle;
 
 lifecycle block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#lifecycle Daemonset#lifecycle}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#lifecycle | Daemonset#lifecycle}
 
 ---
 
@@ -7757,7 +7759,7 @@ public readonly livenessProbe: DaemonsetSpecTemplateSpecInitContainerLivenessPro
 
 liveness_probe block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#liveness_probe Daemonset#liveness_probe}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#liveness_probe | Daemonset#liveness_probe}
 
 ---
 
@@ -7771,7 +7773,7 @@ public readonly port: IResolvable | DaemonsetSpecTemplateSpecInitContainerPort[]
 
 port block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#port Daemonset#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#port | Daemonset#port}
 
 ---
 
@@ -7785,7 +7787,7 @@ public readonly readinessProbe: DaemonsetSpecTemplateSpecInitContainerReadinessP
 
 readiness_probe block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#readiness_probe Daemonset#readiness_probe}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#readiness_probe | Daemonset#readiness_probe}
 
 ---
 
@@ -7799,7 +7801,7 @@ public readonly resources: DaemonsetSpecTemplateSpecInitContainerResources;
 
 resources block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#resources Daemonset#resources}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#resources | Daemonset#resources}
 
 ---
 
@@ -7813,7 +7815,7 @@ public readonly restartPolicy: string;
 
 Restart policy for designating init container as a sidecar. Can only be `Always`. More info: https://kubernetes.io/docs/concepts/workloads/pods/sidecar-containers/#pod-sidecar-containers.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#restart_policy Daemonset#restart_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#restart_policy | Daemonset#restart_policy}
 
 ---
 
@@ -7827,7 +7829,7 @@ public readonly securityContext: DaemonsetSpecTemplateSpecInitContainerSecurityC
 
 security_context block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#security_context Daemonset#security_context}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#security_context | Daemonset#security_context}
 
 ---
 
@@ -7841,7 +7843,7 @@ public readonly startupProbe: DaemonsetSpecTemplateSpecInitContainerStartupProbe
 
 startup_probe block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#startup_probe Daemonset#startup_probe}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#startup_probe | Daemonset#startup_probe}
 
 ---
 
@@ -7857,7 +7859,7 @@ Whether this container should allocate a buffer for stdin in the container runti
 
 If this is not set, reads from stdin in the container will always result in EOF. 
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#stdin Daemonset#stdin}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#stdin | Daemonset#stdin}
 
 ---
 
@@ -7873,7 +7875,7 @@ Whether the container runtime should close the stdin channel after it has been o
 
 When stdin is true the stdin stream will remain open across multiple attach sessions. If stdinOnce is set to true, stdin is opened on container start, is empty until the first client attaches to stdin, and then remains open and accepts data until the client disconnects, at which time stdin is closed and remains closed until the container is restarted. If this flag is false, a container processes that reads from stdin will never receive an EOF.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#stdin_once Daemonset#stdin_once}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#stdin_once | Daemonset#stdin_once}
 
 ---
 
@@ -7889,7 +7891,7 @@ Optional: Path at which the file to which the container's termination message wi
 
 Message written is intended to be brief final status, such as an assertion failure message. Defaults to /dev/termination-log. Cannot be updated.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#termination_message_path Daemonset#termination_message_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#termination_message_path | Daemonset#termination_message_path}
 
 ---
 
@@ -7905,7 +7907,7 @@ Optional: Indicate how the termination message should be populated.
 
 File will use the contents of terminationMessagePath to populate the container status message on both success and failure. FallbackToLogsOnError will use the last chunk of container log output if the termination message file is empty and the container exited with an error. The log output is limited to 2048 bytes or 80 lines, whichever is smaller. Defaults to File. Cannot be updated.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#termination_message_policy Daemonset#termination_message_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#termination_message_policy | Daemonset#termination_message_policy}
 
 ---
 
@@ -7919,7 +7921,7 @@ public readonly tty: boolean | IResolvable;
 
 Whether this container should allocate a TTY for itself.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#tty Daemonset#tty}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#tty | Daemonset#tty}
 
 ---
 
@@ -7933,7 +7935,7 @@ public readonly volumeDevice: IResolvable | DaemonsetSpecTemplateSpecInitContain
 
 volume_device block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#volume_device Daemonset#volume_device}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#volume_device | Daemonset#volume_device}
 
 ---
 
@@ -7947,7 +7949,7 @@ public readonly volumeMount: IResolvable | DaemonsetSpecTemplateSpecInitContaine
 
 volume_mount block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#volume_mount Daemonset#volume_mount}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#volume_mount | Daemonset#volume_mount}
 
 ---
 
@@ -7963,7 +7965,7 @@ Container's working directory.
 
 If not specified, the container runtime's default will be used, which might be configured in the container image. Cannot be updated.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#working_dir Daemonset#working_dir}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#working_dir | Daemonset#working_dir}
 
 ---
 
@@ -7997,7 +7999,7 @@ public readonly name: string;
 
 Name of the environment variable. Must be a C_IDENTIFIER.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#name Daemonset#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#name | Daemonset#name}
 
 ---
 
@@ -8013,7 +8015,7 @@ Variable references $(VAR_NAME) are expanded using the previous defined environm
 
 If a variable cannot be resolved, the reference in the input string will be unchanged. The $(VAR_NAME) syntax can be escaped with a double $$, ie: $$(VAR_NAME). Escaped references will never be expanded, regardless of whether the variable exists or not. Defaults to "".
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#value Daemonset#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#value | Daemonset#value}
 
 ---
 
@@ -8027,7 +8029,7 @@ public readonly valueFrom: DaemonsetSpecTemplateSpecInitContainerEnvValueFrom;
 
 value_from block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#value_from Daemonset#value_from}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#value_from | Daemonset#value_from}
 
 ---
 
@@ -8061,7 +8063,7 @@ public readonly configMapRef: DaemonsetSpecTemplateSpecInitContainerEnvFromConfi
 
 config_map_ref block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#config_map_ref Daemonset#config_map_ref}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#config_map_ref | Daemonset#config_map_ref}
 
 ---
 
@@ -8075,7 +8077,7 @@ public readonly prefix: string;
 
 An optional identifer to prepend to each key in the ConfigMap. Must be a C_IDENTIFIER.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#prefix Daemonset#prefix}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#prefix | Daemonset#prefix}
 
 ---
 
@@ -8089,7 +8091,7 @@ public readonly secretRef: DaemonsetSpecTemplateSpecInitContainerEnvFromSecretRe
 
 secret_ref block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#secret_ref Daemonset#secret_ref}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#secret_ref | Daemonset#secret_ref}
 
 ---
 
@@ -8122,7 +8124,7 @@ public readonly name: string;
 
 Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#name Daemonset#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#name | Daemonset#name}
 
 ---
 
@@ -8136,7 +8138,7 @@ public readonly optional: boolean | IResolvable;
 
 Specify whether the ConfigMap must be defined.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#optional Daemonset#optional}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#optional | Daemonset#optional}
 
 ---
 
@@ -8169,7 +8171,7 @@ public readonly name: string;
 
 Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#name Daemonset#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#name | Daemonset#name}
 
 ---
 
@@ -8183,7 +8185,7 @@ public readonly optional: boolean | IResolvable;
 
 Specify whether the Secret must be defined.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#optional Daemonset#optional}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#optional | Daemonset#optional}
 
 ---
 
@@ -8218,7 +8220,7 @@ public readonly configMapKeyRef: DaemonsetSpecTemplateSpecInitContainerEnvValueF
 
 config_map_key_ref block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#config_map_key_ref Daemonset#config_map_key_ref}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#config_map_key_ref | Daemonset#config_map_key_ref}
 
 ---
 
@@ -8232,7 +8234,7 @@ public readonly fieldRef: DaemonsetSpecTemplateSpecInitContainerEnvValueFromFiel
 
 field_ref block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#field_ref Daemonset#field_ref}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#field_ref | Daemonset#field_ref}
 
 ---
 
@@ -8246,7 +8248,7 @@ public readonly resourceFieldRef: DaemonsetSpecTemplateSpecInitContainerEnvValue
 
 resource_field_ref block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#resource_field_ref Daemonset#resource_field_ref}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#resource_field_ref | Daemonset#resource_field_ref}
 
 ---
 
@@ -8260,7 +8262,7 @@ public readonly secretKeyRef: DaemonsetSpecTemplateSpecInitContainerEnvValueFrom
 
 secret_key_ref block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#secret_key_ref Daemonset#secret_key_ref}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#secret_key_ref | Daemonset#secret_key_ref}
 
 ---
 
@@ -8294,7 +8296,7 @@ public readonly key: string;
 
 The key to select.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#key Daemonset#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#key | Daemonset#key}
 
 ---
 
@@ -8308,7 +8310,7 @@ public readonly name: string;
 
 Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#name Daemonset#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#name | Daemonset#name}
 
 ---
 
@@ -8322,7 +8324,7 @@ public readonly optional: boolean | IResolvable;
 
 Specify whether the ConfigMap or its key must be defined.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#optional Daemonset#optional}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#optional | Daemonset#optional}
 
 ---
 
@@ -8355,7 +8357,7 @@ public readonly apiVersion: string;
 
 Version of the schema the FieldPath is written in terms of, defaults to "v1".
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#api_version Daemonset#api_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#api_version | Daemonset#api_version}
 
 ---
 
@@ -8369,7 +8371,7 @@ public readonly fieldPath: string;
 
 Path of the field to select in the specified API version.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#field_path Daemonset#field_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#field_path | Daemonset#field_path}
 
 ---
 
@@ -8388,8 +8390,8 @@ const daemonsetSpecTemplateSpecInitContainerEnvValueFromResourceFieldRef: daemon
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
 | <code><a href="#@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerEnvValueFromResourceFieldRef.property.resource">resource</a></code> | <code>string</code> | Resource to select. |
-| <code><a href="#@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerEnvValueFromResourceFieldRef.property.containerName">containerName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#container_name Daemonset#container_name}. |
-| <code><a href="#@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerEnvValueFromResourceFieldRef.property.divisor">divisor</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#divisor Daemonset#divisor}. |
+| <code><a href="#@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerEnvValueFromResourceFieldRef.property.containerName">containerName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#container_name \| Daemonset#container_name}. |
+| <code><a href="#@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerEnvValueFromResourceFieldRef.property.divisor">divisor</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#divisor \| Daemonset#divisor}. |
 
 ---
 
@@ -8403,7 +8405,7 @@ public readonly resource: string;
 
 Resource to select.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#resource Daemonset#resource}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#resource | Daemonset#resource}
 
 ---
 
@@ -8415,7 +8417,7 @@ public readonly containerName: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#container_name Daemonset#container_name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#container_name | Daemonset#container_name}.
 
 ---
 
@@ -8427,7 +8429,7 @@ public readonly divisor: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#divisor Daemonset#divisor}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#divisor | Daemonset#divisor}.
 
 ---
 
@@ -8461,7 +8463,7 @@ public readonly key: string;
 
 The key of the secret to select from. Must be a valid secret key.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#key Daemonset#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#key | Daemonset#key}
 
 ---
 
@@ -8475,7 +8477,7 @@ public readonly name: string;
 
 Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#name Daemonset#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#name | Daemonset#name}
 
 ---
 
@@ -8489,7 +8491,7 @@ public readonly optional: boolean | IResolvable;
 
 Specify whether the Secret or its key must be defined.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#optional Daemonset#optional}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#optional | Daemonset#optional}
 
 ---
 
@@ -8522,7 +8524,7 @@ public readonly postStart: IResolvable | DaemonsetSpecTemplateSpecInitContainerL
 
 post_start block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#post_start Daemonset#post_start}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#post_start | Daemonset#post_start}
 
 ---
 
@@ -8536,7 +8538,7 @@ public readonly preStop: IResolvable | DaemonsetSpecTemplateSpecInitContainerLif
 
 pre_stop block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#pre_stop Daemonset#pre_stop}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#pre_stop | Daemonset#pre_stop}
 
 ---
 
@@ -8570,7 +8572,7 @@ public readonly exec: DaemonsetSpecTemplateSpecInitContainerLifecyclePostStartEx
 
 exec block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#exec Daemonset#exec}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#exec | Daemonset#exec}
 
 ---
 
@@ -8584,7 +8586,7 @@ public readonly httpGet: DaemonsetSpecTemplateSpecInitContainerLifecyclePostStar
 
 http_get block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#http_get Daemonset#http_get}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#http_get | Daemonset#http_get}
 
 ---
 
@@ -8598,7 +8600,7 @@ public readonly tcpSocket: IResolvable | DaemonsetSpecTemplateSpecInitContainerL
 
 tcp_socket block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#tcp_socket Daemonset#tcp_socket}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#tcp_socket | Daemonset#tcp_socket}
 
 ---
 
@@ -8632,7 +8634,7 @@ Command is the command line to execute inside the container, the working directo
 
 The command is simply exec'd, it is not run inside a shell, so traditional shell instructions. To use a shell, you need to explicitly call out to that shell. Exit status of 0 is treated as live/healthy and non-zero is unhealthy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#command Daemonset#command}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#command | Daemonset#command}
 
 ---
 
@@ -8668,7 +8670,7 @@ public readonly host: string;
 
 Host name to connect to, defaults to the pod IP. You probably want to set "Host" in httpHeaders instead.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#host Daemonset#host}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#host | Daemonset#host}
 
 ---
 
@@ -8682,7 +8684,7 @@ public readonly httpHeader: IResolvable | DaemonsetSpecTemplateSpecInitContainer
 
 http_header block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#http_header Daemonset#http_header}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#http_header | Daemonset#http_header}
 
 ---
 
@@ -8696,7 +8698,7 @@ public readonly path: string;
 
 Path to access on the HTTP server.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#path Daemonset#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#path | Daemonset#path}
 
 ---
 
@@ -8712,7 +8714,7 @@ Name or number of the port to access on the container.
 
 Number must be in the range 1 to 65535. Name must be an IANA_SVC_NAME.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#port Daemonset#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#port | Daemonset#port}
 
 ---
 
@@ -8726,7 +8728,7 @@ public readonly scheme: string;
 
 Scheme to use for connecting to the host.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#scheme Daemonset#scheme}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#scheme | Daemonset#scheme}
 
 ---
 
@@ -8759,7 +8761,7 @@ public readonly name: string;
 
 The header field name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#name Daemonset#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#name | Daemonset#name}
 
 ---
 
@@ -8773,7 +8775,7 @@ public readonly value: string;
 
 The header field value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#value Daemonset#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#value | Daemonset#value}
 
 ---
 
@@ -8807,7 +8809,7 @@ Number or name of the port to access on the container.
 
 Number must be in the range 1 to 65535. Name must be an IANA_SVC_NAME.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#port Daemonset#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#port | Daemonset#port}
 
 ---
 
@@ -8841,7 +8843,7 @@ public readonly exec: DaemonsetSpecTemplateSpecInitContainerLifecyclePreStopExec
 
 exec block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#exec Daemonset#exec}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#exec | Daemonset#exec}
 
 ---
 
@@ -8855,7 +8857,7 @@ public readonly httpGet: DaemonsetSpecTemplateSpecInitContainerLifecyclePreStopH
 
 http_get block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#http_get Daemonset#http_get}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#http_get | Daemonset#http_get}
 
 ---
 
@@ -8869,7 +8871,7 @@ public readonly tcpSocket: IResolvable | DaemonsetSpecTemplateSpecInitContainerL
 
 tcp_socket block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#tcp_socket Daemonset#tcp_socket}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#tcp_socket | Daemonset#tcp_socket}
 
 ---
 
@@ -8903,7 +8905,7 @@ Command is the command line to execute inside the container, the working directo
 
 The command is simply exec'd, it is not run inside a shell, so traditional shell instructions. To use a shell, you need to explicitly call out to that shell. Exit status of 0 is treated as live/healthy and non-zero is unhealthy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#command Daemonset#command}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#command | Daemonset#command}
 
 ---
 
@@ -8939,7 +8941,7 @@ public readonly host: string;
 
 Host name to connect to, defaults to the pod IP. You probably want to set "Host" in httpHeaders instead.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#host Daemonset#host}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#host | Daemonset#host}
 
 ---
 
@@ -8953,7 +8955,7 @@ public readonly httpHeader: IResolvable | DaemonsetSpecTemplateSpecInitContainer
 
 http_header block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#http_header Daemonset#http_header}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#http_header | Daemonset#http_header}
 
 ---
 
@@ -8967,7 +8969,7 @@ public readonly path: string;
 
 Path to access on the HTTP server.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#path Daemonset#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#path | Daemonset#path}
 
 ---
 
@@ -8983,7 +8985,7 @@ Name or number of the port to access on the container.
 
 Number must be in the range 1 to 65535. Name must be an IANA_SVC_NAME.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#port Daemonset#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#port | Daemonset#port}
 
 ---
 
@@ -8997,7 +8999,7 @@ public readonly scheme: string;
 
 Scheme to use for connecting to the host.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#scheme Daemonset#scheme}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#scheme | Daemonset#scheme}
 
 ---
 
@@ -9030,7 +9032,7 @@ public readonly name: string;
 
 The header field name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#name Daemonset#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#name | Daemonset#name}
 
 ---
 
@@ -9044,7 +9046,7 @@ public readonly value: string;
 
 The header field value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#value Daemonset#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#value | Daemonset#value}
 
 ---
 
@@ -9078,7 +9080,7 @@ Number or name of the port to access on the container.
 
 Number must be in the range 1 to 65535. Name must be an IANA_SVC_NAME.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#port Daemonset#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#port | Daemonset#port}
 
 ---
 
@@ -9118,7 +9120,7 @@ public readonly exec: DaemonsetSpecTemplateSpecInitContainerLivenessProbeExec;
 
 exec block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#exec Daemonset#exec}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#exec | Daemonset#exec}
 
 ---
 
@@ -9132,7 +9134,7 @@ public readonly failureThreshold: number;
 
 Minimum consecutive failures for the probe to be considered failed after having succeeded.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#failure_threshold Daemonset#failure_threshold}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#failure_threshold | Daemonset#failure_threshold}
 
 ---
 
@@ -9146,7 +9148,7 @@ public readonly grpc: IResolvable | DaemonsetSpecTemplateSpecInitContainerLivene
 
 grpc block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#grpc Daemonset#grpc}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#grpc | Daemonset#grpc}
 
 ---
 
@@ -9160,7 +9162,7 @@ public readonly httpGet: DaemonsetSpecTemplateSpecInitContainerLivenessProbeHttp
 
 http_get block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#http_get Daemonset#http_get}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#http_get | Daemonset#http_get}
 
 ---
 
@@ -9174,7 +9176,7 @@ public readonly initialDelaySeconds: number;
 
 Number of seconds after the container has started before liveness probes are initiated. More info: https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/#container-probes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#initial_delay_seconds Daemonset#initial_delay_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#initial_delay_seconds | Daemonset#initial_delay_seconds}
 
 ---
 
@@ -9188,7 +9190,7 @@ public readonly periodSeconds: number;
 
 How often (in seconds) to perform the probe.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#period_seconds Daemonset#period_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#period_seconds | Daemonset#period_seconds}
 
 ---
 
@@ -9202,7 +9204,7 @@ public readonly successThreshold: number;
 
 Minimum consecutive successes for the probe to be considered successful after having failed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#success_threshold Daemonset#success_threshold}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#success_threshold | Daemonset#success_threshold}
 
 ---
 
@@ -9216,7 +9218,7 @@ public readonly tcpSocket: IResolvable | DaemonsetSpecTemplateSpecInitContainerL
 
 tcp_socket block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#tcp_socket Daemonset#tcp_socket}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#tcp_socket | Daemonset#tcp_socket}
 
 ---
 
@@ -9230,7 +9232,7 @@ public readonly timeoutSeconds: number;
 
 Number of seconds after which the probe times out. More info: https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/#container-probes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#timeout_seconds Daemonset#timeout_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#timeout_seconds | Daemonset#timeout_seconds}
 
 ---
 
@@ -9264,7 +9266,7 @@ Command is the command line to execute inside the container, the working directo
 
 The command is simply exec'd, it is not run inside a shell, so traditional shell instructions. To use a shell, you need to explicitly call out to that shell. Exit status of 0 is treated as live/healthy and non-zero is unhealthy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#command Daemonset#command}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#command | Daemonset#command}
 
 ---
 
@@ -9297,7 +9299,7 @@ public readonly port: number;
 
 Number of the port to access on the container. Number must be in the range 1 to 65535.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#port Daemonset#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#port | Daemonset#port}
 
 ---
 
@@ -9311,7 +9313,7 @@ public readonly service: string;
 
 Name of the service to place in the gRPC HealthCheckRequest (see https://github.com/grpc/grpc/blob/master/doc/health-checking.md). If this is not specified, the default behavior is defined by gRPC.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#service Daemonset#service}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#service | Daemonset#service}
 
 ---
 
@@ -9347,7 +9349,7 @@ public readonly host: string;
 
 Host name to connect to, defaults to the pod IP. You probably want to set "Host" in httpHeaders instead.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#host Daemonset#host}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#host | Daemonset#host}
 
 ---
 
@@ -9361,7 +9363,7 @@ public readonly httpHeader: IResolvable | DaemonsetSpecTemplateSpecInitContainer
 
 http_header block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#http_header Daemonset#http_header}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#http_header | Daemonset#http_header}
 
 ---
 
@@ -9375,7 +9377,7 @@ public readonly path: string;
 
 Path to access on the HTTP server.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#path Daemonset#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#path | Daemonset#path}
 
 ---
 
@@ -9391,7 +9393,7 @@ Name or number of the port to access on the container.
 
 Number must be in the range 1 to 65535. Name must be an IANA_SVC_NAME.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#port Daemonset#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#port | Daemonset#port}
 
 ---
 
@@ -9405,7 +9407,7 @@ public readonly scheme: string;
 
 Scheme to use for connecting to the host.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#scheme Daemonset#scheme}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#scheme | Daemonset#scheme}
 
 ---
 
@@ -9438,7 +9440,7 @@ public readonly name: string;
 
 The header field name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#name Daemonset#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#name | Daemonset#name}
 
 ---
 
@@ -9452,7 +9454,7 @@ public readonly value: string;
 
 The header field value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#value Daemonset#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#value | Daemonset#value}
 
 ---
 
@@ -9486,7 +9488,7 @@ Number or name of the port to access on the container.
 
 Number must be in the range 1 to 65535. Name must be an IANA_SVC_NAME.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#port Daemonset#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#port | Daemonset#port}
 
 ---
 
@@ -9524,7 +9526,7 @@ Number of port to expose on the pod's IP address.
 
 This must be a valid port number, 0 < x < 65536.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#container_port Daemonset#container_port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#container_port | Daemonset#container_port}
 
 ---
 
@@ -9538,7 +9540,7 @@ public readonly hostIp: string;
 
 What host IP to bind the external port to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#host_ip Daemonset#host_ip}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#host_ip | Daemonset#host_ip}
 
 ---
 
@@ -9554,7 +9556,7 @@ Number of port to expose on the host.
 
 If specified, this must be a valid port number, 0 < x < 65536. If HostNetwork is specified, this must match ContainerPort. Most containers do not need this.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#host_port Daemonset#host_port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#host_port | Daemonset#host_port}
 
 ---
 
@@ -9570,7 +9572,7 @@ If specified, this must be an IANA_SVC_NAME and unique within the pod.
 
 Each named port in a pod must have a unique name. Name for the port that can be referred to by services
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#name Daemonset#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#name | Daemonset#name}
 
 ---
 
@@ -9584,7 +9586,7 @@ public readonly protocol: string;
 
 Protocol for port. Must be UDP or TCP. Defaults to "TCP".
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#protocol Daemonset#protocol}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#protocol | Daemonset#protocol}
 
 ---
 
@@ -9624,7 +9626,7 @@ public readonly exec: DaemonsetSpecTemplateSpecInitContainerReadinessProbeExec;
 
 exec block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#exec Daemonset#exec}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#exec | Daemonset#exec}
 
 ---
 
@@ -9638,7 +9640,7 @@ public readonly failureThreshold: number;
 
 Minimum consecutive failures for the probe to be considered failed after having succeeded.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#failure_threshold Daemonset#failure_threshold}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#failure_threshold | Daemonset#failure_threshold}
 
 ---
 
@@ -9652,7 +9654,7 @@ public readonly grpc: IResolvable | DaemonsetSpecTemplateSpecInitContainerReadin
 
 grpc block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#grpc Daemonset#grpc}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#grpc | Daemonset#grpc}
 
 ---
 
@@ -9666,7 +9668,7 @@ public readonly httpGet: DaemonsetSpecTemplateSpecInitContainerReadinessProbeHtt
 
 http_get block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#http_get Daemonset#http_get}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#http_get | Daemonset#http_get}
 
 ---
 
@@ -9680,7 +9682,7 @@ public readonly initialDelaySeconds: number;
 
 Number of seconds after the container has started before liveness probes are initiated. More info: https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/#container-probes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#initial_delay_seconds Daemonset#initial_delay_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#initial_delay_seconds | Daemonset#initial_delay_seconds}
 
 ---
 
@@ -9694,7 +9696,7 @@ public readonly periodSeconds: number;
 
 How often (in seconds) to perform the probe.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#period_seconds Daemonset#period_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#period_seconds | Daemonset#period_seconds}
 
 ---
 
@@ -9708,7 +9710,7 @@ public readonly successThreshold: number;
 
 Minimum consecutive successes for the probe to be considered successful after having failed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#success_threshold Daemonset#success_threshold}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#success_threshold | Daemonset#success_threshold}
 
 ---
 
@@ -9722,7 +9724,7 @@ public readonly tcpSocket: IResolvable | DaemonsetSpecTemplateSpecInitContainerR
 
 tcp_socket block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#tcp_socket Daemonset#tcp_socket}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#tcp_socket | Daemonset#tcp_socket}
 
 ---
 
@@ -9736,7 +9738,7 @@ public readonly timeoutSeconds: number;
 
 Number of seconds after which the probe times out. More info: https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/#container-probes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#timeout_seconds Daemonset#timeout_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#timeout_seconds | Daemonset#timeout_seconds}
 
 ---
 
@@ -9770,7 +9772,7 @@ Command is the command line to execute inside the container, the working directo
 
 The command is simply exec'd, it is not run inside a shell, so traditional shell instructions. To use a shell, you need to explicitly call out to that shell. Exit status of 0 is treated as live/healthy and non-zero is unhealthy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#command Daemonset#command}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#command | Daemonset#command}
 
 ---
 
@@ -9803,7 +9805,7 @@ public readonly port: number;
 
 Number of the port to access on the container. Number must be in the range 1 to 65535.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#port Daemonset#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#port | Daemonset#port}
 
 ---
 
@@ -9817,7 +9819,7 @@ public readonly service: string;
 
 Name of the service to place in the gRPC HealthCheckRequest (see https://github.com/grpc/grpc/blob/master/doc/health-checking.md). If this is not specified, the default behavior is defined by gRPC.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#service Daemonset#service}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#service | Daemonset#service}
 
 ---
 
@@ -9853,7 +9855,7 @@ public readonly host: string;
 
 Host name to connect to, defaults to the pod IP. You probably want to set "Host" in httpHeaders instead.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#host Daemonset#host}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#host | Daemonset#host}
 
 ---
 
@@ -9867,7 +9869,7 @@ public readonly httpHeader: IResolvable | DaemonsetSpecTemplateSpecInitContainer
 
 http_header block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#http_header Daemonset#http_header}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#http_header | Daemonset#http_header}
 
 ---
 
@@ -9881,7 +9883,7 @@ public readonly path: string;
 
 Path to access on the HTTP server.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#path Daemonset#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#path | Daemonset#path}
 
 ---
 
@@ -9897,7 +9899,7 @@ Name or number of the port to access on the container.
 
 Number must be in the range 1 to 65535. Name must be an IANA_SVC_NAME.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#port Daemonset#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#port | Daemonset#port}
 
 ---
 
@@ -9911,7 +9913,7 @@ public readonly scheme: string;
 
 Scheme to use for connecting to the host.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#scheme Daemonset#scheme}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#scheme | Daemonset#scheme}
 
 ---
 
@@ -9944,7 +9946,7 @@ public readonly name: string;
 
 The header field name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#name Daemonset#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#name | Daemonset#name}
 
 ---
 
@@ -9958,7 +9960,7 @@ public readonly value: string;
 
 The header field value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#value Daemonset#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#value | Daemonset#value}
 
 ---
 
@@ -9992,7 +9994,7 @@ Number or name of the port to access on the container.
 
 Number must be in the range 1 to 65535. Name must be an IANA_SVC_NAME.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#port Daemonset#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#port | Daemonset#port}
 
 ---
 
@@ -10025,7 +10027,7 @@ public readonly limits: {[ key: string ]: string};
 
 Describes the maximum amount of compute resources allowed. More info: https://kubernetes.io/docs/concepts/configuration/manage-resources-containers/.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#limits Daemonset#limits}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#limits | Daemonset#limits}
 
 ---
 
@@ -10041,7 +10043,7 @@ Requests describes the minimum amount of compute resources required.
 
 If Requests is omitted for a container, it defaults to Limits if that is explicitly specified, otherwise to an implementation-defined value. More info: https://kubernetes.io/docs/concepts/configuration/manage-compute-resources-container/
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#requests Daemonset#requests}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#requests | Daemonset#requests}
 
 ---
 
@@ -10083,7 +10085,7 @@ AllowPrivilegeEscalation controls whether a process can gain more privileges tha
 
 This bool directly controls if the no_new_privs flag will be set on the container process. AllowPrivilegeEscalation is true always when the container is: 1) run as Privileged 2) has CAP_SYS_ADMIN
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#allow_privilege_escalation Daemonset#allow_privilege_escalation}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#allow_privilege_escalation | Daemonset#allow_privilege_escalation}
 
 ---
 
@@ -10097,7 +10099,7 @@ public readonly capabilities: DaemonsetSpecTemplateSpecInitContainerSecurityCont
 
 capabilities block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#capabilities Daemonset#capabilities}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#capabilities | Daemonset#capabilities}
 
 ---
 
@@ -10113,7 +10115,7 @@ Run container in privileged mode.
 
 Processes in privileged containers are essentially equivalent to root on the host. Defaults to false.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#privileged Daemonset#privileged}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#privileged | Daemonset#privileged}
 
 ---
 
@@ -10127,7 +10129,7 @@ public readonly readOnlyRootFilesystem: boolean | IResolvable;
 
 Whether this container has a read-only root filesystem. Default is false.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#read_only_root_filesystem Daemonset#read_only_root_filesystem}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#read_only_root_filesystem | Daemonset#read_only_root_filesystem}
 
 ---
 
@@ -10143,7 +10145,7 @@ The GID to run the entrypoint of the container process.
 
 Uses runtime default if unset. May also be set in PodSecurityContext. If set in both SecurityContext and PodSecurityContext, the value specified in SecurityContext takes precedence.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#run_as_group Daemonset#run_as_group}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#run_as_group | Daemonset#run_as_group}
 
 ---
 
@@ -10159,7 +10161,7 @@ Indicates that the container must run as a non-root user.
 
 If true, the Kubelet will validate the image at runtime to ensure that it does not run as UID 0 (root) and fail to start the container if it does. If unset or false, no such validation will be performed. May also be set in PodSecurityContext. If set in both SecurityContext and PodSecurityContext, the value specified in SecurityContext takes precedence.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#run_as_non_root Daemonset#run_as_non_root}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#run_as_non_root | Daemonset#run_as_non_root}
 
 ---
 
@@ -10175,7 +10177,7 @@ The UID to run the entrypoint of the container process.
 
 Defaults to user specified in image metadata if unspecified. May also be set in PodSecurityContext. If set in both SecurityContext and PodSecurityContext, the value specified in SecurityContext takes precedence.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#run_as_user Daemonset#run_as_user}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#run_as_user | Daemonset#run_as_user}
 
 ---
 
@@ -10189,7 +10191,7 @@ public readonly seccompProfile: DaemonsetSpecTemplateSpecInitContainerSecurityCo
 
 seccomp_profile block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#seccomp_profile Daemonset#seccomp_profile}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#seccomp_profile | Daemonset#seccomp_profile}
 
 ---
 
@@ -10203,7 +10205,7 @@ public readonly seLinuxOptions: DaemonsetSpecTemplateSpecInitContainerSecurityCo
 
 se_linux_options block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#se_linux_options Daemonset#se_linux_options}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#se_linux_options | Daemonset#se_linux_options}
 
 ---
 
@@ -10236,7 +10238,7 @@ public readonly add: string[];
 
 Added capabilities.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#add Daemonset#add}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#add | Daemonset#add}
 
 ---
 
@@ -10250,7 +10252,7 @@ public readonly drop: string[];
 
 Removed capabilities.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#drop Daemonset#drop}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#drop | Daemonset#drop}
 
 ---
 
@@ -10285,7 +10287,7 @@ Localhost Profile indicates a profile defined in a file on the node should be us
 
 The profile must be preconfigured on the node to work.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#localhost_profile Daemonset#localhost_profile}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#localhost_profile | Daemonset#localhost_profile}
 
 ---
 
@@ -10299,7 +10301,7 @@ public readonly type: string;
 
 Type indicates which kind of seccomp profile will be applied. Valid options are: Localhost, RuntimeDefault, Unconfined.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#type Daemonset#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#type | Daemonset#type}
 
 ---
 
@@ -10334,7 +10336,7 @@ public readonly level: string;
 
 Level is SELinux level label that applies to the container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#level Daemonset#level}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#level | Daemonset#level}
 
 ---
 
@@ -10348,7 +10350,7 @@ public readonly role: string;
 
 Role is a SELinux role label that applies to the container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#role Daemonset#role}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#role | Daemonset#role}
 
 ---
 
@@ -10362,7 +10364,7 @@ public readonly type: string;
 
 Type is a SELinux type label that applies to the container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#type Daemonset#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#type | Daemonset#type}
 
 ---
 
@@ -10376,7 +10378,7 @@ public readonly user: string;
 
 User is a SELinux user label that applies to the container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#user Daemonset#user}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#user | Daemonset#user}
 
 ---
 
@@ -10416,7 +10418,7 @@ public readonly exec: DaemonsetSpecTemplateSpecInitContainerStartupProbeExec;
 
 exec block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#exec Daemonset#exec}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#exec | Daemonset#exec}
 
 ---
 
@@ -10430,7 +10432,7 @@ public readonly failureThreshold: number;
 
 Minimum consecutive failures for the probe to be considered failed after having succeeded.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#failure_threshold Daemonset#failure_threshold}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#failure_threshold | Daemonset#failure_threshold}
 
 ---
 
@@ -10444,7 +10446,7 @@ public readonly grpc: IResolvable | DaemonsetSpecTemplateSpecInitContainerStartu
 
 grpc block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#grpc Daemonset#grpc}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#grpc | Daemonset#grpc}
 
 ---
 
@@ -10458,7 +10460,7 @@ public readonly httpGet: DaemonsetSpecTemplateSpecInitContainerStartupProbeHttpG
 
 http_get block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#http_get Daemonset#http_get}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#http_get | Daemonset#http_get}
 
 ---
 
@@ -10472,7 +10474,7 @@ public readonly initialDelaySeconds: number;
 
 Number of seconds after the container has started before liveness probes are initiated. More info: https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/#container-probes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#initial_delay_seconds Daemonset#initial_delay_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#initial_delay_seconds | Daemonset#initial_delay_seconds}
 
 ---
 
@@ -10486,7 +10488,7 @@ public readonly periodSeconds: number;
 
 How often (in seconds) to perform the probe.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#period_seconds Daemonset#period_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#period_seconds | Daemonset#period_seconds}
 
 ---
 
@@ -10500,7 +10502,7 @@ public readonly successThreshold: number;
 
 Minimum consecutive successes for the probe to be considered successful after having failed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#success_threshold Daemonset#success_threshold}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#success_threshold | Daemonset#success_threshold}
 
 ---
 
@@ -10514,7 +10516,7 @@ public readonly tcpSocket: IResolvable | DaemonsetSpecTemplateSpecInitContainerS
 
 tcp_socket block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#tcp_socket Daemonset#tcp_socket}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#tcp_socket | Daemonset#tcp_socket}
 
 ---
 
@@ -10528,7 +10530,7 @@ public readonly timeoutSeconds: number;
 
 Number of seconds after which the probe times out. More info: https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/#container-probes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#timeout_seconds Daemonset#timeout_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#timeout_seconds | Daemonset#timeout_seconds}
 
 ---
 
@@ -10562,7 +10564,7 @@ Command is the command line to execute inside the container, the working directo
 
 The command is simply exec'd, it is not run inside a shell, so traditional shell instructions. To use a shell, you need to explicitly call out to that shell. Exit status of 0 is treated as live/healthy and non-zero is unhealthy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#command Daemonset#command}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#command | Daemonset#command}
 
 ---
 
@@ -10595,7 +10597,7 @@ public readonly port: number;
 
 Number of the port to access on the container. Number must be in the range 1 to 65535.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#port Daemonset#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#port | Daemonset#port}
 
 ---
 
@@ -10609,7 +10611,7 @@ public readonly service: string;
 
 Name of the service to place in the gRPC HealthCheckRequest (see https://github.com/grpc/grpc/blob/master/doc/health-checking.md). If this is not specified, the default behavior is defined by gRPC.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#service Daemonset#service}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#service | Daemonset#service}
 
 ---
 
@@ -10645,7 +10647,7 @@ public readonly host: string;
 
 Host name to connect to, defaults to the pod IP. You probably want to set "Host" in httpHeaders instead.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#host Daemonset#host}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#host | Daemonset#host}
 
 ---
 
@@ -10659,7 +10661,7 @@ public readonly httpHeader: IResolvable | DaemonsetSpecTemplateSpecInitContainer
 
 http_header block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#http_header Daemonset#http_header}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#http_header | Daemonset#http_header}
 
 ---
 
@@ -10673,7 +10675,7 @@ public readonly path: string;
 
 Path to access on the HTTP server.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#path Daemonset#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#path | Daemonset#path}
 
 ---
 
@@ -10689,7 +10691,7 @@ Name or number of the port to access on the container.
 
 Number must be in the range 1 to 65535. Name must be an IANA_SVC_NAME.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#port Daemonset#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#port | Daemonset#port}
 
 ---
 
@@ -10703,7 +10705,7 @@ public readonly scheme: string;
 
 Scheme to use for connecting to the host.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#scheme Daemonset#scheme}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#scheme | Daemonset#scheme}
 
 ---
 
@@ -10736,7 +10738,7 @@ public readonly name: string;
 
 The header field name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#name Daemonset#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#name | Daemonset#name}
 
 ---
 
@@ -10750,7 +10752,7 @@ public readonly value: string;
 
 The header field value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#value Daemonset#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#value | Daemonset#value}
 
 ---
 
@@ -10784,7 +10786,7 @@ Number or name of the port to access on the container.
 
 Number must be in the range 1 to 65535. Name must be an IANA_SVC_NAME.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#port Daemonset#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#port | Daemonset#port}
 
 ---
 
@@ -10817,7 +10819,7 @@ public readonly devicePath: string;
 
 Path within the container at which the volume device should be attached. For example '/dev/xvda'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#device_path Daemonset#device_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#device_path | Daemonset#device_path}
 
 ---
 
@@ -10831,7 +10833,7 @@ public readonly name: string;
 
 This must match the Name of a PersistentVolumeClaim.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#name Daemonset#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#name | Daemonset#name}
 
 ---
 
@@ -10868,7 +10870,7 @@ public readonly mountPath: string;
 
 Path within the container at which the volume should be mounted. Must not contain ':'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#mount_path Daemonset#mount_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#mount_path | Daemonset#mount_path}
 
 ---
 
@@ -10882,7 +10884,7 @@ public readonly name: string;
 
 This must match the Name of a Volume.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#name Daemonset#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#name | Daemonset#name}
 
 ---
 
@@ -10898,7 +10900,7 @@ Mount propagation mode.
 
 mount_propagation determines how mounts are propagated from the host to container and the other way around. Valid values are None (default), HostToContainer and Bidirectional.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#mount_propagation Daemonset#mount_propagation}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#mount_propagation | Daemonset#mount_propagation}
 
 ---
 
@@ -10912,7 +10914,7 @@ public readonly readOnly: boolean | IResolvable;
 
 Mounted read-only if true, read-write otherwise (false or unspecified). Defaults to false.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#read_only Daemonset#read_only}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#read_only | Daemonset#read_only}
 
 ---
 
@@ -10926,7 +10928,7 @@ public readonly subPath: string;
 
 Path within the volume from which the container's volume should be mounted. Defaults to "" (volume's root).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#sub_path Daemonset#sub_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#sub_path | Daemonset#sub_path}
 
 ---
 
@@ -10940,7 +10942,7 @@ public readonly subPathExpr: string;
 
 Dynamic path within the volume from which the container's volume should be mounted. Defaults to "" (volume's root).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#sub_path_expr Daemonset#sub_path_expr}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#sub_path_expr | Daemonset#sub_path_expr}
 
 ---
 
@@ -10972,7 +10974,7 @@ public readonly name: string;
 
 Name is the name of the operating system. The currently supported values are linux and windows.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#name Daemonset#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#name | Daemonset#name}
 
 ---
 
@@ -11004,7 +11006,7 @@ public readonly conditionType: string;
 
 refers to a condition in the pod's condition list with matching type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#condition_type Daemonset#condition_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#condition_type | Daemonset#condition_type}
 
 ---
 
@@ -11047,7 +11049,7 @@ A special supplemental group that applies to all containers in a pod.
 
 Some volume types allow the Kubelet to change the ownership of that volume to be owned by the pod: 1. The owning GID will be the FSGroup 2. The setgid bit is set (new files created in the volume will be owned by FSGroup) 3. The permission bits are OR'd with rw-rw---- If unset, the Kubelet will not modify the ownership and permissions of any volume.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#fs_group Daemonset#fs_group}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#fs_group | Daemonset#fs_group}
 
 ---
 
@@ -11063,7 +11065,7 @@ fsGroupChangePolicy defines behavior of changing ownership and permission of the
 
 This field will only apply to volume types which support fsGroup based ownership(and permissions). It will have no effect on ephemeral volume types such as: secret, configmaps and emptydir.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#fs_group_change_policy Daemonset#fs_group_change_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#fs_group_change_policy | Daemonset#fs_group_change_policy}
 
 ---
 
@@ -11079,7 +11081,7 @@ The GID to run the entrypoint of the container process.
 
 Uses runtime default if unset. May also be set in SecurityContext. If set in both SecurityContext and PodSecurityContext, the value specified in SecurityContext takes precedence for that container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#run_as_group Daemonset#run_as_group}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#run_as_group | Daemonset#run_as_group}
 
 ---
 
@@ -11095,7 +11097,7 @@ Indicates that the container must run as a non-root user.
 
 If true, the Kubelet will validate the image at runtime to ensure that it does not run as UID 0 (root) and fail to start the container if it does. If unset or false, no such validation will be performed. May also be set in SecurityContext. If set in both SecurityContext and PodSecurityContext, the value specified in SecurityContext takes precedence.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#run_as_non_root Daemonset#run_as_non_root}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#run_as_non_root | Daemonset#run_as_non_root}
 
 ---
 
@@ -11111,7 +11113,7 @@ The UID to run the entrypoint of the container process.
 
 Defaults to user specified in image metadata if unspecified. May also be set in SecurityContext. If set in both SecurityContext and PodSecurityContext, the value specified in SecurityContext takes precedence for that container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#run_as_user Daemonset#run_as_user}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#run_as_user | Daemonset#run_as_user}
 
 ---
 
@@ -11125,7 +11127,7 @@ public readonly seccompProfile: DaemonsetSpecTemplateSpecSecurityContextSeccompP
 
 seccomp_profile block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#seccomp_profile Daemonset#seccomp_profile}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#seccomp_profile | Daemonset#seccomp_profile}
 
 ---
 
@@ -11139,7 +11141,7 @@ public readonly seLinuxOptions: DaemonsetSpecTemplateSpecSecurityContextSeLinuxO
 
 se_linux_options block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#se_linux_options Daemonset#se_linux_options}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#se_linux_options | Daemonset#se_linux_options}
 
 ---
 
@@ -11155,7 +11157,7 @@ A list of groups applied to the first process run in each container, in addition
 
 If unspecified, no groups will be added to any container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#supplemental_groups Daemonset#supplemental_groups}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#supplemental_groups | Daemonset#supplemental_groups}
 
 ---
 
@@ -11169,7 +11171,7 @@ public readonly sysctl: IResolvable | DaemonsetSpecTemplateSpecSecurityContextSy
 
 sysctl block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#sysctl Daemonset#sysctl}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#sysctl | Daemonset#sysctl}
 
 ---
 
@@ -11183,7 +11185,7 @@ public readonly windowsOptions: DaemonsetSpecTemplateSpecSecurityContextWindowsO
 
 windows_options block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#windows_options Daemonset#windows_options}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#windows_options | Daemonset#windows_options}
 
 ---
 
@@ -11218,7 +11220,7 @@ Localhost Profile indicates a profile defined in a file on the node should be us
 
 The profile must be preconfigured on the node to work.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#localhost_profile Daemonset#localhost_profile}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#localhost_profile | Daemonset#localhost_profile}
 
 ---
 
@@ -11232,7 +11234,7 @@ public readonly type: string;
 
 Type indicates which kind of seccomp profile will be applied. Valid options are: Localhost, RuntimeDefault, Unconfined.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#type Daemonset#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#type | Daemonset#type}
 
 ---
 
@@ -11267,7 +11269,7 @@ public readonly level: string;
 
 Level is SELinux level label that applies to the container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#level Daemonset#level}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#level | Daemonset#level}
 
 ---
 
@@ -11281,7 +11283,7 @@ public readonly role: string;
 
 Role is a SELinux role label that applies to the container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#role Daemonset#role}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#role | Daemonset#role}
 
 ---
 
@@ -11295,7 +11297,7 @@ public readonly type: string;
 
 Type is a SELinux type label that applies to the container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#type Daemonset#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#type | Daemonset#type}
 
 ---
 
@@ -11309,7 +11311,7 @@ public readonly user: string;
 
 User is a SELinux user label that applies to the container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#user Daemonset#user}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#user | Daemonset#user}
 
 ---
 
@@ -11342,7 +11344,7 @@ public readonly name: string;
 
 Name of a property to set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#name Daemonset#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#name | Daemonset#name}
 
 ---
 
@@ -11356,7 +11358,7 @@ public readonly value: string;
 
 Value of a property to set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#value Daemonset#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#value | Daemonset#value}
 
 ---
 
@@ -11391,7 +11393,7 @@ public readonly gmsaCredentialSpec: string;
 
 GMSACredentialSpec is where the GMSA admission webhook inlines the contents of the GMSA credential spec named by the GMSACredentialSpecName field.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#gmsa_credential_spec Daemonset#gmsa_credential_spec}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#gmsa_credential_spec | Daemonset#gmsa_credential_spec}
 
 ---
 
@@ -11405,7 +11407,7 @@ public readonly gmsaCredentialSpecName: string;
 
 GMSACredentialSpecName is the name of the GMSA credential spec to use.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#gmsa_credential_spec_name Daemonset#gmsa_credential_spec_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#gmsa_credential_spec_name | Daemonset#gmsa_credential_spec_name}
 
 ---
 
@@ -11419,7 +11421,7 @@ public readonly hostProcess: boolean | IResolvable;
 
 HostProcess determines if a container should be run as a 'Host Process' container. Default value is false.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#host_process Daemonset#host_process}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#host_process | Daemonset#host_process}
 
 ---
 
@@ -11435,7 +11437,7 @@ The UserName in Windows to run the entrypoint of the container process.
 
 Defaults to the user specified in image metadata if unspecified. May also be set in PodSecurityContext. If set in both SecurityContext and PodSecurityContext, the value specified in SecurityContext takes precedence.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#run_as_username Daemonset#run_as_username}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#run_as_username | Daemonset#run_as_username}
 
 ---
 
@@ -11473,7 +11475,7 @@ Effect indicates the taint effect to match.
 
 Empty means match all taint effects. When specified, allowed values are NoSchedule, PreferNoSchedule and NoExecute.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#effect Daemonset#effect}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#effect | Daemonset#effect}
 
 ---
 
@@ -11489,7 +11491,7 @@ Key is the taint key that the toleration applies to.
 
 Empty means match all taint keys. If the key is empty, operator must be Exists; this combination means to match all values and all keys.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#key Daemonset#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#key | Daemonset#key}
 
 ---
 
@@ -11505,7 +11507,7 @@ Operator represents a key's relationship to the value.
 
 Valid operators are Exists and Equal. Defaults to Equal. Exists is equivalent to wildcard for value, so that a pod can tolerate all taints of a particular category.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#operator Daemonset#operator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#operator | Daemonset#operator}
 
 ---
 
@@ -11521,7 +11523,7 @@ TolerationSeconds represents the period of time the toleration (which must be of
 
 By default, it is not set, which means tolerate the taint forever (do not evict). Zero and negative values will be treated as 0 (evict immediately) by the system.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#toleration_seconds Daemonset#toleration_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#toleration_seconds | Daemonset#toleration_seconds}
 
 ---
 
@@ -11537,7 +11539,7 @@ Value is the taint value the toleration matches to.
 
 If the operator is Exists, the value should be empty, otherwise just a regular string.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#value Daemonset#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#value | Daemonset#value}
 
 ---
 
@@ -11576,7 +11578,7 @@ public readonly labelSelector: IResolvable | DaemonsetSpecTemplateSpecTopologySp
 
 label_selector block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#label_selector Daemonset#label_selector}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#label_selector | Daemonset#label_selector}
 
 ---
 
@@ -11590,7 +11592,7 @@ public readonly matchLabelKeys: string[];
 
 is a set of pod label keys to select the pods over which spreading will be calculated.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#match_label_keys Daemonset#match_label_keys}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#match_label_keys | Daemonset#match_label_keys}
 
 ---
 
@@ -11604,7 +11606,7 @@ public readonly maxSkew: number;
 
 describes the degree to which pods may be unevenly distributed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#max_skew Daemonset#max_skew}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#max_skew | Daemonset#max_skew}
 
 ---
 
@@ -11618,7 +11620,7 @@ public readonly minDomains: number;
 
 indicates a minimum number of eligible domains.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#min_domains Daemonset#min_domains}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#min_domains | Daemonset#min_domains}
 
 ---
 
@@ -11632,7 +11634,7 @@ public readonly nodeAffinityPolicy: string;
 
 indicates how we will treat Pod's nodeAffinity/nodeSelector when calculating pod topology spread skew.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#node_affinity_policy Daemonset#node_affinity_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#node_affinity_policy | Daemonset#node_affinity_policy}
 
 ---
 
@@ -11646,7 +11648,7 @@ public readonly nodeTaintsPolicy: string;
 
 indicates how we will treat node taints when calculating pod topology spread skew.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#node_taints_policy Daemonset#node_taints_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#node_taints_policy | Daemonset#node_taints_policy}
 
 ---
 
@@ -11662,7 +11664,7 @@ the key of node labels.
 
 Nodes that have a label with this key and identical values are considered to be in the same topology.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#topology_key Daemonset#topology_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#topology_key | Daemonset#topology_key}
 
 ---
 
@@ -11676,7 +11678,7 @@ public readonly whenUnsatisfiable: string;
 
 indicates how to deal with a pod if it doesn't satisfy the spread constraint.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#when_unsatisfiable Daemonset#when_unsatisfiable}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#when_unsatisfiable | Daemonset#when_unsatisfiable}
 
 ---
 
@@ -11709,7 +11711,7 @@ public readonly matchExpressions: IResolvable | DaemonsetSpecTemplateSpecTopolog
 
 match_expressions block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#match_expressions Daemonset#match_expressions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#match_expressions | Daemonset#match_expressions}
 
 ---
 
@@ -11725,7 +11727,7 @@ A map of {key,value} pairs.
 
 A single {key,value} in the matchLabels map is equivalent to an element of `match_expressions`, whose key field is "key", the operator is "In", and the values array contains only "value". The requirements are ANDed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#match_labels Daemonset#match_labels}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#match_labels | Daemonset#match_labels}
 
 ---
 
@@ -11759,7 +11761,7 @@ public readonly key: string;
 
 The label key that the selector applies to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#key Daemonset#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#key | Daemonset#key}
 
 ---
 
@@ -11773,7 +11775,7 @@ public readonly operator: string;
 
 A key's relationship to a set of values. Valid operators ard `In`, `NotIn`, `Exists` and `DoesNotExist`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#operator Daemonset#operator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#operator | Daemonset#operator}
 
 ---
 
@@ -11789,7 +11791,7 @@ An array of string values.
 
 If the operator is `In` or `NotIn`, the values array must be non-empty. If the operator is `Exists` or `DoesNotExist`, the values array must be empty. This array is replaced during a strategic merge patch.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#values Daemonset#values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#values | Daemonset#values}
 
 ---
 
@@ -11848,7 +11850,7 @@ public readonly awsElasticBlockStore: DaemonsetSpecTemplateSpecVolumeAwsElasticB
 
 aws_elastic_block_store block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#aws_elastic_block_store Daemonset#aws_elastic_block_store}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#aws_elastic_block_store | Daemonset#aws_elastic_block_store}
 
 ---
 
@@ -11862,7 +11864,7 @@ public readonly azureDisk: DaemonsetSpecTemplateSpecVolumeAzureDisk;
 
 azure_disk block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#azure_disk Daemonset#azure_disk}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#azure_disk | Daemonset#azure_disk}
 
 ---
 
@@ -11876,7 +11878,7 @@ public readonly azureFile: DaemonsetSpecTemplateSpecVolumeAzureFile;
 
 azure_file block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#azure_file Daemonset#azure_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#azure_file | Daemonset#azure_file}
 
 ---
 
@@ -11890,7 +11892,7 @@ public readonly cephFs: DaemonsetSpecTemplateSpecVolumeCephFs;
 
 ceph_fs block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#ceph_fs Daemonset#ceph_fs}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#ceph_fs | Daemonset#ceph_fs}
 
 ---
 
@@ -11904,7 +11906,7 @@ public readonly cinder: DaemonsetSpecTemplateSpecVolumeCinder;
 
 cinder block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#cinder Daemonset#cinder}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#cinder | Daemonset#cinder}
 
 ---
 
@@ -11918,7 +11920,7 @@ public readonly configMap: DaemonsetSpecTemplateSpecVolumeConfigMap;
 
 config_map block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#config_map Daemonset#config_map}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#config_map | Daemonset#config_map}
 
 ---
 
@@ -11932,7 +11934,7 @@ public readonly csi: DaemonsetSpecTemplateSpecVolumeCsi;
 
 csi block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#csi Daemonset#csi}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#csi | Daemonset#csi}
 
 ---
 
@@ -11946,7 +11948,7 @@ public readonly downwardApi: DaemonsetSpecTemplateSpecVolumeDownwardApi;
 
 downward_api block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#downward_api Daemonset#downward_api}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#downward_api | Daemonset#downward_api}
 
 ---
 
@@ -11960,7 +11962,7 @@ public readonly emptyDir: DaemonsetSpecTemplateSpecVolumeEmptyDir;
 
 empty_dir block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#empty_dir Daemonset#empty_dir}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#empty_dir | Daemonset#empty_dir}
 
 ---
 
@@ -11974,7 +11976,7 @@ public readonly ephemeral: DaemonsetSpecTemplateSpecVolumeEphemeral;
 
 ephemeral block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#ephemeral Daemonset#ephemeral}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#ephemeral | Daemonset#ephemeral}
 
 ---
 
@@ -11988,7 +11990,7 @@ public readonly fc: DaemonsetSpecTemplateSpecVolumeFc;
 
 fc block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#fc Daemonset#fc}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#fc | Daemonset#fc}
 
 ---
 
@@ -12002,7 +12004,7 @@ public readonly flexVolume: DaemonsetSpecTemplateSpecVolumeFlexVolume;
 
 flex_volume block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#flex_volume Daemonset#flex_volume}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#flex_volume | Daemonset#flex_volume}
 
 ---
 
@@ -12016,7 +12018,7 @@ public readonly flocker: DaemonsetSpecTemplateSpecVolumeFlocker;
 
 flocker block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#flocker Daemonset#flocker}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#flocker | Daemonset#flocker}
 
 ---
 
@@ -12030,7 +12032,7 @@ public readonly gcePersistentDisk: DaemonsetSpecTemplateSpecVolumeGcePersistentD
 
 gce_persistent_disk block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#gce_persistent_disk Daemonset#gce_persistent_disk}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#gce_persistent_disk | Daemonset#gce_persistent_disk}
 
 ---
 
@@ -12044,7 +12046,7 @@ public readonly gitRepo: DaemonsetSpecTemplateSpecVolumeGitRepo;
 
 git_repo block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#git_repo Daemonset#git_repo}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#git_repo | Daemonset#git_repo}
 
 ---
 
@@ -12058,7 +12060,7 @@ public readonly glusterfs: DaemonsetSpecTemplateSpecVolumeGlusterfs;
 
 glusterfs block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#glusterfs Daemonset#glusterfs}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#glusterfs | Daemonset#glusterfs}
 
 ---
 
@@ -12072,7 +12074,7 @@ public readonly hostPath: DaemonsetSpecTemplateSpecVolumeHostPath;
 
 host_path block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#host_path Daemonset#host_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#host_path | Daemonset#host_path}
 
 ---
 
@@ -12086,7 +12088,7 @@ public readonly iscsi: DaemonsetSpecTemplateSpecVolumeIscsi;
 
 iscsi block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#iscsi Daemonset#iscsi}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#iscsi | Daemonset#iscsi}
 
 ---
 
@@ -12100,7 +12102,7 @@ public readonly local: DaemonsetSpecTemplateSpecVolumeLocal;
 
 local block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#local Daemonset#local}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#local | Daemonset#local}
 
 ---
 
@@ -12114,7 +12116,7 @@ public readonly name: string;
 
 Volume's name. Must be a DNS_LABEL and unique within the pod. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#name Daemonset#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#name | Daemonset#name}
 
 ---
 
@@ -12128,7 +12130,7 @@ public readonly nfs: DaemonsetSpecTemplateSpecVolumeNfs;
 
 nfs block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#nfs Daemonset#nfs}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#nfs | Daemonset#nfs}
 
 ---
 
@@ -12142,7 +12144,7 @@ public readonly persistentVolumeClaim: DaemonsetSpecTemplateSpecVolumePersistent
 
 persistent_volume_claim block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#persistent_volume_claim Daemonset#persistent_volume_claim}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#persistent_volume_claim | Daemonset#persistent_volume_claim}
 
 ---
 
@@ -12156,7 +12158,7 @@ public readonly photonPersistentDisk: DaemonsetSpecTemplateSpecVolumePhotonPersi
 
 photon_persistent_disk block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#photon_persistent_disk Daemonset#photon_persistent_disk}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#photon_persistent_disk | Daemonset#photon_persistent_disk}
 
 ---
 
@@ -12170,7 +12172,7 @@ public readonly projected: IResolvable | DaemonsetSpecTemplateSpecVolumeProjecte
 
 projected block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#projected Daemonset#projected}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#projected | Daemonset#projected}
 
 ---
 
@@ -12184,7 +12186,7 @@ public readonly quobyte: DaemonsetSpecTemplateSpecVolumeQuobyte;
 
 quobyte block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#quobyte Daemonset#quobyte}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#quobyte | Daemonset#quobyte}
 
 ---
 
@@ -12198,7 +12200,7 @@ public readonly rbd: DaemonsetSpecTemplateSpecVolumeRbd;
 
 rbd block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#rbd Daemonset#rbd}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#rbd | Daemonset#rbd}
 
 ---
 
@@ -12212,7 +12214,7 @@ public readonly secret: DaemonsetSpecTemplateSpecVolumeSecret;
 
 secret block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#secret Daemonset#secret}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#secret | Daemonset#secret}
 
 ---
 
@@ -12226,7 +12228,7 @@ public readonly vsphereVolume: DaemonsetSpecTemplateSpecVolumeVsphereVolume;
 
 vsphere_volume block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#vsphere_volume Daemonset#vsphere_volume}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#vsphere_volume | Daemonset#vsphere_volume}
 
 ---
 
@@ -12261,7 +12263,7 @@ public readonly volumeId: string;
 
 Unique ID of the persistent disk resource in AWS (Amazon EBS volume). More info: https://kubernetes.io/docs/concepts/storage/volumes#awselasticblockstore.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#volume_id Daemonset#volume_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#volume_id | Daemonset#volume_id}
 
 ---
 
@@ -12277,7 +12279,7 @@ Filesystem type of the volume that you want to mount.
 
 Tip: Ensure that the filesystem type is supported by the host operating system. Examples: "ext4", "xfs", "ntfs". Implicitly inferred to be "ext4" if unspecified. More info: https://kubernetes.io/docs/concepts/storage/volumes#awselasticblockstore
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#fs_type Daemonset#fs_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#fs_type | Daemonset#fs_type}
 
 ---
 
@@ -12293,7 +12295,7 @@ The partition in the volume that you want to mount.
 
 If omitted, the default is to mount by volume name. Examples: For volume /dev/sda1, you specify the partition as "1". Similarly, the volume partition for /dev/sda is "0" (or you can leave the property empty).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#partition Daemonset#partition}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#partition | Daemonset#partition}
 
 ---
 
@@ -12307,7 +12309,7 @@ public readonly readOnly: boolean | IResolvable;
 
 Whether to set the read-only property in VolumeMounts to "true". If omitted, the default is "false". More info: https://kubernetes.io/docs/concepts/storage/volumes#awselasticblockstore.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#read_only Daemonset#read_only}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#read_only | Daemonset#read_only}
 
 ---
 
@@ -12344,7 +12346,7 @@ public readonly cachingMode: string;
 
 Host Caching mode: None, Read Only, Read Write.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#caching_mode Daemonset#caching_mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#caching_mode | Daemonset#caching_mode}
 
 ---
 
@@ -12358,7 +12360,7 @@ public readonly dataDiskUri: string;
 
 The URI the data disk in the blob storage.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#data_disk_uri Daemonset#data_disk_uri}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#data_disk_uri | Daemonset#data_disk_uri}
 
 ---
 
@@ -12372,7 +12374,7 @@ public readonly diskName: string;
 
 The Name of the data disk in the blob storage.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#disk_name Daemonset#disk_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#disk_name | Daemonset#disk_name}
 
 ---
 
@@ -12388,7 +12390,7 @@ Filesystem type to mount.
 
 Must be a filesystem type supported by the host operating system. Ex. "ext4", "xfs", "ntfs". Implicitly inferred to be "ext4" if unspecified.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#fs_type Daemonset#fs_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#fs_type | Daemonset#fs_type}
 
 ---
 
@@ -12402,7 +12404,7 @@ public readonly kind: string;
 
 The type for the data disk. Expected values: Shared, Dedicated, Managed. Defaults to Shared.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#kind Daemonset#kind}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#kind | Daemonset#kind}
 
 ---
 
@@ -12416,7 +12418,7 @@ public readonly readOnly: boolean | IResolvable;
 
 Whether to force the read-only setting in VolumeMounts. Defaults to false (read/write).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#read_only Daemonset#read_only}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#read_only | Daemonset#read_only}
 
 ---
 
@@ -12451,7 +12453,7 @@ public readonly secretName: string;
 
 The name of secret that contains Azure Storage Account Name and Key.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#secret_name Daemonset#secret_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#secret_name | Daemonset#secret_name}
 
 ---
 
@@ -12465,7 +12467,7 @@ public readonly shareName: string;
 
 Share Name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#share_name Daemonset#share_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#share_name | Daemonset#share_name}
 
 ---
 
@@ -12479,7 +12481,7 @@ public readonly readOnly: boolean | IResolvable;
 
 Whether to force the read-only setting in VolumeMounts. Defaults to false (read/write).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#read_only Daemonset#read_only}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#read_only | Daemonset#read_only}
 
 ---
 
@@ -12495,7 +12497,7 @@ The namespace of the secret that contains Azure Storage Account Name and Key.
 
 For Kubernetes up to 1.18.x the default is the same as the Pod. For Kubernetes 1.19.x and later the default is "default" namespace.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#secret_namespace Daemonset#secret_namespace}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#secret_namespace | Daemonset#secret_namespace}
 
 ---
 
@@ -12532,7 +12534,7 @@ public readonly monitors: string[];
 
 Monitors is a collection of Ceph monitors. More info: https://examples.k8s.io/volumes/cephfs/README.md#how-to-use-it.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#monitors Daemonset#monitors}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#monitors | Daemonset#monitors}
 
 ---
 
@@ -12546,7 +12548,7 @@ public readonly path: string;
 
 Used as the mounted root, rather than the full Ceph tree, default is /.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#path Daemonset#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#path | Daemonset#path}
 
 ---
 
@@ -12560,7 +12562,7 @@ public readonly readOnly: boolean | IResolvable;
 
 Whether to force the read-only setting in VolumeMounts. Defaults to `false` (read/write). More info: https://examples.k8s.io/volumes/cephfs/README.md#how-to-use-it.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#read_only Daemonset#read_only}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#read_only | Daemonset#read_only}
 
 ---
 
@@ -12574,7 +12576,7 @@ public readonly secretFile: string;
 
 The path to key ring for User, default is `/etc/ceph/user.secret`. More info: https://examples.k8s.io/volumes/cephfs/README.md#how-to-use-it.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#secret_file Daemonset#secret_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#secret_file | Daemonset#secret_file}
 
 ---
 
@@ -12588,7 +12590,7 @@ public readonly secretRef: DaemonsetSpecTemplateSpecVolumeCephFsSecretRef;
 
 secret_ref block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#secret_ref Daemonset#secret_ref}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#secret_ref | Daemonset#secret_ref}
 
 ---
 
@@ -12602,7 +12604,7 @@ public readonly user: string;
 
 User is the rados user name, default is admin. More info: https://examples.k8s.io/volumes/cephfs/README.md#how-to-use-it.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#user Daemonset#user}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#user | Daemonset#user}
 
 ---
 
@@ -12635,7 +12637,7 @@ public readonly name: string;
 
 Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#name Daemonset#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#name | Daemonset#name}
 
 ---
 
@@ -12649,7 +12651,7 @@ public readonly namespace: string;
 
 Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#namespace Daemonset#namespace}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#namespace | Daemonset#namespace}
 
 ---
 
@@ -12683,7 +12685,7 @@ public readonly volumeId: string;
 
 Volume ID used to identify the volume in Cinder. More info: https://examples.k8s.io/mysql-cinder-pd/README.md.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#volume_id Daemonset#volume_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#volume_id | Daemonset#volume_id}
 
 ---
 
@@ -12699,7 +12701,7 @@ Filesystem type to mount.
 
 Must be a filesystem type supported by the host operating system. Examples: "ext4", "xfs", "ntfs". Implicitly inferred to be "ext4" if unspecified. More info: https://examples.k8s.io/mysql-cinder-pd/README.md
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#fs_type Daemonset#fs_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#fs_type | Daemonset#fs_type}
 
 ---
 
@@ -12713,7 +12715,7 @@ public readonly readOnly: boolean | IResolvable;
 
 Whether to force the read-only setting in VolumeMounts. Defaults to false (read/write). More info: https://examples.k8s.io/mysql-cinder-pd/README.md.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#read_only Daemonset#read_only}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#read_only | Daemonset#read_only}
 
 ---
 
@@ -12750,7 +12752,7 @@ Optional: mode bits to use on created files by default.
 
 Must be a value between 0 and 0777. Defaults to 0644. Directories within the path are not affected by this setting. This might be in conflict with other options that affect the file mode, like fsGroup, and the result can be other mode bits set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#default_mode Daemonset#default_mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#default_mode | Daemonset#default_mode}
 
 ---
 
@@ -12764,7 +12766,7 @@ public readonly items: IResolvable | DaemonsetSpecTemplateSpecVolumeConfigMapIte
 
 items block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#items Daemonset#items}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#items | Daemonset#items}
 
 ---
 
@@ -12778,7 +12780,7 @@ public readonly name: string;
 
 Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#name Daemonset#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#name | Daemonset#name}
 
 ---
 
@@ -12792,7 +12794,7 @@ public readonly optional: boolean | IResolvable;
 
 Optional: Specify whether the ConfigMap or its keys must be defined.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#optional Daemonset#optional}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#optional | Daemonset#optional}
 
 ---
 
@@ -12826,7 +12828,7 @@ public readonly key: string;
 
 The key to project.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#key Daemonset#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#key | Daemonset#key}
 
 ---
 
@@ -12842,7 +12844,7 @@ Optional: mode bits to use on this file, must be a value between 0 and 0777.
 
 If not specified, the volume defaultMode will be used. This might be in conflict with other options that affect the file mode, like fsGroup, and the result can be other mode bits set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#mode Daemonset#mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#mode | Daemonset#mode}
 
 ---
 
@@ -12858,7 +12860,7 @@ The relative path of the file to map the key to.
 
 May not be an absolute path. May not contain the path element '..'. May not start with the string '..'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#path Daemonset#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#path | Daemonset#path}
 
 ---
 
@@ -12894,7 +12896,7 @@ public readonly driver: string;
 
 the name of the volume driver to use. More info: https://kubernetes.io/docs/concepts/storage/volumes/#csi.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#driver Daemonset#driver}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#driver | Daemonset#driver}
 
 ---
 
@@ -12910,7 +12912,7 @@ Filesystem type to mount.
 
 Must be a filesystem type supported by the host operating system. Ex. "ext4", "xfs", "ntfs". Implicitly inferred to be "ext4" if unspecified.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#fs_type Daemonset#fs_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#fs_type | Daemonset#fs_type}
 
 ---
 
@@ -12924,7 +12926,7 @@ public readonly nodePublishSecretRef: DaemonsetSpecTemplateSpecVolumeCsiNodePubl
 
 node_publish_secret_ref block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#node_publish_secret_ref Daemonset#node_publish_secret_ref}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#node_publish_secret_ref | Daemonset#node_publish_secret_ref}
 
 ---
 
@@ -12938,7 +12940,7 @@ public readonly readOnly: boolean | IResolvable;
 
 Whether to set the read-only property in VolumeMounts to "true". If omitted, the default is "false". More info: https://kubernetes.io/docs/concepts/storage/volumes#csi.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#read_only Daemonset#read_only}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#read_only | Daemonset#read_only}
 
 ---
 
@@ -12952,7 +12954,7 @@ public readonly volumeAttributes: {[ key: string ]: string};
 
 Attributes of the volume to publish.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#volume_attributes Daemonset#volume_attributes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#volume_attributes | Daemonset#volume_attributes}
 
 ---
 
@@ -12984,7 +12986,7 @@ public readonly name: string;
 
 Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#name Daemonset#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#name | Daemonset#name}
 
 ---
 
@@ -13019,7 +13021,7 @@ Optional: mode bits to use on created files by default.
 
 Must be a value between 0 and 0777. Defaults to 0644. Directories within the path are not affected by this setting. This might be in conflict with other options that affect the file mode, like fsGroup, and the result can be other mode bits set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#default_mode Daemonset#default_mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#default_mode | Daemonset#default_mode}
 
 ---
 
@@ -13033,7 +13035,7 @@ public readonly items: IResolvable | DaemonsetSpecTemplateSpecVolumeDownwardApiI
 
 items block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#items Daemonset#items}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#items | Daemonset#items}
 
 ---
 
@@ -13068,7 +13070,7 @@ public readonly fieldRef: DaemonsetSpecTemplateSpecVolumeDownwardApiItemsFieldRe
 
 field_ref block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#field_ref Daemonset#field_ref}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#field_ref | Daemonset#field_ref}
 
 ---
 
@@ -13084,7 +13086,7 @@ Path is the relative path name of the file to be created.
 
 Must not be absolute or contain the '..' path. Must be utf-8 encoded. The first item of the relative path must not start with '..'
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#path Daemonset#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#path | Daemonset#path}
 
 ---
 
@@ -13100,7 +13102,7 @@ Optional: mode bits to use on this file, must be a value between 0 and 0777.
 
 If not specified, the volume defaultMode will be used. This might be in conflict with other options that affect the file mode, like fsGroup, and the result can be other mode bits set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#mode Daemonset#mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#mode | Daemonset#mode}
 
 ---
 
@@ -13114,7 +13116,7 @@ public readonly resourceFieldRef: DaemonsetSpecTemplateSpecVolumeDownwardApiItem
 
 resource_field_ref block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#resource_field_ref Daemonset#resource_field_ref}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#resource_field_ref | Daemonset#resource_field_ref}
 
 ---
 
@@ -13147,7 +13149,7 @@ public readonly apiVersion: string;
 
 Version of the schema the FieldPath is written in terms of, defaults to "v1".
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#api_version Daemonset#api_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#api_version | Daemonset#api_version}
 
 ---
 
@@ -13161,7 +13163,7 @@ public readonly fieldPath: string;
 
 Path of the field to select in the specified API version.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#field_path Daemonset#field_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#field_path | Daemonset#field_path}
 
 ---
 
@@ -13179,9 +13181,9 @@ const daemonsetSpecTemplateSpecVolumeDownwardApiItemsResourceFieldRef: daemonset
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecVolumeDownwardApiItemsResourceFieldRef.property.containerName">containerName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#container_name Daemonset#container_name}. |
+| <code><a href="#@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecVolumeDownwardApiItemsResourceFieldRef.property.containerName">containerName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#container_name \| Daemonset#container_name}. |
 | <code><a href="#@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecVolumeDownwardApiItemsResourceFieldRef.property.resource">resource</a></code> | <code>string</code> | Resource to select. |
-| <code><a href="#@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecVolumeDownwardApiItemsResourceFieldRef.property.divisor">divisor</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#divisor Daemonset#divisor}. |
+| <code><a href="#@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecVolumeDownwardApiItemsResourceFieldRef.property.divisor">divisor</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#divisor \| Daemonset#divisor}. |
 
 ---
 
@@ -13193,7 +13195,7 @@ public readonly containerName: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#container_name Daemonset#container_name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#container_name | Daemonset#container_name}.
 
 ---
 
@@ -13207,7 +13209,7 @@ public readonly resource: string;
 
 Resource to select.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#resource Daemonset#resource}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#resource | Daemonset#resource}
 
 ---
 
@@ -13219,7 +13221,7 @@ public readonly divisor: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#divisor Daemonset#divisor}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#divisor | Daemonset#divisor}.
 
 ---
 
@@ -13254,7 +13256,7 @@ What type of storage medium should back this directory.
 
 The default is "" which means to use the node's default medium. Must be one of ["" "Memory" "HugePages" "HugePages-2Mi" "HugePages-1Gi"]. More info: https://kubernetes.io/docs/concepts/storage/volumes#emptydir
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#medium Daemonset#medium}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#medium | Daemonset#medium}
 
 ---
 
@@ -13268,7 +13270,7 @@ public readonly sizeLimit: string;
 
 Total amount of local storage required for this EmptyDir volume.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#size_limit Daemonset#size_limit}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#size_limit | Daemonset#size_limit}
 
 ---
 
@@ -13300,7 +13302,7 @@ public readonly volumeClaimTemplate: DaemonsetSpecTemplateSpecVolumeEphemeralVol
 
 volume_claim_template block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#volume_claim_template Daemonset#volume_claim_template}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#volume_claim_template | Daemonset#volume_claim_template}
 
 ---
 
@@ -13333,7 +13335,7 @@ public readonly spec: DaemonsetSpecTemplateSpecVolumeEphemeralVolumeClaimTemplat
 
 spec block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#spec Daemonset#spec}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#spec | Daemonset#spec}
 
 ---
 
@@ -13347,7 +13349,7 @@ public readonly metadata: DaemonsetSpecTemplateSpecVolumeEphemeralVolumeClaimTem
 
 metadata block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#metadata Daemonset#metadata}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#metadata | Daemonset#metadata}
 
 ---
 
@@ -13382,7 +13384,7 @@ An unstructured key value map stored with the persistent volume claim that may b
 
 More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/annotations/
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#annotations Daemonset#annotations}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#annotations | Daemonset#annotations}
 
 ---
 
@@ -13398,7 +13400,7 @@ Map of string keys and values that can be used to organize and categorize (scope
 
 May match selectors of replication controllers and services. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/labels/
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#labels Daemonset#labels}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#labels | Daemonset#labels}
 
 ---
 
@@ -13435,7 +13437,7 @@ public readonly accessModes: string[];
 
 A set of the desired access modes the volume should have. More info: https://kubernetes.io/docs/concepts/storage/persistent-volumes#access-modes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#access_modes Daemonset#access_modes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#access_modes | Daemonset#access_modes}
 
 ---
 
@@ -13449,7 +13451,7 @@ public readonly resources: DaemonsetSpecTemplateSpecVolumeEphemeralVolumeClaimTe
 
 resources block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#resources Daemonset#resources}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#resources | Daemonset#resources}
 
 ---
 
@@ -13463,7 +13465,7 @@ public readonly selector: DaemonsetSpecTemplateSpecVolumeEphemeralVolumeClaimTem
 
 selector block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#selector Daemonset#selector}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#selector | Daemonset#selector}
 
 ---
 
@@ -13477,7 +13479,7 @@ public readonly storageClassName: string;
 
 Name of the storage class requested by the claim.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#storage_class_name Daemonset#storage_class_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#storage_class_name | Daemonset#storage_class_name}
 
 ---
 
@@ -13491,7 +13493,7 @@ public readonly volumeMode: string;
 
 Defines what type of volume is required by the claim.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#volume_mode Daemonset#volume_mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#volume_mode | Daemonset#volume_mode}
 
 ---
 
@@ -13505,7 +13507,7 @@ public readonly volumeName: string;
 
 The binding reference to the PersistentVolume backing this claim.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#volume_name Daemonset#volume_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#volume_name | Daemonset#volume_name}
 
 ---
 
@@ -13538,7 +13540,7 @@ public readonly limits: {[ key: string ]: string};
 
 Map describing the maximum amount of compute resources allowed. More info: https://kubernetes.io/docs/concepts/configuration/manage-resources-containers/.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#limits Daemonset#limits}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#limits | Daemonset#limits}
 
 ---
 
@@ -13554,7 +13556,7 @@ Map describing the minimum amount of compute resources required.
 
 If this is omitted for a container, it defaults to `limits` if that is explicitly specified, otherwise to an implementation-defined value. More info: https://kubernetes.io/docs/concepts/configuration/manage-resources-containers/
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#requests Daemonset#requests}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#requests | Daemonset#requests}
 
 ---
 
@@ -13587,7 +13589,7 @@ public readonly matchExpressions: IResolvable | DaemonsetSpecTemplateSpecVolumeE
 
 match_expressions block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#match_expressions Daemonset#match_expressions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#match_expressions | Daemonset#match_expressions}
 
 ---
 
@@ -13603,7 +13605,7 @@ A map of {key,value} pairs.
 
 A single {key,value} in the matchLabels map is equivalent to an element of `match_expressions`, whose key field is "key", the operator is "In", and the values array contains only "value". The requirements are ANDed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#match_labels Daemonset#match_labels}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#match_labels | Daemonset#match_labels}
 
 ---
 
@@ -13637,7 +13639,7 @@ public readonly key: string;
 
 The label key that the selector applies to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#key Daemonset#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#key | Daemonset#key}
 
 ---
 
@@ -13651,7 +13653,7 @@ public readonly operator: string;
 
 A key's relationship to a set of values. Valid operators ard `In`, `NotIn`, `Exists` and `DoesNotExist`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#operator Daemonset#operator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#operator | Daemonset#operator}
 
 ---
 
@@ -13667,7 +13669,7 @@ An array of string values.
 
 If the operator is `In` or `NotIn`, the values array must be non-empty. If the operator is `Exists` or `DoesNotExist`, the values array must be empty. This array is replaced during a strategic merge patch.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#values Daemonset#values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#values | Daemonset#values}
 
 ---
 
@@ -13702,7 +13704,7 @@ public readonly lun: number;
 
 FC target lun number.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#lun Daemonset#lun}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#lun | Daemonset#lun}
 
 ---
 
@@ -13716,7 +13718,7 @@ public readonly targetWwNs: string[];
 
 FC target worldwide names (WWNs).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#target_ww_ns Daemonset#target_ww_ns}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#target_ww_ns | Daemonset#target_ww_ns}
 
 ---
 
@@ -13732,7 +13734,7 @@ Filesystem type to mount.
 
 Must be a filesystem type supported by the host operating system. Ex. "ext4", "xfs", "ntfs". Implicitly inferred to be "ext4" if unspecified.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#fs_type Daemonset#fs_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#fs_type | Daemonset#fs_type}
 
 ---
 
@@ -13746,7 +13748,7 @@ public readonly readOnly: boolean | IResolvable;
 
 Whether to force the read-only setting in VolumeMounts. Defaults to false (read/write).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#read_only Daemonset#read_only}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#read_only | Daemonset#read_only}
 
 ---
 
@@ -13782,7 +13784,7 @@ public readonly driver: string;
 
 Driver is the name of the driver to use for this volume.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#driver Daemonset#driver}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#driver | Daemonset#driver}
 
 ---
 
@@ -13798,7 +13800,7 @@ Filesystem type to mount.
 
 Must be a filesystem type supported by the host operating system. Ex. "ext4", "xfs", "ntfs". The default filesystem depends on FlexVolume script.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#fs_type Daemonset#fs_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#fs_type | Daemonset#fs_type}
 
 ---
 
@@ -13812,7 +13814,7 @@ public readonly options: {[ key: string ]: string};
 
 Extra command options if any.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#options Daemonset#options}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#options | Daemonset#options}
 
 ---
 
@@ -13826,7 +13828,7 @@ public readonly readOnly: boolean | IResolvable;
 
 Whether to force the ReadOnly setting in VolumeMounts. Defaults to false (read/write).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#read_only Daemonset#read_only}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#read_only | Daemonset#read_only}
 
 ---
 
@@ -13840,7 +13842,7 @@ public readonly secretRef: DaemonsetSpecTemplateSpecVolumeFlexVolumeSecretRef;
 
 secret_ref block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#secret_ref Daemonset#secret_ref}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#secret_ref | Daemonset#secret_ref}
 
 ---
 
@@ -13873,7 +13875,7 @@ public readonly name: string;
 
 Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#name Daemonset#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#name | Daemonset#name}
 
 ---
 
@@ -13887,7 +13889,7 @@ public readonly namespace: string;
 
 Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#namespace Daemonset#namespace}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#namespace | Daemonset#namespace}
 
 ---
 
@@ -13920,7 +13922,7 @@ public readonly datasetName: string;
 
 Name of the dataset stored as metadata -> name on the dataset for Flocker should be considered as deprecated.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#dataset_name Daemonset#dataset_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#dataset_name | Daemonset#dataset_name}
 
 ---
 
@@ -13934,7 +13936,7 @@ public readonly datasetUuid: string;
 
 UUID of the dataset. This is unique identifier of a Flocker dataset.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#dataset_uuid Daemonset#dataset_uuid}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#dataset_uuid | Daemonset#dataset_uuid}
 
 ---
 
@@ -13969,7 +13971,7 @@ public readonly pdName: string;
 
 Unique name of the PD resource in GCE. Used to identify the disk in GCE. More info: https://kubernetes.io/docs/concepts/storage/volumes#gcepersistentdisk.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#pd_name Daemonset#pd_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#pd_name | Daemonset#pd_name}
 
 ---
 
@@ -13985,7 +13987,7 @@ Filesystem type of the volume that you want to mount.
 
 Tip: Ensure that the filesystem type is supported by the host operating system. Examples: "ext4", "xfs", "ntfs". Implicitly inferred to be "ext4" if unspecified. More info: https://kubernetes.io/docs/concepts/storage/volumes#gcepersistentdisk
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#fs_type Daemonset#fs_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#fs_type | Daemonset#fs_type}
 
 ---
 
@@ -14001,7 +14003,7 @@ The partition in the volume that you want to mount.
 
 If omitted, the default is to mount by volume name. Examples: For volume /dev/sda1, you specify the partition as "1". Similarly, the volume partition for /dev/sda is "0" (or you can leave the property empty). More info: https://kubernetes.io/docs/concepts/storage/volumes#gcepersistentdisk
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#partition Daemonset#partition}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#partition | Daemonset#partition}
 
 ---
 
@@ -14015,7 +14017,7 @@ public readonly readOnly: boolean | IResolvable;
 
 Whether to force the ReadOnly setting in VolumeMounts. Defaults to false. More info: https://kubernetes.io/docs/concepts/storage/volumes#gcepersistentdisk.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#read_only Daemonset#read_only}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#read_only | Daemonset#read_only}
 
 ---
 
@@ -14051,7 +14053,7 @@ Target directory name.
 
 Must not contain or start with '..'. If '.' is supplied, the volume directory will be the git repository. Otherwise, if specified, the volume will contain the git repository in the subdirectory with the given name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#directory Daemonset#directory}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#directory | Daemonset#directory}
 
 ---
 
@@ -14065,7 +14067,7 @@ public readonly repository: string;
 
 Repository URL.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#repository Daemonset#repository}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#repository | Daemonset#repository}
 
 ---
 
@@ -14079,7 +14081,7 @@ public readonly revision: string;
 
 Commit hash for the specified revision.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#revision Daemonset#revision}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#revision | Daemonset#revision}
 
 ---
 
@@ -14113,7 +14115,7 @@ public readonly endpointsName: string;
 
 The endpoint name that details Glusterfs topology. More info: https://examples.k8s.io/volumes/glusterfs/README.md#create-a-pod.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#endpoints_name Daemonset#endpoints_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#endpoints_name | Daemonset#endpoints_name}
 
 ---
 
@@ -14127,7 +14129,7 @@ public readonly path: string;
 
 The Glusterfs volume path. More info: https://examples.k8s.io/volumes/glusterfs/README.md#create-a-pod.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#path Daemonset#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#path | Daemonset#path}
 
 ---
 
@@ -14141,7 +14143,7 @@ public readonly readOnly: boolean | IResolvable;
 
 Whether to force the Glusterfs volume to be mounted with read-only permissions. Defaults to false. More info: https://examples.k8s.io/volumes/glusterfs/README.md#create-a-pod.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#read_only Daemonset#read_only}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#read_only | Daemonset#read_only}
 
 ---
 
@@ -14174,7 +14176,7 @@ public readonly path: string;
 
 Path of the directory on the host. More info: https://kubernetes.io/docs/concepts/storage/volumes#hostpath.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#path Daemonset#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#path | Daemonset#path}
 
 ---
 
@@ -14188,7 +14190,7 @@ public readonly type: string;
 
 Type for HostPath volume. Allowed values are "" (default), DirectoryOrCreate, Directory, FileOrCreate, File, Socket, CharDevice and BlockDevice.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#type Daemonset#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#type | Daemonset#type}
 
 ---
 
@@ -14225,7 +14227,7 @@ public readonly iqn: string;
 
 Target iSCSI Qualified Name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#iqn Daemonset#iqn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#iqn | Daemonset#iqn}
 
 ---
 
@@ -14241,7 +14243,7 @@ iSCSI target portal.
 
 The portal is either an IP or ip_addr:port if the port is other than default (typically TCP ports 860 and 3260).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#target_portal Daemonset#target_portal}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#target_portal | Daemonset#target_portal}
 
 ---
 
@@ -14257,7 +14259,7 @@ Filesystem type of the volume that you want to mount.
 
 Tip: Ensure that the filesystem type is supported by the host operating system. Examples: "ext4", "xfs", "ntfs". Implicitly inferred to be "ext4" if unspecified. More info: https://kubernetes.io/docs/concepts/storage/volumes#iscsi
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#fs_type Daemonset#fs_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#fs_type | Daemonset#fs_type}
 
 ---
 
@@ -14271,7 +14273,7 @@ public readonly iscsiInterface: string;
 
 iSCSI interface name that uses an iSCSI transport. Defaults to 'default' (tcp).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#iscsi_interface Daemonset#iscsi_interface}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#iscsi_interface | Daemonset#iscsi_interface}
 
 ---
 
@@ -14285,7 +14287,7 @@ public readonly lun: number;
 
 iSCSI target lun number.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#lun Daemonset#lun}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#lun | Daemonset#lun}
 
 ---
 
@@ -14299,7 +14301,7 @@ public readonly readOnly: boolean | IResolvable;
 
 Whether to force the read-only setting in VolumeMounts. Defaults to false.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#read_only Daemonset#read_only}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#read_only | Daemonset#read_only}
 
 ---
 
@@ -14331,7 +14333,7 @@ public readonly path: string;
 
 Path of the directory on the host. More info: https://kubernetes.io/docs/concepts/storage/volumes#local.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#path Daemonset#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#path | Daemonset#path}
 
 ---
 
@@ -14365,7 +14367,7 @@ public readonly path: string;
 
 Path that is exported by the NFS server. More info: https://kubernetes.io/docs/concepts/storage/volumes#nfs.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#path Daemonset#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#path | Daemonset#path}
 
 ---
 
@@ -14379,7 +14381,7 @@ public readonly server: string;
 
 Server is the hostname or IP address of the NFS server. More info: https://kubernetes.io/docs/concepts/storage/volumes#nfs.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#server Daemonset#server}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#server | Daemonset#server}
 
 ---
 
@@ -14393,7 +14395,7 @@ public readonly readOnly: boolean | IResolvable;
 
 Whether to force the NFS export to be mounted with read-only permissions. Defaults to false. More info: https://kubernetes.io/docs/concepts/storage/volumes#nfs.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#read_only Daemonset#read_only}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#read_only | Daemonset#read_only}
 
 ---
 
@@ -14426,7 +14428,7 @@ public readonly claimName: string;
 
 ClaimName is the name of a PersistentVolumeClaim in the same.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#claim_name Daemonset#claim_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#claim_name | Daemonset#claim_name}
 
 ---
 
@@ -14440,7 +14442,7 @@ public readonly readOnly: boolean | IResolvable;
 
 Will force the ReadOnly setting in VolumeMounts.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#read_only Daemonset#read_only}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#read_only | Daemonset#read_only}
 
 ---
 
@@ -14473,7 +14475,7 @@ public readonly pdId: string;
 
 ID that identifies Photon Controller persistent disk.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#pd_id Daemonset#pd_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#pd_id | Daemonset#pd_id}
 
 ---
 
@@ -14489,7 +14491,7 @@ Filesystem type to mount.
 
 Must be a filesystem type supported by the host operating system. Ex. "ext4", "xfs", "ntfs". Implicitly inferred to be "ext4" if unspecified.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#fs_type Daemonset#fs_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#fs_type | Daemonset#fs_type}
 
 ---
 
@@ -14522,7 +14524,7 @@ public readonly sources: IResolvable | DaemonsetSpecTemplateSpecVolumeProjectedS
 
 sources block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#sources Daemonset#sources}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#sources | Daemonset#sources}
 
 ---
 
@@ -14538,7 +14540,7 @@ Optional: mode bits to use on created files by default.
 
 Must be a value between 0 and 0777. Defaults to 0644. Directories within the path are not affected by this setting. This might be in conflict with other options that affect the file mode, like fsGroup, and the result can be other mode bits set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#default_mode Daemonset#default_mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#default_mode | Daemonset#default_mode}
 
 ---
 
@@ -14573,7 +14575,7 @@ public readonly configMap: IResolvable | DaemonsetSpecTemplateSpecVolumeProjecte
 
 config_map block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#config_map Daemonset#config_map}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#config_map | Daemonset#config_map}
 
 ---
 
@@ -14587,7 +14589,7 @@ public readonly downwardApi: DaemonsetSpecTemplateSpecVolumeProjectedSourcesDown
 
 downward_api block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#downward_api Daemonset#downward_api}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#downward_api | Daemonset#downward_api}
 
 ---
 
@@ -14601,7 +14603,7 @@ public readonly secret: IResolvable | DaemonsetSpecTemplateSpecVolumeProjectedSo
 
 secret block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#secret Daemonset#secret}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#secret | Daemonset#secret}
 
 ---
 
@@ -14615,7 +14617,7 @@ public readonly serviceAccountToken: DaemonsetSpecTemplateSpecVolumeProjectedSou
 
 service_account_token block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#service_account_token Daemonset#service_account_token}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#service_account_token | Daemonset#service_account_token}
 
 ---
 
@@ -14649,7 +14651,7 @@ public readonly items: IResolvable | DaemonsetSpecTemplateSpecVolumeProjectedSou
 
 items block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#items Daemonset#items}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#items | Daemonset#items}
 
 ---
 
@@ -14663,7 +14665,7 @@ public readonly name: string;
 
 Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#name Daemonset#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#name | Daemonset#name}
 
 ---
 
@@ -14677,7 +14679,7 @@ public readonly optional: boolean | IResolvable;
 
 Optional: Specify whether the ConfigMap or it's keys must be defined.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#optional Daemonset#optional}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#optional | Daemonset#optional}
 
 ---
 
@@ -14711,7 +14713,7 @@ public readonly key: string;
 
 The key to project.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#key Daemonset#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#key | Daemonset#key}
 
 ---
 
@@ -14727,7 +14729,7 @@ Optional: mode bits to use on this file, must be a value between 0 and 0777.
 
 If not specified, the volume defaultMode will be used. This might be in conflict with other options that affect the file mode, like fsGroup, and the result can be other mode bits set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#mode Daemonset#mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#mode | Daemonset#mode}
 
 ---
 
@@ -14743,7 +14745,7 @@ The relative path of the file to map the key to.
 
 May not be an absolute path. May not contain the path element '..'. May not start with the string '..'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#path Daemonset#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#path | Daemonset#path}
 
 ---
 
@@ -14775,7 +14777,7 @@ public readonly items: IResolvable | DaemonsetSpecTemplateSpecVolumeProjectedSou
 
 items block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#items Daemonset#items}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#items | Daemonset#items}
 
 ---
 
@@ -14812,7 +14814,7 @@ Path is the relative path name of the file to be created.
 
 Must not be absolute or contain the '..' path. Must be utf-8 encoded. The first item of the relative path must not start with '..'
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#path Daemonset#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#path | Daemonset#path}
 
 ---
 
@@ -14826,7 +14828,7 @@ public readonly fieldRef: DaemonsetSpecTemplateSpecVolumeProjectedSourcesDownwar
 
 field_ref block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#field_ref Daemonset#field_ref}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#field_ref | Daemonset#field_ref}
 
 ---
 
@@ -14842,7 +14844,7 @@ Mode bits to use on this file, must be a value between 0 and 0777.
 
 If not specified, the volume defaultMode will be used. This might be in conflict with other options that affect the file mode, like fsGroup, and the result can be other mode bits set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#mode Daemonset#mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#mode | Daemonset#mode}
 
 ---
 
@@ -14856,7 +14858,7 @@ public readonly resourceFieldRef: DaemonsetSpecTemplateSpecVolumeProjectedSource
 
 resource_field_ref block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#resource_field_ref Daemonset#resource_field_ref}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#resource_field_ref | Daemonset#resource_field_ref}
 
 ---
 
@@ -14889,7 +14891,7 @@ public readonly apiVersion: string;
 
 Version of the schema the FieldPath is written in terms of, defaults to 'v1'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#api_version Daemonset#api_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#api_version | Daemonset#api_version}
 
 ---
 
@@ -14903,7 +14905,7 @@ public readonly fieldPath: string;
 
 Path of the field to select in the specified API version.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#field_path Daemonset#field_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#field_path | Daemonset#field_path}
 
 ---
 
@@ -14921,9 +14923,9 @@ const daemonsetSpecTemplateSpecVolumeProjectedSourcesDownwardApiItemsResourceFie
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecVolumeProjectedSourcesDownwardApiItemsResourceFieldRef.property.containerName">containerName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#container_name Daemonset#container_name}. |
+| <code><a href="#@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecVolumeProjectedSourcesDownwardApiItemsResourceFieldRef.property.containerName">containerName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#container_name \| Daemonset#container_name}. |
 | <code><a href="#@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecVolumeProjectedSourcesDownwardApiItemsResourceFieldRef.property.resource">resource</a></code> | <code>string</code> | Resource to select. |
-| <code><a href="#@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecVolumeProjectedSourcesDownwardApiItemsResourceFieldRef.property.divisor">divisor</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#divisor Daemonset#divisor}. |
+| <code><a href="#@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecVolumeProjectedSourcesDownwardApiItemsResourceFieldRef.property.divisor">divisor</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#divisor \| Daemonset#divisor}. |
 
 ---
 
@@ -14935,7 +14937,7 @@ public readonly containerName: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#container_name Daemonset#container_name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#container_name | Daemonset#container_name}.
 
 ---
 
@@ -14949,7 +14951,7 @@ public readonly resource: string;
 
 Resource to select.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#resource Daemonset#resource}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#resource | Daemonset#resource}
 
 ---
 
@@ -14961,7 +14963,7 @@ public readonly divisor: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#divisor Daemonset#divisor}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#divisor | Daemonset#divisor}.
 
 ---
 
@@ -14995,7 +14997,7 @@ public readonly items: IResolvable | DaemonsetSpecTemplateSpecVolumeProjectedSou
 
 items block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#items Daemonset#items}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#items | Daemonset#items}
 
 ---
 
@@ -15009,7 +15011,7 @@ public readonly name: string;
 
 Name of the secret in the pod's namespace to use. More info: https://kubernetes.io/docs/concepts/storage/volumes#secrets.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#name Daemonset#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#name | Daemonset#name}
 
 ---
 
@@ -15023,7 +15025,7 @@ public readonly optional: boolean | IResolvable;
 
 Optional: Specify whether the Secret or it's keys must be defined.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#optional Daemonset#optional}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#optional | Daemonset#optional}
 
 ---
 
@@ -15057,7 +15059,7 @@ public readonly key: string;
 
 The key to project.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#key Daemonset#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#key | Daemonset#key}
 
 ---
 
@@ -15073,7 +15075,7 @@ Optional: mode bits to use on this file, must be a value between 0 and 0777.
 
 If not specified, the volume defaultMode will be used. This might be in conflict with other options that affect the file mode, like fsGroup, and the result can be other mode bits set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#mode Daemonset#mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#mode | Daemonset#mode}
 
 ---
 
@@ -15089,7 +15091,7 @@ The relative path of the file to map the key to.
 
 May not be an absolute path. May not contain the path element '..'. May not start with the string '..'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#path Daemonset#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#path | Daemonset#path}
 
 ---
 
@@ -15123,7 +15125,7 @@ public readonly path: string;
 
 Path specifies a relative path to the mount point of the projected volume.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#path Daemonset#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#path | Daemonset#path}
 
 ---
 
@@ -15137,7 +15139,7 @@ public readonly audience: string;
 
 Audience is the intended audience of the token.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#audience Daemonset#audience}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#audience | Daemonset#audience}
 
 ---
 
@@ -15153,7 +15155,7 @@ ExpirationSeconds is the expected duration of validity of the service account to
 
 It defaults to 1 hour and must be at least 10 minutes (600 seconds).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#expiration_seconds Daemonset#expiration_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#expiration_seconds | Daemonset#expiration_seconds}
 
 ---
 
@@ -15189,7 +15191,7 @@ public readonly registry: string;
 
 Registry represents a single or multiple Quobyte Registry services specified as a string as host:port pair (multiple entries are separated with commas) which acts as the central registry for volumes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#registry Daemonset#registry}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#registry | Daemonset#registry}
 
 ---
 
@@ -15203,7 +15205,7 @@ public readonly volume: string;
 
 Volume is a string that references an already created Quobyte volume by name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#volume Daemonset#volume}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#volume | Daemonset#volume}
 
 ---
 
@@ -15217,7 +15219,7 @@ public readonly group: string;
 
 Group to map volume access to Default is no group.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#group Daemonset#group}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#group | Daemonset#group}
 
 ---
 
@@ -15231,7 +15233,7 @@ public readonly readOnly: boolean | IResolvable;
 
 Whether to force the Quobyte volume to be mounted with read-only permissions. Defaults to false.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#read_only Daemonset#read_only}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#read_only | Daemonset#read_only}
 
 ---
 
@@ -15245,7 +15247,7 @@ public readonly user: string;
 
 User to map volume access to Defaults to serivceaccount user.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#user Daemonset#user}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#user | Daemonset#user}
 
 ---
 
@@ -15284,7 +15286,7 @@ public readonly cephMonitors: string[];
 
 A collection of Ceph monitors. More info: https://examples.k8s.io/volumes/rbd/README.md#how-to-use-it.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#ceph_monitors Daemonset#ceph_monitors}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#ceph_monitors | Daemonset#ceph_monitors}
 
 ---
 
@@ -15298,7 +15300,7 @@ public readonly rbdImage: string;
 
 The rados image name. More info: https://examples.k8s.io/volumes/rbd/README.md#how-to-use-it.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#rbd_image Daemonset#rbd_image}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#rbd_image | Daemonset#rbd_image}
 
 ---
 
@@ -15314,7 +15316,7 @@ Filesystem type of the volume that you want to mount.
 
 Tip: Ensure that the filesystem type is supported by the host operating system. Examples: "ext4", "xfs", "ntfs". Implicitly inferred to be "ext4" if unspecified. More info: https://kubernetes.io/docs/concepts/storage/volumes#rbd
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#fs_type Daemonset#fs_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#fs_type | Daemonset#fs_type}
 
 ---
 
@@ -15328,7 +15330,7 @@ public readonly keyring: string;
 
 Keyring is the path to key ring for RBDUser. Default is /etc/ceph/keyring. More info: https://examples.k8s.io/volumes/rbd/README.md#how-to-use-it.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#keyring Daemonset#keyring}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#keyring | Daemonset#keyring}
 
 ---
 
@@ -15342,7 +15344,7 @@ public readonly radosUser: string;
 
 The rados user name. Default is admin. More info: https://examples.k8s.io/volumes/rbd/README.md#how-to-use-it.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#rados_user Daemonset#rados_user}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#rados_user | Daemonset#rados_user}
 
 ---
 
@@ -15356,7 +15358,7 @@ public readonly rbdPool: string;
 
 The rados pool name. Default is rbd. More info: https://examples.k8s.io/volumes/rbd/README.md#how-to-use-it.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#rbd_pool Daemonset#rbd_pool}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#rbd_pool | Daemonset#rbd_pool}
 
 ---
 
@@ -15370,7 +15372,7 @@ public readonly readOnly: boolean | IResolvable;
 
 Whether to force the read-only setting in VolumeMounts. Defaults to false. More info: https://examples.k8s.io/volumes/rbd/README.md#how-to-use-it.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#read_only Daemonset#read_only}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#read_only | Daemonset#read_only}
 
 ---
 
@@ -15384,7 +15386,7 @@ public readonly secretRef: DaemonsetSpecTemplateSpecVolumeRbdSecretRef;
 
 secret_ref block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#secret_ref Daemonset#secret_ref}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#secret_ref | Daemonset#secret_ref}
 
 ---
 
@@ -15417,7 +15419,7 @@ public readonly name: string;
 
 Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#name Daemonset#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#name | Daemonset#name}
 
 ---
 
@@ -15431,7 +15433,7 @@ public readonly namespace: string;
 
 Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#namespace Daemonset#namespace}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#namespace | Daemonset#namespace}
 
 ---
 
@@ -15468,7 +15470,7 @@ Optional: mode bits to use on created files by default.
 
 Must be a value between 0 and 0777. Defaults to 0644. Directories within the path are not affected by this setting. This might be in conflict with other options that affect the file mode, like fsGroup, and the result can be other mode bits set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#default_mode Daemonset#default_mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#default_mode | Daemonset#default_mode}
 
 ---
 
@@ -15482,7 +15484,7 @@ public readonly items: IResolvable | DaemonsetSpecTemplateSpecVolumeSecretItems[
 
 items block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#items Daemonset#items}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#items | Daemonset#items}
 
 ---
 
@@ -15496,7 +15498,7 @@ public readonly optional: boolean | IResolvable;
 
 Optional: Specify whether the Secret or its keys must be defined.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#optional Daemonset#optional}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#optional | Daemonset#optional}
 
 ---
 
@@ -15510,7 +15512,7 @@ public readonly secretName: string;
 
 Name of the secret in the pod's namespace to use. More info: https://kubernetes.io/docs/concepts/storage/volumes#secrets.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#secret_name Daemonset#secret_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#secret_name | Daemonset#secret_name}
 
 ---
 
@@ -15544,7 +15546,7 @@ public readonly key: string;
 
 The key to project.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#key Daemonset#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#key | Daemonset#key}
 
 ---
 
@@ -15560,7 +15562,7 @@ Optional: mode bits to use on this file, must be a value between 0 and 0777.
 
 If not specified, the volume defaultMode will be used. This might be in conflict with other options that affect the file mode, like fsGroup, and the result can be other mode bits set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#mode Daemonset#mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#mode | Daemonset#mode}
 
 ---
 
@@ -15576,7 +15578,7 @@ The relative path of the file to map the key to.
 
 May not be an absolute path. May not contain the path element '..'. May not start with the string '..'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#path Daemonset#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#path | Daemonset#path}
 
 ---
 
@@ -15609,7 +15611,7 @@ public readonly volumePath: string;
 
 Path that identifies vSphere volume vmdk.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#volume_path Daemonset#volume_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#volume_path | Daemonset#volume_path}
 
 ---
 
@@ -15625,7 +15627,7 @@ Filesystem type to mount.
 
 Must be a filesystem type supported by the host operating system. Ex. "ext4", "xfs", "ntfs". Implicitly inferred to be "ext4" if unspecified.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#fs_type Daemonset#fs_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#fs_type | Daemonset#fs_type}
 
 ---
 
@@ -15643,9 +15645,9 @@ const daemonsetTimeouts: daemonset.DaemonsetTimeouts = { ... }
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-kubernetes.daemonset.DaemonsetTimeouts.property.create">create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#create Daemonset#create}. |
-| <code><a href="#@cdktn/provider-kubernetes.daemonset.DaemonsetTimeouts.property.delete">delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#delete Daemonset#delete}. |
-| <code><a href="#@cdktn/provider-kubernetes.daemonset.DaemonsetTimeouts.property.update">update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#update Daemonset#update}. |
+| <code><a href="#@cdktn/provider-kubernetes.daemonset.DaemonsetTimeouts.property.create">create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#create \| Daemonset#create}. |
+| <code><a href="#@cdktn/provider-kubernetes.daemonset.DaemonsetTimeouts.property.delete">delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#delete \| Daemonset#delete}. |
+| <code><a href="#@cdktn/provider-kubernetes.daemonset.DaemonsetTimeouts.property.update">update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#update \| Daemonset#update}. |
 
 ---
 
@@ -15657,7 +15659,7 @@ public readonly create: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#create Daemonset#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#create | Daemonset#create}.
 
 ---
 
@@ -15669,7 +15671,7 @@ public readonly delete: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#delete Daemonset#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#delete | Daemonset#delete}.
 
 ---
 
@@ -15681,13 +15683,15 @@ public readonly update: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#update Daemonset#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/daemonset#update | Daemonset#update}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DaemonsetMetadataOutputReference <a name="DaemonsetMetadataOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetMetadataOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetMetadataOutputReference.Initializer"></a>
 
@@ -16116,6 +16120,8 @@ public readonly internalValue: DaemonsetMetadata;
 
 ### DaemonsetSpecOutputReference <a name="DaemonsetSpecOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecOutputReference.Initializer"></a>
 
 ```typescript
@@ -16542,6 +16548,8 @@ public readonly internalValue: DaemonsetSpec;
 
 ### DaemonsetSpecSelectorMatchExpressionsList <a name="DaemonsetSpecSelectorMatchExpressionsList" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecSelectorMatchExpressionsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecSelectorMatchExpressionsList.Initializer"></a>
 
 ```typescript
@@ -16701,6 +16709,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecSelectorMatchExpressio
 
 
 ### DaemonsetSpecSelectorMatchExpressionsOutputReference <a name="DaemonsetSpecSelectorMatchExpressionsOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecSelectorMatchExpressionsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecSelectorMatchExpressionsOutputReference.Initializer"></a>
 
@@ -17056,6 +17066,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecSelectorMatchExpressio
 
 ### DaemonsetSpecSelectorOutputReference <a name="DaemonsetSpecSelectorOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecSelectorOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecSelectorOutputReference.Initializer"></a>
 
 ```typescript
@@ -17375,6 +17387,8 @@ public readonly internalValue: DaemonsetSpecSelector;
 
 
 ### DaemonsetSpecStrategyOutputReference <a name="DaemonsetSpecStrategyOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecStrategyOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecStrategyOutputReference.Initializer"></a>
 
@@ -17696,6 +17710,8 @@ public readonly internalValue: DaemonsetSpecStrategy;
 
 ### DaemonsetSpecStrategyRollingUpdateOutputReference <a name="DaemonsetSpecStrategyRollingUpdateOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecStrategyRollingUpdateOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecStrategyRollingUpdateOutputReference.Initializer"></a>
 
 ```typescript
@@ -18002,6 +18018,8 @@ public readonly internalValue: DaemonsetSpecStrategyRollingUpdate;
 
 
 ### DaemonsetSpecTemplateMetadataOutputReference <a name="DaemonsetSpecTemplateMetadataOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateMetadataOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateMetadataOutputReference.Initializer"></a>
 
@@ -18430,6 +18448,8 @@ public readonly internalValue: DaemonsetSpecTemplateMetadata;
 
 ### DaemonsetSpecTemplateOutputReference <a name="DaemonsetSpecTemplateOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateOutputReference.Initializer"></a>
 
 ```typescript
@@ -18755,6 +18775,8 @@ public readonly internalValue: DaemonsetSpecTemplate;
 
 
 ### DaemonsetSpecTemplateSpecAffinityNodeAffinityOutputReference <a name="DaemonsetSpecTemplateSpecAffinityNodeAffinityOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecAffinityNodeAffinityOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecAffinityNodeAffinityOutputReference.Initializer"></a>
 
@@ -19089,6 +19111,8 @@ public readonly internalValue: DaemonsetSpecTemplateSpecAffinityNodeAffinity;
 
 ### DaemonsetSpecTemplateSpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionList <a name="DaemonsetSpecTemplateSpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionList" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionList.Initializer"></a>
 
 ```typescript
@@ -19248,6 +19272,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecAffinityNo
 
 
 ### DaemonsetSpecTemplateSpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionOutputReference <a name="DaemonsetSpecTemplateSpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionOutputReference.Initializer"></a>
 
@@ -19573,6 +19599,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecAffinityNo
 
 ### DaemonsetSpecTemplateSpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceMatchExpressionsList <a name="DaemonsetSpecTemplateSpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceMatchExpressionsList" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceMatchExpressionsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceMatchExpressionsList.Initializer"></a>
 
 ```typescript
@@ -19732,6 +19760,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecAffinityNo
 
 
 ### DaemonsetSpecTemplateSpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceMatchExpressionsOutputReference <a name="DaemonsetSpecTemplateSpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceMatchExpressionsOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceMatchExpressionsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceMatchExpressionsOutputReference.Initializer"></a>
 
@@ -20087,6 +20117,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecAffinityNo
 
 ### DaemonsetSpecTemplateSpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceMatchFieldsList <a name="DaemonsetSpecTemplateSpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceMatchFieldsList" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceMatchFieldsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceMatchFieldsList.Initializer"></a>
 
 ```typescript
@@ -20246,6 +20278,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecAffinityNo
 
 
 ### DaemonsetSpecTemplateSpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceMatchFieldsOutputReference <a name="DaemonsetSpecTemplateSpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceMatchFieldsOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceMatchFieldsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceMatchFieldsOutputReference.Initializer"></a>
 
@@ -20587,6 +20621,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecAffinityNo
 
 ### DaemonsetSpecTemplateSpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceOutputReference <a name="DaemonsetSpecTemplateSpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceOutputReference.Initializer"></a>
 
 ```typescript
@@ -20920,6 +20956,8 @@ public readonly internalValue: DaemonsetSpecTemplateSpecAffinityNodeAffinityPref
 
 ### DaemonsetSpecTemplateSpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermList <a name="DaemonsetSpecTemplateSpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermList" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermList.Initializer"></a>
 
 ```typescript
@@ -21080,6 +21118,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecAffinityNo
 
 ### DaemonsetSpecTemplateSpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermMatchExpressionsList <a name="DaemonsetSpecTemplateSpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermMatchExpressionsList" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermMatchExpressionsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermMatchExpressionsList.Initializer"></a>
 
 ```typescript
@@ -21239,6 +21279,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecAffinityNo
 
 
 ### DaemonsetSpecTemplateSpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermMatchExpressionsOutputReference <a name="DaemonsetSpecTemplateSpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermMatchExpressionsOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermMatchExpressionsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermMatchExpressionsOutputReference.Initializer"></a>
 
@@ -21594,6 +21636,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecAffinityNo
 
 ### DaemonsetSpecTemplateSpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermMatchFieldsList <a name="DaemonsetSpecTemplateSpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermMatchFieldsList" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermMatchFieldsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermMatchFieldsList.Initializer"></a>
 
 ```typescript
@@ -21753,6 +21797,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecAffinityNo
 
 
 ### DaemonsetSpecTemplateSpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermMatchFieldsOutputReference <a name="DaemonsetSpecTemplateSpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermMatchFieldsOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermMatchFieldsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermMatchFieldsOutputReference.Initializer"></a>
 
@@ -22093,6 +22139,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecAffinityNo
 
 
 ### DaemonsetSpecTemplateSpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermOutputReference <a name="DaemonsetSpecTemplateSpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermOutputReference.Initializer"></a>
 
@@ -22445,6 +22493,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecAffinityNo
 
 ### DaemonsetSpecTemplateSpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionOutputReference <a name="DaemonsetSpecTemplateSpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionOutputReference.Initializer"></a>
 
 ```typescript
@@ -22735,6 +22785,8 @@ public readonly internalValue: DaemonsetSpecTemplateSpecAffinityNodeAffinityRequ
 
 
 ### DaemonsetSpecTemplateSpecAffinityOutputReference <a name="DaemonsetSpecTemplateSpecAffinityOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecAffinityOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecAffinityOutputReference.Initializer"></a>
 
@@ -23111,6 +23163,8 @@ public readonly internalValue: DaemonsetSpecTemplateSpecAffinity;
 
 ### DaemonsetSpecTemplateSpecAffinityPodAffinityOutputReference <a name="DaemonsetSpecTemplateSpecAffinityPodAffinityOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecAffinityPodAffinityOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecAffinityPodAffinityOutputReference.Initializer"></a>
 
 ```typescript
@@ -23444,6 +23498,8 @@ public readonly internalValue: DaemonsetSpecTemplateSpecAffinityPodAffinity;
 
 ### DaemonsetSpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionList <a name="DaemonsetSpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionList" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionList.Initializer"></a>
 
 ```typescript
@@ -23603,6 +23659,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecAffinityPo
 
 
 ### DaemonsetSpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionOutputReference <a name="DaemonsetSpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionOutputReference.Initializer"></a>
 
@@ -23928,6 +23986,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecAffinityPo
 
 ### DaemonsetSpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorList <a name="DaemonsetSpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorList" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorList.Initializer"></a>
 
 ```typescript
@@ -24088,6 +24148,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecAffinityPo
 
 ### DaemonsetSpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorMatchExpressionsList <a name="DaemonsetSpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorMatchExpressionsList" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorMatchExpressionsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorMatchExpressionsList.Initializer"></a>
 
 ```typescript
@@ -24247,6 +24309,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecAffinityPo
 
 
 ### DaemonsetSpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorMatchExpressionsOutputReference <a name="DaemonsetSpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorMatchExpressionsOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorMatchExpressionsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorMatchExpressionsOutputReference.Initializer"></a>
 
@@ -24602,6 +24666,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecAffinityPo
 
 ### DaemonsetSpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorOutputReference <a name="DaemonsetSpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorOutputReference.Initializer"></a>
 
 ```typescript
@@ -24940,6 +25006,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecAffinityPo
 
 ### DaemonsetSpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorList <a name="DaemonsetSpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorList" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorList.Initializer"></a>
 
 ```typescript
@@ -25100,6 +25168,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecAffinityPo
 
 ### DaemonsetSpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorMatchExpressionsList <a name="DaemonsetSpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorMatchExpressionsList" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorMatchExpressionsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorMatchExpressionsList.Initializer"></a>
 
 ```typescript
@@ -25259,6 +25329,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecAffinityPo
 
 
 ### DaemonsetSpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorMatchExpressionsOutputReference <a name="DaemonsetSpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorMatchExpressionsOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorMatchExpressionsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorMatchExpressionsOutputReference.Initializer"></a>
 
@@ -25614,6 +25686,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecAffinityPo
 
 ### DaemonsetSpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorOutputReference <a name="DaemonsetSpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorOutputReference.Initializer"></a>
 
 ```typescript
@@ -25951,6 +26025,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecAffinityPo
 
 
 ### DaemonsetSpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermOutputReference <a name="DaemonsetSpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermOutputReference.Initializer"></a>
 
@@ -26336,6 +26412,8 @@ public readonly internalValue: DaemonsetSpecTemplateSpecAffinityPodAffinityPrefe
 
 ### DaemonsetSpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorList <a name="DaemonsetSpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorList" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorList.Initializer"></a>
 
 ```typescript
@@ -26496,6 +26574,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecAffinityPo
 
 ### DaemonsetSpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorMatchExpressionsList <a name="DaemonsetSpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorMatchExpressionsList" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorMatchExpressionsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorMatchExpressionsList.Initializer"></a>
 
 ```typescript
@@ -26655,6 +26735,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecAffinityPo
 
 
 ### DaemonsetSpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorMatchExpressionsOutputReference <a name="DaemonsetSpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorMatchExpressionsOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorMatchExpressionsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorMatchExpressionsOutputReference.Initializer"></a>
 
@@ -27010,6 +27092,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecAffinityPo
 
 ### DaemonsetSpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorOutputReference <a name="DaemonsetSpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorOutputReference.Initializer"></a>
 
 ```typescript
@@ -27348,6 +27432,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecAffinityPo
 
 ### DaemonsetSpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionList <a name="DaemonsetSpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionList" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionList.Initializer"></a>
 
 ```typescript
@@ -27507,6 +27593,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecAffinityPo
 
 
 ### DaemonsetSpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorList <a name="DaemonsetSpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorList" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorList.Initializer"></a>
 
@@ -27668,6 +27756,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecAffinityPo
 
 ### DaemonsetSpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorMatchExpressionsList <a name="DaemonsetSpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorMatchExpressionsList" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorMatchExpressionsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorMatchExpressionsList.Initializer"></a>
 
 ```typescript
@@ -27827,6 +27917,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecAffinityPo
 
 
 ### DaemonsetSpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorMatchExpressionsOutputReference <a name="DaemonsetSpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorMatchExpressionsOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorMatchExpressionsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorMatchExpressionsOutputReference.Initializer"></a>
 
@@ -28182,6 +28274,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecAffinityPo
 
 ### DaemonsetSpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorOutputReference <a name="DaemonsetSpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorOutputReference.Initializer"></a>
 
 ```typescript
@@ -28519,6 +28613,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecAffinityPo
 
 
 ### DaemonsetSpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionOutputReference <a name="DaemonsetSpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionOutputReference.Initializer"></a>
 
@@ -28922,6 +29018,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecAffinityPo
 
 ### DaemonsetSpecTemplateSpecAffinityPodAntiAffinityOutputReference <a name="DaemonsetSpecTemplateSpecAffinityPodAntiAffinityOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecAffinityPodAntiAffinityOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecAffinityPodAntiAffinityOutputReference.Initializer"></a>
 
 ```typescript
@@ -29255,6 +29353,8 @@ public readonly internalValue: DaemonsetSpecTemplateSpecAffinityPodAntiAffinity;
 
 ### DaemonsetSpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionList <a name="DaemonsetSpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionList" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionList.Initializer"></a>
 
 ```typescript
@@ -29414,6 +29514,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecAffinityPo
 
 
 ### DaemonsetSpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionOutputReference <a name="DaemonsetSpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionOutputReference.Initializer"></a>
 
@@ -29739,6 +29841,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecAffinityPo
 
 ### DaemonsetSpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorList <a name="DaemonsetSpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorList" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorList.Initializer"></a>
 
 ```typescript
@@ -29899,6 +30003,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecAffinityPo
 
 ### DaemonsetSpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorMatchExpressionsList <a name="DaemonsetSpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorMatchExpressionsList" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorMatchExpressionsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorMatchExpressionsList.Initializer"></a>
 
 ```typescript
@@ -30058,6 +30164,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecAffinityPo
 
 
 ### DaemonsetSpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorMatchExpressionsOutputReference <a name="DaemonsetSpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorMatchExpressionsOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorMatchExpressionsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorMatchExpressionsOutputReference.Initializer"></a>
 
@@ -30413,6 +30521,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecAffinityPo
 
 ### DaemonsetSpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorOutputReference <a name="DaemonsetSpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorOutputReference.Initializer"></a>
 
 ```typescript
@@ -30751,6 +30861,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecAffinityPo
 
 ### DaemonsetSpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorList <a name="DaemonsetSpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorList" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorList.Initializer"></a>
 
 ```typescript
@@ -30911,6 +31023,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecAffinityPo
 
 ### DaemonsetSpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorMatchExpressionsList <a name="DaemonsetSpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorMatchExpressionsList" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorMatchExpressionsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorMatchExpressionsList.Initializer"></a>
 
 ```typescript
@@ -31070,6 +31184,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecAffinityPo
 
 
 ### DaemonsetSpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorMatchExpressionsOutputReference <a name="DaemonsetSpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorMatchExpressionsOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorMatchExpressionsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorMatchExpressionsOutputReference.Initializer"></a>
 
@@ -31425,6 +31541,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecAffinityPo
 
 ### DaemonsetSpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorOutputReference <a name="DaemonsetSpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorOutputReference.Initializer"></a>
 
 ```typescript
@@ -31762,6 +31880,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecAffinityPo
 
 
 ### DaemonsetSpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermOutputReference <a name="DaemonsetSpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermOutputReference.Initializer"></a>
 
@@ -32147,6 +32267,8 @@ public readonly internalValue: DaemonsetSpecTemplateSpecAffinityPodAntiAffinityP
 
 ### DaemonsetSpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorList <a name="DaemonsetSpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorList" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorList.Initializer"></a>
 
 ```typescript
@@ -32307,6 +32429,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecAffinityPo
 
 ### DaemonsetSpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorMatchExpressionsList <a name="DaemonsetSpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorMatchExpressionsList" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorMatchExpressionsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorMatchExpressionsList.Initializer"></a>
 
 ```typescript
@@ -32466,6 +32590,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecAffinityPo
 
 
 ### DaemonsetSpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorMatchExpressionsOutputReference <a name="DaemonsetSpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorMatchExpressionsOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorMatchExpressionsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorMatchExpressionsOutputReference.Initializer"></a>
 
@@ -32821,6 +32947,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecAffinityPo
 
 ### DaemonsetSpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorOutputReference <a name="DaemonsetSpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorOutputReference.Initializer"></a>
 
 ```typescript
@@ -33159,6 +33287,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecAffinityPo
 
 ### DaemonsetSpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionList <a name="DaemonsetSpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionList" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionList.Initializer"></a>
 
 ```typescript
@@ -33318,6 +33448,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecAffinityPo
 
 
 ### DaemonsetSpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorList <a name="DaemonsetSpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorList" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorList.Initializer"></a>
 
@@ -33479,6 +33611,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecAffinityPo
 
 ### DaemonsetSpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorMatchExpressionsList <a name="DaemonsetSpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorMatchExpressionsList" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorMatchExpressionsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorMatchExpressionsList.Initializer"></a>
 
 ```typescript
@@ -33638,6 +33772,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecAffinityPo
 
 
 ### DaemonsetSpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorMatchExpressionsOutputReference <a name="DaemonsetSpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorMatchExpressionsOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorMatchExpressionsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorMatchExpressionsOutputReference.Initializer"></a>
 
@@ -33993,6 +34129,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecAffinityPo
 
 ### DaemonsetSpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorOutputReference <a name="DaemonsetSpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorOutputReference.Initializer"></a>
 
 ```typescript
@@ -34330,6 +34468,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecAffinityPo
 
 
 ### DaemonsetSpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionOutputReference <a name="DaemonsetSpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionOutputReference.Initializer"></a>
 
@@ -34733,6 +34873,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecAffinityPo
 
 ### DaemonsetSpecTemplateSpecContainerEnvFromConfigMapRefOutputReference <a name="DaemonsetSpecTemplateSpecContainerEnvFromConfigMapRefOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerEnvFromConfigMapRefOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerEnvFromConfigMapRefOutputReference.Initializer"></a>
 
 ```typescript
@@ -35033,6 +35175,8 @@ public readonly internalValue: DaemonsetSpecTemplateSpecContainerEnvFromConfigMa
 
 ### DaemonsetSpecTemplateSpecContainerEnvFromList <a name="DaemonsetSpecTemplateSpecContainerEnvFromList" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerEnvFromList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerEnvFromList.Initializer"></a>
 
 ```typescript
@@ -35192,6 +35336,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecContainerE
 
 
 ### DaemonsetSpecTemplateSpecContainerEnvFromOutputReference <a name="DaemonsetSpecTemplateSpecContainerEnvFromOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerEnvFromOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerEnvFromOutputReference.Initializer"></a>
 
@@ -35573,6 +35719,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecContainerE
 
 ### DaemonsetSpecTemplateSpecContainerEnvFromSecretRefOutputReference <a name="DaemonsetSpecTemplateSpecContainerEnvFromSecretRefOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerEnvFromSecretRefOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerEnvFromSecretRefOutputReference.Initializer"></a>
 
 ```typescript
@@ -35873,6 +36021,8 @@ public readonly internalValue: DaemonsetSpecTemplateSpecContainerEnvFromSecretRe
 
 ### DaemonsetSpecTemplateSpecContainerEnvList <a name="DaemonsetSpecTemplateSpecContainerEnvList" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerEnvList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerEnvList.Initializer"></a>
 
 ```typescript
@@ -36032,6 +36182,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecContainerE
 
 
 ### DaemonsetSpecTemplateSpecContainerEnvOutputReference <a name="DaemonsetSpecTemplateSpecContainerEnvOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerEnvOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerEnvOutputReference.Initializer"></a>
 
@@ -36393,6 +36545,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecContainerE
 
 ### DaemonsetSpecTemplateSpecContainerEnvValueFromConfigMapKeyRefOutputReference <a name="DaemonsetSpecTemplateSpecContainerEnvValueFromConfigMapKeyRefOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerEnvValueFromConfigMapKeyRefOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerEnvValueFromConfigMapKeyRefOutputReference.Initializer"></a>
 
 ```typescript
@@ -36729,6 +36883,8 @@ public readonly internalValue: DaemonsetSpecTemplateSpecContainerEnvValueFromCon
 
 ### DaemonsetSpecTemplateSpecContainerEnvValueFromFieldRefOutputReference <a name="DaemonsetSpecTemplateSpecContainerEnvValueFromFieldRefOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerEnvValueFromFieldRefOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerEnvValueFromFieldRefOutputReference.Initializer"></a>
 
 ```typescript
@@ -37035,6 +37191,8 @@ public readonly internalValue: DaemonsetSpecTemplateSpecContainerEnvValueFromFie
 
 
 ### DaemonsetSpecTemplateSpecContainerEnvValueFromOutputReference <a name="DaemonsetSpecTemplateSpecContainerEnvValueFromOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerEnvValueFromOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerEnvValueFromOutputReference.Initializer"></a>
 
@@ -37453,6 +37611,8 @@ public readonly internalValue: DaemonsetSpecTemplateSpecContainerEnvValueFrom;
 
 ### DaemonsetSpecTemplateSpecContainerEnvValueFromResourceFieldRefOutputReference <a name="DaemonsetSpecTemplateSpecContainerEnvValueFromResourceFieldRefOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerEnvValueFromResourceFieldRefOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerEnvValueFromResourceFieldRefOutputReference.Initializer"></a>
 
 ```typescript
@@ -37781,6 +37941,8 @@ public readonly internalValue: DaemonsetSpecTemplateSpecContainerEnvValueFromRes
 
 
 ### DaemonsetSpecTemplateSpecContainerEnvValueFromSecretKeyRefOutputReference <a name="DaemonsetSpecTemplateSpecContainerEnvValueFromSecretKeyRefOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerEnvValueFromSecretKeyRefOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerEnvValueFromSecretKeyRefOutputReference.Initializer"></a>
 
@@ -38118,6 +38280,8 @@ public readonly internalValue: DaemonsetSpecTemplateSpecContainerEnvValueFromSec
 
 ### DaemonsetSpecTemplateSpecContainerLifecycleOutputReference <a name="DaemonsetSpecTemplateSpecContainerLifecycleOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerLifecycleOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerLifecycleOutputReference.Initializer"></a>
 
 ```typescript
@@ -38451,6 +38615,8 @@ public readonly internalValue: DaemonsetSpecTemplateSpecContainerLifecycle;
 
 ### DaemonsetSpecTemplateSpecContainerLifecyclePostStartExecOutputReference <a name="DaemonsetSpecTemplateSpecContainerLifecyclePostStartExecOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerLifecyclePostStartExecOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerLifecyclePostStartExecOutputReference.Initializer"></a>
 
 ```typescript
@@ -38729,6 +38895,8 @@ public readonly internalValue: DaemonsetSpecTemplateSpecContainerLifecyclePostSt
 
 ### DaemonsetSpecTemplateSpecContainerLifecyclePostStartHttpGetHttpHeaderList <a name="DaemonsetSpecTemplateSpecContainerLifecyclePostStartHttpGetHttpHeaderList" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerLifecyclePostStartHttpGetHttpHeaderList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerLifecyclePostStartHttpGetHttpHeaderList.Initializer"></a>
 
 ```typescript
@@ -38888,6 +39056,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecContainerL
 
 
 ### DaemonsetSpecTemplateSpecContainerLifecyclePostStartHttpGetHttpHeaderOutputReference <a name="DaemonsetSpecTemplateSpecContainerLifecyclePostStartHttpGetHttpHeaderOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerLifecyclePostStartHttpGetHttpHeaderOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerLifecyclePostStartHttpGetHttpHeaderOutputReference.Initializer"></a>
 
@@ -39213,6 +39383,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecContainerL
 
 
 ### DaemonsetSpecTemplateSpecContainerLifecyclePostStartHttpGetOutputReference <a name="DaemonsetSpecTemplateSpecContainerLifecyclePostStartHttpGetOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerLifecyclePostStartHttpGetOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerLifecyclePostStartHttpGetOutputReference.Initializer"></a>
 
@@ -39621,6 +39793,8 @@ public readonly internalValue: DaemonsetSpecTemplateSpecContainerLifecyclePostSt
 
 ### DaemonsetSpecTemplateSpecContainerLifecyclePostStartList <a name="DaemonsetSpecTemplateSpecContainerLifecyclePostStartList" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerLifecyclePostStartList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerLifecyclePostStartList.Initializer"></a>
 
 ```typescript
@@ -39780,6 +39954,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecContainerL
 
 
 ### DaemonsetSpecTemplateSpecContainerLifecyclePostStartOutputReference <a name="DaemonsetSpecTemplateSpecContainerLifecyclePostStartOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerLifecyclePostStartOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerLifecyclePostStartOutputReference.Initializer"></a>
 
@@ -40174,6 +40350,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecContainerL
 
 ### DaemonsetSpecTemplateSpecContainerLifecyclePostStartTcpSocketList <a name="DaemonsetSpecTemplateSpecContainerLifecyclePostStartTcpSocketList" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerLifecyclePostStartTcpSocketList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerLifecyclePostStartTcpSocketList.Initializer"></a>
 
 ```typescript
@@ -40333,6 +40511,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecContainerL
 
 
 ### DaemonsetSpecTemplateSpecContainerLifecyclePostStartTcpSocketOutputReference <a name="DaemonsetSpecTemplateSpecContainerLifecyclePostStartTcpSocketOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerLifecyclePostStartTcpSocketOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerLifecyclePostStartTcpSocketOutputReference.Initializer"></a>
 
@@ -40623,6 +40803,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecContainerL
 
 ### DaemonsetSpecTemplateSpecContainerLifecyclePreStopExecOutputReference <a name="DaemonsetSpecTemplateSpecContainerLifecyclePreStopExecOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerLifecyclePreStopExecOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerLifecyclePreStopExecOutputReference.Initializer"></a>
 
 ```typescript
@@ -40901,6 +41083,8 @@ public readonly internalValue: DaemonsetSpecTemplateSpecContainerLifecyclePreSto
 
 ### DaemonsetSpecTemplateSpecContainerLifecyclePreStopHttpGetHttpHeaderList <a name="DaemonsetSpecTemplateSpecContainerLifecyclePreStopHttpGetHttpHeaderList" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerLifecyclePreStopHttpGetHttpHeaderList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerLifecyclePreStopHttpGetHttpHeaderList.Initializer"></a>
 
 ```typescript
@@ -41060,6 +41244,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecContainerL
 
 
 ### DaemonsetSpecTemplateSpecContainerLifecyclePreStopHttpGetHttpHeaderOutputReference <a name="DaemonsetSpecTemplateSpecContainerLifecyclePreStopHttpGetHttpHeaderOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerLifecyclePreStopHttpGetHttpHeaderOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerLifecyclePreStopHttpGetHttpHeaderOutputReference.Initializer"></a>
 
@@ -41385,6 +41571,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecContainerL
 
 
 ### DaemonsetSpecTemplateSpecContainerLifecyclePreStopHttpGetOutputReference <a name="DaemonsetSpecTemplateSpecContainerLifecyclePreStopHttpGetOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerLifecyclePreStopHttpGetOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerLifecyclePreStopHttpGetOutputReference.Initializer"></a>
 
@@ -41793,6 +41981,8 @@ public readonly internalValue: DaemonsetSpecTemplateSpecContainerLifecyclePreSto
 
 ### DaemonsetSpecTemplateSpecContainerLifecyclePreStopList <a name="DaemonsetSpecTemplateSpecContainerLifecyclePreStopList" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerLifecyclePreStopList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerLifecyclePreStopList.Initializer"></a>
 
 ```typescript
@@ -41952,6 +42142,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecContainerL
 
 
 ### DaemonsetSpecTemplateSpecContainerLifecyclePreStopOutputReference <a name="DaemonsetSpecTemplateSpecContainerLifecyclePreStopOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerLifecyclePreStopOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerLifecyclePreStopOutputReference.Initializer"></a>
 
@@ -42346,6 +42538,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecContainerL
 
 ### DaemonsetSpecTemplateSpecContainerLifecyclePreStopTcpSocketList <a name="DaemonsetSpecTemplateSpecContainerLifecyclePreStopTcpSocketList" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerLifecyclePreStopTcpSocketList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerLifecyclePreStopTcpSocketList.Initializer"></a>
 
 ```typescript
@@ -42505,6 +42699,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecContainerL
 
 
 ### DaemonsetSpecTemplateSpecContainerLifecyclePreStopTcpSocketOutputReference <a name="DaemonsetSpecTemplateSpecContainerLifecyclePreStopTcpSocketOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerLifecyclePreStopTcpSocketOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerLifecyclePreStopTcpSocketOutputReference.Initializer"></a>
 
@@ -42795,6 +42991,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecContainerL
 
 ### DaemonsetSpecTemplateSpecContainerList <a name="DaemonsetSpecTemplateSpecContainerList" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerList.Initializer"></a>
 
 ```typescript
@@ -42954,6 +43152,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecContainer[
 
 
 ### DaemonsetSpecTemplateSpecContainerLivenessProbeExecOutputReference <a name="DaemonsetSpecTemplateSpecContainerLivenessProbeExecOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerLivenessProbeExecOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerLivenessProbeExecOutputReference.Initializer"></a>
 
@@ -43233,6 +43433,8 @@ public readonly internalValue: DaemonsetSpecTemplateSpecContainerLivenessProbeEx
 
 ### DaemonsetSpecTemplateSpecContainerLivenessProbeGrpcList <a name="DaemonsetSpecTemplateSpecContainerLivenessProbeGrpcList" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerLivenessProbeGrpcList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerLivenessProbeGrpcList.Initializer"></a>
 
 ```typescript
@@ -43392,6 +43594,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecContainerL
 
 
 ### DaemonsetSpecTemplateSpecContainerLivenessProbeGrpcOutputReference <a name="DaemonsetSpecTemplateSpecContainerLivenessProbeGrpcOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerLivenessProbeGrpcOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerLivenessProbeGrpcOutputReference.Initializer"></a>
 
@@ -43711,6 +43915,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecContainerL
 
 ### DaemonsetSpecTemplateSpecContainerLivenessProbeHttpGetHttpHeaderList <a name="DaemonsetSpecTemplateSpecContainerLivenessProbeHttpGetHttpHeaderList" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerLivenessProbeHttpGetHttpHeaderList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerLivenessProbeHttpGetHttpHeaderList.Initializer"></a>
 
 ```typescript
@@ -43870,6 +44076,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecContainerL
 
 
 ### DaemonsetSpecTemplateSpecContainerLivenessProbeHttpGetHttpHeaderOutputReference <a name="DaemonsetSpecTemplateSpecContainerLivenessProbeHttpGetHttpHeaderOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerLivenessProbeHttpGetHttpHeaderOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerLivenessProbeHttpGetHttpHeaderOutputReference.Initializer"></a>
 
@@ -44195,6 +44403,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecContainerL
 
 
 ### DaemonsetSpecTemplateSpecContainerLivenessProbeHttpGetOutputReference <a name="DaemonsetSpecTemplateSpecContainerLivenessProbeHttpGetOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerLivenessProbeHttpGetOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerLivenessProbeHttpGetOutputReference.Initializer"></a>
 
@@ -44602,6 +44812,8 @@ public readonly internalValue: DaemonsetSpecTemplateSpecContainerLivenessProbeHt
 
 
 ### DaemonsetSpecTemplateSpecContainerLivenessProbeOutputReference <a name="DaemonsetSpecTemplateSpecContainerLivenessProbeOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerLivenessProbeOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerLivenessProbeOutputReference.Initializer"></a>
 
@@ -45165,6 +45377,8 @@ public readonly internalValue: DaemonsetSpecTemplateSpecContainerLivenessProbe;
 
 ### DaemonsetSpecTemplateSpecContainerLivenessProbeTcpSocketList <a name="DaemonsetSpecTemplateSpecContainerLivenessProbeTcpSocketList" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerLivenessProbeTcpSocketList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerLivenessProbeTcpSocketList.Initializer"></a>
 
 ```typescript
@@ -45324,6 +45538,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecContainerL
 
 
 ### DaemonsetSpecTemplateSpecContainerLivenessProbeTcpSocketOutputReference <a name="DaemonsetSpecTemplateSpecContainerLivenessProbeTcpSocketOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerLivenessProbeTcpSocketOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerLivenessProbeTcpSocketOutputReference.Initializer"></a>
 
@@ -45613,6 +45829,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecContainerL
 
 
 ### DaemonsetSpecTemplateSpecContainerOutputReference <a name="DaemonsetSpecTemplateSpecContainerOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerOutputReference.Initializer"></a>
 
@@ -46684,6 +46902,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecContainer;
 
 ### DaemonsetSpecTemplateSpecContainerPortList <a name="DaemonsetSpecTemplateSpecContainerPortList" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerPortList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerPortList.Initializer"></a>
 
 ```typescript
@@ -46843,6 +47063,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecContainerP
 
 
 ### DaemonsetSpecTemplateSpecContainerPortOutputReference <a name="DaemonsetSpecTemplateSpecContainerPortOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerPortOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerPortOutputReference.Initializer"></a>
 
@@ -47249,6 +47471,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecContainerP
 
 ### DaemonsetSpecTemplateSpecContainerReadinessProbeExecOutputReference <a name="DaemonsetSpecTemplateSpecContainerReadinessProbeExecOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerReadinessProbeExecOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerReadinessProbeExecOutputReference.Initializer"></a>
 
 ```typescript
@@ -47527,6 +47751,8 @@ public readonly internalValue: DaemonsetSpecTemplateSpecContainerReadinessProbeE
 
 ### DaemonsetSpecTemplateSpecContainerReadinessProbeGrpcList <a name="DaemonsetSpecTemplateSpecContainerReadinessProbeGrpcList" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerReadinessProbeGrpcList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerReadinessProbeGrpcList.Initializer"></a>
 
 ```typescript
@@ -47686,6 +47912,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecContainerR
 
 
 ### DaemonsetSpecTemplateSpecContainerReadinessProbeGrpcOutputReference <a name="DaemonsetSpecTemplateSpecContainerReadinessProbeGrpcOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerReadinessProbeGrpcOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerReadinessProbeGrpcOutputReference.Initializer"></a>
 
@@ -48005,6 +48233,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecContainerR
 
 ### DaemonsetSpecTemplateSpecContainerReadinessProbeHttpGetHttpHeaderList <a name="DaemonsetSpecTemplateSpecContainerReadinessProbeHttpGetHttpHeaderList" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerReadinessProbeHttpGetHttpHeaderList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerReadinessProbeHttpGetHttpHeaderList.Initializer"></a>
 
 ```typescript
@@ -48164,6 +48394,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecContainerR
 
 
 ### DaemonsetSpecTemplateSpecContainerReadinessProbeHttpGetHttpHeaderOutputReference <a name="DaemonsetSpecTemplateSpecContainerReadinessProbeHttpGetHttpHeaderOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerReadinessProbeHttpGetHttpHeaderOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerReadinessProbeHttpGetHttpHeaderOutputReference.Initializer"></a>
 
@@ -48489,6 +48721,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecContainerR
 
 
 ### DaemonsetSpecTemplateSpecContainerReadinessProbeHttpGetOutputReference <a name="DaemonsetSpecTemplateSpecContainerReadinessProbeHttpGetOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerReadinessProbeHttpGetOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerReadinessProbeHttpGetOutputReference.Initializer"></a>
 
@@ -48896,6 +49130,8 @@ public readonly internalValue: DaemonsetSpecTemplateSpecContainerReadinessProbeH
 
 
 ### DaemonsetSpecTemplateSpecContainerReadinessProbeOutputReference <a name="DaemonsetSpecTemplateSpecContainerReadinessProbeOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerReadinessProbeOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerReadinessProbeOutputReference.Initializer"></a>
 
@@ -49459,6 +49695,8 @@ public readonly internalValue: DaemonsetSpecTemplateSpecContainerReadinessProbe;
 
 ### DaemonsetSpecTemplateSpecContainerReadinessProbeTcpSocketList <a name="DaemonsetSpecTemplateSpecContainerReadinessProbeTcpSocketList" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerReadinessProbeTcpSocketList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerReadinessProbeTcpSocketList.Initializer"></a>
 
 ```typescript
@@ -49618,6 +49856,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecContainerR
 
 
 ### DaemonsetSpecTemplateSpecContainerReadinessProbeTcpSocketOutputReference <a name="DaemonsetSpecTemplateSpecContainerReadinessProbeTcpSocketOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerReadinessProbeTcpSocketOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerReadinessProbeTcpSocketOutputReference.Initializer"></a>
 
@@ -49907,6 +50147,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecContainerR
 
 
 ### DaemonsetSpecTemplateSpecContainerResourcesOutputReference <a name="DaemonsetSpecTemplateSpecContainerResourcesOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerResourcesOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerResourcesOutputReference.Initializer"></a>
 
@@ -50215,6 +50457,8 @@ public readonly internalValue: DaemonsetSpecTemplateSpecContainerResources;
 
 ### DaemonsetSpecTemplateSpecContainerSecurityContextCapabilitiesOutputReference <a name="DaemonsetSpecTemplateSpecContainerSecurityContextCapabilitiesOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerSecurityContextCapabilitiesOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerSecurityContextCapabilitiesOutputReference.Initializer"></a>
 
 ```typescript
@@ -50521,6 +50765,8 @@ public readonly internalValue: DaemonsetSpecTemplateSpecContainerSecurityContext
 
 
 ### DaemonsetSpecTemplateSpecContainerSecurityContextOutputReference <a name="DaemonsetSpecTemplateSpecContainerSecurityContextOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerSecurityContextOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerSecurityContextOutputReference.Initializer"></a>
 
@@ -51071,6 +51317,8 @@ public readonly internalValue: DaemonsetSpecTemplateSpecContainerSecurityContext
 
 ### DaemonsetSpecTemplateSpecContainerSecurityContextSeccompProfileOutputReference <a name="DaemonsetSpecTemplateSpecContainerSecurityContextSeccompProfileOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerSecurityContextSeccompProfileOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerSecurityContextSeccompProfileOutputReference.Initializer"></a>
 
 ```typescript
@@ -51377,6 +51625,8 @@ public readonly internalValue: DaemonsetSpecTemplateSpecContainerSecurityContext
 
 
 ### DaemonsetSpecTemplateSpecContainerSecurityContextSeLinuxOptionsOutputReference <a name="DaemonsetSpecTemplateSpecContainerSecurityContextSeLinuxOptionsOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerSecurityContextSeLinuxOptionsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerSecurityContextSeLinuxOptionsOutputReference.Initializer"></a>
 
@@ -51743,6 +51993,8 @@ public readonly internalValue: DaemonsetSpecTemplateSpecContainerSecurityContext
 
 ### DaemonsetSpecTemplateSpecContainerStartupProbeExecOutputReference <a name="DaemonsetSpecTemplateSpecContainerStartupProbeExecOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerStartupProbeExecOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerStartupProbeExecOutputReference.Initializer"></a>
 
 ```typescript
@@ -52021,6 +52273,8 @@ public readonly internalValue: DaemonsetSpecTemplateSpecContainerStartupProbeExe
 
 ### DaemonsetSpecTemplateSpecContainerStartupProbeGrpcList <a name="DaemonsetSpecTemplateSpecContainerStartupProbeGrpcList" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerStartupProbeGrpcList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerStartupProbeGrpcList.Initializer"></a>
 
 ```typescript
@@ -52180,6 +52434,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecContainerS
 
 
 ### DaemonsetSpecTemplateSpecContainerStartupProbeGrpcOutputReference <a name="DaemonsetSpecTemplateSpecContainerStartupProbeGrpcOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerStartupProbeGrpcOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerStartupProbeGrpcOutputReference.Initializer"></a>
 
@@ -52499,6 +52755,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecContainerS
 
 ### DaemonsetSpecTemplateSpecContainerStartupProbeHttpGetHttpHeaderList <a name="DaemonsetSpecTemplateSpecContainerStartupProbeHttpGetHttpHeaderList" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerStartupProbeHttpGetHttpHeaderList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerStartupProbeHttpGetHttpHeaderList.Initializer"></a>
 
 ```typescript
@@ -52658,6 +52916,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecContainerS
 
 
 ### DaemonsetSpecTemplateSpecContainerStartupProbeHttpGetHttpHeaderOutputReference <a name="DaemonsetSpecTemplateSpecContainerStartupProbeHttpGetHttpHeaderOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerStartupProbeHttpGetHttpHeaderOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerStartupProbeHttpGetHttpHeaderOutputReference.Initializer"></a>
 
@@ -52983,6 +53243,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecContainerS
 
 
 ### DaemonsetSpecTemplateSpecContainerStartupProbeHttpGetOutputReference <a name="DaemonsetSpecTemplateSpecContainerStartupProbeHttpGetOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerStartupProbeHttpGetOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerStartupProbeHttpGetOutputReference.Initializer"></a>
 
@@ -53390,6 +53652,8 @@ public readonly internalValue: DaemonsetSpecTemplateSpecContainerStartupProbeHtt
 
 
 ### DaemonsetSpecTemplateSpecContainerStartupProbeOutputReference <a name="DaemonsetSpecTemplateSpecContainerStartupProbeOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerStartupProbeOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerStartupProbeOutputReference.Initializer"></a>
 
@@ -53953,6 +54217,8 @@ public readonly internalValue: DaemonsetSpecTemplateSpecContainerStartupProbe;
 
 ### DaemonsetSpecTemplateSpecContainerStartupProbeTcpSocketList <a name="DaemonsetSpecTemplateSpecContainerStartupProbeTcpSocketList" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerStartupProbeTcpSocketList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerStartupProbeTcpSocketList.Initializer"></a>
 
 ```typescript
@@ -54112,6 +54378,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecContainerS
 
 
 ### DaemonsetSpecTemplateSpecContainerStartupProbeTcpSocketOutputReference <a name="DaemonsetSpecTemplateSpecContainerStartupProbeTcpSocketOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerStartupProbeTcpSocketOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerStartupProbeTcpSocketOutputReference.Initializer"></a>
 
@@ -54402,6 +54670,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecContainerS
 
 ### DaemonsetSpecTemplateSpecContainerVolumeDeviceList <a name="DaemonsetSpecTemplateSpecContainerVolumeDeviceList" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerVolumeDeviceList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerVolumeDeviceList.Initializer"></a>
 
 ```typescript
@@ -54561,6 +54831,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecContainerV
 
 
 ### DaemonsetSpecTemplateSpecContainerVolumeDeviceOutputReference <a name="DaemonsetSpecTemplateSpecContainerVolumeDeviceOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerVolumeDeviceOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerVolumeDeviceOutputReference.Initializer"></a>
 
@@ -54873,6 +55145,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecContainerV
 
 ### DaemonsetSpecTemplateSpecContainerVolumeMountList <a name="DaemonsetSpecTemplateSpecContainerVolumeMountList" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerVolumeMountList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerVolumeMountList.Initializer"></a>
 
 ```typescript
@@ -55032,6 +55306,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecContainerV
 
 
 ### DaemonsetSpecTemplateSpecContainerVolumeMountOutputReference <a name="DaemonsetSpecTemplateSpecContainerVolumeMountOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerVolumeMountOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecContainerVolumeMountOutputReference.Initializer"></a>
 
@@ -55460,6 +55736,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecContainerV
 
 ### DaemonsetSpecTemplateSpecDnsConfigOptionList <a name="DaemonsetSpecTemplateSpecDnsConfigOptionList" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecDnsConfigOptionList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecDnsConfigOptionList.Initializer"></a>
 
 ```typescript
@@ -55619,6 +55897,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecDnsConfigO
 
 
 ### DaemonsetSpecTemplateSpecDnsConfigOptionOutputReference <a name="DaemonsetSpecTemplateSpecDnsConfigOptionOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecDnsConfigOptionOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecDnsConfigOptionOutputReference.Initializer"></a>
 
@@ -55937,6 +56217,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecDnsConfigO
 
 
 ### DaemonsetSpecTemplateSpecDnsConfigOutputReference <a name="DaemonsetSpecTemplateSpecDnsConfigOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecDnsConfigOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecDnsConfigOutputReference.Initializer"></a>
 
@@ -56287,6 +56569,8 @@ public readonly internalValue: DaemonsetSpecTemplateSpecDnsConfig;
 
 ### DaemonsetSpecTemplateSpecHostAliasesList <a name="DaemonsetSpecTemplateSpecHostAliasesList" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecHostAliasesList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecHostAliasesList.Initializer"></a>
 
 ```typescript
@@ -56446,6 +56730,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecHostAliase
 
 
 ### DaemonsetSpecTemplateSpecHostAliasesOutputReference <a name="DaemonsetSpecTemplateSpecHostAliasesOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecHostAliasesOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecHostAliasesOutputReference.Initializer"></a>
 
@@ -56758,6 +57044,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecHostAliase
 
 ### DaemonsetSpecTemplateSpecImagePullSecretsList <a name="DaemonsetSpecTemplateSpecImagePullSecretsList" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecImagePullSecretsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecImagePullSecretsList.Initializer"></a>
 
 ```typescript
@@ -56917,6 +57205,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecImagePullS
 
 
 ### DaemonsetSpecTemplateSpecImagePullSecretsOutputReference <a name="DaemonsetSpecTemplateSpecImagePullSecretsOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecImagePullSecretsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecImagePullSecretsOutputReference.Initializer"></a>
 
@@ -57206,6 +57496,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecImagePullS
 
 
 ### DaemonsetSpecTemplateSpecInitContainerEnvFromConfigMapRefOutputReference <a name="DaemonsetSpecTemplateSpecInitContainerEnvFromConfigMapRefOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerEnvFromConfigMapRefOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerEnvFromConfigMapRefOutputReference.Initializer"></a>
 
@@ -57507,6 +57799,8 @@ public readonly internalValue: DaemonsetSpecTemplateSpecInitContainerEnvFromConf
 
 ### DaemonsetSpecTemplateSpecInitContainerEnvFromList <a name="DaemonsetSpecTemplateSpecInitContainerEnvFromList" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerEnvFromList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerEnvFromList.Initializer"></a>
 
 ```typescript
@@ -57666,6 +57960,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecInitContai
 
 
 ### DaemonsetSpecTemplateSpecInitContainerEnvFromOutputReference <a name="DaemonsetSpecTemplateSpecInitContainerEnvFromOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerEnvFromOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerEnvFromOutputReference.Initializer"></a>
 
@@ -58047,6 +58343,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecInitContai
 
 ### DaemonsetSpecTemplateSpecInitContainerEnvFromSecretRefOutputReference <a name="DaemonsetSpecTemplateSpecInitContainerEnvFromSecretRefOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerEnvFromSecretRefOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerEnvFromSecretRefOutputReference.Initializer"></a>
 
 ```typescript
@@ -58347,6 +58645,8 @@ public readonly internalValue: DaemonsetSpecTemplateSpecInitContainerEnvFromSecr
 
 ### DaemonsetSpecTemplateSpecInitContainerEnvList <a name="DaemonsetSpecTemplateSpecInitContainerEnvList" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerEnvList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerEnvList.Initializer"></a>
 
 ```typescript
@@ -58506,6 +58806,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecInitContai
 
 
 ### DaemonsetSpecTemplateSpecInitContainerEnvOutputReference <a name="DaemonsetSpecTemplateSpecInitContainerEnvOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerEnvOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerEnvOutputReference.Initializer"></a>
 
@@ -58867,6 +59169,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecInitContai
 
 ### DaemonsetSpecTemplateSpecInitContainerEnvValueFromConfigMapKeyRefOutputReference <a name="DaemonsetSpecTemplateSpecInitContainerEnvValueFromConfigMapKeyRefOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerEnvValueFromConfigMapKeyRefOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerEnvValueFromConfigMapKeyRefOutputReference.Initializer"></a>
 
 ```typescript
@@ -59203,6 +59507,8 @@ public readonly internalValue: DaemonsetSpecTemplateSpecInitContainerEnvValueFro
 
 ### DaemonsetSpecTemplateSpecInitContainerEnvValueFromFieldRefOutputReference <a name="DaemonsetSpecTemplateSpecInitContainerEnvValueFromFieldRefOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerEnvValueFromFieldRefOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerEnvValueFromFieldRefOutputReference.Initializer"></a>
 
 ```typescript
@@ -59509,6 +59815,8 @@ public readonly internalValue: DaemonsetSpecTemplateSpecInitContainerEnvValueFro
 
 
 ### DaemonsetSpecTemplateSpecInitContainerEnvValueFromOutputReference <a name="DaemonsetSpecTemplateSpecInitContainerEnvValueFromOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerEnvValueFromOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerEnvValueFromOutputReference.Initializer"></a>
 
@@ -59927,6 +60235,8 @@ public readonly internalValue: DaemonsetSpecTemplateSpecInitContainerEnvValueFro
 
 ### DaemonsetSpecTemplateSpecInitContainerEnvValueFromResourceFieldRefOutputReference <a name="DaemonsetSpecTemplateSpecInitContainerEnvValueFromResourceFieldRefOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerEnvValueFromResourceFieldRefOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerEnvValueFromResourceFieldRefOutputReference.Initializer"></a>
 
 ```typescript
@@ -60255,6 +60565,8 @@ public readonly internalValue: DaemonsetSpecTemplateSpecInitContainerEnvValueFro
 
 
 ### DaemonsetSpecTemplateSpecInitContainerEnvValueFromSecretKeyRefOutputReference <a name="DaemonsetSpecTemplateSpecInitContainerEnvValueFromSecretKeyRefOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerEnvValueFromSecretKeyRefOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerEnvValueFromSecretKeyRefOutputReference.Initializer"></a>
 
@@ -60592,6 +60904,8 @@ public readonly internalValue: DaemonsetSpecTemplateSpecInitContainerEnvValueFro
 
 ### DaemonsetSpecTemplateSpecInitContainerLifecycleOutputReference <a name="DaemonsetSpecTemplateSpecInitContainerLifecycleOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerLifecycleOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerLifecycleOutputReference.Initializer"></a>
 
 ```typescript
@@ -60925,6 +61239,8 @@ public readonly internalValue: DaemonsetSpecTemplateSpecInitContainerLifecycle;
 
 ### DaemonsetSpecTemplateSpecInitContainerLifecyclePostStartExecOutputReference <a name="DaemonsetSpecTemplateSpecInitContainerLifecyclePostStartExecOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerLifecyclePostStartExecOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerLifecyclePostStartExecOutputReference.Initializer"></a>
 
 ```typescript
@@ -61203,6 +61519,8 @@ public readonly internalValue: DaemonsetSpecTemplateSpecInitContainerLifecyclePo
 
 ### DaemonsetSpecTemplateSpecInitContainerLifecyclePostStartHttpGetHttpHeaderList <a name="DaemonsetSpecTemplateSpecInitContainerLifecyclePostStartHttpGetHttpHeaderList" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerLifecyclePostStartHttpGetHttpHeaderList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerLifecyclePostStartHttpGetHttpHeaderList.Initializer"></a>
 
 ```typescript
@@ -61362,6 +61680,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecInitContai
 
 
 ### DaemonsetSpecTemplateSpecInitContainerLifecyclePostStartHttpGetHttpHeaderOutputReference <a name="DaemonsetSpecTemplateSpecInitContainerLifecyclePostStartHttpGetHttpHeaderOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerLifecyclePostStartHttpGetHttpHeaderOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerLifecyclePostStartHttpGetHttpHeaderOutputReference.Initializer"></a>
 
@@ -61687,6 +62007,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecInitContai
 
 
 ### DaemonsetSpecTemplateSpecInitContainerLifecyclePostStartHttpGetOutputReference <a name="DaemonsetSpecTemplateSpecInitContainerLifecyclePostStartHttpGetOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerLifecyclePostStartHttpGetOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerLifecyclePostStartHttpGetOutputReference.Initializer"></a>
 
@@ -62095,6 +62417,8 @@ public readonly internalValue: DaemonsetSpecTemplateSpecInitContainerLifecyclePo
 
 ### DaemonsetSpecTemplateSpecInitContainerLifecyclePostStartList <a name="DaemonsetSpecTemplateSpecInitContainerLifecyclePostStartList" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerLifecyclePostStartList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerLifecyclePostStartList.Initializer"></a>
 
 ```typescript
@@ -62254,6 +62578,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecInitContai
 
 
 ### DaemonsetSpecTemplateSpecInitContainerLifecyclePostStartOutputReference <a name="DaemonsetSpecTemplateSpecInitContainerLifecyclePostStartOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerLifecyclePostStartOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerLifecyclePostStartOutputReference.Initializer"></a>
 
@@ -62648,6 +62974,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecInitContai
 
 ### DaemonsetSpecTemplateSpecInitContainerLifecyclePostStartTcpSocketList <a name="DaemonsetSpecTemplateSpecInitContainerLifecyclePostStartTcpSocketList" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerLifecyclePostStartTcpSocketList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerLifecyclePostStartTcpSocketList.Initializer"></a>
 
 ```typescript
@@ -62807,6 +63135,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecInitContai
 
 
 ### DaemonsetSpecTemplateSpecInitContainerLifecyclePostStartTcpSocketOutputReference <a name="DaemonsetSpecTemplateSpecInitContainerLifecyclePostStartTcpSocketOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerLifecyclePostStartTcpSocketOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerLifecyclePostStartTcpSocketOutputReference.Initializer"></a>
 
@@ -63097,6 +63427,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecInitContai
 
 ### DaemonsetSpecTemplateSpecInitContainerLifecyclePreStopExecOutputReference <a name="DaemonsetSpecTemplateSpecInitContainerLifecyclePreStopExecOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerLifecyclePreStopExecOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerLifecyclePreStopExecOutputReference.Initializer"></a>
 
 ```typescript
@@ -63375,6 +63707,8 @@ public readonly internalValue: DaemonsetSpecTemplateSpecInitContainerLifecyclePr
 
 ### DaemonsetSpecTemplateSpecInitContainerLifecyclePreStopHttpGetHttpHeaderList <a name="DaemonsetSpecTemplateSpecInitContainerLifecyclePreStopHttpGetHttpHeaderList" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerLifecyclePreStopHttpGetHttpHeaderList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerLifecyclePreStopHttpGetHttpHeaderList.Initializer"></a>
 
 ```typescript
@@ -63534,6 +63868,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecInitContai
 
 
 ### DaemonsetSpecTemplateSpecInitContainerLifecyclePreStopHttpGetHttpHeaderOutputReference <a name="DaemonsetSpecTemplateSpecInitContainerLifecyclePreStopHttpGetHttpHeaderOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerLifecyclePreStopHttpGetHttpHeaderOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerLifecyclePreStopHttpGetHttpHeaderOutputReference.Initializer"></a>
 
@@ -63859,6 +64195,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecInitContai
 
 
 ### DaemonsetSpecTemplateSpecInitContainerLifecyclePreStopHttpGetOutputReference <a name="DaemonsetSpecTemplateSpecInitContainerLifecyclePreStopHttpGetOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerLifecyclePreStopHttpGetOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerLifecyclePreStopHttpGetOutputReference.Initializer"></a>
 
@@ -64267,6 +64605,8 @@ public readonly internalValue: DaemonsetSpecTemplateSpecInitContainerLifecyclePr
 
 ### DaemonsetSpecTemplateSpecInitContainerLifecyclePreStopList <a name="DaemonsetSpecTemplateSpecInitContainerLifecyclePreStopList" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerLifecyclePreStopList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerLifecyclePreStopList.Initializer"></a>
 
 ```typescript
@@ -64426,6 +64766,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecInitContai
 
 
 ### DaemonsetSpecTemplateSpecInitContainerLifecyclePreStopOutputReference <a name="DaemonsetSpecTemplateSpecInitContainerLifecyclePreStopOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerLifecyclePreStopOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerLifecyclePreStopOutputReference.Initializer"></a>
 
@@ -64820,6 +65162,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecInitContai
 
 ### DaemonsetSpecTemplateSpecInitContainerLifecyclePreStopTcpSocketList <a name="DaemonsetSpecTemplateSpecInitContainerLifecyclePreStopTcpSocketList" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerLifecyclePreStopTcpSocketList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerLifecyclePreStopTcpSocketList.Initializer"></a>
 
 ```typescript
@@ -64979,6 +65323,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecInitContai
 
 
 ### DaemonsetSpecTemplateSpecInitContainerLifecyclePreStopTcpSocketOutputReference <a name="DaemonsetSpecTemplateSpecInitContainerLifecyclePreStopTcpSocketOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerLifecyclePreStopTcpSocketOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerLifecyclePreStopTcpSocketOutputReference.Initializer"></a>
 
@@ -65269,6 +65615,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecInitContai
 
 ### DaemonsetSpecTemplateSpecInitContainerList <a name="DaemonsetSpecTemplateSpecInitContainerList" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerList.Initializer"></a>
 
 ```typescript
@@ -65428,6 +65776,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecInitContai
 
 
 ### DaemonsetSpecTemplateSpecInitContainerLivenessProbeExecOutputReference <a name="DaemonsetSpecTemplateSpecInitContainerLivenessProbeExecOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerLivenessProbeExecOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerLivenessProbeExecOutputReference.Initializer"></a>
 
@@ -65707,6 +66057,8 @@ public readonly internalValue: DaemonsetSpecTemplateSpecInitContainerLivenessPro
 
 ### DaemonsetSpecTemplateSpecInitContainerLivenessProbeGrpcList <a name="DaemonsetSpecTemplateSpecInitContainerLivenessProbeGrpcList" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerLivenessProbeGrpcList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerLivenessProbeGrpcList.Initializer"></a>
 
 ```typescript
@@ -65866,6 +66218,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecInitContai
 
 
 ### DaemonsetSpecTemplateSpecInitContainerLivenessProbeGrpcOutputReference <a name="DaemonsetSpecTemplateSpecInitContainerLivenessProbeGrpcOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerLivenessProbeGrpcOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerLivenessProbeGrpcOutputReference.Initializer"></a>
 
@@ -66185,6 +66539,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecInitContai
 
 ### DaemonsetSpecTemplateSpecInitContainerLivenessProbeHttpGetHttpHeaderList <a name="DaemonsetSpecTemplateSpecInitContainerLivenessProbeHttpGetHttpHeaderList" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerLivenessProbeHttpGetHttpHeaderList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerLivenessProbeHttpGetHttpHeaderList.Initializer"></a>
 
 ```typescript
@@ -66344,6 +66700,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecInitContai
 
 
 ### DaemonsetSpecTemplateSpecInitContainerLivenessProbeHttpGetHttpHeaderOutputReference <a name="DaemonsetSpecTemplateSpecInitContainerLivenessProbeHttpGetHttpHeaderOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerLivenessProbeHttpGetHttpHeaderOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerLivenessProbeHttpGetHttpHeaderOutputReference.Initializer"></a>
 
@@ -66669,6 +67027,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecInitContai
 
 
 ### DaemonsetSpecTemplateSpecInitContainerLivenessProbeHttpGetOutputReference <a name="DaemonsetSpecTemplateSpecInitContainerLivenessProbeHttpGetOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerLivenessProbeHttpGetOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerLivenessProbeHttpGetOutputReference.Initializer"></a>
 
@@ -67076,6 +67436,8 @@ public readonly internalValue: DaemonsetSpecTemplateSpecInitContainerLivenessPro
 
 
 ### DaemonsetSpecTemplateSpecInitContainerLivenessProbeOutputReference <a name="DaemonsetSpecTemplateSpecInitContainerLivenessProbeOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerLivenessProbeOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerLivenessProbeOutputReference.Initializer"></a>
 
@@ -67639,6 +68001,8 @@ public readonly internalValue: DaemonsetSpecTemplateSpecInitContainerLivenessPro
 
 ### DaemonsetSpecTemplateSpecInitContainerLivenessProbeTcpSocketList <a name="DaemonsetSpecTemplateSpecInitContainerLivenessProbeTcpSocketList" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerLivenessProbeTcpSocketList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerLivenessProbeTcpSocketList.Initializer"></a>
 
 ```typescript
@@ -67798,6 +68162,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecInitContai
 
 
 ### DaemonsetSpecTemplateSpecInitContainerLivenessProbeTcpSocketOutputReference <a name="DaemonsetSpecTemplateSpecInitContainerLivenessProbeTcpSocketOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerLivenessProbeTcpSocketOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerLivenessProbeTcpSocketOutputReference.Initializer"></a>
 
@@ -68087,6 +68453,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecInitContai
 
 
 ### DaemonsetSpecTemplateSpecInitContainerOutputReference <a name="DaemonsetSpecTemplateSpecInitContainerOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerOutputReference.Initializer"></a>
 
@@ -69158,6 +69526,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecInitContai
 
 ### DaemonsetSpecTemplateSpecInitContainerPortList <a name="DaemonsetSpecTemplateSpecInitContainerPortList" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerPortList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerPortList.Initializer"></a>
 
 ```typescript
@@ -69317,6 +69687,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecInitContai
 
 
 ### DaemonsetSpecTemplateSpecInitContainerPortOutputReference <a name="DaemonsetSpecTemplateSpecInitContainerPortOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerPortOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerPortOutputReference.Initializer"></a>
 
@@ -69723,6 +70095,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecInitContai
 
 ### DaemonsetSpecTemplateSpecInitContainerReadinessProbeExecOutputReference <a name="DaemonsetSpecTemplateSpecInitContainerReadinessProbeExecOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerReadinessProbeExecOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerReadinessProbeExecOutputReference.Initializer"></a>
 
 ```typescript
@@ -70001,6 +70375,8 @@ public readonly internalValue: DaemonsetSpecTemplateSpecInitContainerReadinessPr
 
 ### DaemonsetSpecTemplateSpecInitContainerReadinessProbeGrpcList <a name="DaemonsetSpecTemplateSpecInitContainerReadinessProbeGrpcList" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerReadinessProbeGrpcList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerReadinessProbeGrpcList.Initializer"></a>
 
 ```typescript
@@ -70160,6 +70536,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecInitContai
 
 
 ### DaemonsetSpecTemplateSpecInitContainerReadinessProbeGrpcOutputReference <a name="DaemonsetSpecTemplateSpecInitContainerReadinessProbeGrpcOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerReadinessProbeGrpcOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerReadinessProbeGrpcOutputReference.Initializer"></a>
 
@@ -70479,6 +70857,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecInitContai
 
 ### DaemonsetSpecTemplateSpecInitContainerReadinessProbeHttpGetHttpHeaderList <a name="DaemonsetSpecTemplateSpecInitContainerReadinessProbeHttpGetHttpHeaderList" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerReadinessProbeHttpGetHttpHeaderList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerReadinessProbeHttpGetHttpHeaderList.Initializer"></a>
 
 ```typescript
@@ -70638,6 +71018,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecInitContai
 
 
 ### DaemonsetSpecTemplateSpecInitContainerReadinessProbeHttpGetHttpHeaderOutputReference <a name="DaemonsetSpecTemplateSpecInitContainerReadinessProbeHttpGetHttpHeaderOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerReadinessProbeHttpGetHttpHeaderOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerReadinessProbeHttpGetHttpHeaderOutputReference.Initializer"></a>
 
@@ -70963,6 +71345,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecInitContai
 
 
 ### DaemonsetSpecTemplateSpecInitContainerReadinessProbeHttpGetOutputReference <a name="DaemonsetSpecTemplateSpecInitContainerReadinessProbeHttpGetOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerReadinessProbeHttpGetOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerReadinessProbeHttpGetOutputReference.Initializer"></a>
 
@@ -71370,6 +71754,8 @@ public readonly internalValue: DaemonsetSpecTemplateSpecInitContainerReadinessPr
 
 
 ### DaemonsetSpecTemplateSpecInitContainerReadinessProbeOutputReference <a name="DaemonsetSpecTemplateSpecInitContainerReadinessProbeOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerReadinessProbeOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerReadinessProbeOutputReference.Initializer"></a>
 
@@ -71933,6 +72319,8 @@ public readonly internalValue: DaemonsetSpecTemplateSpecInitContainerReadinessPr
 
 ### DaemonsetSpecTemplateSpecInitContainerReadinessProbeTcpSocketList <a name="DaemonsetSpecTemplateSpecInitContainerReadinessProbeTcpSocketList" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerReadinessProbeTcpSocketList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerReadinessProbeTcpSocketList.Initializer"></a>
 
 ```typescript
@@ -72092,6 +72480,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecInitContai
 
 
 ### DaemonsetSpecTemplateSpecInitContainerReadinessProbeTcpSocketOutputReference <a name="DaemonsetSpecTemplateSpecInitContainerReadinessProbeTcpSocketOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerReadinessProbeTcpSocketOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerReadinessProbeTcpSocketOutputReference.Initializer"></a>
 
@@ -72381,6 +72771,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecInitContai
 
 
 ### DaemonsetSpecTemplateSpecInitContainerResourcesOutputReference <a name="DaemonsetSpecTemplateSpecInitContainerResourcesOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerResourcesOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerResourcesOutputReference.Initializer"></a>
 
@@ -72689,6 +73081,8 @@ public readonly internalValue: DaemonsetSpecTemplateSpecInitContainerResources;
 
 ### DaemonsetSpecTemplateSpecInitContainerSecurityContextCapabilitiesOutputReference <a name="DaemonsetSpecTemplateSpecInitContainerSecurityContextCapabilitiesOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerSecurityContextCapabilitiesOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerSecurityContextCapabilitiesOutputReference.Initializer"></a>
 
 ```typescript
@@ -72995,6 +73389,8 @@ public readonly internalValue: DaemonsetSpecTemplateSpecInitContainerSecurityCon
 
 
 ### DaemonsetSpecTemplateSpecInitContainerSecurityContextOutputReference <a name="DaemonsetSpecTemplateSpecInitContainerSecurityContextOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerSecurityContextOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerSecurityContextOutputReference.Initializer"></a>
 
@@ -73545,6 +73941,8 @@ public readonly internalValue: DaemonsetSpecTemplateSpecInitContainerSecurityCon
 
 ### DaemonsetSpecTemplateSpecInitContainerSecurityContextSeccompProfileOutputReference <a name="DaemonsetSpecTemplateSpecInitContainerSecurityContextSeccompProfileOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerSecurityContextSeccompProfileOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerSecurityContextSeccompProfileOutputReference.Initializer"></a>
 
 ```typescript
@@ -73851,6 +74249,8 @@ public readonly internalValue: DaemonsetSpecTemplateSpecInitContainerSecurityCon
 
 
 ### DaemonsetSpecTemplateSpecInitContainerSecurityContextSeLinuxOptionsOutputReference <a name="DaemonsetSpecTemplateSpecInitContainerSecurityContextSeLinuxOptionsOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerSecurityContextSeLinuxOptionsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerSecurityContextSeLinuxOptionsOutputReference.Initializer"></a>
 
@@ -74217,6 +74617,8 @@ public readonly internalValue: DaemonsetSpecTemplateSpecInitContainerSecurityCon
 
 ### DaemonsetSpecTemplateSpecInitContainerStartupProbeExecOutputReference <a name="DaemonsetSpecTemplateSpecInitContainerStartupProbeExecOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerStartupProbeExecOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerStartupProbeExecOutputReference.Initializer"></a>
 
 ```typescript
@@ -74495,6 +74897,8 @@ public readonly internalValue: DaemonsetSpecTemplateSpecInitContainerStartupProb
 
 ### DaemonsetSpecTemplateSpecInitContainerStartupProbeGrpcList <a name="DaemonsetSpecTemplateSpecInitContainerStartupProbeGrpcList" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerStartupProbeGrpcList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerStartupProbeGrpcList.Initializer"></a>
 
 ```typescript
@@ -74654,6 +75058,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecInitContai
 
 
 ### DaemonsetSpecTemplateSpecInitContainerStartupProbeGrpcOutputReference <a name="DaemonsetSpecTemplateSpecInitContainerStartupProbeGrpcOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerStartupProbeGrpcOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerStartupProbeGrpcOutputReference.Initializer"></a>
 
@@ -74973,6 +75379,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecInitContai
 
 ### DaemonsetSpecTemplateSpecInitContainerStartupProbeHttpGetHttpHeaderList <a name="DaemonsetSpecTemplateSpecInitContainerStartupProbeHttpGetHttpHeaderList" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerStartupProbeHttpGetHttpHeaderList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerStartupProbeHttpGetHttpHeaderList.Initializer"></a>
 
 ```typescript
@@ -75132,6 +75540,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecInitContai
 
 
 ### DaemonsetSpecTemplateSpecInitContainerStartupProbeHttpGetHttpHeaderOutputReference <a name="DaemonsetSpecTemplateSpecInitContainerStartupProbeHttpGetHttpHeaderOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerStartupProbeHttpGetHttpHeaderOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerStartupProbeHttpGetHttpHeaderOutputReference.Initializer"></a>
 
@@ -75457,6 +75867,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecInitContai
 
 
 ### DaemonsetSpecTemplateSpecInitContainerStartupProbeHttpGetOutputReference <a name="DaemonsetSpecTemplateSpecInitContainerStartupProbeHttpGetOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerStartupProbeHttpGetOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerStartupProbeHttpGetOutputReference.Initializer"></a>
 
@@ -75864,6 +76276,8 @@ public readonly internalValue: DaemonsetSpecTemplateSpecInitContainerStartupProb
 
 
 ### DaemonsetSpecTemplateSpecInitContainerStartupProbeOutputReference <a name="DaemonsetSpecTemplateSpecInitContainerStartupProbeOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerStartupProbeOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerStartupProbeOutputReference.Initializer"></a>
 
@@ -76427,6 +76841,8 @@ public readonly internalValue: DaemonsetSpecTemplateSpecInitContainerStartupProb
 
 ### DaemonsetSpecTemplateSpecInitContainerStartupProbeTcpSocketList <a name="DaemonsetSpecTemplateSpecInitContainerStartupProbeTcpSocketList" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerStartupProbeTcpSocketList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerStartupProbeTcpSocketList.Initializer"></a>
 
 ```typescript
@@ -76586,6 +77002,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecInitContai
 
 
 ### DaemonsetSpecTemplateSpecInitContainerStartupProbeTcpSocketOutputReference <a name="DaemonsetSpecTemplateSpecInitContainerStartupProbeTcpSocketOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerStartupProbeTcpSocketOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerStartupProbeTcpSocketOutputReference.Initializer"></a>
 
@@ -76876,6 +77294,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecInitContai
 
 ### DaemonsetSpecTemplateSpecInitContainerVolumeDeviceList <a name="DaemonsetSpecTemplateSpecInitContainerVolumeDeviceList" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerVolumeDeviceList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerVolumeDeviceList.Initializer"></a>
 
 ```typescript
@@ -77035,6 +77455,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecInitContai
 
 
 ### DaemonsetSpecTemplateSpecInitContainerVolumeDeviceOutputReference <a name="DaemonsetSpecTemplateSpecInitContainerVolumeDeviceOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerVolumeDeviceOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerVolumeDeviceOutputReference.Initializer"></a>
 
@@ -77347,6 +77769,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecInitContai
 
 ### DaemonsetSpecTemplateSpecInitContainerVolumeMountList <a name="DaemonsetSpecTemplateSpecInitContainerVolumeMountList" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerVolumeMountList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerVolumeMountList.Initializer"></a>
 
 ```typescript
@@ -77506,6 +77930,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecInitContai
 
 
 ### DaemonsetSpecTemplateSpecInitContainerVolumeMountOutputReference <a name="DaemonsetSpecTemplateSpecInitContainerVolumeMountOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerVolumeMountOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecInitContainerVolumeMountOutputReference.Initializer"></a>
 
@@ -77934,6 +78360,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecInitContai
 
 ### DaemonsetSpecTemplateSpecOsOutputReference <a name="DaemonsetSpecTemplateSpecOsOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecOsOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecOsOutputReference.Initializer"></a>
 
 ```typescript
@@ -78204,6 +78632,8 @@ public readonly internalValue: DaemonsetSpecTemplateSpecOs;
 
 
 ### DaemonsetSpecTemplateSpecOutputReference <a name="DaemonsetSpecTemplateSpecOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecOutputReference.Initializer"></a>
 
@@ -79480,6 +79910,8 @@ public readonly internalValue: DaemonsetSpecTemplateSpec;
 
 ### DaemonsetSpecTemplateSpecReadinessGateList <a name="DaemonsetSpecTemplateSpecReadinessGateList" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecReadinessGateList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecReadinessGateList.Initializer"></a>
 
 ```typescript
@@ -79639,6 +80071,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecReadinessG
 
 
 ### DaemonsetSpecTemplateSpecReadinessGateOutputReference <a name="DaemonsetSpecTemplateSpecReadinessGateOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecReadinessGateOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecReadinessGateOutputReference.Initializer"></a>
 
@@ -79928,6 +80362,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecReadinessG
 
 
 ### DaemonsetSpecTemplateSpecSecurityContextOutputReference <a name="DaemonsetSpecTemplateSpecSecurityContextOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecSecurityContextOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecSecurityContextOutputReference.Initializer"></a>
 
@@ -80520,6 +80956,8 @@ public readonly internalValue: DaemonsetSpecTemplateSpecSecurityContext;
 
 ### DaemonsetSpecTemplateSpecSecurityContextSeccompProfileOutputReference <a name="DaemonsetSpecTemplateSpecSecurityContextSeccompProfileOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecSecurityContextSeccompProfileOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecSecurityContextSeccompProfileOutputReference.Initializer"></a>
 
 ```typescript
@@ -80826,6 +81264,8 @@ public readonly internalValue: DaemonsetSpecTemplateSpecSecurityContextSeccompPr
 
 
 ### DaemonsetSpecTemplateSpecSecurityContextSeLinuxOptionsOutputReference <a name="DaemonsetSpecTemplateSpecSecurityContextSeLinuxOptionsOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecSecurityContextSeLinuxOptionsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecSecurityContextSeLinuxOptionsOutputReference.Initializer"></a>
 
@@ -81192,6 +81632,8 @@ public readonly internalValue: DaemonsetSpecTemplateSpecSecurityContextSeLinuxOp
 
 ### DaemonsetSpecTemplateSpecSecurityContextSysctlList <a name="DaemonsetSpecTemplateSpecSecurityContextSysctlList" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecSecurityContextSysctlList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecSecurityContextSysctlList.Initializer"></a>
 
 ```typescript
@@ -81351,6 +81793,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecSecurityCo
 
 
 ### DaemonsetSpecTemplateSpecSecurityContextSysctlOutputReference <a name="DaemonsetSpecTemplateSpecSecurityContextSysctlOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecSecurityContextSysctlOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecSecurityContextSysctlOutputReference.Initializer"></a>
 
@@ -81662,6 +82106,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecSecurityCo
 
 
 ### DaemonsetSpecTemplateSpecSecurityContextWindowsOptionsOutputReference <a name="DaemonsetSpecTemplateSpecSecurityContextWindowsOptionsOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecSecurityContextWindowsOptionsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecSecurityContextWindowsOptionsOutputReference.Initializer"></a>
 
@@ -82028,6 +82474,8 @@ public readonly internalValue: DaemonsetSpecTemplateSpecSecurityContextWindowsOp
 
 ### DaemonsetSpecTemplateSpecTolerationList <a name="DaemonsetSpecTemplateSpecTolerationList" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecTolerationList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecTolerationList.Initializer"></a>
 
 ```typescript
@@ -82187,6 +82635,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecToleration
 
 
 ### DaemonsetSpecTemplateSpecTolerationOutputReference <a name="DaemonsetSpecTemplateSpecTolerationOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecTolerationOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecTolerationOutputReference.Initializer"></a>
 
@@ -82600,6 +83050,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecToleration
 
 ### DaemonsetSpecTemplateSpecTopologySpreadConstraintLabelSelectorList <a name="DaemonsetSpecTemplateSpecTopologySpreadConstraintLabelSelectorList" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecTopologySpreadConstraintLabelSelectorList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecTopologySpreadConstraintLabelSelectorList.Initializer"></a>
 
 ```typescript
@@ -82760,6 +83212,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecTopologySp
 
 ### DaemonsetSpecTemplateSpecTopologySpreadConstraintLabelSelectorMatchExpressionsList <a name="DaemonsetSpecTemplateSpecTopologySpreadConstraintLabelSelectorMatchExpressionsList" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecTopologySpreadConstraintLabelSelectorMatchExpressionsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecTopologySpreadConstraintLabelSelectorMatchExpressionsList.Initializer"></a>
 
 ```typescript
@@ -82919,6 +83373,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecTopologySp
 
 
 ### DaemonsetSpecTemplateSpecTopologySpreadConstraintLabelSelectorMatchExpressionsOutputReference <a name="DaemonsetSpecTemplateSpecTopologySpreadConstraintLabelSelectorMatchExpressionsOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecTopologySpreadConstraintLabelSelectorMatchExpressionsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecTopologySpreadConstraintLabelSelectorMatchExpressionsOutputReference.Initializer"></a>
 
@@ -83274,6 +83730,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecTopologySp
 
 ### DaemonsetSpecTemplateSpecTopologySpreadConstraintLabelSelectorOutputReference <a name="DaemonsetSpecTemplateSpecTopologySpreadConstraintLabelSelectorOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecTopologySpreadConstraintLabelSelectorOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecTopologySpreadConstraintLabelSelectorOutputReference.Initializer"></a>
 
 ```typescript
@@ -83612,6 +84070,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecTopologySp
 
 ### DaemonsetSpecTemplateSpecTopologySpreadConstraintList <a name="DaemonsetSpecTemplateSpecTopologySpreadConstraintList" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecTopologySpreadConstraintList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecTopologySpreadConstraintList.Initializer"></a>
 
 ```typescript
@@ -83771,6 +84231,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecTopologySp
 
 
 ### DaemonsetSpecTemplateSpecTopologySpreadConstraintOutputReference <a name="DaemonsetSpecTemplateSpecTopologySpreadConstraintOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecTopologySpreadConstraintOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecTopologySpreadConstraintOutputReference.Initializer"></a>
 
@@ -84284,6 +84746,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecTopologySp
 
 ### DaemonsetSpecTemplateSpecVolumeAwsElasticBlockStoreOutputReference <a name="DaemonsetSpecTemplateSpecVolumeAwsElasticBlockStoreOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecVolumeAwsElasticBlockStoreOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecVolumeAwsElasticBlockStoreOutputReference.Initializer"></a>
 
 ```typescript
@@ -84641,6 +85105,8 @@ public readonly internalValue: DaemonsetSpecTemplateSpecVolumeAwsElasticBlockSto
 
 
 ### DaemonsetSpecTemplateSpecVolumeAzureDiskOutputReference <a name="DaemonsetSpecTemplateSpecVolumeAzureDiskOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecVolumeAzureDiskOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecVolumeAzureDiskOutputReference.Initializer"></a>
 
@@ -85044,6 +85510,8 @@ public readonly internalValue: DaemonsetSpecTemplateSpecVolumeAzureDisk;
 
 ### DaemonsetSpecTemplateSpecVolumeAzureFileOutputReference <a name="DaemonsetSpecTemplateSpecVolumeAzureFileOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecVolumeAzureFileOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecVolumeAzureFileOutputReference.Initializer"></a>
 
 ```typescript
@@ -85394,6 +85862,8 @@ public readonly internalValue: DaemonsetSpecTemplateSpecVolumeAzureFile;
 
 
 ### DaemonsetSpecTemplateSpecVolumeCephFsOutputReference <a name="DaemonsetSpecTemplateSpecVolumeCephFsOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecVolumeCephFsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecVolumeCephFsOutputReference.Initializer"></a>
 
@@ -85824,6 +86294,8 @@ public readonly internalValue: DaemonsetSpecTemplateSpecVolumeCephFs;
 
 ### DaemonsetSpecTemplateSpecVolumeCephFsSecretRefOutputReference <a name="DaemonsetSpecTemplateSpecVolumeCephFsSecretRefOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecVolumeCephFsSecretRefOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecVolumeCephFsSecretRefOutputReference.Initializer"></a>
 
 ```typescript
@@ -86130,6 +86602,8 @@ public readonly internalValue: DaemonsetSpecTemplateSpecVolumeCephFsSecretRef;
 
 
 ### DaemonsetSpecTemplateSpecVolumeCinderOutputReference <a name="DaemonsetSpecTemplateSpecVolumeCinderOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecVolumeCinderOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecVolumeCinderOutputReference.Initializer"></a>
 
@@ -86460,6 +86934,8 @@ public readonly internalValue: DaemonsetSpecTemplateSpecVolumeCinder;
 
 ### DaemonsetSpecTemplateSpecVolumeConfigMapItemsList <a name="DaemonsetSpecTemplateSpecVolumeConfigMapItemsList" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecVolumeConfigMapItemsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecVolumeConfigMapItemsList.Initializer"></a>
 
 ```typescript
@@ -86619,6 +87095,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecVolumeConf
 
 
 ### DaemonsetSpecTemplateSpecVolumeConfigMapItemsOutputReference <a name="DaemonsetSpecTemplateSpecVolumeConfigMapItemsOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecVolumeConfigMapItemsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecVolumeConfigMapItemsOutputReference.Initializer"></a>
 
@@ -86973,6 +87451,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecVolumeConf
 
 
 ### DaemonsetSpecTemplateSpecVolumeConfigMapOutputReference <a name="DaemonsetSpecTemplateSpecVolumeConfigMapOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecVolumeConfigMapOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecVolumeConfigMapOutputReference.Initializer"></a>
 
@@ -87352,6 +87832,8 @@ public readonly internalValue: DaemonsetSpecTemplateSpecVolumeConfigMap;
 
 ### DaemonsetSpecTemplateSpecVolumeCsiNodePublishSecretRefOutputReference <a name="DaemonsetSpecTemplateSpecVolumeCsiNodePublishSecretRefOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecVolumeCsiNodePublishSecretRefOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecVolumeCsiNodePublishSecretRefOutputReference.Initializer"></a>
 
 ```typescript
@@ -87629,6 +88111,8 @@ public readonly internalValue: DaemonsetSpecTemplateSpecVolumeCsiNodePublishSecr
 
 
 ### DaemonsetSpecTemplateSpecVolumeCsiOutputReference <a name="DaemonsetSpecTemplateSpecVolumeCsiOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecVolumeCsiOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecVolumeCsiOutputReference.Initializer"></a>
 
@@ -88030,6 +88514,8 @@ public readonly internalValue: DaemonsetSpecTemplateSpecVolumeCsi;
 
 ### DaemonsetSpecTemplateSpecVolumeDownwardApiItemsFieldRefOutputReference <a name="DaemonsetSpecTemplateSpecVolumeDownwardApiItemsFieldRefOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecVolumeDownwardApiItemsFieldRefOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecVolumeDownwardApiItemsFieldRefOutputReference.Initializer"></a>
 
 ```typescript
@@ -88337,6 +88823,8 @@ public readonly internalValue: DaemonsetSpecTemplateSpecVolumeDownwardApiItemsFi
 
 ### DaemonsetSpecTemplateSpecVolumeDownwardApiItemsList <a name="DaemonsetSpecTemplateSpecVolumeDownwardApiItemsList" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecVolumeDownwardApiItemsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecVolumeDownwardApiItemsList.Initializer"></a>
 
 ```typescript
@@ -88496,6 +88984,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecVolumeDown
 
 
 ### DaemonsetSpecTemplateSpecVolumeDownwardApiItemsOutputReference <a name="DaemonsetSpecTemplateSpecVolumeDownwardApiItemsOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecVolumeDownwardApiItemsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecVolumeDownwardApiItemsOutputReference.Initializer"></a>
 
@@ -88892,6 +89382,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecVolumeDown
 
 ### DaemonsetSpecTemplateSpecVolumeDownwardApiItemsResourceFieldRefOutputReference <a name="DaemonsetSpecTemplateSpecVolumeDownwardApiItemsResourceFieldRefOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecVolumeDownwardApiItemsResourceFieldRefOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecVolumeDownwardApiItemsResourceFieldRefOutputReference.Initializer"></a>
 
 ```typescript
@@ -89214,6 +89706,8 @@ public readonly internalValue: DaemonsetSpecTemplateSpecVolumeDownwardApiItemsRe
 
 ### DaemonsetSpecTemplateSpecVolumeDownwardApiOutputReference <a name="DaemonsetSpecTemplateSpecVolumeDownwardApiOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecVolumeDownwardApiOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecVolumeDownwardApiOutputReference.Initializer"></a>
 
 ```typescript
@@ -89534,6 +90028,8 @@ public readonly internalValue: DaemonsetSpecTemplateSpecVolumeDownwardApi;
 
 ### DaemonsetSpecTemplateSpecVolumeEmptyDirOutputReference <a name="DaemonsetSpecTemplateSpecVolumeEmptyDirOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecVolumeEmptyDirOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecVolumeEmptyDirOutputReference.Initializer"></a>
 
 ```typescript
@@ -89841,6 +90337,8 @@ public readonly internalValue: DaemonsetSpecTemplateSpecVolumeEmptyDir;
 
 ### DaemonsetSpecTemplateSpecVolumeEphemeralOutputReference <a name="DaemonsetSpecTemplateSpecVolumeEphemeralOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecVolumeEphemeralOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecVolumeEphemeralOutputReference.Initializer"></a>
 
 ```typescript
@@ -90124,6 +90622,8 @@ public readonly internalValue: DaemonsetSpecTemplateSpecVolumeEphemeral;
 
 
 ### DaemonsetSpecTemplateSpecVolumeEphemeralVolumeClaimTemplateMetadataOutputReference <a name="DaemonsetSpecTemplateSpecVolumeEphemeralVolumeClaimTemplateMetadataOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecVolumeEphemeralVolumeClaimTemplateMetadataOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecVolumeEphemeralVolumeClaimTemplateMetadataOutputReference.Initializer"></a>
 
@@ -90431,6 +90931,8 @@ public readonly internalValue: DaemonsetSpecTemplateSpecVolumeEphemeralVolumeCla
 
 
 ### DaemonsetSpecTemplateSpecVolumeEphemeralVolumeClaimTemplateOutputReference <a name="DaemonsetSpecTemplateSpecVolumeEphemeralVolumeClaimTemplateOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecVolumeEphemeralVolumeClaimTemplateOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecVolumeEphemeralVolumeClaimTemplateOutputReference.Initializer"></a>
 
@@ -90757,6 +91259,8 @@ public readonly internalValue: DaemonsetSpecTemplateSpecVolumeEphemeralVolumeCla
 
 
 ### DaemonsetSpecTemplateSpecVolumeEphemeralVolumeClaimTemplateSpecOutputReference <a name="DaemonsetSpecTemplateSpecVolumeEphemeralVolumeClaimTemplateSpecOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecVolumeEphemeralVolumeClaimTemplateSpecOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecVolumeEphemeralVolumeClaimTemplateSpecOutputReference.Initializer"></a>
 
@@ -91193,6 +91697,8 @@ public readonly internalValue: DaemonsetSpecTemplateSpecVolumeEphemeralVolumeCla
 
 ### DaemonsetSpecTemplateSpecVolumeEphemeralVolumeClaimTemplateSpecResourcesOutputReference <a name="DaemonsetSpecTemplateSpecVolumeEphemeralVolumeClaimTemplateSpecResourcesOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecVolumeEphemeralVolumeClaimTemplateSpecResourcesOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecVolumeEphemeralVolumeClaimTemplateSpecResourcesOutputReference.Initializer"></a>
 
 ```typescript
@@ -91500,6 +92006,8 @@ public readonly internalValue: DaemonsetSpecTemplateSpecVolumeEphemeralVolumeCla
 
 ### DaemonsetSpecTemplateSpecVolumeEphemeralVolumeClaimTemplateSpecSelectorMatchExpressionsList <a name="DaemonsetSpecTemplateSpecVolumeEphemeralVolumeClaimTemplateSpecSelectorMatchExpressionsList" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecVolumeEphemeralVolumeClaimTemplateSpecSelectorMatchExpressionsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecVolumeEphemeralVolumeClaimTemplateSpecSelectorMatchExpressionsList.Initializer"></a>
 
 ```typescript
@@ -91659,6 +92167,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecVolumeEphe
 
 
 ### DaemonsetSpecTemplateSpecVolumeEphemeralVolumeClaimTemplateSpecSelectorMatchExpressionsOutputReference <a name="DaemonsetSpecTemplateSpecVolumeEphemeralVolumeClaimTemplateSpecSelectorMatchExpressionsOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecVolumeEphemeralVolumeClaimTemplateSpecSelectorMatchExpressionsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecVolumeEphemeralVolumeClaimTemplateSpecSelectorMatchExpressionsOutputReference.Initializer"></a>
 
@@ -92014,6 +92524,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecVolumeEphe
 
 ### DaemonsetSpecTemplateSpecVolumeEphemeralVolumeClaimTemplateSpecSelectorOutputReference <a name="DaemonsetSpecTemplateSpecVolumeEphemeralVolumeClaimTemplateSpecSelectorOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecVolumeEphemeralVolumeClaimTemplateSpecSelectorOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecVolumeEphemeralVolumeClaimTemplateSpecSelectorOutputReference.Initializer"></a>
 
 ```typescript
@@ -92333,6 +92845,8 @@ public readonly internalValue: DaemonsetSpecTemplateSpecVolumeEphemeralVolumeCla
 
 
 ### DaemonsetSpecTemplateSpecVolumeFcOutputReference <a name="DaemonsetSpecTemplateSpecVolumeFcOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecVolumeFcOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecVolumeFcOutputReference.Initializer"></a>
 
@@ -92684,6 +93198,8 @@ public readonly internalValue: DaemonsetSpecTemplateSpecVolumeFc;
 
 
 ### DaemonsetSpecTemplateSpecVolumeFlexVolumeOutputReference <a name="DaemonsetSpecTemplateSpecVolumeFlexVolumeOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecVolumeFlexVolumeOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecVolumeFlexVolumeOutputReference.Initializer"></a>
 
@@ -93085,6 +93601,8 @@ public readonly internalValue: DaemonsetSpecTemplateSpecVolumeFlexVolume;
 
 ### DaemonsetSpecTemplateSpecVolumeFlexVolumeSecretRefOutputReference <a name="DaemonsetSpecTemplateSpecVolumeFlexVolumeSecretRefOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecVolumeFlexVolumeSecretRefOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecVolumeFlexVolumeSecretRefOutputReference.Initializer"></a>
 
 ```typescript
@@ -93392,6 +93910,8 @@ public readonly internalValue: DaemonsetSpecTemplateSpecVolumeFlexVolumeSecretRe
 
 ### DaemonsetSpecTemplateSpecVolumeFlockerOutputReference <a name="DaemonsetSpecTemplateSpecVolumeFlockerOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecVolumeFlockerOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecVolumeFlockerOutputReference.Initializer"></a>
 
 ```typescript
@@ -93698,6 +94218,8 @@ public readonly internalValue: DaemonsetSpecTemplateSpecVolumeFlocker;
 
 
 ### DaemonsetSpecTemplateSpecVolumeGcePersistentDiskOutputReference <a name="DaemonsetSpecTemplateSpecVolumeGcePersistentDiskOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecVolumeGcePersistentDiskOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecVolumeGcePersistentDiskOutputReference.Initializer"></a>
 
@@ -94057,6 +94579,8 @@ public readonly internalValue: DaemonsetSpecTemplateSpecVolumeGcePersistentDisk;
 
 ### DaemonsetSpecTemplateSpecVolumeGitRepoOutputReference <a name="DaemonsetSpecTemplateSpecVolumeGitRepoOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecVolumeGitRepoOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecVolumeGitRepoOutputReference.Initializer"></a>
 
 ```typescript
@@ -94393,6 +94917,8 @@ public readonly internalValue: DaemonsetSpecTemplateSpecVolumeGitRepo;
 
 ### DaemonsetSpecTemplateSpecVolumeGlusterfsOutputReference <a name="DaemonsetSpecTemplateSpecVolumeGlusterfsOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecVolumeGlusterfsOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecVolumeGlusterfsOutputReference.Initializer"></a>
 
 ```typescript
@@ -94715,6 +95241,8 @@ public readonly internalValue: DaemonsetSpecTemplateSpecVolumeGlusterfs;
 
 ### DaemonsetSpecTemplateSpecVolumeHostPathOutputReference <a name="DaemonsetSpecTemplateSpecVolumeHostPathOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecVolumeHostPathOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecVolumeHostPathOutputReference.Initializer"></a>
 
 ```typescript
@@ -95021,6 +95549,8 @@ public readonly internalValue: DaemonsetSpecTemplateSpecVolumeHostPath;
 
 
 ### DaemonsetSpecTemplateSpecVolumeIscsiOutputReference <a name="DaemonsetSpecTemplateSpecVolumeIscsiOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecVolumeIscsiOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecVolumeIscsiOutputReference.Initializer"></a>
 
@@ -95431,6 +95961,8 @@ public readonly internalValue: DaemonsetSpecTemplateSpecVolumeIscsi;
 
 ### DaemonsetSpecTemplateSpecVolumeList <a name="DaemonsetSpecTemplateSpecVolumeList" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecVolumeList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecVolumeList.Initializer"></a>
 
 ```typescript
@@ -95590,6 +96122,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecVolume[];
 
 
 ### DaemonsetSpecTemplateSpecVolumeLocalOutputReference <a name="DaemonsetSpecTemplateSpecVolumeLocalOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecVolumeLocalOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecVolumeLocalOutputReference.Initializer"></a>
 
@@ -95868,6 +96402,8 @@ public readonly internalValue: DaemonsetSpecTemplateSpecVolumeLocal;
 
 
 ### DaemonsetSpecTemplateSpecVolumeNfsOutputReference <a name="DaemonsetSpecTemplateSpecVolumeNfsOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecVolumeNfsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecVolumeNfsOutputReference.Initializer"></a>
 
@@ -96190,6 +96726,8 @@ public readonly internalValue: DaemonsetSpecTemplateSpecVolumeNfs;
 
 
 ### DaemonsetSpecTemplateSpecVolumeOutputReference <a name="DaemonsetSpecTemplateSpecVolumeOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecVolumeOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecVolumeOutputReference.Initializer"></a>
 
@@ -97621,6 +98159,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecVolume;
 
 ### DaemonsetSpecTemplateSpecVolumePersistentVolumeClaimOutputReference <a name="DaemonsetSpecTemplateSpecVolumePersistentVolumeClaimOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecVolumePersistentVolumeClaimOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecVolumePersistentVolumeClaimOutputReference.Initializer"></a>
 
 ```typescript
@@ -97928,6 +98468,8 @@ public readonly internalValue: DaemonsetSpecTemplateSpecVolumePersistentVolumeCl
 
 ### DaemonsetSpecTemplateSpecVolumePhotonPersistentDiskOutputReference <a name="DaemonsetSpecTemplateSpecVolumePhotonPersistentDiskOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecVolumePhotonPersistentDiskOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecVolumePhotonPersistentDiskOutputReference.Initializer"></a>
 
 ```typescript
@@ -98228,6 +98770,8 @@ public readonly internalValue: DaemonsetSpecTemplateSpecVolumePhotonPersistentDi
 
 ### DaemonsetSpecTemplateSpecVolumeProjectedList <a name="DaemonsetSpecTemplateSpecVolumeProjectedList" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecVolumeProjectedList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecVolumeProjectedList.Initializer"></a>
 
 ```typescript
@@ -98387,6 +98931,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecVolumeProj
 
 
 ### DaemonsetSpecTemplateSpecVolumeProjectedOutputReference <a name="DaemonsetSpecTemplateSpecVolumeProjectedOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecVolumeProjectedOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecVolumeProjectedOutputReference.Initializer"></a>
 
@@ -98719,6 +99265,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecVolumeProj
 
 ### DaemonsetSpecTemplateSpecVolumeProjectedSourcesConfigMapItemsList <a name="DaemonsetSpecTemplateSpecVolumeProjectedSourcesConfigMapItemsList" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecVolumeProjectedSourcesConfigMapItemsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecVolumeProjectedSourcesConfigMapItemsList.Initializer"></a>
 
 ```typescript
@@ -98878,6 +99426,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecVolumeProj
 
 
 ### DaemonsetSpecTemplateSpecVolumeProjectedSourcesConfigMapItemsOutputReference <a name="DaemonsetSpecTemplateSpecVolumeProjectedSourcesConfigMapItemsOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecVolumeProjectedSourcesConfigMapItemsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecVolumeProjectedSourcesConfigMapItemsOutputReference.Initializer"></a>
 
@@ -99233,6 +99783,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecVolumeProj
 
 ### DaemonsetSpecTemplateSpecVolumeProjectedSourcesConfigMapList <a name="DaemonsetSpecTemplateSpecVolumeProjectedSourcesConfigMapList" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecVolumeProjectedSourcesConfigMapList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecVolumeProjectedSourcesConfigMapList.Initializer"></a>
 
 ```typescript
@@ -99392,6 +99944,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecVolumeProj
 
 
 ### DaemonsetSpecTemplateSpecVolumeProjectedSourcesConfigMapOutputReference <a name="DaemonsetSpecTemplateSpecVolumeProjectedSourcesConfigMapOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecVolumeProjectedSourcesConfigMapOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecVolumeProjectedSourcesConfigMapOutputReference.Initializer"></a>
 
@@ -99760,6 +100314,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecVolumeProj
 
 ### DaemonsetSpecTemplateSpecVolumeProjectedSourcesDownwardApiItemsFieldRefOutputReference <a name="DaemonsetSpecTemplateSpecVolumeProjectedSourcesDownwardApiItemsFieldRefOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecVolumeProjectedSourcesDownwardApiItemsFieldRefOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecVolumeProjectedSourcesDownwardApiItemsFieldRefOutputReference.Initializer"></a>
 
 ```typescript
@@ -100067,6 +100623,8 @@ public readonly internalValue: DaemonsetSpecTemplateSpecVolumeProjectedSourcesDo
 
 ### DaemonsetSpecTemplateSpecVolumeProjectedSourcesDownwardApiItemsList <a name="DaemonsetSpecTemplateSpecVolumeProjectedSourcesDownwardApiItemsList" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecVolumeProjectedSourcesDownwardApiItemsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecVolumeProjectedSourcesDownwardApiItemsList.Initializer"></a>
 
 ```typescript
@@ -100226,6 +100784,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecVolumeProj
 
 
 ### DaemonsetSpecTemplateSpecVolumeProjectedSourcesDownwardApiItemsOutputReference <a name="DaemonsetSpecTemplateSpecVolumeProjectedSourcesDownwardApiItemsOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecVolumeProjectedSourcesDownwardApiItemsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecVolumeProjectedSourcesDownwardApiItemsOutputReference.Initializer"></a>
 
@@ -100629,6 +101189,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecVolumeProj
 
 ### DaemonsetSpecTemplateSpecVolumeProjectedSourcesDownwardApiItemsResourceFieldRefOutputReference <a name="DaemonsetSpecTemplateSpecVolumeProjectedSourcesDownwardApiItemsResourceFieldRefOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecVolumeProjectedSourcesDownwardApiItemsResourceFieldRefOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecVolumeProjectedSourcesDownwardApiItemsResourceFieldRefOutputReference.Initializer"></a>
 
 ```typescript
@@ -100951,6 +101513,8 @@ public readonly internalValue: DaemonsetSpecTemplateSpecVolumeProjectedSourcesDo
 
 ### DaemonsetSpecTemplateSpecVolumeProjectedSourcesDownwardApiOutputReference <a name="DaemonsetSpecTemplateSpecVolumeProjectedSourcesDownwardApiOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecVolumeProjectedSourcesDownwardApiOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecVolumeProjectedSourcesDownwardApiOutputReference.Initializer"></a>
 
 ```typescript
@@ -101242,6 +101806,8 @@ public readonly internalValue: DaemonsetSpecTemplateSpecVolumeProjectedSourcesDo
 
 ### DaemonsetSpecTemplateSpecVolumeProjectedSourcesList <a name="DaemonsetSpecTemplateSpecVolumeProjectedSourcesList" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecVolumeProjectedSourcesList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecVolumeProjectedSourcesList.Initializer"></a>
 
 ```typescript
@@ -101401,6 +101967,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecVolumeProj
 
 
 ### DaemonsetSpecTemplateSpecVolumeProjectedSourcesOutputReference <a name="DaemonsetSpecTemplateSpecVolumeProjectedSourcesOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecVolumeProjectedSourcesOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecVolumeProjectedSourcesOutputReference.Initializer"></a>
 
@@ -101837,6 +102405,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecVolumeProj
 
 ### DaemonsetSpecTemplateSpecVolumeProjectedSourcesSecretItemsList <a name="DaemonsetSpecTemplateSpecVolumeProjectedSourcesSecretItemsList" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecVolumeProjectedSourcesSecretItemsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecVolumeProjectedSourcesSecretItemsList.Initializer"></a>
 
 ```typescript
@@ -101996,6 +102566,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecVolumeProj
 
 
 ### DaemonsetSpecTemplateSpecVolumeProjectedSourcesSecretItemsOutputReference <a name="DaemonsetSpecTemplateSpecVolumeProjectedSourcesSecretItemsOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecVolumeProjectedSourcesSecretItemsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecVolumeProjectedSourcesSecretItemsOutputReference.Initializer"></a>
 
@@ -102351,6 +102923,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecVolumeProj
 
 ### DaemonsetSpecTemplateSpecVolumeProjectedSourcesSecretList <a name="DaemonsetSpecTemplateSpecVolumeProjectedSourcesSecretList" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecVolumeProjectedSourcesSecretList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecVolumeProjectedSourcesSecretList.Initializer"></a>
 
 ```typescript
@@ -102510,6 +103084,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecVolumeProj
 
 
 ### DaemonsetSpecTemplateSpecVolumeProjectedSourcesSecretOutputReference <a name="DaemonsetSpecTemplateSpecVolumeProjectedSourcesSecretOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecVolumeProjectedSourcesSecretOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecVolumeProjectedSourcesSecretOutputReference.Initializer"></a>
 
@@ -102878,6 +103454,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecVolumeProj
 
 ### DaemonsetSpecTemplateSpecVolumeProjectedSourcesServiceAccountTokenOutputReference <a name="DaemonsetSpecTemplateSpecVolumeProjectedSourcesServiceAccountTokenOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecVolumeProjectedSourcesServiceAccountTokenOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecVolumeProjectedSourcesServiceAccountTokenOutputReference.Initializer"></a>
 
 ```typescript
@@ -103206,6 +103784,8 @@ public readonly internalValue: DaemonsetSpecTemplateSpecVolumeProjectedSourcesSe
 
 
 ### DaemonsetSpecTemplateSpecVolumeQuobyteOutputReference <a name="DaemonsetSpecTemplateSpecVolumeQuobyteOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecVolumeQuobyteOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecVolumeQuobyteOutputReference.Initializer"></a>
 
@@ -103586,6 +104166,8 @@ public readonly internalValue: DaemonsetSpecTemplateSpecVolumeQuobyte;
 
 
 ### DaemonsetSpecTemplateSpecVolumeRbdOutputReference <a name="DaemonsetSpecTemplateSpecVolumeRbdOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecVolumeRbdOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecVolumeRbdOutputReference.Initializer"></a>
 
@@ -104067,6 +104649,8 @@ public readonly internalValue: DaemonsetSpecTemplateSpecVolumeRbd;
 
 ### DaemonsetSpecTemplateSpecVolumeRbdSecretRefOutputReference <a name="DaemonsetSpecTemplateSpecVolumeRbdSecretRefOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecVolumeRbdSecretRefOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecVolumeRbdSecretRefOutputReference.Initializer"></a>
 
 ```typescript
@@ -104374,6 +104958,8 @@ public readonly internalValue: DaemonsetSpecTemplateSpecVolumeRbdSecretRef;
 
 ### DaemonsetSpecTemplateSpecVolumeSecretItemsList <a name="DaemonsetSpecTemplateSpecVolumeSecretItemsList" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecVolumeSecretItemsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecVolumeSecretItemsList.Initializer"></a>
 
 ```typescript
@@ -104533,6 +105119,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecVolumeSecr
 
 
 ### DaemonsetSpecTemplateSpecVolumeSecretItemsOutputReference <a name="DaemonsetSpecTemplateSpecVolumeSecretItemsOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecVolumeSecretItemsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecVolumeSecretItemsOutputReference.Initializer"></a>
 
@@ -104887,6 +105475,8 @@ public readonly internalValue: IResolvable | DaemonsetSpecTemplateSpecVolumeSecr
 
 
 ### DaemonsetSpecTemplateSpecVolumeSecretOutputReference <a name="DaemonsetSpecTemplateSpecVolumeSecretOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecVolumeSecretOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecVolumeSecretOutputReference.Initializer"></a>
 
@@ -105266,6 +105856,8 @@ public readonly internalValue: DaemonsetSpecTemplateSpecVolumeSecret;
 
 ### DaemonsetSpecTemplateSpecVolumeVsphereVolumeOutputReference <a name="DaemonsetSpecTemplateSpecVolumeVsphereVolumeOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecVolumeVsphereVolumeOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetSpecTemplateSpecVolumeVsphereVolumeOutputReference.Initializer"></a>
 
 ```typescript
@@ -105565,6 +106157,8 @@ public readonly internalValue: DaemonsetSpecTemplateSpecVolumeVsphereVolume;
 
 
 ### DaemonsetTimeoutsOutputReference <a name="DaemonsetTimeoutsOutputReference" id="@cdktn/provider-kubernetes.daemonset.DaemonsetTimeoutsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.daemonset.DaemonsetTimeoutsOutputReference.Initializer"></a>
 

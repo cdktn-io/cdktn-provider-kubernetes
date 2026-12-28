@@ -4,7 +4,9 @@
 
 ### Manifest <a name="Manifest" id="@cdktn/provider-kubernetes.manifest.Manifest"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/manifest kubernetes_manifest}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/manifest | kubernetes_manifest}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.manifest.Manifest.Initializer"></a>
 
@@ -618,7 +620,7 @@ The construct id used in the generated config for the Manifest to import.
 
 The id of the existing Manifest that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/manifest#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/manifest#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1093,7 +1095,7 @@ Manifest *map[string]interface{}
 
 A Kubernetes manifest describing the desired state of the resource in HCL format.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/manifest#manifest Manifest#manifest}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/manifest#manifest | Manifest#manifest}
 
 ---
 
@@ -1107,7 +1109,7 @@ ComputedFields *[]*string
 
 List of manifest fields whose values can be altered by the API server during 'apply'. Defaults to: ["metadata.annotations", "metadata.labels"].
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/manifest#computed_fields Manifest#computed_fields}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/manifest#computed_fields | Manifest#computed_fields}
 
 ---
 
@@ -1121,7 +1123,7 @@ FieldManager ManifestFieldManager
 
 field_manager block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/manifest#field_manager Manifest#field_manager}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/manifest#field_manager | Manifest#field_manager}
 
 ---
 
@@ -1135,7 +1137,7 @@ Object *map[string]interface{}
 
 The resulting resource state, as returned by the API server after applying the desired state from `manifest`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/manifest#object Manifest#object}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/manifest#object | Manifest#object}
 
 ---
 
@@ -1149,7 +1151,7 @@ Timeouts ManifestTimeouts
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/manifest#timeouts Manifest#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/manifest#timeouts | Manifest#timeouts}
 
 ---
 
@@ -1163,7 +1165,7 @@ Wait ManifestWait
 
 wait block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/manifest#wait Manifest#wait}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/manifest#wait | Manifest#wait}
 
 ---
 
@@ -1179,7 +1181,7 @@ A map of attribute paths and desired patterns to be matched.
 
 After each apply the provider will wait for all attributes listed here to reach a value that matches the desired pattern.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/manifest#wait_for Manifest#wait_for}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/manifest#wait_for | Manifest#wait_for}
 
 ---
 
@@ -1215,7 +1217,7 @@ ForceConflicts interface{}
 
 Force changes against conflicts.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/manifest#force_conflicts Manifest#force_conflicts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/manifest#force_conflicts | Manifest#force_conflicts}
 
 ---
 
@@ -1229,7 +1231,7 @@ Name *string
 
 The name to use for the field manager when creating and updating the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/manifest#name Manifest#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/manifest#name | Manifest#name}
 
 ---
 
@@ -1267,7 +1269,7 @@ Create *string
 
 Timeout for the create operation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/manifest#create Manifest#create}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/manifest#create | Manifest#create}
 
 ---
 
@@ -1281,7 +1283,7 @@ Delete *string
 
 Timeout for the delete operation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/manifest#delete Manifest#delete}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/manifest#delete | Manifest#delete}
 
 ---
 
@@ -1295,7 +1297,7 @@ Update *string
 
 Timeout for the update operation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/manifest#update Manifest#update}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/manifest#update | Manifest#update}
 
 ---
 
@@ -1333,7 +1335,7 @@ Condition interface{}
 
 condition block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/manifest#condition Manifest#condition}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/manifest#condition | Manifest#condition}
 
 ---
 
@@ -1347,7 +1349,7 @@ Fields *map[string]*string
 
 A map of paths to fields to wait for a specific field value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/manifest#fields Manifest#fields}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/manifest#fields | Manifest#fields}
 
 ---
 
@@ -1361,7 +1363,7 @@ Rollout interface{}
 
 Wait for rollout to complete on resources that support `kubectl rollout status`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/manifest#rollout Manifest#rollout}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/manifest#rollout | Manifest#rollout}
 
 ---
 
@@ -1397,7 +1399,7 @@ Status *string
 
 The condition status.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/manifest#status Manifest#status}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/manifest#status | Manifest#status}
 
 ---
 
@@ -1411,7 +1413,7 @@ Type *string
 
 The type of condition.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/manifest#type Manifest#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/manifest#type | Manifest#type}
 
 ---
 
@@ -1431,7 +1433,7 @@ import "github.com/cdktn-io/cdktn-provider-kubernetes-go/kubernetes/v18/manifest
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-kubernetes.manifest.ManifestWaitFor.property.fields">Fields</a></code> | <code>*map[string]*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/manifest#fields Manifest#fields}. |
+| <code><a href="#@cdktn/provider-kubernetes.manifest.ManifestWaitFor.property.fields">Fields</a></code> | <code>*map[string]*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/manifest#fields \| Manifest#fields}. |
 
 ---
 
@@ -1443,13 +1445,15 @@ Fields *map[string]*string
 
 - *Type:* *map[string]*string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/manifest#fields Manifest#fields}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/manifest#fields | Manifest#fields}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### ManifestFieldManagerOutputReference <a name="ManifestFieldManagerOutputReference" id="@cdktn/provider-kubernetes.manifest.ManifestFieldManagerOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.manifest.ManifestFieldManagerOutputReference.Initializer"></a>
 
@@ -1757,6 +1761,8 @@ func InternalValue() ManifestFieldManager
 
 
 ### ManifestTimeoutsOutputReference <a name="ManifestTimeoutsOutputReference" id="@cdktn/provider-kubernetes.manifest.ManifestTimeoutsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.manifest.ManifestTimeoutsOutputReference.Initializer"></a>
 
@@ -2094,6 +2100,8 @@ func InternalValue() ManifestTimeouts
 
 ### ManifestWaitConditionList <a name="ManifestWaitConditionList" id="@cdktn/provider-kubernetes.manifest.ManifestWaitConditionList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.manifest.ManifestWaitConditionList.Initializer"></a>
 
 ```go
@@ -2253,6 +2261,8 @@ func InternalValue() interface{}
 
 
 ### ManifestWaitConditionOutputReference <a name="ManifestWaitConditionOutputReference" id="@cdktn/provider-kubernetes.manifest.ManifestWaitConditionOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.manifest.ManifestWaitConditionOutputReference.Initializer"></a>
 
@@ -2579,6 +2589,8 @@ func InternalValue() interface{}
 
 ### ManifestWaitForOutputReference <a name="ManifestWaitForOutputReference" id="@cdktn/provider-kubernetes.manifest.ManifestWaitForOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.manifest.ManifestWaitForOutputReference.Initializer"></a>
 
 ```go
@@ -2856,6 +2868,8 @@ func InternalValue() interface{}
 
 
 ### ManifestWaitOutputReference <a name="ManifestWaitOutputReference" id="@cdktn/provider-kubernetes.manifest.ManifestWaitOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.manifest.ManifestWaitOutputReference.Initializer"></a>
 

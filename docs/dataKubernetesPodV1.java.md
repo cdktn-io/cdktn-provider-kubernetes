@@ -4,7 +4,9 @@
 
 ### DataKubernetesPodV1 <a name="DataKubernetesPodV1" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/data-sources/pod_v1 kubernetes_pod_v1}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/data-sources/pod_v1 | kubernetes_pod_v1}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1.Initializer"></a>
 
@@ -36,7 +38,7 @@ DataKubernetesPodV1.Builder.create(Construct scope, java.lang.String id)
 | <code><a href="#@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1.Initializer.parameter.provider">provider</a></code> | <code>io.cdktn.cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1.Initializer.parameter.provisioners">provisioners</a></code> | <code>java.util.List<io.cdktn.cdktn.FileProvisioner\|io.cdktn.cdktn.LocalExecProvisioner\|io.cdktn.cdktn.RemoteExecProvisioner></code> | *No description.* |
 | <code><a href="#@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1.Initializer.parameter.metadata">metadata</a></code> | <code><a href="#@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1Metadata">DataKubernetesPodV1Metadata</a></code> | metadata block. |
-| <code><a href="#@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1.Initializer.parameter.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/data-sources/pod_v1#id DataKubernetesPodV1#id}. |
+| <code><a href="#@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1.Initializer.parameter.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/data-sources/pod_v1#id \| DataKubernetesPodV1#id}. |
 
 ---
 
@@ -106,7 +108,7 @@ Must be unique amongst siblings in the same scope
 
 metadata block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/data-sources/pod_v1#metadata DataKubernetesPodV1#metadata}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/data-sources/pod_v1#metadata | DataKubernetesPodV1#metadata}
 
 ---
 
@@ -114,7 +116,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/data-sources/pod_v1#id DataKubernetesPodV1#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/data-sources/pod_v1#id | DataKubernetesPodV1#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -517,7 +519,7 @@ The construct id used in the generated config for the DataKubernetesPodV1 to imp
 
 The id of the existing DataKubernetesPodV1 that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/data-sources/pod_v1#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/data-sources/pod_v1#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -788,7 +790,7 @@ DataKubernetesPodV1Config.builder()
 | <code><a href="#@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1Config.property.provider">provider</a></code> | <code>io.cdktn.cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1Config.property.provisioners">provisioners</a></code> | <code>java.util.List<io.cdktn.cdktn.FileProvisioner\|io.cdktn.cdktn.LocalExecProvisioner\|io.cdktn.cdktn.RemoteExecProvisioner></code> | *No description.* |
 | <code><a href="#@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1Config.property.metadata">metadata</a></code> | <code><a href="#@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1Metadata">DataKubernetesPodV1Metadata</a></code> | metadata block. |
-| <code><a href="#@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1Config.property.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/data-sources/pod_v1#id DataKubernetesPodV1#id}. |
+| <code><a href="#@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1Config.property.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/data-sources/pod_v1#id \| DataKubernetesPodV1#id}. |
 
 ---
 
@@ -872,7 +874,7 @@ public DataKubernetesPodV1Metadata getMetadata();
 
 metadata block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/data-sources/pod_v1#metadata DataKubernetesPodV1#metadata}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/data-sources/pod_v1#metadata | DataKubernetesPodV1#metadata}
 
 ---
 
@@ -884,7 +886,7 @@ public java.lang.String getId();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/data-sources/pod_v1#id DataKubernetesPodV1#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/data-sources/pod_v1#id | DataKubernetesPodV1#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -931,7 +933,7 @@ An unstructured key value map stored with the pod that may be used to store arbi
 
 More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/annotations/
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/data-sources/pod_v1#annotations DataKubernetesPodV1#annotations}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/data-sources/pod_v1#annotations | DataKubernetesPodV1#annotations}
 
 ---
 
@@ -947,7 +949,7 @@ Prefix, used by the server, to generate a unique name ONLY IF the `name` field h
 
 This value will also be combined with a unique suffix. More info: https://github.com/kubernetes/community/blob/master/contributors/devel/sig-architecture/api-conventions.md#idempotency
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/data-sources/pod_v1#generate_name DataKubernetesPodV1#generate_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/data-sources/pod_v1#generate_name | DataKubernetesPodV1#generate_name}
 
 ---
 
@@ -963,7 +965,7 @@ Map of string keys and values that can be used to organize and categorize (scope
 
 May match selectors of replication controllers and services. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/labels/
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/data-sources/pod_v1#labels DataKubernetesPodV1#labels}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/data-sources/pod_v1#labels | DataKubernetesPodV1#labels}
 
 ---
 
@@ -977,7 +979,7 @@ public java.lang.String getName();
 
 Name of the pod, must be unique. Cannot be updated. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/data-sources/pod_v1#name DataKubernetesPodV1#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/data-sources/pod_v1#name | DataKubernetesPodV1#name}
 
 ---
 
@@ -991,7 +993,7 @@ public java.lang.String getNamespace();
 
 Namespace defines the space within which name of the pod must be unique.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/data-sources/pod_v1#namespace DataKubernetesPodV1#namespace}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/data-sources/pod_v1#namespace | DataKubernetesPodV1#namespace}
 
 ---
 
@@ -3363,6 +3365,8 @@ DataKubernetesPodV1SpecVolumeVsphereVolume.builder()
 
 ### DataKubernetesPodV1MetadataOutputReference <a name="DataKubernetesPodV1MetadataOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1MetadataOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1MetadataOutputReference.Initializer"></a>
 
 ```java
@@ -3790,6 +3794,8 @@ public DataKubernetesPodV1Metadata getInternalValue();
 
 ### DataKubernetesPodV1SpecAffinityList <a name="DataKubernetesPodV1SpecAffinityList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecAffinityList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecAffinityList.Initializer"></a>
 
 ```java
@@ -3939,6 +3945,8 @@ public java.lang.String getFqn();
 
 ### DataKubernetesPodV1SpecAffinityNodeAffinityList <a name="DataKubernetesPodV1SpecAffinityNodeAffinityList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecAffinityNodeAffinityList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecAffinityNodeAffinityList.Initializer"></a>
 
 ```java
@@ -4087,6 +4095,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecAffinityNodeAffinityOutputReference <a name="DataKubernetesPodV1SpecAffinityNodeAffinityOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecAffinityNodeAffinityOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecAffinityNodeAffinityOutputReference.Initializer"></a>
 
@@ -4377,6 +4387,8 @@ public DataKubernetesPodV1SpecAffinityNodeAffinity getInternalValue();
 
 ### DataKubernetesPodV1SpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionList <a name="DataKubernetesPodV1SpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionList.Initializer"></a>
 
 ```java
@@ -4525,6 +4537,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionOutputReference <a name="DataKubernetesPodV1SpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionOutputReference.Initializer"></a>
 
@@ -4815,6 +4829,8 @@ public DataKubernetesPodV1SpecAffinityNodeAffinityPreferredDuringSchedulingIgnor
 
 ### DataKubernetesPodV1SpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceList <a name="DataKubernetesPodV1SpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceList.Initializer"></a>
 
 ```java
@@ -4964,6 +4980,8 @@ public java.lang.String getFqn();
 
 ### DataKubernetesPodV1SpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceMatchExpressionsList <a name="DataKubernetesPodV1SpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceMatchExpressionsList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceMatchExpressionsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceMatchExpressionsList.Initializer"></a>
 
 ```java
@@ -5112,6 +5130,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceMatchExpressionsOutputReference <a name="DataKubernetesPodV1SpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceMatchExpressionsOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceMatchExpressionsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceMatchExpressionsOutputReference.Initializer"></a>
 
@@ -5413,6 +5433,8 @@ public DataKubernetesPodV1SpecAffinityNodeAffinityPreferredDuringSchedulingIgnor
 
 ### DataKubernetesPodV1SpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceMatchFieldsList <a name="DataKubernetesPodV1SpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceMatchFieldsList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceMatchFieldsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceMatchFieldsList.Initializer"></a>
 
 ```java
@@ -5561,6 +5583,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceMatchFieldsOutputReference <a name="DataKubernetesPodV1SpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceMatchFieldsOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceMatchFieldsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceMatchFieldsOutputReference.Initializer"></a>
 
@@ -5862,6 +5886,8 @@ public DataKubernetesPodV1SpecAffinityNodeAffinityPreferredDuringSchedulingIgnor
 
 ### DataKubernetesPodV1SpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceOutputReference <a name="DataKubernetesPodV1SpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceOutputReference.Initializer"></a>
 
 ```java
@@ -6151,6 +6177,8 @@ public DataKubernetesPodV1SpecAffinityNodeAffinityPreferredDuringSchedulingIgnor
 
 ### DataKubernetesPodV1SpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionList <a name="DataKubernetesPodV1SpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionList.Initializer"></a>
 
 ```java
@@ -6299,6 +6327,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermList <a name="DataKubernetesPodV1SpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermList"></a>
+
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermList.Initializer"></a>
 
@@ -6449,6 +6479,8 @@ public java.lang.String getFqn();
 
 ### DataKubernetesPodV1SpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermMatchExpressionsList <a name="DataKubernetesPodV1SpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermMatchExpressionsList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermMatchExpressionsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermMatchExpressionsList.Initializer"></a>
 
 ```java
@@ -6597,6 +6629,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermMatchExpressionsOutputReference <a name="DataKubernetesPodV1SpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermMatchExpressionsOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermMatchExpressionsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermMatchExpressionsOutputReference.Initializer"></a>
 
@@ -6898,6 +6932,8 @@ public DataKubernetesPodV1SpecAffinityNodeAffinityRequiredDuringSchedulingIgnore
 
 ### DataKubernetesPodV1SpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermMatchFieldsList <a name="DataKubernetesPodV1SpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermMatchFieldsList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermMatchFieldsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermMatchFieldsList.Initializer"></a>
 
 ```java
@@ -7046,6 +7082,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermMatchFieldsOutputReference <a name="DataKubernetesPodV1SpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermMatchFieldsOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermMatchFieldsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermMatchFieldsOutputReference.Initializer"></a>
 
@@ -7347,6 +7385,8 @@ public DataKubernetesPodV1SpecAffinityNodeAffinityRequiredDuringSchedulingIgnore
 
 ### DataKubernetesPodV1SpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermOutputReference <a name="DataKubernetesPodV1SpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermOutputReference.Initializer"></a>
 
 ```java
@@ -7636,6 +7676,8 @@ public DataKubernetesPodV1SpecAffinityNodeAffinityRequiredDuringSchedulingIgnore
 
 ### DataKubernetesPodV1SpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionOutputReference <a name="DataKubernetesPodV1SpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionOutputReference.Initializer"></a>
 
 ```java
@@ -7913,6 +7955,8 @@ public DataKubernetesPodV1SpecAffinityNodeAffinityRequiredDuringSchedulingIgnore
 
 
 ### DataKubernetesPodV1SpecAffinityOutputReference <a name="DataKubernetesPodV1SpecAffinityOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecAffinityOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecAffinityOutputReference.Initializer"></a>
 
@@ -8214,6 +8258,8 @@ public DataKubernetesPodV1SpecAffinity getInternalValue();
 
 ### DataKubernetesPodV1SpecAffinityPodAffinityList <a name="DataKubernetesPodV1SpecAffinityPodAffinityList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecAffinityPodAffinityList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecAffinityPodAffinityList.Initializer"></a>
 
 ```java
@@ -8362,6 +8408,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecAffinityPodAffinityOutputReference <a name="DataKubernetesPodV1SpecAffinityPodAffinityOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecAffinityPodAffinityOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecAffinityPodAffinityOutputReference.Initializer"></a>
 
@@ -8652,6 +8700,8 @@ public DataKubernetesPodV1SpecAffinityPodAffinity getInternalValue();
 
 ### DataKubernetesPodV1SpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionList <a name="DataKubernetesPodV1SpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionList.Initializer"></a>
 
 ```java
@@ -8800,6 +8850,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionOutputReference <a name="DataKubernetesPodV1SpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionOutputReference.Initializer"></a>
 
@@ -9090,6 +9142,8 @@ public DataKubernetesPodV1SpecAffinityPodAffinityPreferredDuringSchedulingIgnore
 
 ### DataKubernetesPodV1SpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorList <a name="DataKubernetesPodV1SpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorList.Initializer"></a>
 
 ```java
@@ -9239,6 +9293,8 @@ public java.lang.String getFqn();
 
 ### DataKubernetesPodV1SpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorMatchExpressionsList <a name="DataKubernetesPodV1SpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorMatchExpressionsList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorMatchExpressionsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorMatchExpressionsList.Initializer"></a>
 
 ```java
@@ -9387,6 +9443,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorMatchExpressionsOutputReference <a name="DataKubernetesPodV1SpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorMatchExpressionsOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorMatchExpressionsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorMatchExpressionsOutputReference.Initializer"></a>
 
@@ -9688,6 +9746,8 @@ public DataKubernetesPodV1SpecAffinityPodAffinityPreferredDuringSchedulingIgnore
 
 ### DataKubernetesPodV1SpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorOutputReference <a name="DataKubernetesPodV1SpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorOutputReference.Initializer"></a>
 
 ```java
@@ -9977,6 +10037,8 @@ public DataKubernetesPodV1SpecAffinityPodAffinityPreferredDuringSchedulingIgnore
 
 ### DataKubernetesPodV1SpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermList <a name="DataKubernetesPodV1SpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermList.Initializer"></a>
 
 ```java
@@ -10125,6 +10187,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorList <a name="DataKubernetesPodV1SpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorList"></a>
+
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorList.Initializer"></a>
 
@@ -10275,6 +10339,8 @@ public java.lang.String getFqn();
 
 ### DataKubernetesPodV1SpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorMatchExpressionsList <a name="DataKubernetesPodV1SpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorMatchExpressionsList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorMatchExpressionsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorMatchExpressionsList.Initializer"></a>
 
 ```java
@@ -10423,6 +10489,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorMatchExpressionsOutputReference <a name="DataKubernetesPodV1SpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorMatchExpressionsOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorMatchExpressionsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorMatchExpressionsOutputReference.Initializer"></a>
 
@@ -10724,6 +10792,8 @@ public DataKubernetesPodV1SpecAffinityPodAffinityPreferredDuringSchedulingIgnore
 
 ### DataKubernetesPodV1SpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorOutputReference <a name="DataKubernetesPodV1SpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorOutputReference.Initializer"></a>
 
 ```java
@@ -11012,6 +11082,8 @@ public DataKubernetesPodV1SpecAffinityPodAffinityPreferredDuringSchedulingIgnore
 
 
 ### DataKubernetesPodV1SpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermOutputReference <a name="DataKubernetesPodV1SpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermOutputReference.Initializer"></a>
 
@@ -11324,6 +11396,8 @@ public DataKubernetesPodV1SpecAffinityPodAffinityPreferredDuringSchedulingIgnore
 
 ### DataKubernetesPodV1SpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorList <a name="DataKubernetesPodV1SpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorList.Initializer"></a>
 
 ```java
@@ -11473,6 +11547,8 @@ public java.lang.String getFqn();
 
 ### DataKubernetesPodV1SpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorMatchExpressionsList <a name="DataKubernetesPodV1SpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorMatchExpressionsList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorMatchExpressionsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorMatchExpressionsList.Initializer"></a>
 
 ```java
@@ -11621,6 +11697,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorMatchExpressionsOutputReference <a name="DataKubernetesPodV1SpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorMatchExpressionsOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorMatchExpressionsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorMatchExpressionsOutputReference.Initializer"></a>
 
@@ -11922,6 +12000,8 @@ public DataKubernetesPodV1SpecAffinityPodAffinityRequiredDuringSchedulingIgnored
 
 ### DataKubernetesPodV1SpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorOutputReference <a name="DataKubernetesPodV1SpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorOutputReference.Initializer"></a>
 
 ```java
@@ -12211,6 +12291,8 @@ public DataKubernetesPodV1SpecAffinityPodAffinityRequiredDuringSchedulingIgnored
 
 ### DataKubernetesPodV1SpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionList <a name="DataKubernetesPodV1SpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionList.Initializer"></a>
 
 ```java
@@ -12359,6 +12441,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorList <a name="DataKubernetesPodV1SpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorList"></a>
+
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorList.Initializer"></a>
 
@@ -12509,6 +12593,8 @@ public java.lang.String getFqn();
 
 ### DataKubernetesPodV1SpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorMatchExpressionsList <a name="DataKubernetesPodV1SpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorMatchExpressionsList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorMatchExpressionsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorMatchExpressionsList.Initializer"></a>
 
 ```java
@@ -12657,6 +12743,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorMatchExpressionsOutputReference <a name="DataKubernetesPodV1SpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorMatchExpressionsOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorMatchExpressionsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorMatchExpressionsOutputReference.Initializer"></a>
 
@@ -12958,6 +13046,8 @@ public DataKubernetesPodV1SpecAffinityPodAffinityRequiredDuringSchedulingIgnored
 
 ### DataKubernetesPodV1SpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorOutputReference <a name="DataKubernetesPodV1SpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorOutputReference.Initializer"></a>
 
 ```java
@@ -13246,6 +13336,8 @@ public DataKubernetesPodV1SpecAffinityPodAffinityRequiredDuringSchedulingIgnored
 
 
 ### DataKubernetesPodV1SpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionOutputReference <a name="DataKubernetesPodV1SpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionOutputReference.Initializer"></a>
 
@@ -13558,6 +13650,8 @@ public DataKubernetesPodV1SpecAffinityPodAffinityRequiredDuringSchedulingIgnored
 
 ### DataKubernetesPodV1SpecAffinityPodAntiAffinityList <a name="DataKubernetesPodV1SpecAffinityPodAntiAffinityList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecAffinityPodAntiAffinityList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecAffinityPodAntiAffinityList.Initializer"></a>
 
 ```java
@@ -13706,6 +13800,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecAffinityPodAntiAffinityOutputReference <a name="DataKubernetesPodV1SpecAffinityPodAntiAffinityOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecAffinityPodAntiAffinityOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecAffinityPodAntiAffinityOutputReference.Initializer"></a>
 
@@ -13996,6 +14092,8 @@ public DataKubernetesPodV1SpecAffinityPodAntiAffinity getInternalValue();
 
 ### DataKubernetesPodV1SpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionList <a name="DataKubernetesPodV1SpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionList.Initializer"></a>
 
 ```java
@@ -14144,6 +14242,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionOutputReference <a name="DataKubernetesPodV1SpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionOutputReference.Initializer"></a>
 
@@ -14434,6 +14534,8 @@ public DataKubernetesPodV1SpecAffinityPodAntiAffinityPreferredDuringSchedulingIg
 
 ### DataKubernetesPodV1SpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorList <a name="DataKubernetesPodV1SpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorList.Initializer"></a>
 
 ```java
@@ -14583,6 +14685,8 @@ public java.lang.String getFqn();
 
 ### DataKubernetesPodV1SpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorMatchExpressionsList <a name="DataKubernetesPodV1SpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorMatchExpressionsList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorMatchExpressionsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorMatchExpressionsList.Initializer"></a>
 
 ```java
@@ -14731,6 +14835,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorMatchExpressionsOutputReference <a name="DataKubernetesPodV1SpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorMatchExpressionsOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorMatchExpressionsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorMatchExpressionsOutputReference.Initializer"></a>
 
@@ -15032,6 +15138,8 @@ public DataKubernetesPodV1SpecAffinityPodAntiAffinityPreferredDuringSchedulingIg
 
 ### DataKubernetesPodV1SpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorOutputReference <a name="DataKubernetesPodV1SpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorOutputReference.Initializer"></a>
 
 ```java
@@ -15321,6 +15429,8 @@ public DataKubernetesPodV1SpecAffinityPodAntiAffinityPreferredDuringSchedulingIg
 
 ### DataKubernetesPodV1SpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermList <a name="DataKubernetesPodV1SpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermList.Initializer"></a>
 
 ```java
@@ -15469,6 +15579,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorList <a name="DataKubernetesPodV1SpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorList"></a>
+
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorList.Initializer"></a>
 
@@ -15619,6 +15731,8 @@ public java.lang.String getFqn();
 
 ### DataKubernetesPodV1SpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorMatchExpressionsList <a name="DataKubernetesPodV1SpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorMatchExpressionsList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorMatchExpressionsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorMatchExpressionsList.Initializer"></a>
 
 ```java
@@ -15767,6 +15881,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorMatchExpressionsOutputReference <a name="DataKubernetesPodV1SpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorMatchExpressionsOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorMatchExpressionsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorMatchExpressionsOutputReference.Initializer"></a>
 
@@ -16068,6 +16184,8 @@ public DataKubernetesPodV1SpecAffinityPodAntiAffinityPreferredDuringSchedulingIg
 
 ### DataKubernetesPodV1SpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorOutputReference <a name="DataKubernetesPodV1SpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorOutputReference.Initializer"></a>
 
 ```java
@@ -16356,6 +16474,8 @@ public DataKubernetesPodV1SpecAffinityPodAntiAffinityPreferredDuringSchedulingIg
 
 
 ### DataKubernetesPodV1SpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermOutputReference <a name="DataKubernetesPodV1SpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermOutputReference.Initializer"></a>
 
@@ -16668,6 +16788,8 @@ public DataKubernetesPodV1SpecAffinityPodAntiAffinityPreferredDuringSchedulingIg
 
 ### DataKubernetesPodV1SpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorList <a name="DataKubernetesPodV1SpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorList.Initializer"></a>
 
 ```java
@@ -16817,6 +16939,8 @@ public java.lang.String getFqn();
 
 ### DataKubernetesPodV1SpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorMatchExpressionsList <a name="DataKubernetesPodV1SpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorMatchExpressionsList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorMatchExpressionsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorMatchExpressionsList.Initializer"></a>
 
 ```java
@@ -16965,6 +17089,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorMatchExpressionsOutputReference <a name="DataKubernetesPodV1SpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorMatchExpressionsOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorMatchExpressionsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorMatchExpressionsOutputReference.Initializer"></a>
 
@@ -17266,6 +17392,8 @@ public DataKubernetesPodV1SpecAffinityPodAntiAffinityRequiredDuringSchedulingIgn
 
 ### DataKubernetesPodV1SpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorOutputReference <a name="DataKubernetesPodV1SpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorOutputReference.Initializer"></a>
 
 ```java
@@ -17555,6 +17683,8 @@ public DataKubernetesPodV1SpecAffinityPodAntiAffinityRequiredDuringSchedulingIgn
 
 ### DataKubernetesPodV1SpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionList <a name="DataKubernetesPodV1SpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionList.Initializer"></a>
 
 ```java
@@ -17703,6 +17833,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorList <a name="DataKubernetesPodV1SpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorList"></a>
+
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorList.Initializer"></a>
 
@@ -17853,6 +17985,8 @@ public java.lang.String getFqn();
 
 ### DataKubernetesPodV1SpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorMatchExpressionsList <a name="DataKubernetesPodV1SpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorMatchExpressionsList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorMatchExpressionsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorMatchExpressionsList.Initializer"></a>
 
 ```java
@@ -18001,6 +18135,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorMatchExpressionsOutputReference <a name="DataKubernetesPodV1SpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorMatchExpressionsOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorMatchExpressionsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorMatchExpressionsOutputReference.Initializer"></a>
 
@@ -18302,6 +18438,8 @@ public DataKubernetesPodV1SpecAffinityPodAntiAffinityRequiredDuringSchedulingIgn
 
 ### DataKubernetesPodV1SpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorOutputReference <a name="DataKubernetesPodV1SpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorOutputReference.Initializer"></a>
 
 ```java
@@ -18590,6 +18728,8 @@ public DataKubernetesPodV1SpecAffinityPodAntiAffinityRequiredDuringSchedulingIgn
 
 
 ### DataKubernetesPodV1SpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionOutputReference <a name="DataKubernetesPodV1SpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionOutputReference.Initializer"></a>
 
@@ -18902,6 +19042,8 @@ public DataKubernetesPodV1SpecAffinityPodAntiAffinityRequiredDuringSchedulingIgn
 
 ### DataKubernetesPodV1SpecContainerEnvFromConfigMapRefList <a name="DataKubernetesPodV1SpecContainerEnvFromConfigMapRefList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerEnvFromConfigMapRefList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerEnvFromConfigMapRefList.Initializer"></a>
 
 ```java
@@ -19050,6 +19192,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecContainerEnvFromConfigMapRefOutputReference <a name="DataKubernetesPodV1SpecContainerEnvFromConfigMapRefOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerEnvFromConfigMapRefOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerEnvFromConfigMapRefOutputReference.Initializer"></a>
 
@@ -19340,6 +19484,8 @@ public DataKubernetesPodV1SpecContainerEnvFromConfigMapRef getInternalValue();
 
 ### DataKubernetesPodV1SpecContainerEnvFromList <a name="DataKubernetesPodV1SpecContainerEnvFromList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerEnvFromList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerEnvFromList.Initializer"></a>
 
 ```java
@@ -19488,6 +19634,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecContainerEnvFromOutputReference <a name="DataKubernetesPodV1SpecContainerEnvFromOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerEnvFromOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerEnvFromOutputReference.Initializer"></a>
 
@@ -19789,6 +19937,8 @@ public DataKubernetesPodV1SpecContainerEnvFrom getInternalValue();
 
 ### DataKubernetesPodV1SpecContainerEnvFromSecretRefList <a name="DataKubernetesPodV1SpecContainerEnvFromSecretRefList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerEnvFromSecretRefList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerEnvFromSecretRefList.Initializer"></a>
 
 ```java
@@ -19937,6 +20087,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecContainerEnvFromSecretRefOutputReference <a name="DataKubernetesPodV1SpecContainerEnvFromSecretRefOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerEnvFromSecretRefOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerEnvFromSecretRefOutputReference.Initializer"></a>
 
@@ -20227,6 +20379,8 @@ public DataKubernetesPodV1SpecContainerEnvFromSecretRef getInternalValue();
 
 ### DataKubernetesPodV1SpecContainerEnvList <a name="DataKubernetesPodV1SpecContainerEnvList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerEnvList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerEnvList.Initializer"></a>
 
 ```java
@@ -20375,6 +20529,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecContainerEnvOutputReference <a name="DataKubernetesPodV1SpecContainerEnvOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerEnvOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerEnvOutputReference.Initializer"></a>
 
@@ -20676,6 +20832,8 @@ public DataKubernetesPodV1SpecContainerEnv getInternalValue();
 
 ### DataKubernetesPodV1SpecContainerEnvValueFromConfigMapKeyRefList <a name="DataKubernetesPodV1SpecContainerEnvValueFromConfigMapKeyRefList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerEnvValueFromConfigMapKeyRefList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerEnvValueFromConfigMapKeyRefList.Initializer"></a>
 
 ```java
@@ -20824,6 +20982,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecContainerEnvValueFromConfigMapKeyRefOutputReference <a name="DataKubernetesPodV1SpecContainerEnvValueFromConfigMapKeyRefOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerEnvValueFromConfigMapKeyRefOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerEnvValueFromConfigMapKeyRefOutputReference.Initializer"></a>
 
@@ -21125,6 +21285,8 @@ public DataKubernetesPodV1SpecContainerEnvValueFromConfigMapKeyRef getInternalVa
 
 ### DataKubernetesPodV1SpecContainerEnvValueFromFieldRefList <a name="DataKubernetesPodV1SpecContainerEnvValueFromFieldRefList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerEnvValueFromFieldRefList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerEnvValueFromFieldRefList.Initializer"></a>
 
 ```java
@@ -21273,6 +21435,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecContainerEnvValueFromFieldRefOutputReference <a name="DataKubernetesPodV1SpecContainerEnvValueFromFieldRefOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerEnvValueFromFieldRefOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerEnvValueFromFieldRefOutputReference.Initializer"></a>
 
@@ -21563,6 +21727,8 @@ public DataKubernetesPodV1SpecContainerEnvValueFromFieldRef getInternalValue();
 
 ### DataKubernetesPodV1SpecContainerEnvValueFromList <a name="DataKubernetesPodV1SpecContainerEnvValueFromList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerEnvValueFromList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerEnvValueFromList.Initializer"></a>
 
 ```java
@@ -21711,6 +21877,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecContainerEnvValueFromOutputReference <a name="DataKubernetesPodV1SpecContainerEnvValueFromOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerEnvValueFromOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerEnvValueFromOutputReference.Initializer"></a>
 
@@ -22023,6 +22191,8 @@ public DataKubernetesPodV1SpecContainerEnvValueFrom getInternalValue();
 
 ### DataKubernetesPodV1SpecContainerEnvValueFromResourceFieldRefList <a name="DataKubernetesPodV1SpecContainerEnvValueFromResourceFieldRefList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerEnvValueFromResourceFieldRefList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerEnvValueFromResourceFieldRefList.Initializer"></a>
 
 ```java
@@ -22171,6 +22341,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecContainerEnvValueFromResourceFieldRefOutputReference <a name="DataKubernetesPodV1SpecContainerEnvValueFromResourceFieldRefOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerEnvValueFromResourceFieldRefOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerEnvValueFromResourceFieldRefOutputReference.Initializer"></a>
 
@@ -22472,6 +22644,8 @@ public DataKubernetesPodV1SpecContainerEnvValueFromResourceFieldRef getInternalV
 
 ### DataKubernetesPodV1SpecContainerEnvValueFromSecretKeyRefList <a name="DataKubernetesPodV1SpecContainerEnvValueFromSecretKeyRefList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerEnvValueFromSecretKeyRefList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerEnvValueFromSecretKeyRefList.Initializer"></a>
 
 ```java
@@ -22620,6 +22794,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecContainerEnvValueFromSecretKeyRefOutputReference <a name="DataKubernetesPodV1SpecContainerEnvValueFromSecretKeyRefOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerEnvValueFromSecretKeyRefOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerEnvValueFromSecretKeyRefOutputReference.Initializer"></a>
 
@@ -22921,6 +23097,8 @@ public DataKubernetesPodV1SpecContainerEnvValueFromSecretKeyRef getInternalValue
 
 ### DataKubernetesPodV1SpecContainerLifecycleList <a name="DataKubernetesPodV1SpecContainerLifecycleList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerLifecycleList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerLifecycleList.Initializer"></a>
 
 ```java
@@ -23069,6 +23247,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecContainerLifecycleOutputReference <a name="DataKubernetesPodV1SpecContainerLifecycleOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerLifecycleOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerLifecycleOutputReference.Initializer"></a>
 
@@ -23359,6 +23539,8 @@ public DataKubernetesPodV1SpecContainerLifecycle getInternalValue();
 
 ### DataKubernetesPodV1SpecContainerLifecyclePostStartExecList <a name="DataKubernetesPodV1SpecContainerLifecyclePostStartExecList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerLifecyclePostStartExecList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerLifecyclePostStartExecList.Initializer"></a>
 
 ```java
@@ -23507,6 +23689,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecContainerLifecyclePostStartExecOutputReference <a name="DataKubernetesPodV1SpecContainerLifecyclePostStartExecOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerLifecyclePostStartExecOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerLifecyclePostStartExecOutputReference.Initializer"></a>
 
@@ -23786,6 +23970,8 @@ public DataKubernetesPodV1SpecContainerLifecyclePostStartExec getInternalValue()
 
 ### DataKubernetesPodV1SpecContainerLifecyclePostStartHttpGetHttpHeaderList <a name="DataKubernetesPodV1SpecContainerLifecyclePostStartHttpGetHttpHeaderList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerLifecyclePostStartHttpGetHttpHeaderList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerLifecyclePostStartHttpGetHttpHeaderList.Initializer"></a>
 
 ```java
@@ -23934,6 +24120,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecContainerLifecyclePostStartHttpGetHttpHeaderOutputReference <a name="DataKubernetesPodV1SpecContainerLifecyclePostStartHttpGetHttpHeaderOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerLifecyclePostStartHttpGetHttpHeaderOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerLifecyclePostStartHttpGetHttpHeaderOutputReference.Initializer"></a>
 
@@ -24224,6 +24412,8 @@ public DataKubernetesPodV1SpecContainerLifecyclePostStartHttpGetHttpHeader getIn
 
 ### DataKubernetesPodV1SpecContainerLifecyclePostStartHttpGetList <a name="DataKubernetesPodV1SpecContainerLifecyclePostStartHttpGetList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerLifecyclePostStartHttpGetList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerLifecyclePostStartHttpGetList.Initializer"></a>
 
 ```java
@@ -24372,6 +24562,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecContainerLifecyclePostStartHttpGetOutputReference <a name="DataKubernetesPodV1SpecContainerLifecyclePostStartHttpGetOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerLifecyclePostStartHttpGetOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerLifecyclePostStartHttpGetOutputReference.Initializer"></a>
 
@@ -24695,6 +24887,8 @@ public DataKubernetesPodV1SpecContainerLifecyclePostStartHttpGet getInternalValu
 
 ### DataKubernetesPodV1SpecContainerLifecyclePostStartList <a name="DataKubernetesPodV1SpecContainerLifecyclePostStartList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerLifecyclePostStartList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerLifecyclePostStartList.Initializer"></a>
 
 ```java
@@ -24843,6 +25037,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecContainerLifecyclePostStartOutputReference <a name="DataKubernetesPodV1SpecContainerLifecyclePostStartOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerLifecyclePostStartOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerLifecyclePostStartOutputReference.Initializer"></a>
 
@@ -25144,6 +25340,8 @@ public DataKubernetesPodV1SpecContainerLifecyclePostStart getInternalValue();
 
 ### DataKubernetesPodV1SpecContainerLifecyclePostStartTcpSocketList <a name="DataKubernetesPodV1SpecContainerLifecyclePostStartTcpSocketList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerLifecyclePostStartTcpSocketList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerLifecyclePostStartTcpSocketList.Initializer"></a>
 
 ```java
@@ -25292,6 +25490,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecContainerLifecyclePostStartTcpSocketOutputReference <a name="DataKubernetesPodV1SpecContainerLifecyclePostStartTcpSocketOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerLifecyclePostStartTcpSocketOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerLifecyclePostStartTcpSocketOutputReference.Initializer"></a>
 
@@ -25571,6 +25771,8 @@ public DataKubernetesPodV1SpecContainerLifecyclePostStartTcpSocket getInternalVa
 
 ### DataKubernetesPodV1SpecContainerLifecyclePreStopExecList <a name="DataKubernetesPodV1SpecContainerLifecyclePreStopExecList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerLifecyclePreStopExecList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerLifecyclePreStopExecList.Initializer"></a>
 
 ```java
@@ -25719,6 +25921,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecContainerLifecyclePreStopExecOutputReference <a name="DataKubernetesPodV1SpecContainerLifecyclePreStopExecOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerLifecyclePreStopExecOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerLifecyclePreStopExecOutputReference.Initializer"></a>
 
@@ -25998,6 +26202,8 @@ public DataKubernetesPodV1SpecContainerLifecyclePreStopExec getInternalValue();
 
 ### DataKubernetesPodV1SpecContainerLifecyclePreStopHttpGetHttpHeaderList <a name="DataKubernetesPodV1SpecContainerLifecyclePreStopHttpGetHttpHeaderList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerLifecyclePreStopHttpGetHttpHeaderList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerLifecyclePreStopHttpGetHttpHeaderList.Initializer"></a>
 
 ```java
@@ -26146,6 +26352,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecContainerLifecyclePreStopHttpGetHttpHeaderOutputReference <a name="DataKubernetesPodV1SpecContainerLifecyclePreStopHttpGetHttpHeaderOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerLifecyclePreStopHttpGetHttpHeaderOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerLifecyclePreStopHttpGetHttpHeaderOutputReference.Initializer"></a>
 
@@ -26436,6 +26644,8 @@ public DataKubernetesPodV1SpecContainerLifecyclePreStopHttpGetHttpHeader getInte
 
 ### DataKubernetesPodV1SpecContainerLifecyclePreStopHttpGetList <a name="DataKubernetesPodV1SpecContainerLifecyclePreStopHttpGetList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerLifecyclePreStopHttpGetList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerLifecyclePreStopHttpGetList.Initializer"></a>
 
 ```java
@@ -26584,6 +26794,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecContainerLifecyclePreStopHttpGetOutputReference <a name="DataKubernetesPodV1SpecContainerLifecyclePreStopHttpGetOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerLifecyclePreStopHttpGetOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerLifecyclePreStopHttpGetOutputReference.Initializer"></a>
 
@@ -26907,6 +27119,8 @@ public DataKubernetesPodV1SpecContainerLifecyclePreStopHttpGet getInternalValue(
 
 ### DataKubernetesPodV1SpecContainerLifecyclePreStopList <a name="DataKubernetesPodV1SpecContainerLifecyclePreStopList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerLifecyclePreStopList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerLifecyclePreStopList.Initializer"></a>
 
 ```java
@@ -27055,6 +27269,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecContainerLifecyclePreStopOutputReference <a name="DataKubernetesPodV1SpecContainerLifecyclePreStopOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerLifecyclePreStopOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerLifecyclePreStopOutputReference.Initializer"></a>
 
@@ -27356,6 +27572,8 @@ public DataKubernetesPodV1SpecContainerLifecyclePreStop getInternalValue();
 
 ### DataKubernetesPodV1SpecContainerLifecyclePreStopTcpSocketList <a name="DataKubernetesPodV1SpecContainerLifecyclePreStopTcpSocketList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerLifecyclePreStopTcpSocketList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerLifecyclePreStopTcpSocketList.Initializer"></a>
 
 ```java
@@ -27504,6 +27722,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecContainerLifecyclePreStopTcpSocketOutputReference <a name="DataKubernetesPodV1SpecContainerLifecyclePreStopTcpSocketOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerLifecyclePreStopTcpSocketOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerLifecyclePreStopTcpSocketOutputReference.Initializer"></a>
 
@@ -27783,6 +28003,8 @@ public DataKubernetesPodV1SpecContainerLifecyclePreStopTcpSocket getInternalValu
 
 ### DataKubernetesPodV1SpecContainerList <a name="DataKubernetesPodV1SpecContainerList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerList.Initializer"></a>
 
 ```java
@@ -27932,6 +28154,8 @@ public java.lang.String getFqn();
 
 ### DataKubernetesPodV1SpecContainerLivenessProbeExecList <a name="DataKubernetesPodV1SpecContainerLivenessProbeExecList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerLivenessProbeExecList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerLivenessProbeExecList.Initializer"></a>
 
 ```java
@@ -28080,6 +28304,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecContainerLivenessProbeExecOutputReference <a name="DataKubernetesPodV1SpecContainerLivenessProbeExecOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerLivenessProbeExecOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerLivenessProbeExecOutputReference.Initializer"></a>
 
@@ -28359,6 +28585,8 @@ public DataKubernetesPodV1SpecContainerLivenessProbeExec getInternalValue();
 
 ### DataKubernetesPodV1SpecContainerLivenessProbeGrpcList <a name="DataKubernetesPodV1SpecContainerLivenessProbeGrpcList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerLivenessProbeGrpcList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerLivenessProbeGrpcList.Initializer"></a>
 
 ```java
@@ -28507,6 +28735,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecContainerLivenessProbeGrpcOutputReference <a name="DataKubernetesPodV1SpecContainerLivenessProbeGrpcOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerLivenessProbeGrpcOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerLivenessProbeGrpcOutputReference.Initializer"></a>
 
@@ -28797,6 +29027,8 @@ public DataKubernetesPodV1SpecContainerLivenessProbeGrpc getInternalValue();
 
 ### DataKubernetesPodV1SpecContainerLivenessProbeHttpGetHttpHeaderList <a name="DataKubernetesPodV1SpecContainerLivenessProbeHttpGetHttpHeaderList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerLivenessProbeHttpGetHttpHeaderList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerLivenessProbeHttpGetHttpHeaderList.Initializer"></a>
 
 ```java
@@ -28945,6 +29177,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecContainerLivenessProbeHttpGetHttpHeaderOutputReference <a name="DataKubernetesPodV1SpecContainerLivenessProbeHttpGetHttpHeaderOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerLivenessProbeHttpGetHttpHeaderOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerLivenessProbeHttpGetHttpHeaderOutputReference.Initializer"></a>
 
@@ -29235,6 +29469,8 @@ public DataKubernetesPodV1SpecContainerLivenessProbeHttpGetHttpHeader getInterna
 
 ### DataKubernetesPodV1SpecContainerLivenessProbeHttpGetList <a name="DataKubernetesPodV1SpecContainerLivenessProbeHttpGetList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerLivenessProbeHttpGetList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerLivenessProbeHttpGetList.Initializer"></a>
 
 ```java
@@ -29383,6 +29619,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecContainerLivenessProbeHttpGetOutputReference <a name="DataKubernetesPodV1SpecContainerLivenessProbeHttpGetOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerLivenessProbeHttpGetOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerLivenessProbeHttpGetOutputReference.Initializer"></a>
 
@@ -29706,6 +29944,8 @@ public DataKubernetesPodV1SpecContainerLivenessProbeHttpGet getInternalValue();
 
 ### DataKubernetesPodV1SpecContainerLivenessProbeList <a name="DataKubernetesPodV1SpecContainerLivenessProbeList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerLivenessProbeList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerLivenessProbeList.Initializer"></a>
 
 ```java
@@ -29854,6 +30094,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecContainerLivenessProbeOutputReference <a name="DataKubernetesPodV1SpecContainerLivenessProbeOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerLivenessProbeOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerLivenessProbeOutputReference.Initializer"></a>
 
@@ -30221,6 +30463,8 @@ public DataKubernetesPodV1SpecContainerLivenessProbe getInternalValue();
 
 ### DataKubernetesPodV1SpecContainerLivenessProbeTcpSocketList <a name="DataKubernetesPodV1SpecContainerLivenessProbeTcpSocketList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerLivenessProbeTcpSocketList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerLivenessProbeTcpSocketList.Initializer"></a>
 
 ```java
@@ -30369,6 +30613,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecContainerLivenessProbeTcpSocketOutputReference <a name="DataKubernetesPodV1SpecContainerLivenessProbeTcpSocketOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerLivenessProbeTcpSocketOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerLivenessProbeTcpSocketOutputReference.Initializer"></a>
 
@@ -30647,6 +30893,8 @@ public DataKubernetesPodV1SpecContainerLivenessProbeTcpSocket getInternalValue()
 
 
 ### DataKubernetesPodV1SpecContainerOutputReference <a name="DataKubernetesPodV1SpecContainerOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerOutputReference.Initializer"></a>
 
@@ -31168,6 +31416,8 @@ public DataKubernetesPodV1SpecContainer getInternalValue();
 
 ### DataKubernetesPodV1SpecContainerPortList <a name="DataKubernetesPodV1SpecContainerPortList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerPortList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerPortList.Initializer"></a>
 
 ```java
@@ -31316,6 +31566,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecContainerPortOutputReference <a name="DataKubernetesPodV1SpecContainerPortOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerPortOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerPortOutputReference.Initializer"></a>
 
@@ -31639,6 +31891,8 @@ public DataKubernetesPodV1SpecContainerPort getInternalValue();
 
 ### DataKubernetesPodV1SpecContainerReadinessProbeExecList <a name="DataKubernetesPodV1SpecContainerReadinessProbeExecList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerReadinessProbeExecList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerReadinessProbeExecList.Initializer"></a>
 
 ```java
@@ -31787,6 +32041,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecContainerReadinessProbeExecOutputReference <a name="DataKubernetesPodV1SpecContainerReadinessProbeExecOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerReadinessProbeExecOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerReadinessProbeExecOutputReference.Initializer"></a>
 
@@ -32066,6 +32322,8 @@ public DataKubernetesPodV1SpecContainerReadinessProbeExec getInternalValue();
 
 ### DataKubernetesPodV1SpecContainerReadinessProbeGrpcList <a name="DataKubernetesPodV1SpecContainerReadinessProbeGrpcList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerReadinessProbeGrpcList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerReadinessProbeGrpcList.Initializer"></a>
 
 ```java
@@ -32214,6 +32472,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecContainerReadinessProbeGrpcOutputReference <a name="DataKubernetesPodV1SpecContainerReadinessProbeGrpcOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerReadinessProbeGrpcOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerReadinessProbeGrpcOutputReference.Initializer"></a>
 
@@ -32504,6 +32764,8 @@ public DataKubernetesPodV1SpecContainerReadinessProbeGrpc getInternalValue();
 
 ### DataKubernetesPodV1SpecContainerReadinessProbeHttpGetHttpHeaderList <a name="DataKubernetesPodV1SpecContainerReadinessProbeHttpGetHttpHeaderList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerReadinessProbeHttpGetHttpHeaderList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerReadinessProbeHttpGetHttpHeaderList.Initializer"></a>
 
 ```java
@@ -32652,6 +32914,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecContainerReadinessProbeHttpGetHttpHeaderOutputReference <a name="DataKubernetesPodV1SpecContainerReadinessProbeHttpGetHttpHeaderOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerReadinessProbeHttpGetHttpHeaderOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerReadinessProbeHttpGetHttpHeaderOutputReference.Initializer"></a>
 
@@ -32942,6 +33206,8 @@ public DataKubernetesPodV1SpecContainerReadinessProbeHttpGetHttpHeader getIntern
 
 ### DataKubernetesPodV1SpecContainerReadinessProbeHttpGetList <a name="DataKubernetesPodV1SpecContainerReadinessProbeHttpGetList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerReadinessProbeHttpGetList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerReadinessProbeHttpGetList.Initializer"></a>
 
 ```java
@@ -33090,6 +33356,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecContainerReadinessProbeHttpGetOutputReference <a name="DataKubernetesPodV1SpecContainerReadinessProbeHttpGetOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerReadinessProbeHttpGetOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerReadinessProbeHttpGetOutputReference.Initializer"></a>
 
@@ -33413,6 +33681,8 @@ public DataKubernetesPodV1SpecContainerReadinessProbeHttpGet getInternalValue();
 
 ### DataKubernetesPodV1SpecContainerReadinessProbeList <a name="DataKubernetesPodV1SpecContainerReadinessProbeList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerReadinessProbeList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerReadinessProbeList.Initializer"></a>
 
 ```java
@@ -33561,6 +33831,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecContainerReadinessProbeOutputReference <a name="DataKubernetesPodV1SpecContainerReadinessProbeOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerReadinessProbeOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerReadinessProbeOutputReference.Initializer"></a>
 
@@ -33928,6 +34200,8 @@ public DataKubernetesPodV1SpecContainerReadinessProbe getInternalValue();
 
 ### DataKubernetesPodV1SpecContainerReadinessProbeTcpSocketList <a name="DataKubernetesPodV1SpecContainerReadinessProbeTcpSocketList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerReadinessProbeTcpSocketList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerReadinessProbeTcpSocketList.Initializer"></a>
 
 ```java
@@ -34076,6 +34350,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecContainerReadinessProbeTcpSocketOutputReference <a name="DataKubernetesPodV1SpecContainerReadinessProbeTcpSocketOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerReadinessProbeTcpSocketOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerReadinessProbeTcpSocketOutputReference.Initializer"></a>
 
@@ -34355,6 +34631,8 @@ public DataKubernetesPodV1SpecContainerReadinessProbeTcpSocket getInternalValue(
 
 ### DataKubernetesPodV1SpecContainerResourcesList <a name="DataKubernetesPodV1SpecContainerResourcesList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerResourcesList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerResourcesList.Initializer"></a>
 
 ```java
@@ -34503,6 +34781,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecContainerResourcesOutputReference <a name="DataKubernetesPodV1SpecContainerResourcesOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerResourcesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerResourcesOutputReference.Initializer"></a>
 
@@ -34793,6 +35073,8 @@ public DataKubernetesPodV1SpecContainerResources getInternalValue();
 
 ### DataKubernetesPodV1SpecContainerSecurityContextCapabilitiesList <a name="DataKubernetesPodV1SpecContainerSecurityContextCapabilitiesList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerSecurityContextCapabilitiesList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerSecurityContextCapabilitiesList.Initializer"></a>
 
 ```java
@@ -34941,6 +35223,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecContainerSecurityContextCapabilitiesOutputReference <a name="DataKubernetesPodV1SpecContainerSecurityContextCapabilitiesOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerSecurityContextCapabilitiesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerSecurityContextCapabilitiesOutputReference.Initializer"></a>
 
@@ -35231,6 +35515,8 @@ public DataKubernetesPodV1SpecContainerSecurityContextCapabilities getInternalVa
 
 ### DataKubernetesPodV1SpecContainerSecurityContextList <a name="DataKubernetesPodV1SpecContainerSecurityContextList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerSecurityContextList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerSecurityContextList.Initializer"></a>
 
 ```java
@@ -35379,6 +35665,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecContainerSecurityContextOutputReference <a name="DataKubernetesPodV1SpecContainerSecurityContextOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerSecurityContextOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerSecurityContextOutputReference.Initializer"></a>
 
@@ -35746,6 +36034,8 @@ public DataKubernetesPodV1SpecContainerSecurityContext getInternalValue();
 
 ### DataKubernetesPodV1SpecContainerSecurityContextSeccompProfileList <a name="DataKubernetesPodV1SpecContainerSecurityContextSeccompProfileList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerSecurityContextSeccompProfileList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerSecurityContextSeccompProfileList.Initializer"></a>
 
 ```java
@@ -35894,6 +36184,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecContainerSecurityContextSeccompProfileOutputReference <a name="DataKubernetesPodV1SpecContainerSecurityContextSeccompProfileOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerSecurityContextSeccompProfileOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerSecurityContextSeccompProfileOutputReference.Initializer"></a>
 
@@ -36184,6 +36476,8 @@ public DataKubernetesPodV1SpecContainerSecurityContextSeccompProfile getInternal
 
 ### DataKubernetesPodV1SpecContainerSecurityContextSeLinuxOptionsList <a name="DataKubernetesPodV1SpecContainerSecurityContextSeLinuxOptionsList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerSecurityContextSeLinuxOptionsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerSecurityContextSeLinuxOptionsList.Initializer"></a>
 
 ```java
@@ -36332,6 +36626,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecContainerSecurityContextSeLinuxOptionsOutputReference <a name="DataKubernetesPodV1SpecContainerSecurityContextSeLinuxOptionsOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerSecurityContextSeLinuxOptionsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerSecurityContextSeLinuxOptionsOutputReference.Initializer"></a>
 
@@ -36644,6 +36940,8 @@ public DataKubernetesPodV1SpecContainerSecurityContextSeLinuxOptions getInternal
 
 ### DataKubernetesPodV1SpecContainerStartupProbeExecList <a name="DataKubernetesPodV1SpecContainerStartupProbeExecList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerStartupProbeExecList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerStartupProbeExecList.Initializer"></a>
 
 ```java
@@ -36792,6 +37090,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecContainerStartupProbeExecOutputReference <a name="DataKubernetesPodV1SpecContainerStartupProbeExecOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerStartupProbeExecOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerStartupProbeExecOutputReference.Initializer"></a>
 
@@ -37071,6 +37371,8 @@ public DataKubernetesPodV1SpecContainerStartupProbeExec getInternalValue();
 
 ### DataKubernetesPodV1SpecContainerStartupProbeGrpcList <a name="DataKubernetesPodV1SpecContainerStartupProbeGrpcList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerStartupProbeGrpcList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerStartupProbeGrpcList.Initializer"></a>
 
 ```java
@@ -37219,6 +37521,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecContainerStartupProbeGrpcOutputReference <a name="DataKubernetesPodV1SpecContainerStartupProbeGrpcOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerStartupProbeGrpcOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerStartupProbeGrpcOutputReference.Initializer"></a>
 
@@ -37509,6 +37813,8 @@ public DataKubernetesPodV1SpecContainerStartupProbeGrpc getInternalValue();
 
 ### DataKubernetesPodV1SpecContainerStartupProbeHttpGetHttpHeaderList <a name="DataKubernetesPodV1SpecContainerStartupProbeHttpGetHttpHeaderList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerStartupProbeHttpGetHttpHeaderList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerStartupProbeHttpGetHttpHeaderList.Initializer"></a>
 
 ```java
@@ -37657,6 +37963,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecContainerStartupProbeHttpGetHttpHeaderOutputReference <a name="DataKubernetesPodV1SpecContainerStartupProbeHttpGetHttpHeaderOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerStartupProbeHttpGetHttpHeaderOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerStartupProbeHttpGetHttpHeaderOutputReference.Initializer"></a>
 
@@ -37947,6 +38255,8 @@ public DataKubernetesPodV1SpecContainerStartupProbeHttpGetHttpHeader getInternal
 
 ### DataKubernetesPodV1SpecContainerStartupProbeHttpGetList <a name="DataKubernetesPodV1SpecContainerStartupProbeHttpGetList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerStartupProbeHttpGetList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerStartupProbeHttpGetList.Initializer"></a>
 
 ```java
@@ -38095,6 +38405,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecContainerStartupProbeHttpGetOutputReference <a name="DataKubernetesPodV1SpecContainerStartupProbeHttpGetOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerStartupProbeHttpGetOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerStartupProbeHttpGetOutputReference.Initializer"></a>
 
@@ -38418,6 +38730,8 @@ public DataKubernetesPodV1SpecContainerStartupProbeHttpGet getInternalValue();
 
 ### DataKubernetesPodV1SpecContainerStartupProbeList <a name="DataKubernetesPodV1SpecContainerStartupProbeList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerStartupProbeList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerStartupProbeList.Initializer"></a>
 
 ```java
@@ -38566,6 +38880,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecContainerStartupProbeOutputReference <a name="DataKubernetesPodV1SpecContainerStartupProbeOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerStartupProbeOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerStartupProbeOutputReference.Initializer"></a>
 
@@ -38933,6 +39249,8 @@ public DataKubernetesPodV1SpecContainerStartupProbe getInternalValue();
 
 ### DataKubernetesPodV1SpecContainerStartupProbeTcpSocketList <a name="DataKubernetesPodV1SpecContainerStartupProbeTcpSocketList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerStartupProbeTcpSocketList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerStartupProbeTcpSocketList.Initializer"></a>
 
 ```java
@@ -39081,6 +39399,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecContainerStartupProbeTcpSocketOutputReference <a name="DataKubernetesPodV1SpecContainerStartupProbeTcpSocketOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerStartupProbeTcpSocketOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerStartupProbeTcpSocketOutputReference.Initializer"></a>
 
@@ -39360,6 +39680,8 @@ public DataKubernetesPodV1SpecContainerStartupProbeTcpSocket getInternalValue();
 
 ### DataKubernetesPodV1SpecContainerVolumeDeviceList <a name="DataKubernetesPodV1SpecContainerVolumeDeviceList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerVolumeDeviceList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerVolumeDeviceList.Initializer"></a>
 
 ```java
@@ -39508,6 +39830,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecContainerVolumeDeviceOutputReference <a name="DataKubernetesPodV1SpecContainerVolumeDeviceOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerVolumeDeviceOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerVolumeDeviceOutputReference.Initializer"></a>
 
@@ -39798,6 +40122,8 @@ public DataKubernetesPodV1SpecContainerVolumeDevice getInternalValue();
 
 ### DataKubernetesPodV1SpecContainerVolumeMountList <a name="DataKubernetesPodV1SpecContainerVolumeMountList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerVolumeMountList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerVolumeMountList.Initializer"></a>
 
 ```java
@@ -39946,6 +40272,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecContainerVolumeMountOutputReference <a name="DataKubernetesPodV1SpecContainerVolumeMountOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerVolumeMountOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecContainerVolumeMountOutputReference.Initializer"></a>
 
@@ -40280,6 +40608,8 @@ public DataKubernetesPodV1SpecContainerVolumeMount getInternalValue();
 
 ### DataKubernetesPodV1SpecDnsConfigList <a name="DataKubernetesPodV1SpecDnsConfigList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecDnsConfigList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecDnsConfigList.Initializer"></a>
 
 ```java
@@ -40429,6 +40759,8 @@ public java.lang.String getFqn();
 
 ### DataKubernetesPodV1SpecDnsConfigOptionList <a name="DataKubernetesPodV1SpecDnsConfigOptionList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecDnsConfigOptionList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecDnsConfigOptionList.Initializer"></a>
 
 ```java
@@ -40577,6 +40909,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecDnsConfigOptionOutputReference <a name="DataKubernetesPodV1SpecDnsConfigOptionOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecDnsConfigOptionOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecDnsConfigOptionOutputReference.Initializer"></a>
 
@@ -40866,6 +41200,8 @@ public DataKubernetesPodV1SpecDnsConfigOption getInternalValue();
 
 
 ### DataKubernetesPodV1SpecDnsConfigOutputReference <a name="DataKubernetesPodV1SpecDnsConfigOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecDnsConfigOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecDnsConfigOutputReference.Initializer"></a>
 
@@ -41167,6 +41503,8 @@ public DataKubernetesPodV1SpecDnsConfig getInternalValue();
 
 ### DataKubernetesPodV1SpecHostAliasesList <a name="DataKubernetesPodV1SpecHostAliasesList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecHostAliasesList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecHostAliasesList.Initializer"></a>
 
 ```java
@@ -41315,6 +41653,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecHostAliasesOutputReference <a name="DataKubernetesPodV1SpecHostAliasesOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecHostAliasesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecHostAliasesOutputReference.Initializer"></a>
 
@@ -41605,6 +41945,8 @@ public DataKubernetesPodV1SpecHostAliases getInternalValue();
 
 ### DataKubernetesPodV1SpecImagePullSecretsList <a name="DataKubernetesPodV1SpecImagePullSecretsList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecImagePullSecretsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecImagePullSecretsList.Initializer"></a>
 
 ```java
@@ -41753,6 +42095,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecImagePullSecretsOutputReference <a name="DataKubernetesPodV1SpecImagePullSecretsOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecImagePullSecretsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecImagePullSecretsOutputReference.Initializer"></a>
 
@@ -42032,6 +42376,8 @@ public DataKubernetesPodV1SpecImagePullSecrets getInternalValue();
 
 ### DataKubernetesPodV1SpecInitContainerEnvFromConfigMapRefList <a name="DataKubernetesPodV1SpecInitContainerEnvFromConfigMapRefList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerEnvFromConfigMapRefList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerEnvFromConfigMapRefList.Initializer"></a>
 
 ```java
@@ -42180,6 +42526,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecInitContainerEnvFromConfigMapRefOutputReference <a name="DataKubernetesPodV1SpecInitContainerEnvFromConfigMapRefOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerEnvFromConfigMapRefOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerEnvFromConfigMapRefOutputReference.Initializer"></a>
 
@@ -42470,6 +42818,8 @@ public DataKubernetesPodV1SpecInitContainerEnvFromConfigMapRef getInternalValue(
 
 ### DataKubernetesPodV1SpecInitContainerEnvFromList <a name="DataKubernetesPodV1SpecInitContainerEnvFromList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerEnvFromList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerEnvFromList.Initializer"></a>
 
 ```java
@@ -42618,6 +42968,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecInitContainerEnvFromOutputReference <a name="DataKubernetesPodV1SpecInitContainerEnvFromOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerEnvFromOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerEnvFromOutputReference.Initializer"></a>
 
@@ -42919,6 +43271,8 @@ public DataKubernetesPodV1SpecInitContainerEnvFrom getInternalValue();
 
 ### DataKubernetesPodV1SpecInitContainerEnvFromSecretRefList <a name="DataKubernetesPodV1SpecInitContainerEnvFromSecretRefList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerEnvFromSecretRefList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerEnvFromSecretRefList.Initializer"></a>
 
 ```java
@@ -43067,6 +43421,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecInitContainerEnvFromSecretRefOutputReference <a name="DataKubernetesPodV1SpecInitContainerEnvFromSecretRefOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerEnvFromSecretRefOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerEnvFromSecretRefOutputReference.Initializer"></a>
 
@@ -43357,6 +43713,8 @@ public DataKubernetesPodV1SpecInitContainerEnvFromSecretRef getInternalValue();
 
 ### DataKubernetesPodV1SpecInitContainerEnvList <a name="DataKubernetesPodV1SpecInitContainerEnvList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerEnvList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerEnvList.Initializer"></a>
 
 ```java
@@ -43505,6 +43863,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecInitContainerEnvOutputReference <a name="DataKubernetesPodV1SpecInitContainerEnvOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerEnvOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerEnvOutputReference.Initializer"></a>
 
@@ -43806,6 +44166,8 @@ public DataKubernetesPodV1SpecInitContainerEnv getInternalValue();
 
 ### DataKubernetesPodV1SpecInitContainerEnvValueFromConfigMapKeyRefList <a name="DataKubernetesPodV1SpecInitContainerEnvValueFromConfigMapKeyRefList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerEnvValueFromConfigMapKeyRefList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerEnvValueFromConfigMapKeyRefList.Initializer"></a>
 
 ```java
@@ -43954,6 +44316,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecInitContainerEnvValueFromConfigMapKeyRefOutputReference <a name="DataKubernetesPodV1SpecInitContainerEnvValueFromConfigMapKeyRefOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerEnvValueFromConfigMapKeyRefOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerEnvValueFromConfigMapKeyRefOutputReference.Initializer"></a>
 
@@ -44255,6 +44619,8 @@ public DataKubernetesPodV1SpecInitContainerEnvValueFromConfigMapKeyRef getIntern
 
 ### DataKubernetesPodV1SpecInitContainerEnvValueFromFieldRefList <a name="DataKubernetesPodV1SpecInitContainerEnvValueFromFieldRefList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerEnvValueFromFieldRefList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerEnvValueFromFieldRefList.Initializer"></a>
 
 ```java
@@ -44403,6 +44769,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecInitContainerEnvValueFromFieldRefOutputReference <a name="DataKubernetesPodV1SpecInitContainerEnvValueFromFieldRefOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerEnvValueFromFieldRefOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerEnvValueFromFieldRefOutputReference.Initializer"></a>
 
@@ -44693,6 +45061,8 @@ public DataKubernetesPodV1SpecInitContainerEnvValueFromFieldRef getInternalValue
 
 ### DataKubernetesPodV1SpecInitContainerEnvValueFromList <a name="DataKubernetesPodV1SpecInitContainerEnvValueFromList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerEnvValueFromList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerEnvValueFromList.Initializer"></a>
 
 ```java
@@ -44841,6 +45211,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecInitContainerEnvValueFromOutputReference <a name="DataKubernetesPodV1SpecInitContainerEnvValueFromOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerEnvValueFromOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerEnvValueFromOutputReference.Initializer"></a>
 
@@ -45153,6 +45525,8 @@ public DataKubernetesPodV1SpecInitContainerEnvValueFrom getInternalValue();
 
 ### DataKubernetesPodV1SpecInitContainerEnvValueFromResourceFieldRefList <a name="DataKubernetesPodV1SpecInitContainerEnvValueFromResourceFieldRefList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerEnvValueFromResourceFieldRefList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerEnvValueFromResourceFieldRefList.Initializer"></a>
 
 ```java
@@ -45301,6 +45675,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecInitContainerEnvValueFromResourceFieldRefOutputReference <a name="DataKubernetesPodV1SpecInitContainerEnvValueFromResourceFieldRefOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerEnvValueFromResourceFieldRefOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerEnvValueFromResourceFieldRefOutputReference.Initializer"></a>
 
@@ -45602,6 +45978,8 @@ public DataKubernetesPodV1SpecInitContainerEnvValueFromResourceFieldRef getInter
 
 ### DataKubernetesPodV1SpecInitContainerEnvValueFromSecretKeyRefList <a name="DataKubernetesPodV1SpecInitContainerEnvValueFromSecretKeyRefList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerEnvValueFromSecretKeyRefList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerEnvValueFromSecretKeyRefList.Initializer"></a>
 
 ```java
@@ -45750,6 +46128,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecInitContainerEnvValueFromSecretKeyRefOutputReference <a name="DataKubernetesPodV1SpecInitContainerEnvValueFromSecretKeyRefOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerEnvValueFromSecretKeyRefOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerEnvValueFromSecretKeyRefOutputReference.Initializer"></a>
 
@@ -46051,6 +46431,8 @@ public DataKubernetesPodV1SpecInitContainerEnvValueFromSecretKeyRef getInternalV
 
 ### DataKubernetesPodV1SpecInitContainerLifecycleList <a name="DataKubernetesPodV1SpecInitContainerLifecycleList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerLifecycleList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerLifecycleList.Initializer"></a>
 
 ```java
@@ -46199,6 +46581,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecInitContainerLifecycleOutputReference <a name="DataKubernetesPodV1SpecInitContainerLifecycleOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerLifecycleOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerLifecycleOutputReference.Initializer"></a>
 
@@ -46489,6 +46873,8 @@ public DataKubernetesPodV1SpecInitContainerLifecycle getInternalValue();
 
 ### DataKubernetesPodV1SpecInitContainerLifecyclePostStartExecList <a name="DataKubernetesPodV1SpecInitContainerLifecyclePostStartExecList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerLifecyclePostStartExecList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerLifecyclePostStartExecList.Initializer"></a>
 
 ```java
@@ -46637,6 +47023,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecInitContainerLifecyclePostStartExecOutputReference <a name="DataKubernetesPodV1SpecInitContainerLifecyclePostStartExecOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerLifecyclePostStartExecOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerLifecyclePostStartExecOutputReference.Initializer"></a>
 
@@ -46916,6 +47304,8 @@ public DataKubernetesPodV1SpecInitContainerLifecyclePostStartExec getInternalVal
 
 ### DataKubernetesPodV1SpecInitContainerLifecyclePostStartHttpGetHttpHeaderList <a name="DataKubernetesPodV1SpecInitContainerLifecyclePostStartHttpGetHttpHeaderList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerLifecyclePostStartHttpGetHttpHeaderList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerLifecyclePostStartHttpGetHttpHeaderList.Initializer"></a>
 
 ```java
@@ -47064,6 +47454,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecInitContainerLifecyclePostStartHttpGetHttpHeaderOutputReference <a name="DataKubernetesPodV1SpecInitContainerLifecyclePostStartHttpGetHttpHeaderOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerLifecyclePostStartHttpGetHttpHeaderOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerLifecyclePostStartHttpGetHttpHeaderOutputReference.Initializer"></a>
 
@@ -47354,6 +47746,8 @@ public DataKubernetesPodV1SpecInitContainerLifecyclePostStartHttpGetHttpHeader g
 
 ### DataKubernetesPodV1SpecInitContainerLifecyclePostStartHttpGetList <a name="DataKubernetesPodV1SpecInitContainerLifecyclePostStartHttpGetList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerLifecyclePostStartHttpGetList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerLifecyclePostStartHttpGetList.Initializer"></a>
 
 ```java
@@ -47502,6 +47896,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecInitContainerLifecyclePostStartHttpGetOutputReference <a name="DataKubernetesPodV1SpecInitContainerLifecyclePostStartHttpGetOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerLifecyclePostStartHttpGetOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerLifecyclePostStartHttpGetOutputReference.Initializer"></a>
 
@@ -47825,6 +48221,8 @@ public DataKubernetesPodV1SpecInitContainerLifecyclePostStartHttpGet getInternal
 
 ### DataKubernetesPodV1SpecInitContainerLifecyclePostStartList <a name="DataKubernetesPodV1SpecInitContainerLifecyclePostStartList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerLifecyclePostStartList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerLifecyclePostStartList.Initializer"></a>
 
 ```java
@@ -47973,6 +48371,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecInitContainerLifecyclePostStartOutputReference <a name="DataKubernetesPodV1SpecInitContainerLifecyclePostStartOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerLifecyclePostStartOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerLifecyclePostStartOutputReference.Initializer"></a>
 
@@ -48274,6 +48674,8 @@ public DataKubernetesPodV1SpecInitContainerLifecyclePostStart getInternalValue()
 
 ### DataKubernetesPodV1SpecInitContainerLifecyclePostStartTcpSocketList <a name="DataKubernetesPodV1SpecInitContainerLifecyclePostStartTcpSocketList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerLifecyclePostStartTcpSocketList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerLifecyclePostStartTcpSocketList.Initializer"></a>
 
 ```java
@@ -48422,6 +48824,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecInitContainerLifecyclePostStartTcpSocketOutputReference <a name="DataKubernetesPodV1SpecInitContainerLifecyclePostStartTcpSocketOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerLifecyclePostStartTcpSocketOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerLifecyclePostStartTcpSocketOutputReference.Initializer"></a>
 
@@ -48701,6 +49105,8 @@ public DataKubernetesPodV1SpecInitContainerLifecyclePostStartTcpSocket getIntern
 
 ### DataKubernetesPodV1SpecInitContainerLifecyclePreStopExecList <a name="DataKubernetesPodV1SpecInitContainerLifecyclePreStopExecList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerLifecyclePreStopExecList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerLifecyclePreStopExecList.Initializer"></a>
 
 ```java
@@ -48849,6 +49255,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecInitContainerLifecyclePreStopExecOutputReference <a name="DataKubernetesPodV1SpecInitContainerLifecyclePreStopExecOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerLifecyclePreStopExecOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerLifecyclePreStopExecOutputReference.Initializer"></a>
 
@@ -49128,6 +49536,8 @@ public DataKubernetesPodV1SpecInitContainerLifecyclePreStopExec getInternalValue
 
 ### DataKubernetesPodV1SpecInitContainerLifecyclePreStopHttpGetHttpHeaderList <a name="DataKubernetesPodV1SpecInitContainerLifecyclePreStopHttpGetHttpHeaderList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerLifecyclePreStopHttpGetHttpHeaderList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerLifecyclePreStopHttpGetHttpHeaderList.Initializer"></a>
 
 ```java
@@ -49276,6 +49686,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecInitContainerLifecyclePreStopHttpGetHttpHeaderOutputReference <a name="DataKubernetesPodV1SpecInitContainerLifecyclePreStopHttpGetHttpHeaderOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerLifecyclePreStopHttpGetHttpHeaderOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerLifecyclePreStopHttpGetHttpHeaderOutputReference.Initializer"></a>
 
@@ -49566,6 +49978,8 @@ public DataKubernetesPodV1SpecInitContainerLifecyclePreStopHttpGetHttpHeader get
 
 ### DataKubernetesPodV1SpecInitContainerLifecyclePreStopHttpGetList <a name="DataKubernetesPodV1SpecInitContainerLifecyclePreStopHttpGetList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerLifecyclePreStopHttpGetList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerLifecyclePreStopHttpGetList.Initializer"></a>
 
 ```java
@@ -49714,6 +50128,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecInitContainerLifecyclePreStopHttpGetOutputReference <a name="DataKubernetesPodV1SpecInitContainerLifecyclePreStopHttpGetOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerLifecyclePreStopHttpGetOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerLifecyclePreStopHttpGetOutputReference.Initializer"></a>
 
@@ -50037,6 +50453,8 @@ public DataKubernetesPodV1SpecInitContainerLifecyclePreStopHttpGet getInternalVa
 
 ### DataKubernetesPodV1SpecInitContainerLifecyclePreStopList <a name="DataKubernetesPodV1SpecInitContainerLifecyclePreStopList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerLifecyclePreStopList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerLifecyclePreStopList.Initializer"></a>
 
 ```java
@@ -50185,6 +50603,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecInitContainerLifecyclePreStopOutputReference <a name="DataKubernetesPodV1SpecInitContainerLifecyclePreStopOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerLifecyclePreStopOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerLifecyclePreStopOutputReference.Initializer"></a>
 
@@ -50486,6 +50906,8 @@ public DataKubernetesPodV1SpecInitContainerLifecyclePreStop getInternalValue();
 
 ### DataKubernetesPodV1SpecInitContainerLifecyclePreStopTcpSocketList <a name="DataKubernetesPodV1SpecInitContainerLifecyclePreStopTcpSocketList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerLifecyclePreStopTcpSocketList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerLifecyclePreStopTcpSocketList.Initializer"></a>
 
 ```java
@@ -50634,6 +51056,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecInitContainerLifecyclePreStopTcpSocketOutputReference <a name="DataKubernetesPodV1SpecInitContainerLifecyclePreStopTcpSocketOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerLifecyclePreStopTcpSocketOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerLifecyclePreStopTcpSocketOutputReference.Initializer"></a>
 
@@ -50913,6 +51337,8 @@ public DataKubernetesPodV1SpecInitContainerLifecyclePreStopTcpSocket getInternal
 
 ### DataKubernetesPodV1SpecInitContainerList <a name="DataKubernetesPodV1SpecInitContainerList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerList.Initializer"></a>
 
 ```java
@@ -51062,6 +51488,8 @@ public java.lang.String getFqn();
 
 ### DataKubernetesPodV1SpecInitContainerLivenessProbeExecList <a name="DataKubernetesPodV1SpecInitContainerLivenessProbeExecList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerLivenessProbeExecList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerLivenessProbeExecList.Initializer"></a>
 
 ```java
@@ -51210,6 +51638,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecInitContainerLivenessProbeExecOutputReference <a name="DataKubernetesPodV1SpecInitContainerLivenessProbeExecOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerLivenessProbeExecOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerLivenessProbeExecOutputReference.Initializer"></a>
 
@@ -51489,6 +51919,8 @@ public DataKubernetesPodV1SpecInitContainerLivenessProbeExec getInternalValue();
 
 ### DataKubernetesPodV1SpecInitContainerLivenessProbeGrpcList <a name="DataKubernetesPodV1SpecInitContainerLivenessProbeGrpcList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerLivenessProbeGrpcList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerLivenessProbeGrpcList.Initializer"></a>
 
 ```java
@@ -51637,6 +52069,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecInitContainerLivenessProbeGrpcOutputReference <a name="DataKubernetesPodV1SpecInitContainerLivenessProbeGrpcOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerLivenessProbeGrpcOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerLivenessProbeGrpcOutputReference.Initializer"></a>
 
@@ -51927,6 +52361,8 @@ public DataKubernetesPodV1SpecInitContainerLivenessProbeGrpc getInternalValue();
 
 ### DataKubernetesPodV1SpecInitContainerLivenessProbeHttpGetHttpHeaderList <a name="DataKubernetesPodV1SpecInitContainerLivenessProbeHttpGetHttpHeaderList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerLivenessProbeHttpGetHttpHeaderList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerLivenessProbeHttpGetHttpHeaderList.Initializer"></a>
 
 ```java
@@ -52075,6 +52511,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecInitContainerLivenessProbeHttpGetHttpHeaderOutputReference <a name="DataKubernetesPodV1SpecInitContainerLivenessProbeHttpGetHttpHeaderOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerLivenessProbeHttpGetHttpHeaderOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerLivenessProbeHttpGetHttpHeaderOutputReference.Initializer"></a>
 
@@ -52365,6 +52803,8 @@ public DataKubernetesPodV1SpecInitContainerLivenessProbeHttpGetHttpHeader getInt
 
 ### DataKubernetesPodV1SpecInitContainerLivenessProbeHttpGetList <a name="DataKubernetesPodV1SpecInitContainerLivenessProbeHttpGetList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerLivenessProbeHttpGetList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerLivenessProbeHttpGetList.Initializer"></a>
 
 ```java
@@ -52513,6 +52953,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecInitContainerLivenessProbeHttpGetOutputReference <a name="DataKubernetesPodV1SpecInitContainerLivenessProbeHttpGetOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerLivenessProbeHttpGetOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerLivenessProbeHttpGetOutputReference.Initializer"></a>
 
@@ -52836,6 +53278,8 @@ public DataKubernetesPodV1SpecInitContainerLivenessProbeHttpGet getInternalValue
 
 ### DataKubernetesPodV1SpecInitContainerLivenessProbeList <a name="DataKubernetesPodV1SpecInitContainerLivenessProbeList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerLivenessProbeList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerLivenessProbeList.Initializer"></a>
 
 ```java
@@ -52984,6 +53428,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecInitContainerLivenessProbeOutputReference <a name="DataKubernetesPodV1SpecInitContainerLivenessProbeOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerLivenessProbeOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerLivenessProbeOutputReference.Initializer"></a>
 
@@ -53351,6 +53797,8 @@ public DataKubernetesPodV1SpecInitContainerLivenessProbe getInternalValue();
 
 ### DataKubernetesPodV1SpecInitContainerLivenessProbeTcpSocketList <a name="DataKubernetesPodV1SpecInitContainerLivenessProbeTcpSocketList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerLivenessProbeTcpSocketList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerLivenessProbeTcpSocketList.Initializer"></a>
 
 ```java
@@ -53499,6 +53947,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecInitContainerLivenessProbeTcpSocketOutputReference <a name="DataKubernetesPodV1SpecInitContainerLivenessProbeTcpSocketOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerLivenessProbeTcpSocketOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerLivenessProbeTcpSocketOutputReference.Initializer"></a>
 
@@ -53777,6 +54227,8 @@ public DataKubernetesPodV1SpecInitContainerLivenessProbeTcpSocket getInternalVal
 
 
 ### DataKubernetesPodV1SpecInitContainerOutputReference <a name="DataKubernetesPodV1SpecInitContainerOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerOutputReference.Initializer"></a>
 
@@ -54298,6 +54750,8 @@ public DataKubernetesPodV1SpecInitContainer getInternalValue();
 
 ### DataKubernetesPodV1SpecInitContainerPortList <a name="DataKubernetesPodV1SpecInitContainerPortList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerPortList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerPortList.Initializer"></a>
 
 ```java
@@ -54446,6 +54900,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecInitContainerPortOutputReference <a name="DataKubernetesPodV1SpecInitContainerPortOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerPortOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerPortOutputReference.Initializer"></a>
 
@@ -54769,6 +55225,8 @@ public DataKubernetesPodV1SpecInitContainerPort getInternalValue();
 
 ### DataKubernetesPodV1SpecInitContainerReadinessProbeExecList <a name="DataKubernetesPodV1SpecInitContainerReadinessProbeExecList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerReadinessProbeExecList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerReadinessProbeExecList.Initializer"></a>
 
 ```java
@@ -54917,6 +55375,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecInitContainerReadinessProbeExecOutputReference <a name="DataKubernetesPodV1SpecInitContainerReadinessProbeExecOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerReadinessProbeExecOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerReadinessProbeExecOutputReference.Initializer"></a>
 
@@ -55196,6 +55656,8 @@ public DataKubernetesPodV1SpecInitContainerReadinessProbeExec getInternalValue()
 
 ### DataKubernetesPodV1SpecInitContainerReadinessProbeGrpcList <a name="DataKubernetesPodV1SpecInitContainerReadinessProbeGrpcList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerReadinessProbeGrpcList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerReadinessProbeGrpcList.Initializer"></a>
 
 ```java
@@ -55344,6 +55806,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecInitContainerReadinessProbeGrpcOutputReference <a name="DataKubernetesPodV1SpecInitContainerReadinessProbeGrpcOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerReadinessProbeGrpcOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerReadinessProbeGrpcOutputReference.Initializer"></a>
 
@@ -55634,6 +56098,8 @@ public DataKubernetesPodV1SpecInitContainerReadinessProbeGrpc getInternalValue()
 
 ### DataKubernetesPodV1SpecInitContainerReadinessProbeHttpGetHttpHeaderList <a name="DataKubernetesPodV1SpecInitContainerReadinessProbeHttpGetHttpHeaderList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerReadinessProbeHttpGetHttpHeaderList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerReadinessProbeHttpGetHttpHeaderList.Initializer"></a>
 
 ```java
@@ -55782,6 +56248,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecInitContainerReadinessProbeHttpGetHttpHeaderOutputReference <a name="DataKubernetesPodV1SpecInitContainerReadinessProbeHttpGetHttpHeaderOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerReadinessProbeHttpGetHttpHeaderOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerReadinessProbeHttpGetHttpHeaderOutputReference.Initializer"></a>
 
@@ -56072,6 +56540,8 @@ public DataKubernetesPodV1SpecInitContainerReadinessProbeHttpGetHttpHeader getIn
 
 ### DataKubernetesPodV1SpecInitContainerReadinessProbeHttpGetList <a name="DataKubernetesPodV1SpecInitContainerReadinessProbeHttpGetList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerReadinessProbeHttpGetList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerReadinessProbeHttpGetList.Initializer"></a>
 
 ```java
@@ -56220,6 +56690,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecInitContainerReadinessProbeHttpGetOutputReference <a name="DataKubernetesPodV1SpecInitContainerReadinessProbeHttpGetOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerReadinessProbeHttpGetOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerReadinessProbeHttpGetOutputReference.Initializer"></a>
 
@@ -56543,6 +57015,8 @@ public DataKubernetesPodV1SpecInitContainerReadinessProbeHttpGet getInternalValu
 
 ### DataKubernetesPodV1SpecInitContainerReadinessProbeList <a name="DataKubernetesPodV1SpecInitContainerReadinessProbeList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerReadinessProbeList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerReadinessProbeList.Initializer"></a>
 
 ```java
@@ -56691,6 +57165,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecInitContainerReadinessProbeOutputReference <a name="DataKubernetesPodV1SpecInitContainerReadinessProbeOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerReadinessProbeOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerReadinessProbeOutputReference.Initializer"></a>
 
@@ -57058,6 +57534,8 @@ public DataKubernetesPodV1SpecInitContainerReadinessProbe getInternalValue();
 
 ### DataKubernetesPodV1SpecInitContainerReadinessProbeTcpSocketList <a name="DataKubernetesPodV1SpecInitContainerReadinessProbeTcpSocketList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerReadinessProbeTcpSocketList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerReadinessProbeTcpSocketList.Initializer"></a>
 
 ```java
@@ -57206,6 +57684,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecInitContainerReadinessProbeTcpSocketOutputReference <a name="DataKubernetesPodV1SpecInitContainerReadinessProbeTcpSocketOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerReadinessProbeTcpSocketOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerReadinessProbeTcpSocketOutputReference.Initializer"></a>
 
@@ -57485,6 +57965,8 @@ public DataKubernetesPodV1SpecInitContainerReadinessProbeTcpSocket getInternalVa
 
 ### DataKubernetesPodV1SpecInitContainerResourcesList <a name="DataKubernetesPodV1SpecInitContainerResourcesList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerResourcesList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerResourcesList.Initializer"></a>
 
 ```java
@@ -57633,6 +58115,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecInitContainerResourcesOutputReference <a name="DataKubernetesPodV1SpecInitContainerResourcesOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerResourcesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerResourcesOutputReference.Initializer"></a>
 
@@ -57923,6 +58407,8 @@ public DataKubernetesPodV1SpecInitContainerResources getInternalValue();
 
 ### DataKubernetesPodV1SpecInitContainerSecurityContextCapabilitiesList <a name="DataKubernetesPodV1SpecInitContainerSecurityContextCapabilitiesList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerSecurityContextCapabilitiesList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerSecurityContextCapabilitiesList.Initializer"></a>
 
 ```java
@@ -58071,6 +58557,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecInitContainerSecurityContextCapabilitiesOutputReference <a name="DataKubernetesPodV1SpecInitContainerSecurityContextCapabilitiesOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerSecurityContextCapabilitiesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerSecurityContextCapabilitiesOutputReference.Initializer"></a>
 
@@ -58361,6 +58849,8 @@ public DataKubernetesPodV1SpecInitContainerSecurityContextCapabilities getIntern
 
 ### DataKubernetesPodV1SpecInitContainerSecurityContextList <a name="DataKubernetesPodV1SpecInitContainerSecurityContextList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerSecurityContextList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerSecurityContextList.Initializer"></a>
 
 ```java
@@ -58509,6 +58999,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecInitContainerSecurityContextOutputReference <a name="DataKubernetesPodV1SpecInitContainerSecurityContextOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerSecurityContextOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerSecurityContextOutputReference.Initializer"></a>
 
@@ -58876,6 +59368,8 @@ public DataKubernetesPodV1SpecInitContainerSecurityContext getInternalValue();
 
 ### DataKubernetesPodV1SpecInitContainerSecurityContextSeccompProfileList <a name="DataKubernetesPodV1SpecInitContainerSecurityContextSeccompProfileList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerSecurityContextSeccompProfileList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerSecurityContextSeccompProfileList.Initializer"></a>
 
 ```java
@@ -59024,6 +59518,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecInitContainerSecurityContextSeccompProfileOutputReference <a name="DataKubernetesPodV1SpecInitContainerSecurityContextSeccompProfileOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerSecurityContextSeccompProfileOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerSecurityContextSeccompProfileOutputReference.Initializer"></a>
 
@@ -59314,6 +59810,8 @@ public DataKubernetesPodV1SpecInitContainerSecurityContextSeccompProfile getInte
 
 ### DataKubernetesPodV1SpecInitContainerSecurityContextSeLinuxOptionsList <a name="DataKubernetesPodV1SpecInitContainerSecurityContextSeLinuxOptionsList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerSecurityContextSeLinuxOptionsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerSecurityContextSeLinuxOptionsList.Initializer"></a>
 
 ```java
@@ -59462,6 +59960,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecInitContainerSecurityContextSeLinuxOptionsOutputReference <a name="DataKubernetesPodV1SpecInitContainerSecurityContextSeLinuxOptionsOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerSecurityContextSeLinuxOptionsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerSecurityContextSeLinuxOptionsOutputReference.Initializer"></a>
 
@@ -59774,6 +60274,8 @@ public DataKubernetesPodV1SpecInitContainerSecurityContextSeLinuxOptions getInte
 
 ### DataKubernetesPodV1SpecInitContainerStartupProbeExecList <a name="DataKubernetesPodV1SpecInitContainerStartupProbeExecList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerStartupProbeExecList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerStartupProbeExecList.Initializer"></a>
 
 ```java
@@ -59922,6 +60424,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecInitContainerStartupProbeExecOutputReference <a name="DataKubernetesPodV1SpecInitContainerStartupProbeExecOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerStartupProbeExecOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerStartupProbeExecOutputReference.Initializer"></a>
 
@@ -60201,6 +60705,8 @@ public DataKubernetesPodV1SpecInitContainerStartupProbeExec getInternalValue();
 
 ### DataKubernetesPodV1SpecInitContainerStartupProbeGrpcList <a name="DataKubernetesPodV1SpecInitContainerStartupProbeGrpcList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerStartupProbeGrpcList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerStartupProbeGrpcList.Initializer"></a>
 
 ```java
@@ -60349,6 +60855,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecInitContainerStartupProbeGrpcOutputReference <a name="DataKubernetesPodV1SpecInitContainerStartupProbeGrpcOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerStartupProbeGrpcOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerStartupProbeGrpcOutputReference.Initializer"></a>
 
@@ -60639,6 +61147,8 @@ public DataKubernetesPodV1SpecInitContainerStartupProbeGrpc getInternalValue();
 
 ### DataKubernetesPodV1SpecInitContainerStartupProbeHttpGetHttpHeaderList <a name="DataKubernetesPodV1SpecInitContainerStartupProbeHttpGetHttpHeaderList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerStartupProbeHttpGetHttpHeaderList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerStartupProbeHttpGetHttpHeaderList.Initializer"></a>
 
 ```java
@@ -60787,6 +61297,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecInitContainerStartupProbeHttpGetHttpHeaderOutputReference <a name="DataKubernetesPodV1SpecInitContainerStartupProbeHttpGetHttpHeaderOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerStartupProbeHttpGetHttpHeaderOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerStartupProbeHttpGetHttpHeaderOutputReference.Initializer"></a>
 
@@ -61077,6 +61589,8 @@ public DataKubernetesPodV1SpecInitContainerStartupProbeHttpGetHttpHeader getInte
 
 ### DataKubernetesPodV1SpecInitContainerStartupProbeHttpGetList <a name="DataKubernetesPodV1SpecInitContainerStartupProbeHttpGetList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerStartupProbeHttpGetList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerStartupProbeHttpGetList.Initializer"></a>
 
 ```java
@@ -61225,6 +61739,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecInitContainerStartupProbeHttpGetOutputReference <a name="DataKubernetesPodV1SpecInitContainerStartupProbeHttpGetOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerStartupProbeHttpGetOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerStartupProbeHttpGetOutputReference.Initializer"></a>
 
@@ -61548,6 +62064,8 @@ public DataKubernetesPodV1SpecInitContainerStartupProbeHttpGet getInternalValue(
 
 ### DataKubernetesPodV1SpecInitContainerStartupProbeList <a name="DataKubernetesPodV1SpecInitContainerStartupProbeList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerStartupProbeList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerStartupProbeList.Initializer"></a>
 
 ```java
@@ -61696,6 +62214,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecInitContainerStartupProbeOutputReference <a name="DataKubernetesPodV1SpecInitContainerStartupProbeOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerStartupProbeOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerStartupProbeOutputReference.Initializer"></a>
 
@@ -62063,6 +62583,8 @@ public DataKubernetesPodV1SpecInitContainerStartupProbe getInternalValue();
 
 ### DataKubernetesPodV1SpecInitContainerStartupProbeTcpSocketList <a name="DataKubernetesPodV1SpecInitContainerStartupProbeTcpSocketList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerStartupProbeTcpSocketList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerStartupProbeTcpSocketList.Initializer"></a>
 
 ```java
@@ -62211,6 +62733,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecInitContainerStartupProbeTcpSocketOutputReference <a name="DataKubernetesPodV1SpecInitContainerStartupProbeTcpSocketOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerStartupProbeTcpSocketOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerStartupProbeTcpSocketOutputReference.Initializer"></a>
 
@@ -62490,6 +63014,8 @@ public DataKubernetesPodV1SpecInitContainerStartupProbeTcpSocket getInternalValu
 
 ### DataKubernetesPodV1SpecInitContainerVolumeDeviceList <a name="DataKubernetesPodV1SpecInitContainerVolumeDeviceList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerVolumeDeviceList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerVolumeDeviceList.Initializer"></a>
 
 ```java
@@ -62638,6 +63164,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecInitContainerVolumeDeviceOutputReference <a name="DataKubernetesPodV1SpecInitContainerVolumeDeviceOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerVolumeDeviceOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerVolumeDeviceOutputReference.Initializer"></a>
 
@@ -62928,6 +63456,8 @@ public DataKubernetesPodV1SpecInitContainerVolumeDevice getInternalValue();
 
 ### DataKubernetesPodV1SpecInitContainerVolumeMountList <a name="DataKubernetesPodV1SpecInitContainerVolumeMountList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerVolumeMountList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerVolumeMountList.Initializer"></a>
 
 ```java
@@ -63076,6 +63606,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecInitContainerVolumeMountOutputReference <a name="DataKubernetesPodV1SpecInitContainerVolumeMountOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerVolumeMountOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecInitContainerVolumeMountOutputReference.Initializer"></a>
 
@@ -63410,6 +63942,8 @@ public DataKubernetesPodV1SpecInitContainerVolumeMount getInternalValue();
 
 ### DataKubernetesPodV1SpecList <a name="DataKubernetesPodV1SpecList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecList.Initializer"></a>
 
 ```java
@@ -63559,6 +64093,8 @@ public java.lang.String getFqn();
 
 ### DataKubernetesPodV1SpecOsList <a name="DataKubernetesPodV1SpecOsList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecOsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecOsList.Initializer"></a>
 
 ```java
@@ -63707,6 +64243,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecOsOutputReference <a name="DataKubernetesPodV1SpecOsOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecOsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecOsOutputReference.Initializer"></a>
 
@@ -63985,6 +64523,8 @@ public DataKubernetesPodV1SpecOs getInternalValue();
 
 
 ### DataKubernetesPodV1SpecOutputReference <a name="DataKubernetesPodV1SpecOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecOutputReference.Initializer"></a>
 
@@ -64583,6 +65123,8 @@ public DataKubernetesPodV1Spec getInternalValue();
 
 ### DataKubernetesPodV1SpecReadinessGateList <a name="DataKubernetesPodV1SpecReadinessGateList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecReadinessGateList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecReadinessGateList.Initializer"></a>
 
 ```java
@@ -64731,6 +65273,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecReadinessGateOutputReference <a name="DataKubernetesPodV1SpecReadinessGateOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecReadinessGateOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecReadinessGateOutputReference.Initializer"></a>
 
@@ -65010,6 +65554,8 @@ public DataKubernetesPodV1SpecReadinessGate getInternalValue();
 
 ### DataKubernetesPodV1SpecSecurityContextList <a name="DataKubernetesPodV1SpecSecurityContextList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecSecurityContextList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecSecurityContextList.Initializer"></a>
 
 ```java
@@ -65158,6 +65704,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecSecurityContextOutputReference <a name="DataKubernetesPodV1SpecSecurityContextOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecSecurityContextOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecSecurityContextOutputReference.Initializer"></a>
 
@@ -65536,6 +66084,8 @@ public DataKubernetesPodV1SpecSecurityContext getInternalValue();
 
 ### DataKubernetesPodV1SpecSecurityContextSeccompProfileList <a name="DataKubernetesPodV1SpecSecurityContextSeccompProfileList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecSecurityContextSeccompProfileList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecSecurityContextSeccompProfileList.Initializer"></a>
 
 ```java
@@ -65684,6 +66234,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecSecurityContextSeccompProfileOutputReference <a name="DataKubernetesPodV1SpecSecurityContextSeccompProfileOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecSecurityContextSeccompProfileOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecSecurityContextSeccompProfileOutputReference.Initializer"></a>
 
@@ -65974,6 +66526,8 @@ public DataKubernetesPodV1SpecSecurityContextSeccompProfile getInternalValue();
 
 ### DataKubernetesPodV1SpecSecurityContextSeLinuxOptionsList <a name="DataKubernetesPodV1SpecSecurityContextSeLinuxOptionsList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecSecurityContextSeLinuxOptionsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecSecurityContextSeLinuxOptionsList.Initializer"></a>
 
 ```java
@@ -66122,6 +66676,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecSecurityContextSeLinuxOptionsOutputReference <a name="DataKubernetesPodV1SpecSecurityContextSeLinuxOptionsOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecSecurityContextSeLinuxOptionsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecSecurityContextSeLinuxOptionsOutputReference.Initializer"></a>
 
@@ -66434,6 +66990,8 @@ public DataKubernetesPodV1SpecSecurityContextSeLinuxOptions getInternalValue();
 
 ### DataKubernetesPodV1SpecSecurityContextSysctlList <a name="DataKubernetesPodV1SpecSecurityContextSysctlList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecSecurityContextSysctlList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecSecurityContextSysctlList.Initializer"></a>
 
 ```java
@@ -66582,6 +67140,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecSecurityContextSysctlOutputReference <a name="DataKubernetesPodV1SpecSecurityContextSysctlOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecSecurityContextSysctlOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecSecurityContextSysctlOutputReference.Initializer"></a>
 
@@ -66872,6 +67432,8 @@ public DataKubernetesPodV1SpecSecurityContextSysctl getInternalValue();
 
 ### DataKubernetesPodV1SpecSecurityContextWindowsOptionsList <a name="DataKubernetesPodV1SpecSecurityContextWindowsOptionsList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecSecurityContextWindowsOptionsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecSecurityContextWindowsOptionsList.Initializer"></a>
 
 ```java
@@ -67020,6 +67582,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecSecurityContextWindowsOptionsOutputReference <a name="DataKubernetesPodV1SpecSecurityContextWindowsOptionsOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecSecurityContextWindowsOptionsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecSecurityContextWindowsOptionsOutputReference.Initializer"></a>
 
@@ -67332,6 +67896,8 @@ public DataKubernetesPodV1SpecSecurityContextWindowsOptions getInternalValue();
 
 ### DataKubernetesPodV1SpecTolerationList <a name="DataKubernetesPodV1SpecTolerationList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecTolerationList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecTolerationList.Initializer"></a>
 
 ```java
@@ -67480,6 +68046,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecTolerationOutputReference <a name="DataKubernetesPodV1SpecTolerationOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecTolerationOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecTolerationOutputReference.Initializer"></a>
 
@@ -67803,6 +68371,8 @@ public DataKubernetesPodV1SpecToleration getInternalValue();
 
 ### DataKubernetesPodV1SpecTopologySpreadConstraintLabelSelectorList <a name="DataKubernetesPodV1SpecTopologySpreadConstraintLabelSelectorList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecTopologySpreadConstraintLabelSelectorList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecTopologySpreadConstraintLabelSelectorList.Initializer"></a>
 
 ```java
@@ -67952,6 +68522,8 @@ public java.lang.String getFqn();
 
 ### DataKubernetesPodV1SpecTopologySpreadConstraintLabelSelectorMatchExpressionsList <a name="DataKubernetesPodV1SpecTopologySpreadConstraintLabelSelectorMatchExpressionsList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecTopologySpreadConstraintLabelSelectorMatchExpressionsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecTopologySpreadConstraintLabelSelectorMatchExpressionsList.Initializer"></a>
 
 ```java
@@ -68100,6 +68672,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecTopologySpreadConstraintLabelSelectorMatchExpressionsOutputReference <a name="DataKubernetesPodV1SpecTopologySpreadConstraintLabelSelectorMatchExpressionsOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecTopologySpreadConstraintLabelSelectorMatchExpressionsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecTopologySpreadConstraintLabelSelectorMatchExpressionsOutputReference.Initializer"></a>
 
@@ -68401,6 +68975,8 @@ public DataKubernetesPodV1SpecTopologySpreadConstraintLabelSelectorMatchExpressi
 
 ### DataKubernetesPodV1SpecTopologySpreadConstraintLabelSelectorOutputReference <a name="DataKubernetesPodV1SpecTopologySpreadConstraintLabelSelectorOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecTopologySpreadConstraintLabelSelectorOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecTopologySpreadConstraintLabelSelectorOutputReference.Initializer"></a>
 
 ```java
@@ -68690,6 +69266,8 @@ public DataKubernetesPodV1SpecTopologySpreadConstraintLabelSelector getInternalV
 
 ### DataKubernetesPodV1SpecTopologySpreadConstraintList <a name="DataKubernetesPodV1SpecTopologySpreadConstraintList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecTopologySpreadConstraintList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecTopologySpreadConstraintList.Initializer"></a>
 
 ```java
@@ -68838,6 +69416,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecTopologySpreadConstraintOutputReference <a name="DataKubernetesPodV1SpecTopologySpreadConstraintOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecTopologySpreadConstraintOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecTopologySpreadConstraintOutputReference.Initializer"></a>
 
@@ -69194,6 +69774,8 @@ public DataKubernetesPodV1SpecTopologySpreadConstraint getInternalValue();
 
 ### DataKubernetesPodV1SpecVolumeAwsElasticBlockStoreList <a name="DataKubernetesPodV1SpecVolumeAwsElasticBlockStoreList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeAwsElasticBlockStoreList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeAwsElasticBlockStoreList.Initializer"></a>
 
 ```java
@@ -69342,6 +69924,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecVolumeAwsElasticBlockStoreOutputReference <a name="DataKubernetesPodV1SpecVolumeAwsElasticBlockStoreOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeAwsElasticBlockStoreOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeAwsElasticBlockStoreOutputReference.Initializer"></a>
 
@@ -69654,6 +70238,8 @@ public DataKubernetesPodV1SpecVolumeAwsElasticBlockStore getInternalValue();
 
 ### DataKubernetesPodV1SpecVolumeAzureDiskList <a name="DataKubernetesPodV1SpecVolumeAzureDiskList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeAzureDiskList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeAzureDiskList.Initializer"></a>
 
 ```java
@@ -69802,6 +70388,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecVolumeAzureDiskOutputReference <a name="DataKubernetesPodV1SpecVolumeAzureDiskOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeAzureDiskOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeAzureDiskOutputReference.Initializer"></a>
 
@@ -70136,6 +70724,8 @@ public DataKubernetesPodV1SpecVolumeAzureDisk getInternalValue();
 
 ### DataKubernetesPodV1SpecVolumeAzureFileList <a name="DataKubernetesPodV1SpecVolumeAzureFileList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeAzureFileList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeAzureFileList.Initializer"></a>
 
 ```java
@@ -70284,6 +70874,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecVolumeAzureFileOutputReference <a name="DataKubernetesPodV1SpecVolumeAzureFileOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeAzureFileOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeAzureFileOutputReference.Initializer"></a>
 
@@ -70596,6 +71188,8 @@ public DataKubernetesPodV1SpecVolumeAzureFile getInternalValue();
 
 ### DataKubernetesPodV1SpecVolumeCephFsList <a name="DataKubernetesPodV1SpecVolumeCephFsList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeCephFsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeCephFsList.Initializer"></a>
 
 ```java
@@ -70744,6 +71338,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecVolumeCephFsOutputReference <a name="DataKubernetesPodV1SpecVolumeCephFsOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeCephFsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeCephFsOutputReference.Initializer"></a>
 
@@ -71078,6 +71674,8 @@ public DataKubernetesPodV1SpecVolumeCephFs getInternalValue();
 
 ### DataKubernetesPodV1SpecVolumeCephFsSecretRefList <a name="DataKubernetesPodV1SpecVolumeCephFsSecretRefList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeCephFsSecretRefList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeCephFsSecretRefList.Initializer"></a>
 
 ```java
@@ -71226,6 +71824,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecVolumeCephFsSecretRefOutputReference <a name="DataKubernetesPodV1SpecVolumeCephFsSecretRefOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeCephFsSecretRefOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeCephFsSecretRefOutputReference.Initializer"></a>
 
@@ -71516,6 +72116,8 @@ public DataKubernetesPodV1SpecVolumeCephFsSecretRef getInternalValue();
 
 ### DataKubernetesPodV1SpecVolumeCinderList <a name="DataKubernetesPodV1SpecVolumeCinderList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeCinderList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeCinderList.Initializer"></a>
 
 ```java
@@ -71664,6 +72266,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecVolumeCinderOutputReference <a name="DataKubernetesPodV1SpecVolumeCinderOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeCinderOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeCinderOutputReference.Initializer"></a>
 
@@ -71965,6 +72569,8 @@ public DataKubernetesPodV1SpecVolumeCinder getInternalValue();
 
 ### DataKubernetesPodV1SpecVolumeConfigMapItemsList <a name="DataKubernetesPodV1SpecVolumeConfigMapItemsList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeConfigMapItemsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeConfigMapItemsList.Initializer"></a>
 
 ```java
@@ -72113,6 +72719,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecVolumeConfigMapItemsOutputReference <a name="DataKubernetesPodV1SpecVolumeConfigMapItemsOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeConfigMapItemsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeConfigMapItemsOutputReference.Initializer"></a>
 
@@ -72414,6 +73022,8 @@ public DataKubernetesPodV1SpecVolumeConfigMapItems getInternalValue();
 
 ### DataKubernetesPodV1SpecVolumeConfigMapList <a name="DataKubernetesPodV1SpecVolumeConfigMapList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeConfigMapList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeConfigMapList.Initializer"></a>
 
 ```java
@@ -72562,6 +73172,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecVolumeConfigMapOutputReference <a name="DataKubernetesPodV1SpecVolumeConfigMapOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeConfigMapOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeConfigMapOutputReference.Initializer"></a>
 
@@ -72874,6 +73486,8 @@ public DataKubernetesPodV1SpecVolumeConfigMap getInternalValue();
 
 ### DataKubernetesPodV1SpecVolumeCsiList <a name="DataKubernetesPodV1SpecVolumeCsiList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeCsiList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeCsiList.Initializer"></a>
 
 ```java
@@ -73023,6 +73637,8 @@ public java.lang.String getFqn();
 
 ### DataKubernetesPodV1SpecVolumeCsiNodePublishSecretRefList <a name="DataKubernetesPodV1SpecVolumeCsiNodePublishSecretRefList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeCsiNodePublishSecretRefList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeCsiNodePublishSecretRefList.Initializer"></a>
 
 ```java
@@ -73171,6 +73787,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecVolumeCsiNodePublishSecretRefOutputReference <a name="DataKubernetesPodV1SpecVolumeCsiNodePublishSecretRefOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeCsiNodePublishSecretRefOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeCsiNodePublishSecretRefOutputReference.Initializer"></a>
 
@@ -73449,6 +74067,8 @@ public DataKubernetesPodV1SpecVolumeCsiNodePublishSecretRef getInternalValue();
 
 
 ### DataKubernetesPodV1SpecVolumeCsiOutputReference <a name="DataKubernetesPodV1SpecVolumeCsiOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeCsiOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeCsiOutputReference.Initializer"></a>
 
@@ -73772,6 +74392,8 @@ public DataKubernetesPodV1SpecVolumeCsi getInternalValue();
 
 ### DataKubernetesPodV1SpecVolumeDownwardApiItemsFieldRefList <a name="DataKubernetesPodV1SpecVolumeDownwardApiItemsFieldRefList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeDownwardApiItemsFieldRefList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeDownwardApiItemsFieldRefList.Initializer"></a>
 
 ```java
@@ -73920,6 +74542,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecVolumeDownwardApiItemsFieldRefOutputReference <a name="DataKubernetesPodV1SpecVolumeDownwardApiItemsFieldRefOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeDownwardApiItemsFieldRefOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeDownwardApiItemsFieldRefOutputReference.Initializer"></a>
 
@@ -74210,6 +74834,8 @@ public DataKubernetesPodV1SpecVolumeDownwardApiItemsFieldRef getInternalValue();
 
 ### DataKubernetesPodV1SpecVolumeDownwardApiItemsList <a name="DataKubernetesPodV1SpecVolumeDownwardApiItemsList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeDownwardApiItemsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeDownwardApiItemsList.Initializer"></a>
 
 ```java
@@ -74358,6 +74984,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecVolumeDownwardApiItemsOutputReference <a name="DataKubernetesPodV1SpecVolumeDownwardApiItemsOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeDownwardApiItemsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeDownwardApiItemsOutputReference.Initializer"></a>
 
@@ -74670,6 +75298,8 @@ public DataKubernetesPodV1SpecVolumeDownwardApiItems getInternalValue();
 
 ### DataKubernetesPodV1SpecVolumeDownwardApiItemsResourceFieldRefList <a name="DataKubernetesPodV1SpecVolumeDownwardApiItemsResourceFieldRefList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeDownwardApiItemsResourceFieldRefList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeDownwardApiItemsResourceFieldRefList.Initializer"></a>
 
 ```java
@@ -74818,6 +75448,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecVolumeDownwardApiItemsResourceFieldRefOutputReference <a name="DataKubernetesPodV1SpecVolumeDownwardApiItemsResourceFieldRefOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeDownwardApiItemsResourceFieldRefOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeDownwardApiItemsResourceFieldRefOutputReference.Initializer"></a>
 
@@ -75119,6 +75751,8 @@ public DataKubernetesPodV1SpecVolumeDownwardApiItemsResourceFieldRef getInternal
 
 ### DataKubernetesPodV1SpecVolumeDownwardApiList <a name="DataKubernetesPodV1SpecVolumeDownwardApiList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeDownwardApiList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeDownwardApiList.Initializer"></a>
 
 ```java
@@ -75267,6 +75901,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecVolumeDownwardApiOutputReference <a name="DataKubernetesPodV1SpecVolumeDownwardApiOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeDownwardApiOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeDownwardApiOutputReference.Initializer"></a>
 
@@ -75557,6 +76193,8 @@ public DataKubernetesPodV1SpecVolumeDownwardApi getInternalValue();
 
 ### DataKubernetesPodV1SpecVolumeEmptyDirList <a name="DataKubernetesPodV1SpecVolumeEmptyDirList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeEmptyDirList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeEmptyDirList.Initializer"></a>
 
 ```java
@@ -75705,6 +76343,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecVolumeEmptyDirOutputReference <a name="DataKubernetesPodV1SpecVolumeEmptyDirOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeEmptyDirOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeEmptyDirOutputReference.Initializer"></a>
 
@@ -75995,6 +76635,8 @@ public DataKubernetesPodV1SpecVolumeEmptyDir getInternalValue();
 
 ### DataKubernetesPodV1SpecVolumeEphemeralList <a name="DataKubernetesPodV1SpecVolumeEphemeralList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeEphemeralList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeEphemeralList.Initializer"></a>
 
 ```java
@@ -76143,6 +76785,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecVolumeEphemeralOutputReference <a name="DataKubernetesPodV1SpecVolumeEphemeralOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeEphemeralOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeEphemeralOutputReference.Initializer"></a>
 
@@ -76422,6 +77066,8 @@ public DataKubernetesPodV1SpecVolumeEphemeral getInternalValue();
 
 ### DataKubernetesPodV1SpecVolumeEphemeralVolumeClaimTemplateList <a name="DataKubernetesPodV1SpecVolumeEphemeralVolumeClaimTemplateList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeEphemeralVolumeClaimTemplateList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeEphemeralVolumeClaimTemplateList.Initializer"></a>
 
 ```java
@@ -76571,6 +77217,8 @@ public java.lang.String getFqn();
 
 ### DataKubernetesPodV1SpecVolumeEphemeralVolumeClaimTemplateMetadataList <a name="DataKubernetesPodV1SpecVolumeEphemeralVolumeClaimTemplateMetadataList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeEphemeralVolumeClaimTemplateMetadataList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeEphemeralVolumeClaimTemplateMetadataList.Initializer"></a>
 
 ```java
@@ -76719,6 +77367,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecVolumeEphemeralVolumeClaimTemplateMetadataOutputReference <a name="DataKubernetesPodV1SpecVolumeEphemeralVolumeClaimTemplateMetadataOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeEphemeralVolumeClaimTemplateMetadataOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeEphemeralVolumeClaimTemplateMetadataOutputReference.Initializer"></a>
 
@@ -77009,6 +77659,8 @@ public DataKubernetesPodV1SpecVolumeEphemeralVolumeClaimTemplateMetadata getInte
 
 ### DataKubernetesPodV1SpecVolumeEphemeralVolumeClaimTemplateOutputReference <a name="DataKubernetesPodV1SpecVolumeEphemeralVolumeClaimTemplateOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeEphemeralVolumeClaimTemplateOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeEphemeralVolumeClaimTemplateOutputReference.Initializer"></a>
 
 ```java
@@ -77298,6 +77950,8 @@ public DataKubernetesPodV1SpecVolumeEphemeralVolumeClaimTemplate getInternalValu
 
 ### DataKubernetesPodV1SpecVolumeEphemeralVolumeClaimTemplateSpecList <a name="DataKubernetesPodV1SpecVolumeEphemeralVolumeClaimTemplateSpecList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeEphemeralVolumeClaimTemplateSpecList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeEphemeralVolumeClaimTemplateSpecList.Initializer"></a>
 
 ```java
@@ -77446,6 +78100,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecVolumeEphemeralVolumeClaimTemplateSpecOutputReference <a name="DataKubernetesPodV1SpecVolumeEphemeralVolumeClaimTemplateSpecOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeEphemeralVolumeClaimTemplateSpecOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeEphemeralVolumeClaimTemplateSpecOutputReference.Initializer"></a>
 
@@ -77780,6 +78436,8 @@ public DataKubernetesPodV1SpecVolumeEphemeralVolumeClaimTemplateSpec getInternal
 
 ### DataKubernetesPodV1SpecVolumeEphemeralVolumeClaimTemplateSpecResourcesList <a name="DataKubernetesPodV1SpecVolumeEphemeralVolumeClaimTemplateSpecResourcesList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeEphemeralVolumeClaimTemplateSpecResourcesList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeEphemeralVolumeClaimTemplateSpecResourcesList.Initializer"></a>
 
 ```java
@@ -77928,6 +78586,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecVolumeEphemeralVolumeClaimTemplateSpecResourcesOutputReference <a name="DataKubernetesPodV1SpecVolumeEphemeralVolumeClaimTemplateSpecResourcesOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeEphemeralVolumeClaimTemplateSpecResourcesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeEphemeralVolumeClaimTemplateSpecResourcesOutputReference.Initializer"></a>
 
@@ -78218,6 +78878,8 @@ public DataKubernetesPodV1SpecVolumeEphemeralVolumeClaimTemplateSpecResources ge
 
 ### DataKubernetesPodV1SpecVolumeEphemeralVolumeClaimTemplateSpecSelectorList <a name="DataKubernetesPodV1SpecVolumeEphemeralVolumeClaimTemplateSpecSelectorList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeEphemeralVolumeClaimTemplateSpecSelectorList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeEphemeralVolumeClaimTemplateSpecSelectorList.Initializer"></a>
 
 ```java
@@ -78367,6 +79029,8 @@ public java.lang.String getFqn();
 
 ### DataKubernetesPodV1SpecVolumeEphemeralVolumeClaimTemplateSpecSelectorMatchExpressionsList <a name="DataKubernetesPodV1SpecVolumeEphemeralVolumeClaimTemplateSpecSelectorMatchExpressionsList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeEphemeralVolumeClaimTemplateSpecSelectorMatchExpressionsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeEphemeralVolumeClaimTemplateSpecSelectorMatchExpressionsList.Initializer"></a>
 
 ```java
@@ -78515,6 +79179,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecVolumeEphemeralVolumeClaimTemplateSpecSelectorMatchExpressionsOutputReference <a name="DataKubernetesPodV1SpecVolumeEphemeralVolumeClaimTemplateSpecSelectorMatchExpressionsOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeEphemeralVolumeClaimTemplateSpecSelectorMatchExpressionsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeEphemeralVolumeClaimTemplateSpecSelectorMatchExpressionsOutputReference.Initializer"></a>
 
@@ -78816,6 +79482,8 @@ public DataKubernetesPodV1SpecVolumeEphemeralVolumeClaimTemplateSpecSelectorMatc
 
 ### DataKubernetesPodV1SpecVolumeEphemeralVolumeClaimTemplateSpecSelectorOutputReference <a name="DataKubernetesPodV1SpecVolumeEphemeralVolumeClaimTemplateSpecSelectorOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeEphemeralVolumeClaimTemplateSpecSelectorOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeEphemeralVolumeClaimTemplateSpecSelectorOutputReference.Initializer"></a>
 
 ```java
@@ -79105,6 +79773,8 @@ public DataKubernetesPodV1SpecVolumeEphemeralVolumeClaimTemplateSpecSelector get
 
 ### DataKubernetesPodV1SpecVolumeFcList <a name="DataKubernetesPodV1SpecVolumeFcList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeFcList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeFcList.Initializer"></a>
 
 ```java
@@ -79253,6 +79923,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecVolumeFcOutputReference <a name="DataKubernetesPodV1SpecVolumeFcOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeFcOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeFcOutputReference.Initializer"></a>
 
@@ -79565,6 +80237,8 @@ public DataKubernetesPodV1SpecVolumeFc getInternalValue();
 
 ### DataKubernetesPodV1SpecVolumeFlexVolumeList <a name="DataKubernetesPodV1SpecVolumeFlexVolumeList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeFlexVolumeList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeFlexVolumeList.Initializer"></a>
 
 ```java
@@ -79713,6 +80387,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecVolumeFlexVolumeOutputReference <a name="DataKubernetesPodV1SpecVolumeFlexVolumeOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeFlexVolumeOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeFlexVolumeOutputReference.Initializer"></a>
 
@@ -80036,6 +80712,8 @@ public DataKubernetesPodV1SpecVolumeFlexVolume getInternalValue();
 
 ### DataKubernetesPodV1SpecVolumeFlexVolumeSecretRefList <a name="DataKubernetesPodV1SpecVolumeFlexVolumeSecretRefList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeFlexVolumeSecretRefList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeFlexVolumeSecretRefList.Initializer"></a>
 
 ```java
@@ -80184,6 +80862,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecVolumeFlexVolumeSecretRefOutputReference <a name="DataKubernetesPodV1SpecVolumeFlexVolumeSecretRefOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeFlexVolumeSecretRefOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeFlexVolumeSecretRefOutputReference.Initializer"></a>
 
@@ -80474,6 +81154,8 @@ public DataKubernetesPodV1SpecVolumeFlexVolumeSecretRef getInternalValue();
 
 ### DataKubernetesPodV1SpecVolumeFlockerList <a name="DataKubernetesPodV1SpecVolumeFlockerList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeFlockerList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeFlockerList.Initializer"></a>
 
 ```java
@@ -80622,6 +81304,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecVolumeFlockerOutputReference <a name="DataKubernetesPodV1SpecVolumeFlockerOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeFlockerOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeFlockerOutputReference.Initializer"></a>
 
@@ -80912,6 +81596,8 @@ public DataKubernetesPodV1SpecVolumeFlocker getInternalValue();
 
 ### DataKubernetesPodV1SpecVolumeGcePersistentDiskList <a name="DataKubernetesPodV1SpecVolumeGcePersistentDiskList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeGcePersistentDiskList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeGcePersistentDiskList.Initializer"></a>
 
 ```java
@@ -81060,6 +81746,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecVolumeGcePersistentDiskOutputReference <a name="DataKubernetesPodV1SpecVolumeGcePersistentDiskOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeGcePersistentDiskOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeGcePersistentDiskOutputReference.Initializer"></a>
 
@@ -81372,6 +82060,8 @@ public DataKubernetesPodV1SpecVolumeGcePersistentDisk getInternalValue();
 
 ### DataKubernetesPodV1SpecVolumeGitRepoList <a name="DataKubernetesPodV1SpecVolumeGitRepoList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeGitRepoList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeGitRepoList.Initializer"></a>
 
 ```java
@@ -81520,6 +82210,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecVolumeGitRepoOutputReference <a name="DataKubernetesPodV1SpecVolumeGitRepoOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeGitRepoOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeGitRepoOutputReference.Initializer"></a>
 
@@ -81821,6 +82513,8 @@ public DataKubernetesPodV1SpecVolumeGitRepo getInternalValue();
 
 ### DataKubernetesPodV1SpecVolumeGlusterfsList <a name="DataKubernetesPodV1SpecVolumeGlusterfsList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeGlusterfsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeGlusterfsList.Initializer"></a>
 
 ```java
@@ -81969,6 +82663,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecVolumeGlusterfsOutputReference <a name="DataKubernetesPodV1SpecVolumeGlusterfsOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeGlusterfsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeGlusterfsOutputReference.Initializer"></a>
 
@@ -82270,6 +82966,8 @@ public DataKubernetesPodV1SpecVolumeGlusterfs getInternalValue();
 
 ### DataKubernetesPodV1SpecVolumeHostPathList <a name="DataKubernetesPodV1SpecVolumeHostPathList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeHostPathList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeHostPathList.Initializer"></a>
 
 ```java
@@ -82418,6 +83116,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecVolumeHostPathOutputReference <a name="DataKubernetesPodV1SpecVolumeHostPathOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeHostPathOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeHostPathOutputReference.Initializer"></a>
 
@@ -82708,6 +83408,8 @@ public DataKubernetesPodV1SpecVolumeHostPath getInternalValue();
 
 ### DataKubernetesPodV1SpecVolumeIscsiList <a name="DataKubernetesPodV1SpecVolumeIscsiList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeIscsiList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeIscsiList.Initializer"></a>
 
 ```java
@@ -82856,6 +83558,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecVolumeIscsiOutputReference <a name="DataKubernetesPodV1SpecVolumeIscsiOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeIscsiOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeIscsiOutputReference.Initializer"></a>
 
@@ -83190,6 +83894,8 @@ public DataKubernetesPodV1SpecVolumeIscsi getInternalValue();
 
 ### DataKubernetesPodV1SpecVolumeList <a name="DataKubernetesPodV1SpecVolumeList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeList.Initializer"></a>
 
 ```java
@@ -83339,6 +84045,8 @@ public java.lang.String getFqn();
 
 ### DataKubernetesPodV1SpecVolumeLocalList <a name="DataKubernetesPodV1SpecVolumeLocalList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeLocalList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeLocalList.Initializer"></a>
 
 ```java
@@ -83487,6 +84195,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecVolumeLocalOutputReference <a name="DataKubernetesPodV1SpecVolumeLocalOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeLocalOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeLocalOutputReference.Initializer"></a>
 
@@ -83766,6 +84476,8 @@ public DataKubernetesPodV1SpecVolumeLocal getInternalValue();
 
 ### DataKubernetesPodV1SpecVolumeNfsList <a name="DataKubernetesPodV1SpecVolumeNfsList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeNfsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeNfsList.Initializer"></a>
 
 ```java
@@ -83914,6 +84626,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecVolumeNfsOutputReference <a name="DataKubernetesPodV1SpecVolumeNfsOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeNfsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeNfsOutputReference.Initializer"></a>
 
@@ -84214,6 +84928,8 @@ public DataKubernetesPodV1SpecVolumeNfs getInternalValue();
 
 
 ### DataKubernetesPodV1SpecVolumeOutputReference <a name="DataKubernetesPodV1SpecVolumeOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeOutputReference.Initializer"></a>
 
@@ -84790,6 +85506,8 @@ public DataKubernetesPodV1SpecVolume getInternalValue();
 
 ### DataKubernetesPodV1SpecVolumePersistentVolumeClaimList <a name="DataKubernetesPodV1SpecVolumePersistentVolumeClaimList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumePersistentVolumeClaimList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumePersistentVolumeClaimList.Initializer"></a>
 
 ```java
@@ -84938,6 +85656,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecVolumePersistentVolumeClaimOutputReference <a name="DataKubernetesPodV1SpecVolumePersistentVolumeClaimOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumePersistentVolumeClaimOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumePersistentVolumeClaimOutputReference.Initializer"></a>
 
@@ -85228,6 +85948,8 @@ public DataKubernetesPodV1SpecVolumePersistentVolumeClaim getInternalValue();
 
 ### DataKubernetesPodV1SpecVolumePhotonPersistentDiskList <a name="DataKubernetesPodV1SpecVolumePhotonPersistentDiskList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumePhotonPersistentDiskList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumePhotonPersistentDiskList.Initializer"></a>
 
 ```java
@@ -85376,6 +86098,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecVolumePhotonPersistentDiskOutputReference <a name="DataKubernetesPodV1SpecVolumePhotonPersistentDiskOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumePhotonPersistentDiskOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumePhotonPersistentDiskOutputReference.Initializer"></a>
 
@@ -85666,6 +86390,8 @@ public DataKubernetesPodV1SpecVolumePhotonPersistentDisk getInternalValue();
 
 ### DataKubernetesPodV1SpecVolumeProjectedList <a name="DataKubernetesPodV1SpecVolumeProjectedList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeProjectedList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeProjectedList.Initializer"></a>
 
 ```java
@@ -85814,6 +86540,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecVolumeProjectedOutputReference <a name="DataKubernetesPodV1SpecVolumeProjectedOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeProjectedOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeProjectedOutputReference.Initializer"></a>
 
@@ -86104,6 +86832,8 @@ public DataKubernetesPodV1SpecVolumeProjected getInternalValue();
 
 ### DataKubernetesPodV1SpecVolumeProjectedSourcesConfigMapItemsList <a name="DataKubernetesPodV1SpecVolumeProjectedSourcesConfigMapItemsList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeProjectedSourcesConfigMapItemsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeProjectedSourcesConfigMapItemsList.Initializer"></a>
 
 ```java
@@ -86252,6 +86982,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecVolumeProjectedSourcesConfigMapItemsOutputReference <a name="DataKubernetesPodV1SpecVolumeProjectedSourcesConfigMapItemsOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeProjectedSourcesConfigMapItemsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeProjectedSourcesConfigMapItemsOutputReference.Initializer"></a>
 
@@ -86553,6 +87285,8 @@ public DataKubernetesPodV1SpecVolumeProjectedSourcesConfigMapItems getInternalVa
 
 ### DataKubernetesPodV1SpecVolumeProjectedSourcesConfigMapList <a name="DataKubernetesPodV1SpecVolumeProjectedSourcesConfigMapList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeProjectedSourcesConfigMapList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeProjectedSourcesConfigMapList.Initializer"></a>
 
 ```java
@@ -86701,6 +87435,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecVolumeProjectedSourcesConfigMapOutputReference <a name="DataKubernetesPodV1SpecVolumeProjectedSourcesConfigMapOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeProjectedSourcesConfigMapOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeProjectedSourcesConfigMapOutputReference.Initializer"></a>
 
@@ -87002,6 +87738,8 @@ public DataKubernetesPodV1SpecVolumeProjectedSourcesConfigMap getInternalValue()
 
 ### DataKubernetesPodV1SpecVolumeProjectedSourcesDownwardApiItemsFieldRefList <a name="DataKubernetesPodV1SpecVolumeProjectedSourcesDownwardApiItemsFieldRefList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeProjectedSourcesDownwardApiItemsFieldRefList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeProjectedSourcesDownwardApiItemsFieldRefList.Initializer"></a>
 
 ```java
@@ -87150,6 +87888,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecVolumeProjectedSourcesDownwardApiItemsFieldRefOutputReference <a name="DataKubernetesPodV1SpecVolumeProjectedSourcesDownwardApiItemsFieldRefOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeProjectedSourcesDownwardApiItemsFieldRefOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeProjectedSourcesDownwardApiItemsFieldRefOutputReference.Initializer"></a>
 
@@ -87440,6 +88180,8 @@ public DataKubernetesPodV1SpecVolumeProjectedSourcesDownwardApiItemsFieldRef get
 
 ### DataKubernetesPodV1SpecVolumeProjectedSourcesDownwardApiItemsList <a name="DataKubernetesPodV1SpecVolumeProjectedSourcesDownwardApiItemsList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeProjectedSourcesDownwardApiItemsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeProjectedSourcesDownwardApiItemsList.Initializer"></a>
 
 ```java
@@ -87588,6 +88330,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecVolumeProjectedSourcesDownwardApiItemsOutputReference <a name="DataKubernetesPodV1SpecVolumeProjectedSourcesDownwardApiItemsOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeProjectedSourcesDownwardApiItemsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeProjectedSourcesDownwardApiItemsOutputReference.Initializer"></a>
 
@@ -87900,6 +88644,8 @@ public DataKubernetesPodV1SpecVolumeProjectedSourcesDownwardApiItems getInternal
 
 ### DataKubernetesPodV1SpecVolumeProjectedSourcesDownwardApiItemsResourceFieldRefList <a name="DataKubernetesPodV1SpecVolumeProjectedSourcesDownwardApiItemsResourceFieldRefList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeProjectedSourcesDownwardApiItemsResourceFieldRefList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeProjectedSourcesDownwardApiItemsResourceFieldRefList.Initializer"></a>
 
 ```java
@@ -88048,6 +88794,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecVolumeProjectedSourcesDownwardApiItemsResourceFieldRefOutputReference <a name="DataKubernetesPodV1SpecVolumeProjectedSourcesDownwardApiItemsResourceFieldRefOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeProjectedSourcesDownwardApiItemsResourceFieldRefOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeProjectedSourcesDownwardApiItemsResourceFieldRefOutputReference.Initializer"></a>
 
@@ -88349,6 +89097,8 @@ public DataKubernetesPodV1SpecVolumeProjectedSourcesDownwardApiItemsResourceFiel
 
 ### DataKubernetesPodV1SpecVolumeProjectedSourcesDownwardApiList <a name="DataKubernetesPodV1SpecVolumeProjectedSourcesDownwardApiList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeProjectedSourcesDownwardApiList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeProjectedSourcesDownwardApiList.Initializer"></a>
 
 ```java
@@ -88497,6 +89247,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecVolumeProjectedSourcesDownwardApiOutputReference <a name="DataKubernetesPodV1SpecVolumeProjectedSourcesDownwardApiOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeProjectedSourcesDownwardApiOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeProjectedSourcesDownwardApiOutputReference.Initializer"></a>
 
@@ -88776,6 +89528,8 @@ public DataKubernetesPodV1SpecVolumeProjectedSourcesDownwardApi getInternalValue
 
 ### DataKubernetesPodV1SpecVolumeProjectedSourcesList <a name="DataKubernetesPodV1SpecVolumeProjectedSourcesList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeProjectedSourcesList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeProjectedSourcesList.Initializer"></a>
 
 ```java
@@ -88924,6 +89678,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecVolumeProjectedSourcesOutputReference <a name="DataKubernetesPodV1SpecVolumeProjectedSourcesOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeProjectedSourcesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeProjectedSourcesOutputReference.Initializer"></a>
 
@@ -89236,6 +89992,8 @@ public DataKubernetesPodV1SpecVolumeProjectedSources getInternalValue();
 
 ### DataKubernetesPodV1SpecVolumeProjectedSourcesSecretItemsList <a name="DataKubernetesPodV1SpecVolumeProjectedSourcesSecretItemsList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeProjectedSourcesSecretItemsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeProjectedSourcesSecretItemsList.Initializer"></a>
 
 ```java
@@ -89384,6 +90142,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecVolumeProjectedSourcesSecretItemsOutputReference <a name="DataKubernetesPodV1SpecVolumeProjectedSourcesSecretItemsOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeProjectedSourcesSecretItemsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeProjectedSourcesSecretItemsOutputReference.Initializer"></a>
 
@@ -89685,6 +90445,8 @@ public DataKubernetesPodV1SpecVolumeProjectedSourcesSecretItems getInternalValue
 
 ### DataKubernetesPodV1SpecVolumeProjectedSourcesSecretList <a name="DataKubernetesPodV1SpecVolumeProjectedSourcesSecretList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeProjectedSourcesSecretList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeProjectedSourcesSecretList.Initializer"></a>
 
 ```java
@@ -89833,6 +90595,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecVolumeProjectedSourcesSecretOutputReference <a name="DataKubernetesPodV1SpecVolumeProjectedSourcesSecretOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeProjectedSourcesSecretOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeProjectedSourcesSecretOutputReference.Initializer"></a>
 
@@ -90134,6 +90898,8 @@ public DataKubernetesPodV1SpecVolumeProjectedSourcesSecret getInternalValue();
 
 ### DataKubernetesPodV1SpecVolumeProjectedSourcesServiceAccountTokenList <a name="DataKubernetesPodV1SpecVolumeProjectedSourcesServiceAccountTokenList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeProjectedSourcesServiceAccountTokenList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeProjectedSourcesServiceAccountTokenList.Initializer"></a>
 
 ```java
@@ -90282,6 +91048,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecVolumeProjectedSourcesServiceAccountTokenOutputReference <a name="DataKubernetesPodV1SpecVolumeProjectedSourcesServiceAccountTokenOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeProjectedSourcesServiceAccountTokenOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeProjectedSourcesServiceAccountTokenOutputReference.Initializer"></a>
 
@@ -90583,6 +91351,8 @@ public DataKubernetesPodV1SpecVolumeProjectedSourcesServiceAccountToken getInter
 
 ### DataKubernetesPodV1SpecVolumeQuobyteList <a name="DataKubernetesPodV1SpecVolumeQuobyteList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeQuobyteList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeQuobyteList.Initializer"></a>
 
 ```java
@@ -90731,6 +91501,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecVolumeQuobyteOutputReference <a name="DataKubernetesPodV1SpecVolumeQuobyteOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeQuobyteOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeQuobyteOutputReference.Initializer"></a>
 
@@ -91054,6 +91826,8 @@ public DataKubernetesPodV1SpecVolumeQuobyte getInternalValue();
 
 ### DataKubernetesPodV1SpecVolumeRbdList <a name="DataKubernetesPodV1SpecVolumeRbdList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeRbdList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeRbdList.Initializer"></a>
 
 ```java
@@ -91202,6 +91976,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecVolumeRbdOutputReference <a name="DataKubernetesPodV1SpecVolumeRbdOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeRbdOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeRbdOutputReference.Initializer"></a>
 
@@ -91558,6 +92334,8 @@ public DataKubernetesPodV1SpecVolumeRbd getInternalValue();
 
 ### DataKubernetesPodV1SpecVolumeRbdSecretRefList <a name="DataKubernetesPodV1SpecVolumeRbdSecretRefList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeRbdSecretRefList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeRbdSecretRefList.Initializer"></a>
 
 ```java
@@ -91706,6 +92484,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecVolumeRbdSecretRefOutputReference <a name="DataKubernetesPodV1SpecVolumeRbdSecretRefOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeRbdSecretRefOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeRbdSecretRefOutputReference.Initializer"></a>
 
@@ -91996,6 +92776,8 @@ public DataKubernetesPodV1SpecVolumeRbdSecretRef getInternalValue();
 
 ### DataKubernetesPodV1SpecVolumeSecretItemsList <a name="DataKubernetesPodV1SpecVolumeSecretItemsList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeSecretItemsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeSecretItemsList.Initializer"></a>
 
 ```java
@@ -92144,6 +92926,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecVolumeSecretItemsOutputReference <a name="DataKubernetesPodV1SpecVolumeSecretItemsOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeSecretItemsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeSecretItemsOutputReference.Initializer"></a>
 
@@ -92445,6 +93229,8 @@ public DataKubernetesPodV1SpecVolumeSecretItems getInternalValue();
 
 ### DataKubernetesPodV1SpecVolumeSecretList <a name="DataKubernetesPodV1SpecVolumeSecretList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeSecretList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeSecretList.Initializer"></a>
 
 ```java
@@ -92593,6 +93379,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecVolumeSecretOutputReference <a name="DataKubernetesPodV1SpecVolumeSecretOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeSecretOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeSecretOutputReference.Initializer"></a>
 
@@ -92905,6 +93693,8 @@ public DataKubernetesPodV1SpecVolumeSecret getInternalValue();
 
 ### DataKubernetesPodV1SpecVolumeVsphereVolumeList <a name="DataKubernetesPodV1SpecVolumeVsphereVolumeList" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeVsphereVolumeList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeVsphereVolumeList.Initializer"></a>
 
 ```java
@@ -93053,6 +93843,8 @@ public java.lang.String getFqn();
 
 
 ### DataKubernetesPodV1SpecVolumeVsphereVolumeOutputReference <a name="DataKubernetesPodV1SpecVolumeVsphereVolumeOutputReference" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeVsphereVolumeOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.dataKubernetesPodV1.DataKubernetesPodV1SpecVolumeVsphereVolumeOutputReference.Initializer"></a>
 

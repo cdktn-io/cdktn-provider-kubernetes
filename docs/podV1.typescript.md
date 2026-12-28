@@ -4,7 +4,9 @@
 
 ### PodV1 <a name="PodV1" id="@cdktn/provider-kubernetes.podV1.PodV1"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1 kubernetes_pod_v1}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1 | kubernetes_pod_v1}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1.Initializer"></a>
 
@@ -584,7 +586,7 @@ The construct id used in the generated config for the PodV1 to import.
 
 The id of the existing PodV1 that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -912,7 +914,7 @@ const podV1Config: podV1.PodV1Config = { ... }
 | <code><a href="#@cdktn/provider-kubernetes.podV1.PodV1Config.property.provisioners">provisioners</a></code> | <code>cdktn.FileProvisioner \| cdktn.LocalExecProvisioner \| cdktn.RemoteExecProvisioner[]</code> | *No description.* |
 | <code><a href="#@cdktn/provider-kubernetes.podV1.PodV1Config.property.metadata">metadata</a></code> | <code><a href="#@cdktn/provider-kubernetes.podV1.PodV1Metadata">PodV1Metadata</a></code> | metadata block. |
 | <code><a href="#@cdktn/provider-kubernetes.podV1.PodV1Config.property.spec">spec</a></code> | <code><a href="#@cdktn/provider-kubernetes.podV1.PodV1Spec">PodV1Spec</a></code> | spec block. |
-| <code><a href="#@cdktn/provider-kubernetes.podV1.PodV1Config.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#id PodV1#id}. |
+| <code><a href="#@cdktn/provider-kubernetes.podV1.PodV1Config.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#id \| PodV1#id}. |
 | <code><a href="#@cdktn/provider-kubernetes.podV1.PodV1Config.property.targetState">targetState</a></code> | <code>string[]</code> | A list of the pod phases that indicate whether it was successfully created. |
 | <code><a href="#@cdktn/provider-kubernetes.podV1.PodV1Config.property.timeouts">timeouts</a></code> | <code><a href="#@cdktn/provider-kubernetes.podV1.PodV1Timeouts">PodV1Timeouts</a></code> | timeouts block. |
 
@@ -998,7 +1000,7 @@ public readonly metadata: PodV1Metadata;
 
 metadata block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#metadata PodV1#metadata}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#metadata | PodV1#metadata}
 
 ---
 
@@ -1012,7 +1014,7 @@ public readonly spec: PodV1Spec;
 
 spec block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#spec PodV1#spec}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#spec | PodV1#spec}
 
 ---
 
@@ -1024,7 +1026,7 @@ public readonly id: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#id PodV1#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#id | PodV1#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1043,7 +1045,7 @@ A list of the pod phases that indicate whether it was successfully created.
 
 Options: "Pending", "Running", "Succeeded", "Failed", "Unknown". Default: "Running". More info: https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/#pod-phase
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#target_state PodV1#target_state}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#target_state | PodV1#target_state}
 
 ---
 
@@ -1057,7 +1059,7 @@ public readonly timeouts: PodV1Timeouts;
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#timeouts PodV1#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#timeouts | PodV1#timeouts}
 
 ---
 
@@ -1095,7 +1097,7 @@ An unstructured key value map stored with the pod that may be used to store arbi
 
 More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/annotations/
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#annotations PodV1#annotations}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#annotations | PodV1#annotations}
 
 ---
 
@@ -1111,7 +1113,7 @@ Prefix, used by the server, to generate a unique name ONLY IF the `name` field h
 
 This value will also be combined with a unique suffix. More info: https://github.com/kubernetes/community/blob/master/contributors/devel/sig-architecture/api-conventions.md#idempotency
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#generate_name PodV1#generate_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#generate_name | PodV1#generate_name}
 
 ---
 
@@ -1127,7 +1129,7 @@ Map of string keys and values that can be used to organize and categorize (scope
 
 May match selectors of replication controllers and services. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/labels/
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#labels PodV1#labels}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#labels | PodV1#labels}
 
 ---
 
@@ -1141,7 +1143,7 @@ public readonly name: string;
 
 Name of the pod, must be unique. Cannot be updated. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#name PodV1#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#name | PodV1#name}
 
 ---
 
@@ -1155,7 +1157,7 @@ public readonly namespace: string;
 
 Namespace defines the space within which name of the pod must be unique.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#namespace PodV1#namespace}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#namespace | PodV1#namespace}
 
 ---
 
@@ -1218,7 +1220,7 @@ Optional duration in seconds the pod may be active on the node relative to Start
 
 Value must be a positive integer.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#active_deadline_seconds PodV1#active_deadline_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#active_deadline_seconds | PodV1#active_deadline_seconds}
 
 ---
 
@@ -1232,7 +1234,7 @@ public readonly affinity: PodV1SpecAffinity;
 
 affinity block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#affinity PodV1#affinity}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#affinity | PodV1#affinity}
 
 ---
 
@@ -1246,7 +1248,7 @@ public readonly automountServiceAccountToken: boolean | IResolvable;
 
 AutomountServiceAccountToken indicates whether a service account token should be automatically mounted.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#automount_service_account_token PodV1#automount_service_account_token}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#automount_service_account_token | PodV1#automount_service_account_token}
 
 ---
 
@@ -1260,7 +1262,7 @@ public readonly container: IResolvable | PodV1SpecContainer[];
 
 container block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#container PodV1#container}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#container | PodV1#container}
 
 ---
 
@@ -1274,7 +1276,7 @@ public readonly dnsConfig: PodV1SpecDnsConfig;
 
 dns_config block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#dns_config PodV1#dns_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#dns_config | PodV1#dns_config}
 
 ---
 
@@ -1290,7 +1292,7 @@ Set DNS policy for containers within the pod.
 
 Valid values are 'ClusterFirstWithHostNet', 'ClusterFirst', 'Default' or 'None'. DNS parameters given in DNSConfig will be merged with the policy selected with DNSPolicy. To have DNS options set along with hostNetwork, you have to specify DNS policy explicitly to 'ClusterFirstWithHostNet'. Defaults to 'ClusterFirst'. More info: https://kubernetes.io/docs/concepts/services-networking/dns-pod-service/#pod-s-dns-policy
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#dns_policy PodV1#dns_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#dns_policy | PodV1#dns_policy}
 
 ---
 
@@ -1304,7 +1306,7 @@ public readonly enableServiceLinks: boolean | IResolvable;
 
 Enables generating environment variables for service discovery. Defaults to true.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#enable_service_links PodV1#enable_service_links}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#enable_service_links | PodV1#enable_service_links}
 
 ---
 
@@ -1318,7 +1320,7 @@ public readonly hostAliases: IResolvable | PodV1SpecHostAliases[];
 
 host_aliases block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#host_aliases PodV1#host_aliases}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#host_aliases | PodV1#host_aliases}
 
 ---
 
@@ -1332,7 +1334,7 @@ public readonly hostIpc: boolean | IResolvable;
 
 Use the host's ipc namespace. Optional: Defaults to false.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#host_ipc PodV1#host_ipc}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#host_ipc | PodV1#host_ipc}
 
 ---
 
@@ -1346,7 +1348,7 @@ public readonly hostname: string;
 
 Specifies the hostname of the Pod If not specified, the pod's hostname will be set to a system-defined value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#hostname PodV1#hostname}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#hostname | PodV1#hostname}
 
 ---
 
@@ -1362,7 +1364,7 @@ Host networking requested for this pod.
 
 Use the host's network namespace. If this option is set, the ports that will be used must be specified.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#host_network PodV1#host_network}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#host_network | PodV1#host_network}
 
 ---
 
@@ -1376,7 +1378,7 @@ public readonly hostPid: boolean | IResolvable;
 
 Use the host's pid namespace.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#host_pid PodV1#host_pid}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#host_pid | PodV1#host_pid}
 
 ---
 
@@ -1390,7 +1392,7 @@ public readonly imagePullSecrets: IResolvable | PodV1SpecImagePullSecrets[];
 
 image_pull_secrets block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#image_pull_secrets PodV1#image_pull_secrets}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#image_pull_secrets | PodV1#image_pull_secrets}
 
 ---
 
@@ -1404,7 +1406,7 @@ public readonly initContainer: IResolvable | PodV1SpecInitContainer[];
 
 init_container block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#init_container PodV1#init_container}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#init_container | PodV1#init_container}
 
 ---
 
@@ -1420,7 +1422,7 @@ NodeName is a request to schedule this pod onto a specific node.
 
 If it is non-empty, the scheduler simply schedules this pod onto that node, assuming that it fits resource requirements.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#node_name PodV1#node_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#node_name | PodV1#node_name}
 
 ---
 
@@ -1436,7 +1438,7 @@ NodeSelector is a selector which must be true for the pod to fit on a node.
 
 Selector which must match a node's labels for the pod to be scheduled on that node. More info: https://kubernetes.io/docs/concepts/configuration/assign-pod-node/.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#node_selector PodV1#node_selector}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#node_selector | PodV1#node_selector}
 
 ---
 
@@ -1450,7 +1452,7 @@ public readonly os: PodV1SpecOs;
 
 os block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#os PodV1#os}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#os | PodV1#os}
 
 ---
 
@@ -1466,7 +1468,7 @@ If specified, indicates the pod's priority.
 
 "system-node-critical" and "system-cluster-critical" are two special keywords which indicate the highest priorities with the former being the highest priority. Any other name must be defined by creating a PriorityClass object with that name. If not specified, the pod priority will be default or zero if there is no default.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#priority_class_name PodV1#priority_class_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#priority_class_name | PodV1#priority_class_name}
 
 ---
 
@@ -1480,7 +1482,7 @@ public readonly readinessGate: IResolvable | PodV1SpecReadinessGate[];
 
 readiness_gate block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#readiness_gate PodV1#readiness_gate}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#readiness_gate | PodV1#readiness_gate}
 
 ---
 
@@ -1494,7 +1496,7 @@ public readonly restartPolicy: string;
 
 Restart policy for all containers within the pod. One of Always, OnFailure, Never. More info: https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/#restart-policy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#restart_policy PodV1#restart_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#restart_policy | PodV1#restart_policy}
 
 ---
 
@@ -1510,7 +1512,7 @@ RuntimeClassName is a feature for selecting the container runtime configuration.
 
 The container runtime configuration is used to run a Pod's containers. More info: https://kubernetes.io/docs/concepts/containers/runtime-class
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#runtime_class_name PodV1#runtime_class_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#runtime_class_name | PodV1#runtime_class_name}
 
 ---
 
@@ -1526,7 +1528,7 @@ If specified, the pod will be dispatched by specified scheduler.
 
 If not specified, the pod will be dispatched by default scheduler.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#scheduler_name PodV1#scheduler_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#scheduler_name | PodV1#scheduler_name}
 
 ---
 
@@ -1540,7 +1542,7 @@ public readonly securityContext: PodV1SpecSecurityContext;
 
 security_context block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#security_context PodV1#security_context}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#security_context | PodV1#security_context}
 
 ---
 
@@ -1554,7 +1556,7 @@ public readonly serviceAccountName: string;
 
 ServiceAccountName is the name of the ServiceAccount to use to run this pod. More info: http://releases.k8s.io/HEAD/docs/design/service_accounts.md.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#service_account_name PodV1#service_account_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#service_account_name | PodV1#service_account_name}
 
 ---
 
@@ -1570,7 +1572,7 @@ Share a single process namespace between all of the containers in a pod.
 
 When this is set containers will be able to view and signal processes from other containers in the same pod, and the first process in each container will not be assigned PID 1. HostPID and ShareProcessNamespace cannot both be set. Optional: Defaults to false.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#share_process_namespace PodV1#share_process_namespace}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#share_process_namespace | PodV1#share_process_namespace}
 
 ---
 
@@ -1584,7 +1586,7 @@ public readonly subdomain: string;
 
 If specified, the fully qualified Pod hostname will be "...svc.". If not specified, the pod will not have a domainname at all..
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#subdomain PodV1#subdomain}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#subdomain | PodV1#subdomain}
 
 ---
 
@@ -1600,7 +1602,7 @@ Optional duration in seconds the pod needs to terminate gracefully.
 
 May be decreased in delete request. Value must be non-negative integer. The value zero indicates delete immediately. If this value is nil, the default grace period will be used instead. The grace period is the duration in seconds after the processes running in the pod are sent a termination signal and the time when the processes are forcibly halted with a kill signal. Set this value longer than the expected cleanup time for your process.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#termination_grace_period_seconds PodV1#termination_grace_period_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#termination_grace_period_seconds | PodV1#termination_grace_period_seconds}
 
 ---
 
@@ -1614,7 +1616,7 @@ public readonly toleration: IResolvable | PodV1SpecToleration[];
 
 toleration block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#toleration PodV1#toleration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#toleration | PodV1#toleration}
 
 ---
 
@@ -1628,7 +1630,7 @@ public readonly topologySpreadConstraint: IResolvable | PodV1SpecTopologySpreadC
 
 topology_spread_constraint block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#topology_spread_constraint PodV1#topology_spread_constraint}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#topology_spread_constraint | PodV1#topology_spread_constraint}
 
 ---
 
@@ -1642,7 +1644,7 @@ public readonly volume: IResolvable | PodV1SpecVolume[];
 
 volume block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#volume PodV1#volume}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#volume | PodV1#volume}
 
 ---
 
@@ -1676,7 +1678,7 @@ public readonly nodeAffinity: PodV1SpecAffinityNodeAffinity;
 
 node_affinity block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#node_affinity PodV1#node_affinity}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#node_affinity | PodV1#node_affinity}
 
 ---
 
@@ -1690,7 +1692,7 @@ public readonly podAffinity: PodV1SpecAffinityPodAffinity;
 
 pod_affinity block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#pod_affinity PodV1#pod_affinity}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#pod_affinity | PodV1#pod_affinity}
 
 ---
 
@@ -1704,7 +1706,7 @@ public readonly podAntiAffinity: PodV1SpecAffinityPodAntiAffinity;
 
 pod_anti_affinity block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#pod_anti_affinity PodV1#pod_anti_affinity}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#pod_anti_affinity | PodV1#pod_anti_affinity}
 
 ---
 
@@ -1737,7 +1739,7 @@ public readonly preferredDuringSchedulingIgnoredDuringExecution: IResolvable | P
 
 preferred_during_scheduling_ignored_during_execution block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#preferred_during_scheduling_ignored_during_execution PodV1#preferred_during_scheduling_ignored_during_execution}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#preferred_during_scheduling_ignored_during_execution | PodV1#preferred_during_scheduling_ignored_during_execution}
 
 ---
 
@@ -1751,7 +1753,7 @@ public readonly requiredDuringSchedulingIgnoredDuringExecution: PodV1SpecAffinit
 
 required_during_scheduling_ignored_during_execution block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#required_during_scheduling_ignored_during_execution PodV1#required_during_scheduling_ignored_during_execution}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#required_during_scheduling_ignored_during_execution | PodV1#required_during_scheduling_ignored_during_execution}
 
 ---
 
@@ -1784,7 +1786,7 @@ public readonly preference: PodV1SpecAffinityNodeAffinityPreferredDuringScheduli
 
 preference block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#preference PodV1#preference}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#preference | PodV1#preference}
 
 ---
 
@@ -1798,7 +1800,7 @@ public readonly weight: number;
 
 weight is in the range 1-100.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#weight PodV1#weight}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#weight | PodV1#weight}
 
 ---
 
@@ -1831,7 +1833,7 @@ public readonly matchExpressions: IResolvable | PodV1SpecAffinityNodeAffinityPre
 
 match_expressions block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#match_expressions PodV1#match_expressions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#match_expressions | PodV1#match_expressions}
 
 ---
 
@@ -1845,7 +1847,7 @@ public readonly matchFields: IResolvable | PodV1SpecAffinityNodeAffinityPreferre
 
 match_fields block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#match_fields PodV1#match_fields}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#match_fields | PodV1#match_fields}
 
 ---
 
@@ -1879,7 +1881,7 @@ public readonly key: string;
 
 The label key that the selector applies to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#key PodV1#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#key | PodV1#key}
 
 ---
 
@@ -1895,7 +1897,7 @@ Operator represents a key's relationship to a set of values.
 
 Valid operators are In, NotIn, Exists, DoesNotExist. Gt, and Lt.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#operator PodV1#operator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#operator | PodV1#operator}
 
 ---
 
@@ -1911,7 +1913,7 @@ Values is an array of string values.
 
 If the operator is In or NotIn, the values array must be non-empty. If the operator is Exists or DoesNotExist, the values array must be empty. If the operator is Gt or Lt, the values array must have a single element, which will be interpreted as an integer. This array is replaced during a strategic merge patch.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#values PodV1#values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#values | PodV1#values}
 
 ---
 
@@ -1945,7 +1947,7 @@ public readonly key: string;
 
 The label key that the selector applies to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#key PodV1#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#key | PodV1#key}
 
 ---
 
@@ -1959,7 +1961,7 @@ public readonly operator: string;
 
 A key's relationship to a set of values. Valid operators ard `In`, `NotIn`, `Exists`, `DoesNotExist`, `Gt`, and `Lt`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#operator PodV1#operator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#operator | PodV1#operator}
 
 ---
 
@@ -1975,7 +1977,7 @@ An array of string values.
 
 If the operator is `In` or `NotIn`, the values array must be non-empty. If the operator is `Exists` or `DoesNotExist`, the values array must be empty. This array is replaced during a strategic merge patch.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#values PodV1#values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#values | PodV1#values}
 
 ---
 
@@ -2007,7 +2009,7 @@ public readonly nodeSelectorTerm: IResolvable | PodV1SpecAffinityNodeAffinityReq
 
 node_selector_term block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#node_selector_term PodV1#node_selector_term}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#node_selector_term | PodV1#node_selector_term}
 
 ---
 
@@ -2040,7 +2042,7 @@ public readonly matchExpressions: IResolvable | PodV1SpecAffinityNodeAffinityReq
 
 match_expressions block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#match_expressions PodV1#match_expressions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#match_expressions | PodV1#match_expressions}
 
 ---
 
@@ -2054,7 +2056,7 @@ public readonly matchFields: IResolvable | PodV1SpecAffinityNodeAffinityRequired
 
 match_fields block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#match_fields PodV1#match_fields}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#match_fields | PodV1#match_fields}
 
 ---
 
@@ -2088,7 +2090,7 @@ public readonly key: string;
 
 The label key that the selector applies to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#key PodV1#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#key | PodV1#key}
 
 ---
 
@@ -2104,7 +2106,7 @@ Operator represents a key's relationship to a set of values.
 
 Valid operators are In, NotIn, Exists, DoesNotExist. Gt, and Lt.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#operator PodV1#operator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#operator | PodV1#operator}
 
 ---
 
@@ -2120,7 +2122,7 @@ Values is an array of string values.
 
 If the operator is In or NotIn, the values array must be non-empty. If the operator is Exists or DoesNotExist, the values array must be empty. If the operator is Gt or Lt, the values array must have a single element, which will be interpreted as an integer. This array is replaced during a strategic merge patch.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#values PodV1#values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#values | PodV1#values}
 
 ---
 
@@ -2154,7 +2156,7 @@ public readonly key: string;
 
 The label key that the selector applies to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#key PodV1#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#key | PodV1#key}
 
 ---
 
@@ -2168,7 +2170,7 @@ public readonly operator: string;
 
 A key's relationship to a set of values. Valid operators ard `In`, `NotIn`, `Exists`, `DoesNotExist`, `Gt`, and `Lt`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#operator PodV1#operator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#operator | PodV1#operator}
 
 ---
 
@@ -2184,7 +2186,7 @@ An array of string values.
 
 If the operator is `In` or `NotIn`, the values array must be non-empty. If the operator is `Exists` or `DoesNotExist`, the values array must be empty. This array is replaced during a strategic merge patch.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#values PodV1#values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#values | PodV1#values}
 
 ---
 
@@ -2217,7 +2219,7 @@ public readonly preferredDuringSchedulingIgnoredDuringExecution: IResolvable | P
 
 preferred_during_scheduling_ignored_during_execution block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#preferred_during_scheduling_ignored_during_execution PodV1#preferred_during_scheduling_ignored_during_execution}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#preferred_during_scheduling_ignored_during_execution | PodV1#preferred_during_scheduling_ignored_during_execution}
 
 ---
 
@@ -2231,7 +2233,7 @@ public readonly requiredDuringSchedulingIgnoredDuringExecution: IResolvable | Po
 
 required_during_scheduling_ignored_during_execution block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#required_during_scheduling_ignored_during_execution PodV1#required_during_scheduling_ignored_during_execution}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#required_during_scheduling_ignored_during_execution | PodV1#required_during_scheduling_ignored_during_execution}
 
 ---
 
@@ -2264,7 +2266,7 @@ public readonly podAffinityTerm: PodV1SpecAffinityPodAffinityPreferredDuringSche
 
 pod_affinity_term block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#pod_affinity_term PodV1#pod_affinity_term}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#pod_affinity_term | PodV1#pod_affinity_term}
 
 ---
 
@@ -2278,7 +2280,7 @@ public readonly weight: number;
 
 weight associated with matching the corresponding podAffinityTerm, in the range 1-100.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#weight PodV1#weight}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#weight | PodV1#weight}
 
 ---
 
@@ -2313,7 +2315,7 @@ public readonly topologyKey: string;
 
 empty topology key is interpreted by the scheduler as 'all topologies'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#topology_key PodV1#topology_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#topology_key | PodV1#topology_key}
 
 ---
 
@@ -2327,7 +2329,7 @@ public readonly labelSelector: IResolvable | PodV1SpecAffinityPodAffinityPreferr
 
 label_selector block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#label_selector PodV1#label_selector}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#label_selector | PodV1#label_selector}
 
 ---
 
@@ -2341,7 +2343,7 @@ public readonly namespaces: string[];
 
 namespaces specifies which namespaces the labelSelector applies to (matches against); null or empty list means 'this pod's namespace'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#namespaces PodV1#namespaces}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#namespaces | PodV1#namespaces}
 
 ---
 
@@ -2355,7 +2357,7 @@ public readonly namespaceSelector: IResolvable | PodV1SpecAffinityPodAffinityPre
 
 namespace_selector block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#namespace_selector PodV1#namespace_selector}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#namespace_selector | PodV1#namespace_selector}
 
 ---
 
@@ -2388,7 +2390,7 @@ public readonly matchExpressions: IResolvable | PodV1SpecAffinityPodAffinityPref
 
 match_expressions block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#match_expressions PodV1#match_expressions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#match_expressions | PodV1#match_expressions}
 
 ---
 
@@ -2404,7 +2406,7 @@ A map of {key,value} pairs.
 
 A single {key,value} in the matchLabels map is equivalent to an element of `match_expressions`, whose key field is "key", the operator is "In", and the values array contains only "value". The requirements are ANDed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#match_labels PodV1#match_labels}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#match_labels | PodV1#match_labels}
 
 ---
 
@@ -2438,7 +2440,7 @@ public readonly key: string;
 
 The label key that the selector applies to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#key PodV1#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#key | PodV1#key}
 
 ---
 
@@ -2452,7 +2454,7 @@ public readonly operator: string;
 
 A key's relationship to a set of values. Valid operators ard `In`, `NotIn`, `Exists` and `DoesNotExist`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#operator PodV1#operator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#operator | PodV1#operator}
 
 ---
 
@@ -2468,7 +2470,7 @@ An array of string values.
 
 If the operator is `In` or `NotIn`, the values array must be non-empty. If the operator is `Exists` or `DoesNotExist`, the values array must be empty. This array is replaced during a strategic merge patch.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#values PodV1#values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#values | PodV1#values}
 
 ---
 
@@ -2501,7 +2503,7 @@ public readonly matchExpressions: IResolvable | PodV1SpecAffinityPodAffinityPref
 
 match_expressions block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#match_expressions PodV1#match_expressions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#match_expressions | PodV1#match_expressions}
 
 ---
 
@@ -2517,7 +2519,7 @@ A map of {key,value} pairs.
 
 A single {key,value} in the matchLabels map is equivalent to an element of `match_expressions`, whose key field is "key", the operator is "In", and the values array contains only "value". The requirements are ANDed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#match_labels PodV1#match_labels}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#match_labels | PodV1#match_labels}
 
 ---
 
@@ -2551,7 +2553,7 @@ public readonly key: string;
 
 The label key that the selector applies to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#key PodV1#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#key | PodV1#key}
 
 ---
 
@@ -2565,7 +2567,7 @@ public readonly operator: string;
 
 A key's relationship to a set of values. Valid operators ard `In`, `NotIn`, `Exists` and `DoesNotExist`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#operator PodV1#operator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#operator | PodV1#operator}
 
 ---
 
@@ -2581,7 +2583,7 @@ An array of string values.
 
 If the operator is `In` or `NotIn`, the values array must be non-empty. If the operator is `Exists` or `DoesNotExist`, the values array must be empty. This array is replaced during a strategic merge patch.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#values PodV1#values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#values | PodV1#values}
 
 ---
 
@@ -2616,7 +2618,7 @@ public readonly topologyKey: string;
 
 empty topology key is interpreted by the scheduler as 'all topologies'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#topology_key PodV1#topology_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#topology_key | PodV1#topology_key}
 
 ---
 
@@ -2630,7 +2632,7 @@ public readonly labelSelector: IResolvable | PodV1SpecAffinityPodAffinityRequire
 
 label_selector block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#label_selector PodV1#label_selector}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#label_selector | PodV1#label_selector}
 
 ---
 
@@ -2644,7 +2646,7 @@ public readonly namespaces: string[];
 
 namespaces specifies which namespaces the labelSelector applies to (matches against); null or empty list means 'this pod's namespace'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#namespaces PodV1#namespaces}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#namespaces | PodV1#namespaces}
 
 ---
 
@@ -2658,7 +2660,7 @@ public readonly namespaceSelector: IResolvable | PodV1SpecAffinityPodAffinityReq
 
 namespace_selector block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#namespace_selector PodV1#namespace_selector}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#namespace_selector | PodV1#namespace_selector}
 
 ---
 
@@ -2691,7 +2693,7 @@ public readonly matchExpressions: IResolvable | PodV1SpecAffinityPodAffinityRequ
 
 match_expressions block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#match_expressions PodV1#match_expressions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#match_expressions | PodV1#match_expressions}
 
 ---
 
@@ -2707,7 +2709,7 @@ A map of {key,value} pairs.
 
 A single {key,value} in the matchLabels map is equivalent to an element of `match_expressions`, whose key field is "key", the operator is "In", and the values array contains only "value". The requirements are ANDed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#match_labels PodV1#match_labels}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#match_labels | PodV1#match_labels}
 
 ---
 
@@ -2741,7 +2743,7 @@ public readonly key: string;
 
 The label key that the selector applies to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#key PodV1#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#key | PodV1#key}
 
 ---
 
@@ -2755,7 +2757,7 @@ public readonly operator: string;
 
 A key's relationship to a set of values. Valid operators ard `In`, `NotIn`, `Exists` and `DoesNotExist`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#operator PodV1#operator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#operator | PodV1#operator}
 
 ---
 
@@ -2771,7 +2773,7 @@ An array of string values.
 
 If the operator is `In` or `NotIn`, the values array must be non-empty. If the operator is `Exists` or `DoesNotExist`, the values array must be empty. This array is replaced during a strategic merge patch.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#values PodV1#values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#values | PodV1#values}
 
 ---
 
@@ -2804,7 +2806,7 @@ public readonly matchExpressions: IResolvable | PodV1SpecAffinityPodAffinityRequ
 
 match_expressions block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#match_expressions PodV1#match_expressions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#match_expressions | PodV1#match_expressions}
 
 ---
 
@@ -2820,7 +2822,7 @@ A map of {key,value} pairs.
 
 A single {key,value} in the matchLabels map is equivalent to an element of `match_expressions`, whose key field is "key", the operator is "In", and the values array contains only "value". The requirements are ANDed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#match_labels PodV1#match_labels}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#match_labels | PodV1#match_labels}
 
 ---
 
@@ -2854,7 +2856,7 @@ public readonly key: string;
 
 The label key that the selector applies to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#key PodV1#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#key | PodV1#key}
 
 ---
 
@@ -2868,7 +2870,7 @@ public readonly operator: string;
 
 A key's relationship to a set of values. Valid operators ard `In`, `NotIn`, `Exists` and `DoesNotExist`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#operator PodV1#operator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#operator | PodV1#operator}
 
 ---
 
@@ -2884,7 +2886,7 @@ An array of string values.
 
 If the operator is `In` or `NotIn`, the values array must be non-empty. If the operator is `Exists` or `DoesNotExist`, the values array must be empty. This array is replaced during a strategic merge patch.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#values PodV1#values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#values | PodV1#values}
 
 ---
 
@@ -2917,7 +2919,7 @@ public readonly preferredDuringSchedulingIgnoredDuringExecution: IResolvable | P
 
 preferred_during_scheduling_ignored_during_execution block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#preferred_during_scheduling_ignored_during_execution PodV1#preferred_during_scheduling_ignored_during_execution}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#preferred_during_scheduling_ignored_during_execution | PodV1#preferred_during_scheduling_ignored_during_execution}
 
 ---
 
@@ -2931,7 +2933,7 @@ public readonly requiredDuringSchedulingIgnoredDuringExecution: IResolvable | Po
 
 required_during_scheduling_ignored_during_execution block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#required_during_scheduling_ignored_during_execution PodV1#required_during_scheduling_ignored_during_execution}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#required_during_scheduling_ignored_during_execution | PodV1#required_during_scheduling_ignored_during_execution}
 
 ---
 
@@ -2964,7 +2966,7 @@ public readonly podAffinityTerm: PodV1SpecAffinityPodAntiAffinityPreferredDuring
 
 pod_affinity_term block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#pod_affinity_term PodV1#pod_affinity_term}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#pod_affinity_term | PodV1#pod_affinity_term}
 
 ---
 
@@ -2978,7 +2980,7 @@ public readonly weight: number;
 
 weight associated with matching the corresponding podAffinityTerm, in the range 1-100.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#weight PodV1#weight}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#weight | PodV1#weight}
 
 ---
 
@@ -3013,7 +3015,7 @@ public readonly topologyKey: string;
 
 empty topology key is interpreted by the scheduler as 'all topologies'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#topology_key PodV1#topology_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#topology_key | PodV1#topology_key}
 
 ---
 
@@ -3027,7 +3029,7 @@ public readonly labelSelector: IResolvable | PodV1SpecAffinityPodAntiAffinityPre
 
 label_selector block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#label_selector PodV1#label_selector}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#label_selector | PodV1#label_selector}
 
 ---
 
@@ -3041,7 +3043,7 @@ public readonly namespaces: string[];
 
 namespaces specifies which namespaces the labelSelector applies to (matches against); null or empty list means 'this pod's namespace'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#namespaces PodV1#namespaces}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#namespaces | PodV1#namespaces}
 
 ---
 
@@ -3055,7 +3057,7 @@ public readonly namespaceSelector: IResolvable | PodV1SpecAffinityPodAntiAffinit
 
 namespace_selector block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#namespace_selector PodV1#namespace_selector}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#namespace_selector | PodV1#namespace_selector}
 
 ---
 
@@ -3088,7 +3090,7 @@ public readonly matchExpressions: IResolvable | PodV1SpecAffinityPodAntiAffinity
 
 match_expressions block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#match_expressions PodV1#match_expressions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#match_expressions | PodV1#match_expressions}
 
 ---
 
@@ -3104,7 +3106,7 @@ A map of {key,value} pairs.
 
 A single {key,value} in the matchLabels map is equivalent to an element of `match_expressions`, whose key field is "key", the operator is "In", and the values array contains only "value". The requirements are ANDed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#match_labels PodV1#match_labels}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#match_labels | PodV1#match_labels}
 
 ---
 
@@ -3138,7 +3140,7 @@ public readonly key: string;
 
 The label key that the selector applies to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#key PodV1#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#key | PodV1#key}
 
 ---
 
@@ -3152,7 +3154,7 @@ public readonly operator: string;
 
 A key's relationship to a set of values. Valid operators ard `In`, `NotIn`, `Exists` and `DoesNotExist`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#operator PodV1#operator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#operator | PodV1#operator}
 
 ---
 
@@ -3168,7 +3170,7 @@ An array of string values.
 
 If the operator is `In` or `NotIn`, the values array must be non-empty. If the operator is `Exists` or `DoesNotExist`, the values array must be empty. This array is replaced during a strategic merge patch.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#values PodV1#values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#values | PodV1#values}
 
 ---
 
@@ -3201,7 +3203,7 @@ public readonly matchExpressions: IResolvable | PodV1SpecAffinityPodAntiAffinity
 
 match_expressions block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#match_expressions PodV1#match_expressions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#match_expressions | PodV1#match_expressions}
 
 ---
 
@@ -3217,7 +3219,7 @@ A map of {key,value} pairs.
 
 A single {key,value} in the matchLabels map is equivalent to an element of `match_expressions`, whose key field is "key", the operator is "In", and the values array contains only "value". The requirements are ANDed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#match_labels PodV1#match_labels}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#match_labels | PodV1#match_labels}
 
 ---
 
@@ -3251,7 +3253,7 @@ public readonly key: string;
 
 The label key that the selector applies to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#key PodV1#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#key | PodV1#key}
 
 ---
 
@@ -3265,7 +3267,7 @@ public readonly operator: string;
 
 A key's relationship to a set of values. Valid operators ard `In`, `NotIn`, `Exists` and `DoesNotExist`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#operator PodV1#operator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#operator | PodV1#operator}
 
 ---
 
@@ -3281,7 +3283,7 @@ An array of string values.
 
 If the operator is `In` or `NotIn`, the values array must be non-empty. If the operator is `Exists` or `DoesNotExist`, the values array must be empty. This array is replaced during a strategic merge patch.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#values PodV1#values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#values | PodV1#values}
 
 ---
 
@@ -3316,7 +3318,7 @@ public readonly topologyKey: string;
 
 empty topology key is interpreted by the scheduler as 'all topologies'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#topology_key PodV1#topology_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#topology_key | PodV1#topology_key}
 
 ---
 
@@ -3330,7 +3332,7 @@ public readonly labelSelector: IResolvable | PodV1SpecAffinityPodAntiAffinityReq
 
 label_selector block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#label_selector PodV1#label_selector}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#label_selector | PodV1#label_selector}
 
 ---
 
@@ -3344,7 +3346,7 @@ public readonly namespaces: string[];
 
 namespaces specifies which namespaces the labelSelector applies to (matches against); null or empty list means 'this pod's namespace'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#namespaces PodV1#namespaces}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#namespaces | PodV1#namespaces}
 
 ---
 
@@ -3358,7 +3360,7 @@ public readonly namespaceSelector: IResolvable | PodV1SpecAffinityPodAntiAffinit
 
 namespace_selector block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#namespace_selector PodV1#namespace_selector}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#namespace_selector | PodV1#namespace_selector}
 
 ---
 
@@ -3391,7 +3393,7 @@ public readonly matchExpressions: IResolvable | PodV1SpecAffinityPodAntiAffinity
 
 match_expressions block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#match_expressions PodV1#match_expressions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#match_expressions | PodV1#match_expressions}
 
 ---
 
@@ -3407,7 +3409,7 @@ A map of {key,value} pairs.
 
 A single {key,value} in the matchLabels map is equivalent to an element of `match_expressions`, whose key field is "key", the operator is "In", and the values array contains only "value". The requirements are ANDed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#match_labels PodV1#match_labels}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#match_labels | PodV1#match_labels}
 
 ---
 
@@ -3441,7 +3443,7 @@ public readonly key: string;
 
 The label key that the selector applies to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#key PodV1#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#key | PodV1#key}
 
 ---
 
@@ -3455,7 +3457,7 @@ public readonly operator: string;
 
 A key's relationship to a set of values. Valid operators ard `In`, `NotIn`, `Exists` and `DoesNotExist`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#operator PodV1#operator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#operator | PodV1#operator}
 
 ---
 
@@ -3471,7 +3473,7 @@ An array of string values.
 
 If the operator is `In` or `NotIn`, the values array must be non-empty. If the operator is `Exists` or `DoesNotExist`, the values array must be empty. This array is replaced during a strategic merge patch.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#values PodV1#values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#values | PodV1#values}
 
 ---
 
@@ -3504,7 +3506,7 @@ public readonly matchExpressions: IResolvable | PodV1SpecAffinityPodAntiAffinity
 
 match_expressions block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#match_expressions PodV1#match_expressions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#match_expressions | PodV1#match_expressions}
 
 ---
 
@@ -3520,7 +3522,7 @@ A map of {key,value} pairs.
 
 A single {key,value} in the matchLabels map is equivalent to an element of `match_expressions`, whose key field is "key", the operator is "In", and the values array contains only "value". The requirements are ANDed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#match_labels PodV1#match_labels}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#match_labels | PodV1#match_labels}
 
 ---
 
@@ -3554,7 +3556,7 @@ public readonly key: string;
 
 The label key that the selector applies to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#key PodV1#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#key | PodV1#key}
 
 ---
 
@@ -3568,7 +3570,7 @@ public readonly operator: string;
 
 A key's relationship to a set of values. Valid operators ard `In`, `NotIn`, `Exists` and `DoesNotExist`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#operator PodV1#operator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#operator | PodV1#operator}
 
 ---
 
@@ -3584,7 +3586,7 @@ An array of string values.
 
 If the operator is `In` or `NotIn`, the values array must be non-empty. If the operator is `Exists` or `DoesNotExist`, the values array must be empty. This array is replaced during a strategic merge patch.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#values PodV1#values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#values | PodV1#values}
 
 ---
 
@@ -3640,7 +3642,7 @@ Name of the container specified as a DNS_LABEL.
 
 Each container in a pod must have a unique name (DNS_LABEL). Cannot be updated.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#name PodV1#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#name | PodV1#name}
 
 ---
 
@@ -3656,7 +3658,7 @@ Arguments to the entrypoint.
 
 The docker image's CMD is used if this is not provided. Variable references $(VAR_NAME) are expanded using the container's environment. If a variable cannot be resolved, the reference in the input string will be unchanged. The $(VAR_NAME) syntax can be escaped with a double $$, ie: $$(VAR_NAME). Escaped references will never be expanded, regardless of whether the variable exists or not. Cannot be updated. More info: https://kubernetes.io/docs/tasks/inject-data-application/define-command-argument-container/#running-a-command-in-a-shell
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#args PodV1#args}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#args | PodV1#args}
 
 ---
 
@@ -3672,7 +3674,7 @@ Entrypoint array.
 
 Not executed within a shell. The docker image's ENTRYPOINT is used if this is not provided. Variable references $(VAR_NAME) are expanded using the container's environment. If a variable cannot be resolved, the reference in the input string will be unchanged. The $(VAR_NAME) syntax can be escaped with a double $$, ie: $$(VAR_NAME). Escaped references will never be expanded, regardless of whether the variable exists or not. Cannot be updated. More info: https://kubernetes.io/docs/tasks/inject-data-application/define-command-argument-container/#running-a-command-in-a-shell
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#command PodV1#command}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#command | PodV1#command}
 
 ---
 
@@ -3686,7 +3688,7 @@ public readonly env: IResolvable | PodV1SpecContainerEnv[];
 
 env block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#env PodV1#env}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#env | PodV1#env}
 
 ---
 
@@ -3700,7 +3702,7 @@ public readonly envFrom: IResolvable | PodV1SpecContainerEnvFrom[];
 
 env_from block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#env_from PodV1#env_from}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#env_from | PodV1#env_from}
 
 ---
 
@@ -3714,7 +3716,7 @@ public readonly image: string;
 
 Docker image name. More info: https://kubernetes.io/docs/concepts/containers/images/.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#image PodV1#image}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#image | PodV1#image}
 
 ---
 
@@ -3730,7 +3732,7 @@ Image pull policy.
 
 One of Always, Never, IfNotPresent. Defaults to Always if :latest tag is specified, or IfNotPresent otherwise. Cannot be updated. More info: https://kubernetes.io/docs/concepts/containers/images/#updating-images
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#image_pull_policy PodV1#image_pull_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#image_pull_policy | PodV1#image_pull_policy}
 
 ---
 
@@ -3744,7 +3746,7 @@ public readonly lifecycle: PodV1SpecContainerLifecycle;
 
 lifecycle block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#lifecycle PodV1#lifecycle}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#lifecycle | PodV1#lifecycle}
 
 ---
 
@@ -3758,7 +3760,7 @@ public readonly livenessProbe: PodV1SpecContainerLivenessProbe;
 
 liveness_probe block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#liveness_probe PodV1#liveness_probe}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#liveness_probe | PodV1#liveness_probe}
 
 ---
 
@@ -3772,7 +3774,7 @@ public readonly port: IResolvable | PodV1SpecContainerPort[];
 
 port block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#port PodV1#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#port | PodV1#port}
 
 ---
 
@@ -3786,7 +3788,7 @@ public readonly readinessProbe: PodV1SpecContainerReadinessProbe;
 
 readiness_probe block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#readiness_probe PodV1#readiness_probe}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#readiness_probe | PodV1#readiness_probe}
 
 ---
 
@@ -3800,7 +3802,7 @@ public readonly resources: PodV1SpecContainerResources;
 
 resources block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#resources PodV1#resources}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#resources | PodV1#resources}
 
 ---
 
@@ -3814,7 +3816,7 @@ public readonly restartPolicy: string;
 
 Restart policy for designating init container as a sidecar. Can only be `Always`. More info: https://kubernetes.io/docs/concepts/workloads/pods/sidecar-containers/#pod-sidecar-containers.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#restart_policy PodV1#restart_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#restart_policy | PodV1#restart_policy}
 
 ---
 
@@ -3828,7 +3830,7 @@ public readonly securityContext: PodV1SpecContainerSecurityContext;
 
 security_context block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#security_context PodV1#security_context}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#security_context | PodV1#security_context}
 
 ---
 
@@ -3842,7 +3844,7 @@ public readonly startupProbe: PodV1SpecContainerStartupProbe;
 
 startup_probe block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#startup_probe PodV1#startup_probe}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#startup_probe | PodV1#startup_probe}
 
 ---
 
@@ -3858,7 +3860,7 @@ Whether this container should allocate a buffer for stdin in the container runti
 
 If this is not set, reads from stdin in the container will always result in EOF. 
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#stdin PodV1#stdin}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#stdin | PodV1#stdin}
 
 ---
 
@@ -3874,7 +3876,7 @@ Whether the container runtime should close the stdin channel after it has been o
 
 When stdin is true the stdin stream will remain open across multiple attach sessions. If stdinOnce is set to true, stdin is opened on container start, is empty until the first client attaches to stdin, and then remains open and accepts data until the client disconnects, at which time stdin is closed and remains closed until the container is restarted. If this flag is false, a container processes that reads from stdin will never receive an EOF.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#stdin_once PodV1#stdin_once}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#stdin_once | PodV1#stdin_once}
 
 ---
 
@@ -3890,7 +3892,7 @@ Optional: Path at which the file to which the container's termination message wi
 
 Message written is intended to be brief final status, such as an assertion failure message. Defaults to /dev/termination-log. Cannot be updated.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#termination_message_path PodV1#termination_message_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#termination_message_path | PodV1#termination_message_path}
 
 ---
 
@@ -3906,7 +3908,7 @@ Optional: Indicate how the termination message should be populated.
 
 File will use the contents of terminationMessagePath to populate the container status message on both success and failure. FallbackToLogsOnError will use the last chunk of container log output if the termination message file is empty and the container exited with an error. The log output is limited to 2048 bytes or 80 lines, whichever is smaller. Defaults to File. Cannot be updated.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#termination_message_policy PodV1#termination_message_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#termination_message_policy | PodV1#termination_message_policy}
 
 ---
 
@@ -3920,7 +3922,7 @@ public readonly tty: boolean | IResolvable;
 
 Whether this container should allocate a TTY for itself.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#tty PodV1#tty}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#tty | PodV1#tty}
 
 ---
 
@@ -3934,7 +3936,7 @@ public readonly volumeDevice: IResolvable | PodV1SpecContainerVolumeDevice[];
 
 volume_device block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#volume_device PodV1#volume_device}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#volume_device | PodV1#volume_device}
 
 ---
 
@@ -3948,7 +3950,7 @@ public readonly volumeMount: IResolvable | PodV1SpecContainerVolumeMount[];
 
 volume_mount block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#volume_mount PodV1#volume_mount}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#volume_mount | PodV1#volume_mount}
 
 ---
 
@@ -3964,7 +3966,7 @@ Container's working directory.
 
 If not specified, the container runtime's default will be used, which might be configured in the container image. Cannot be updated.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#working_dir PodV1#working_dir}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#working_dir | PodV1#working_dir}
 
 ---
 
@@ -3998,7 +4000,7 @@ public readonly name: string;
 
 Name of the environment variable. Must be a C_IDENTIFIER.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#name PodV1#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#name | PodV1#name}
 
 ---
 
@@ -4014,7 +4016,7 @@ Variable references $(VAR_NAME) are expanded using the previous defined environm
 
 If a variable cannot be resolved, the reference in the input string will be unchanged. The $(VAR_NAME) syntax can be escaped with a double $$, ie: $$(VAR_NAME). Escaped references will never be expanded, regardless of whether the variable exists or not. Defaults to "".
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#value PodV1#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#value | PodV1#value}
 
 ---
 
@@ -4028,7 +4030,7 @@ public readonly valueFrom: PodV1SpecContainerEnvValueFrom;
 
 value_from block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#value_from PodV1#value_from}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#value_from | PodV1#value_from}
 
 ---
 
@@ -4062,7 +4064,7 @@ public readonly configMapRef: PodV1SpecContainerEnvFromConfigMapRef;
 
 config_map_ref block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#config_map_ref PodV1#config_map_ref}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#config_map_ref | PodV1#config_map_ref}
 
 ---
 
@@ -4076,7 +4078,7 @@ public readonly prefix: string;
 
 An optional identifer to prepend to each key in the ConfigMap. Must be a C_IDENTIFIER.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#prefix PodV1#prefix}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#prefix | PodV1#prefix}
 
 ---
 
@@ -4090,7 +4092,7 @@ public readonly secretRef: PodV1SpecContainerEnvFromSecretRef;
 
 secret_ref block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#secret_ref PodV1#secret_ref}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#secret_ref | PodV1#secret_ref}
 
 ---
 
@@ -4123,7 +4125,7 @@ public readonly name: string;
 
 Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#name PodV1#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#name | PodV1#name}
 
 ---
 
@@ -4137,7 +4139,7 @@ public readonly optional: boolean | IResolvable;
 
 Specify whether the ConfigMap must be defined.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#optional PodV1#optional}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#optional | PodV1#optional}
 
 ---
 
@@ -4170,7 +4172,7 @@ public readonly name: string;
 
 Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#name PodV1#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#name | PodV1#name}
 
 ---
 
@@ -4184,7 +4186,7 @@ public readonly optional: boolean | IResolvable;
 
 Specify whether the Secret must be defined.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#optional PodV1#optional}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#optional | PodV1#optional}
 
 ---
 
@@ -4219,7 +4221,7 @@ public readonly configMapKeyRef: PodV1SpecContainerEnvValueFromConfigMapKeyRef;
 
 config_map_key_ref block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#config_map_key_ref PodV1#config_map_key_ref}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#config_map_key_ref | PodV1#config_map_key_ref}
 
 ---
 
@@ -4233,7 +4235,7 @@ public readonly fieldRef: PodV1SpecContainerEnvValueFromFieldRef;
 
 field_ref block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#field_ref PodV1#field_ref}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#field_ref | PodV1#field_ref}
 
 ---
 
@@ -4247,7 +4249,7 @@ public readonly resourceFieldRef: PodV1SpecContainerEnvValueFromResourceFieldRef
 
 resource_field_ref block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#resource_field_ref PodV1#resource_field_ref}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#resource_field_ref | PodV1#resource_field_ref}
 
 ---
 
@@ -4261,7 +4263,7 @@ public readonly secretKeyRef: PodV1SpecContainerEnvValueFromSecretKeyRef;
 
 secret_key_ref block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#secret_key_ref PodV1#secret_key_ref}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#secret_key_ref | PodV1#secret_key_ref}
 
 ---
 
@@ -4295,7 +4297,7 @@ public readonly key: string;
 
 The key to select.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#key PodV1#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#key | PodV1#key}
 
 ---
 
@@ -4309,7 +4311,7 @@ public readonly name: string;
 
 Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#name PodV1#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#name | PodV1#name}
 
 ---
 
@@ -4323,7 +4325,7 @@ public readonly optional: boolean | IResolvable;
 
 Specify whether the ConfigMap or its key must be defined.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#optional PodV1#optional}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#optional | PodV1#optional}
 
 ---
 
@@ -4356,7 +4358,7 @@ public readonly apiVersion: string;
 
 Version of the schema the FieldPath is written in terms of, defaults to "v1".
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#api_version PodV1#api_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#api_version | PodV1#api_version}
 
 ---
 
@@ -4370,7 +4372,7 @@ public readonly fieldPath: string;
 
 Path of the field to select in the specified API version.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#field_path PodV1#field_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#field_path | PodV1#field_path}
 
 ---
 
@@ -4389,8 +4391,8 @@ const podV1SpecContainerEnvValueFromResourceFieldRef: podV1.PodV1SpecContainerEn
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
 | <code><a href="#@cdktn/provider-kubernetes.podV1.PodV1SpecContainerEnvValueFromResourceFieldRef.property.resource">resource</a></code> | <code>string</code> | Resource to select. |
-| <code><a href="#@cdktn/provider-kubernetes.podV1.PodV1SpecContainerEnvValueFromResourceFieldRef.property.containerName">containerName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#container_name PodV1#container_name}. |
-| <code><a href="#@cdktn/provider-kubernetes.podV1.PodV1SpecContainerEnvValueFromResourceFieldRef.property.divisor">divisor</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#divisor PodV1#divisor}. |
+| <code><a href="#@cdktn/provider-kubernetes.podV1.PodV1SpecContainerEnvValueFromResourceFieldRef.property.containerName">containerName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#container_name \| PodV1#container_name}. |
+| <code><a href="#@cdktn/provider-kubernetes.podV1.PodV1SpecContainerEnvValueFromResourceFieldRef.property.divisor">divisor</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#divisor \| PodV1#divisor}. |
 
 ---
 
@@ -4404,7 +4406,7 @@ public readonly resource: string;
 
 Resource to select.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#resource PodV1#resource}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#resource | PodV1#resource}
 
 ---
 
@@ -4416,7 +4418,7 @@ public readonly containerName: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#container_name PodV1#container_name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#container_name | PodV1#container_name}.
 
 ---
 
@@ -4428,7 +4430,7 @@ public readonly divisor: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#divisor PodV1#divisor}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#divisor | PodV1#divisor}.
 
 ---
 
@@ -4462,7 +4464,7 @@ public readonly key: string;
 
 The key of the secret to select from. Must be a valid secret key.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#key PodV1#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#key | PodV1#key}
 
 ---
 
@@ -4476,7 +4478,7 @@ public readonly name: string;
 
 Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#name PodV1#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#name | PodV1#name}
 
 ---
 
@@ -4490,7 +4492,7 @@ public readonly optional: boolean | IResolvable;
 
 Specify whether the Secret or its key must be defined.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#optional PodV1#optional}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#optional | PodV1#optional}
 
 ---
 
@@ -4523,7 +4525,7 @@ public readonly postStart: IResolvable | PodV1SpecContainerLifecyclePostStart[];
 
 post_start block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#post_start PodV1#post_start}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#post_start | PodV1#post_start}
 
 ---
 
@@ -4537,7 +4539,7 @@ public readonly preStop: IResolvable | PodV1SpecContainerLifecyclePreStop[];
 
 pre_stop block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#pre_stop PodV1#pre_stop}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#pre_stop | PodV1#pre_stop}
 
 ---
 
@@ -4571,7 +4573,7 @@ public readonly exec: PodV1SpecContainerLifecyclePostStartExec;
 
 exec block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#exec PodV1#exec}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#exec | PodV1#exec}
 
 ---
 
@@ -4585,7 +4587,7 @@ public readonly httpGet: PodV1SpecContainerLifecyclePostStartHttpGet;
 
 http_get block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#http_get PodV1#http_get}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#http_get | PodV1#http_get}
 
 ---
 
@@ -4599,7 +4601,7 @@ public readonly tcpSocket: IResolvable | PodV1SpecContainerLifecyclePostStartTcp
 
 tcp_socket block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#tcp_socket PodV1#tcp_socket}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#tcp_socket | PodV1#tcp_socket}
 
 ---
 
@@ -4633,7 +4635,7 @@ Command is the command line to execute inside the container, the working directo
 
 The command is simply exec'd, it is not run inside a shell, so traditional shell instructions. To use a shell, you need to explicitly call out to that shell. Exit status of 0 is treated as live/healthy and non-zero is unhealthy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#command PodV1#command}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#command | PodV1#command}
 
 ---
 
@@ -4669,7 +4671,7 @@ public readonly host: string;
 
 Host name to connect to, defaults to the pod IP. You probably want to set "Host" in httpHeaders instead.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#host PodV1#host}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#host | PodV1#host}
 
 ---
 
@@ -4683,7 +4685,7 @@ public readonly httpHeader: IResolvable | PodV1SpecContainerLifecyclePostStartHt
 
 http_header block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#http_header PodV1#http_header}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#http_header | PodV1#http_header}
 
 ---
 
@@ -4697,7 +4699,7 @@ public readonly path: string;
 
 Path to access on the HTTP server.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#path PodV1#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#path | PodV1#path}
 
 ---
 
@@ -4713,7 +4715,7 @@ Name or number of the port to access on the container.
 
 Number must be in the range 1 to 65535. Name must be an IANA_SVC_NAME.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#port PodV1#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#port | PodV1#port}
 
 ---
 
@@ -4727,7 +4729,7 @@ public readonly scheme: string;
 
 Scheme to use for connecting to the host.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#scheme PodV1#scheme}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#scheme | PodV1#scheme}
 
 ---
 
@@ -4760,7 +4762,7 @@ public readonly name: string;
 
 The header field name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#name PodV1#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#name | PodV1#name}
 
 ---
 
@@ -4774,7 +4776,7 @@ public readonly value: string;
 
 The header field value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#value PodV1#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#value | PodV1#value}
 
 ---
 
@@ -4808,7 +4810,7 @@ Number or name of the port to access on the container.
 
 Number must be in the range 1 to 65535. Name must be an IANA_SVC_NAME.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#port PodV1#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#port | PodV1#port}
 
 ---
 
@@ -4842,7 +4844,7 @@ public readonly exec: PodV1SpecContainerLifecyclePreStopExec;
 
 exec block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#exec PodV1#exec}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#exec | PodV1#exec}
 
 ---
 
@@ -4856,7 +4858,7 @@ public readonly httpGet: PodV1SpecContainerLifecyclePreStopHttpGet;
 
 http_get block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#http_get PodV1#http_get}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#http_get | PodV1#http_get}
 
 ---
 
@@ -4870,7 +4872,7 @@ public readonly tcpSocket: IResolvable | PodV1SpecContainerLifecyclePreStopTcpSo
 
 tcp_socket block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#tcp_socket PodV1#tcp_socket}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#tcp_socket | PodV1#tcp_socket}
 
 ---
 
@@ -4904,7 +4906,7 @@ Command is the command line to execute inside the container, the working directo
 
 The command is simply exec'd, it is not run inside a shell, so traditional shell instructions. To use a shell, you need to explicitly call out to that shell. Exit status of 0 is treated as live/healthy and non-zero is unhealthy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#command PodV1#command}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#command | PodV1#command}
 
 ---
 
@@ -4940,7 +4942,7 @@ public readonly host: string;
 
 Host name to connect to, defaults to the pod IP. You probably want to set "Host" in httpHeaders instead.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#host PodV1#host}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#host | PodV1#host}
 
 ---
 
@@ -4954,7 +4956,7 @@ public readonly httpHeader: IResolvable | PodV1SpecContainerLifecyclePreStopHttp
 
 http_header block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#http_header PodV1#http_header}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#http_header | PodV1#http_header}
 
 ---
 
@@ -4968,7 +4970,7 @@ public readonly path: string;
 
 Path to access on the HTTP server.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#path PodV1#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#path | PodV1#path}
 
 ---
 
@@ -4984,7 +4986,7 @@ Name or number of the port to access on the container.
 
 Number must be in the range 1 to 65535. Name must be an IANA_SVC_NAME.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#port PodV1#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#port | PodV1#port}
 
 ---
 
@@ -4998,7 +5000,7 @@ public readonly scheme: string;
 
 Scheme to use for connecting to the host.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#scheme PodV1#scheme}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#scheme | PodV1#scheme}
 
 ---
 
@@ -5031,7 +5033,7 @@ public readonly name: string;
 
 The header field name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#name PodV1#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#name | PodV1#name}
 
 ---
 
@@ -5045,7 +5047,7 @@ public readonly value: string;
 
 The header field value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#value PodV1#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#value | PodV1#value}
 
 ---
 
@@ -5079,7 +5081,7 @@ Number or name of the port to access on the container.
 
 Number must be in the range 1 to 65535. Name must be an IANA_SVC_NAME.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#port PodV1#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#port | PodV1#port}
 
 ---
 
@@ -5119,7 +5121,7 @@ public readonly exec: PodV1SpecContainerLivenessProbeExec;
 
 exec block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#exec PodV1#exec}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#exec | PodV1#exec}
 
 ---
 
@@ -5133,7 +5135,7 @@ public readonly failureThreshold: number;
 
 Minimum consecutive failures for the probe to be considered failed after having succeeded.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#failure_threshold PodV1#failure_threshold}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#failure_threshold | PodV1#failure_threshold}
 
 ---
 
@@ -5147,7 +5149,7 @@ public readonly grpc: IResolvable | PodV1SpecContainerLivenessProbeGrpc[];
 
 grpc block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#grpc PodV1#grpc}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#grpc | PodV1#grpc}
 
 ---
 
@@ -5161,7 +5163,7 @@ public readonly httpGet: PodV1SpecContainerLivenessProbeHttpGet;
 
 http_get block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#http_get PodV1#http_get}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#http_get | PodV1#http_get}
 
 ---
 
@@ -5175,7 +5177,7 @@ public readonly initialDelaySeconds: number;
 
 Number of seconds after the container has started before liveness probes are initiated. More info: https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/#container-probes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#initial_delay_seconds PodV1#initial_delay_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#initial_delay_seconds | PodV1#initial_delay_seconds}
 
 ---
 
@@ -5189,7 +5191,7 @@ public readonly periodSeconds: number;
 
 How often (in seconds) to perform the probe.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#period_seconds PodV1#period_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#period_seconds | PodV1#period_seconds}
 
 ---
 
@@ -5203,7 +5205,7 @@ public readonly successThreshold: number;
 
 Minimum consecutive successes for the probe to be considered successful after having failed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#success_threshold PodV1#success_threshold}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#success_threshold | PodV1#success_threshold}
 
 ---
 
@@ -5217,7 +5219,7 @@ public readonly tcpSocket: IResolvable | PodV1SpecContainerLivenessProbeTcpSocke
 
 tcp_socket block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#tcp_socket PodV1#tcp_socket}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#tcp_socket | PodV1#tcp_socket}
 
 ---
 
@@ -5231,7 +5233,7 @@ public readonly timeoutSeconds: number;
 
 Number of seconds after which the probe times out. More info: https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/#container-probes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#timeout_seconds PodV1#timeout_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#timeout_seconds | PodV1#timeout_seconds}
 
 ---
 
@@ -5265,7 +5267,7 @@ Command is the command line to execute inside the container, the working directo
 
 The command is simply exec'd, it is not run inside a shell, so traditional shell instructions. To use a shell, you need to explicitly call out to that shell. Exit status of 0 is treated as live/healthy and non-zero is unhealthy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#command PodV1#command}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#command | PodV1#command}
 
 ---
 
@@ -5298,7 +5300,7 @@ public readonly port: number;
 
 Number of the port to access on the container. Number must be in the range 1 to 65535.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#port PodV1#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#port | PodV1#port}
 
 ---
 
@@ -5312,7 +5314,7 @@ public readonly service: string;
 
 Name of the service to place in the gRPC HealthCheckRequest (see https://github.com/grpc/grpc/blob/master/doc/health-checking.md). If this is not specified, the default behavior is defined by gRPC.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#service PodV1#service}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#service | PodV1#service}
 
 ---
 
@@ -5348,7 +5350,7 @@ public readonly host: string;
 
 Host name to connect to, defaults to the pod IP. You probably want to set "Host" in httpHeaders instead.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#host PodV1#host}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#host | PodV1#host}
 
 ---
 
@@ -5362,7 +5364,7 @@ public readonly httpHeader: IResolvable | PodV1SpecContainerLivenessProbeHttpGet
 
 http_header block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#http_header PodV1#http_header}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#http_header | PodV1#http_header}
 
 ---
 
@@ -5376,7 +5378,7 @@ public readonly path: string;
 
 Path to access on the HTTP server.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#path PodV1#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#path | PodV1#path}
 
 ---
 
@@ -5392,7 +5394,7 @@ Name or number of the port to access on the container.
 
 Number must be in the range 1 to 65535. Name must be an IANA_SVC_NAME.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#port PodV1#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#port | PodV1#port}
 
 ---
 
@@ -5406,7 +5408,7 @@ public readonly scheme: string;
 
 Scheme to use for connecting to the host.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#scheme PodV1#scheme}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#scheme | PodV1#scheme}
 
 ---
 
@@ -5439,7 +5441,7 @@ public readonly name: string;
 
 The header field name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#name PodV1#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#name | PodV1#name}
 
 ---
 
@@ -5453,7 +5455,7 @@ public readonly value: string;
 
 The header field value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#value PodV1#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#value | PodV1#value}
 
 ---
 
@@ -5487,7 +5489,7 @@ Number or name of the port to access on the container.
 
 Number must be in the range 1 to 65535. Name must be an IANA_SVC_NAME.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#port PodV1#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#port | PodV1#port}
 
 ---
 
@@ -5525,7 +5527,7 @@ Number of port to expose on the pod's IP address.
 
 This must be a valid port number, 0 < x < 65536.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#container_port PodV1#container_port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#container_port | PodV1#container_port}
 
 ---
 
@@ -5539,7 +5541,7 @@ public readonly hostIp: string;
 
 What host IP to bind the external port to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#host_ip PodV1#host_ip}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#host_ip | PodV1#host_ip}
 
 ---
 
@@ -5555,7 +5557,7 @@ Number of port to expose on the host.
 
 If specified, this must be a valid port number, 0 < x < 65536. If HostNetwork is specified, this must match ContainerPort. Most containers do not need this.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#host_port PodV1#host_port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#host_port | PodV1#host_port}
 
 ---
 
@@ -5571,7 +5573,7 @@ If specified, this must be an IANA_SVC_NAME and unique within the pod.
 
 Each named port in a pod must have a unique name. Name for the port that can be referred to by services
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#name PodV1#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#name | PodV1#name}
 
 ---
 
@@ -5585,7 +5587,7 @@ public readonly protocol: string;
 
 Protocol for port. Must be UDP or TCP. Defaults to "TCP".
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#protocol PodV1#protocol}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#protocol | PodV1#protocol}
 
 ---
 
@@ -5625,7 +5627,7 @@ public readonly exec: PodV1SpecContainerReadinessProbeExec;
 
 exec block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#exec PodV1#exec}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#exec | PodV1#exec}
 
 ---
 
@@ -5639,7 +5641,7 @@ public readonly failureThreshold: number;
 
 Minimum consecutive failures for the probe to be considered failed after having succeeded.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#failure_threshold PodV1#failure_threshold}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#failure_threshold | PodV1#failure_threshold}
 
 ---
 
@@ -5653,7 +5655,7 @@ public readonly grpc: IResolvable | PodV1SpecContainerReadinessProbeGrpc[];
 
 grpc block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#grpc PodV1#grpc}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#grpc | PodV1#grpc}
 
 ---
 
@@ -5667,7 +5669,7 @@ public readonly httpGet: PodV1SpecContainerReadinessProbeHttpGet;
 
 http_get block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#http_get PodV1#http_get}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#http_get | PodV1#http_get}
 
 ---
 
@@ -5681,7 +5683,7 @@ public readonly initialDelaySeconds: number;
 
 Number of seconds after the container has started before liveness probes are initiated. More info: https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/#container-probes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#initial_delay_seconds PodV1#initial_delay_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#initial_delay_seconds | PodV1#initial_delay_seconds}
 
 ---
 
@@ -5695,7 +5697,7 @@ public readonly periodSeconds: number;
 
 How often (in seconds) to perform the probe.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#period_seconds PodV1#period_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#period_seconds | PodV1#period_seconds}
 
 ---
 
@@ -5709,7 +5711,7 @@ public readonly successThreshold: number;
 
 Minimum consecutive successes for the probe to be considered successful after having failed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#success_threshold PodV1#success_threshold}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#success_threshold | PodV1#success_threshold}
 
 ---
 
@@ -5723,7 +5725,7 @@ public readonly tcpSocket: IResolvable | PodV1SpecContainerReadinessProbeTcpSock
 
 tcp_socket block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#tcp_socket PodV1#tcp_socket}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#tcp_socket | PodV1#tcp_socket}
 
 ---
 
@@ -5737,7 +5739,7 @@ public readonly timeoutSeconds: number;
 
 Number of seconds after which the probe times out. More info: https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/#container-probes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#timeout_seconds PodV1#timeout_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#timeout_seconds | PodV1#timeout_seconds}
 
 ---
 
@@ -5771,7 +5773,7 @@ Command is the command line to execute inside the container, the working directo
 
 The command is simply exec'd, it is not run inside a shell, so traditional shell instructions. To use a shell, you need to explicitly call out to that shell. Exit status of 0 is treated as live/healthy and non-zero is unhealthy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#command PodV1#command}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#command | PodV1#command}
 
 ---
 
@@ -5804,7 +5806,7 @@ public readonly port: number;
 
 Number of the port to access on the container. Number must be in the range 1 to 65535.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#port PodV1#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#port | PodV1#port}
 
 ---
 
@@ -5818,7 +5820,7 @@ public readonly service: string;
 
 Name of the service to place in the gRPC HealthCheckRequest (see https://github.com/grpc/grpc/blob/master/doc/health-checking.md). If this is not specified, the default behavior is defined by gRPC.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#service PodV1#service}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#service | PodV1#service}
 
 ---
 
@@ -5854,7 +5856,7 @@ public readonly host: string;
 
 Host name to connect to, defaults to the pod IP. You probably want to set "Host" in httpHeaders instead.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#host PodV1#host}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#host | PodV1#host}
 
 ---
 
@@ -5868,7 +5870,7 @@ public readonly httpHeader: IResolvable | PodV1SpecContainerReadinessProbeHttpGe
 
 http_header block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#http_header PodV1#http_header}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#http_header | PodV1#http_header}
 
 ---
 
@@ -5882,7 +5884,7 @@ public readonly path: string;
 
 Path to access on the HTTP server.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#path PodV1#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#path | PodV1#path}
 
 ---
 
@@ -5898,7 +5900,7 @@ Name or number of the port to access on the container.
 
 Number must be in the range 1 to 65535. Name must be an IANA_SVC_NAME.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#port PodV1#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#port | PodV1#port}
 
 ---
 
@@ -5912,7 +5914,7 @@ public readonly scheme: string;
 
 Scheme to use for connecting to the host.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#scheme PodV1#scheme}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#scheme | PodV1#scheme}
 
 ---
 
@@ -5945,7 +5947,7 @@ public readonly name: string;
 
 The header field name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#name PodV1#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#name | PodV1#name}
 
 ---
 
@@ -5959,7 +5961,7 @@ public readonly value: string;
 
 The header field value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#value PodV1#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#value | PodV1#value}
 
 ---
 
@@ -5993,7 +5995,7 @@ Number or name of the port to access on the container.
 
 Number must be in the range 1 to 65535. Name must be an IANA_SVC_NAME.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#port PodV1#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#port | PodV1#port}
 
 ---
 
@@ -6026,7 +6028,7 @@ public readonly limits: {[ key: string ]: string};
 
 Describes the maximum amount of compute resources allowed. More info: https://kubernetes.io/docs/concepts/configuration/manage-resources-containers/.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#limits PodV1#limits}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#limits | PodV1#limits}
 
 ---
 
@@ -6042,7 +6044,7 @@ Requests describes the minimum amount of compute resources required.
 
 If Requests is omitted for a container, it defaults to Limits if that is explicitly specified, otherwise to an implementation-defined value. More info: https://kubernetes.io/docs/concepts/configuration/manage-compute-resources-container/
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#requests PodV1#requests}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#requests | PodV1#requests}
 
 ---
 
@@ -6084,7 +6086,7 @@ AllowPrivilegeEscalation controls whether a process can gain more privileges tha
 
 This bool directly controls if the no_new_privs flag will be set on the container process. AllowPrivilegeEscalation is true always when the container is: 1) run as Privileged 2) has CAP_SYS_ADMIN
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#allow_privilege_escalation PodV1#allow_privilege_escalation}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#allow_privilege_escalation | PodV1#allow_privilege_escalation}
 
 ---
 
@@ -6098,7 +6100,7 @@ public readonly capabilities: PodV1SpecContainerSecurityContextCapabilities;
 
 capabilities block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#capabilities PodV1#capabilities}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#capabilities | PodV1#capabilities}
 
 ---
 
@@ -6114,7 +6116,7 @@ Run container in privileged mode.
 
 Processes in privileged containers are essentially equivalent to root on the host. Defaults to false.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#privileged PodV1#privileged}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#privileged | PodV1#privileged}
 
 ---
 
@@ -6128,7 +6130,7 @@ public readonly readOnlyRootFilesystem: boolean | IResolvable;
 
 Whether this container has a read-only root filesystem. Default is false.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#read_only_root_filesystem PodV1#read_only_root_filesystem}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#read_only_root_filesystem | PodV1#read_only_root_filesystem}
 
 ---
 
@@ -6144,7 +6146,7 @@ The GID to run the entrypoint of the container process.
 
 Uses runtime default if unset. May also be set in PodSecurityContext. If set in both SecurityContext and PodSecurityContext, the value specified in SecurityContext takes precedence.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#run_as_group PodV1#run_as_group}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#run_as_group | PodV1#run_as_group}
 
 ---
 
@@ -6160,7 +6162,7 @@ Indicates that the container must run as a non-root user.
 
 If true, the Kubelet will validate the image at runtime to ensure that it does not run as UID 0 (root) and fail to start the container if it does. If unset or false, no such validation will be performed. May also be set in PodSecurityContext. If set in both SecurityContext and PodSecurityContext, the value specified in SecurityContext takes precedence.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#run_as_non_root PodV1#run_as_non_root}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#run_as_non_root | PodV1#run_as_non_root}
 
 ---
 
@@ -6176,7 +6178,7 @@ The UID to run the entrypoint of the container process.
 
 Defaults to user specified in image metadata if unspecified. May also be set in PodSecurityContext. If set in both SecurityContext and PodSecurityContext, the value specified in SecurityContext takes precedence.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#run_as_user PodV1#run_as_user}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#run_as_user | PodV1#run_as_user}
 
 ---
 
@@ -6190,7 +6192,7 @@ public readonly seccompProfile: PodV1SpecContainerSecurityContextSeccompProfile;
 
 seccomp_profile block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#seccomp_profile PodV1#seccomp_profile}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#seccomp_profile | PodV1#seccomp_profile}
 
 ---
 
@@ -6204,7 +6206,7 @@ public readonly seLinuxOptions: PodV1SpecContainerSecurityContextSeLinuxOptions;
 
 se_linux_options block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#se_linux_options PodV1#se_linux_options}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#se_linux_options | PodV1#se_linux_options}
 
 ---
 
@@ -6237,7 +6239,7 @@ public readonly add: string[];
 
 Added capabilities.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#add PodV1#add}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#add | PodV1#add}
 
 ---
 
@@ -6251,7 +6253,7 @@ public readonly drop: string[];
 
 Removed capabilities.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#drop PodV1#drop}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#drop | PodV1#drop}
 
 ---
 
@@ -6286,7 +6288,7 @@ Localhost Profile indicates a profile defined in a file on the node should be us
 
 The profile must be preconfigured on the node to work.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#localhost_profile PodV1#localhost_profile}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#localhost_profile | PodV1#localhost_profile}
 
 ---
 
@@ -6300,7 +6302,7 @@ public readonly type: string;
 
 Type indicates which kind of seccomp profile will be applied. Valid options are: Localhost, RuntimeDefault, Unconfined.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#type PodV1#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#type | PodV1#type}
 
 ---
 
@@ -6335,7 +6337,7 @@ public readonly level: string;
 
 Level is SELinux level label that applies to the container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#level PodV1#level}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#level | PodV1#level}
 
 ---
 
@@ -6349,7 +6351,7 @@ public readonly role: string;
 
 Role is a SELinux role label that applies to the container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#role PodV1#role}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#role | PodV1#role}
 
 ---
 
@@ -6363,7 +6365,7 @@ public readonly type: string;
 
 Type is a SELinux type label that applies to the container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#type PodV1#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#type | PodV1#type}
 
 ---
 
@@ -6377,7 +6379,7 @@ public readonly user: string;
 
 User is a SELinux user label that applies to the container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#user PodV1#user}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#user | PodV1#user}
 
 ---
 
@@ -6417,7 +6419,7 @@ public readonly exec: PodV1SpecContainerStartupProbeExec;
 
 exec block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#exec PodV1#exec}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#exec | PodV1#exec}
 
 ---
 
@@ -6431,7 +6433,7 @@ public readonly failureThreshold: number;
 
 Minimum consecutive failures for the probe to be considered failed after having succeeded.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#failure_threshold PodV1#failure_threshold}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#failure_threshold | PodV1#failure_threshold}
 
 ---
 
@@ -6445,7 +6447,7 @@ public readonly grpc: IResolvable | PodV1SpecContainerStartupProbeGrpc[];
 
 grpc block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#grpc PodV1#grpc}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#grpc | PodV1#grpc}
 
 ---
 
@@ -6459,7 +6461,7 @@ public readonly httpGet: PodV1SpecContainerStartupProbeHttpGet;
 
 http_get block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#http_get PodV1#http_get}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#http_get | PodV1#http_get}
 
 ---
 
@@ -6473,7 +6475,7 @@ public readonly initialDelaySeconds: number;
 
 Number of seconds after the container has started before liveness probes are initiated. More info: https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/#container-probes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#initial_delay_seconds PodV1#initial_delay_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#initial_delay_seconds | PodV1#initial_delay_seconds}
 
 ---
 
@@ -6487,7 +6489,7 @@ public readonly periodSeconds: number;
 
 How often (in seconds) to perform the probe.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#period_seconds PodV1#period_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#period_seconds | PodV1#period_seconds}
 
 ---
 
@@ -6501,7 +6503,7 @@ public readonly successThreshold: number;
 
 Minimum consecutive successes for the probe to be considered successful after having failed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#success_threshold PodV1#success_threshold}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#success_threshold | PodV1#success_threshold}
 
 ---
 
@@ -6515,7 +6517,7 @@ public readonly tcpSocket: IResolvable | PodV1SpecContainerStartupProbeTcpSocket
 
 tcp_socket block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#tcp_socket PodV1#tcp_socket}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#tcp_socket | PodV1#tcp_socket}
 
 ---
 
@@ -6529,7 +6531,7 @@ public readonly timeoutSeconds: number;
 
 Number of seconds after which the probe times out. More info: https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/#container-probes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#timeout_seconds PodV1#timeout_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#timeout_seconds | PodV1#timeout_seconds}
 
 ---
 
@@ -6563,7 +6565,7 @@ Command is the command line to execute inside the container, the working directo
 
 The command is simply exec'd, it is not run inside a shell, so traditional shell instructions. To use a shell, you need to explicitly call out to that shell. Exit status of 0 is treated as live/healthy and non-zero is unhealthy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#command PodV1#command}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#command | PodV1#command}
 
 ---
 
@@ -6596,7 +6598,7 @@ public readonly port: number;
 
 Number of the port to access on the container. Number must be in the range 1 to 65535.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#port PodV1#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#port | PodV1#port}
 
 ---
 
@@ -6610,7 +6612,7 @@ public readonly service: string;
 
 Name of the service to place in the gRPC HealthCheckRequest (see https://github.com/grpc/grpc/blob/master/doc/health-checking.md). If this is not specified, the default behavior is defined by gRPC.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#service PodV1#service}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#service | PodV1#service}
 
 ---
 
@@ -6646,7 +6648,7 @@ public readonly host: string;
 
 Host name to connect to, defaults to the pod IP. You probably want to set "Host" in httpHeaders instead.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#host PodV1#host}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#host | PodV1#host}
 
 ---
 
@@ -6660,7 +6662,7 @@ public readonly httpHeader: IResolvable | PodV1SpecContainerStartupProbeHttpGetH
 
 http_header block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#http_header PodV1#http_header}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#http_header | PodV1#http_header}
 
 ---
 
@@ -6674,7 +6676,7 @@ public readonly path: string;
 
 Path to access on the HTTP server.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#path PodV1#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#path | PodV1#path}
 
 ---
 
@@ -6690,7 +6692,7 @@ Name or number of the port to access on the container.
 
 Number must be in the range 1 to 65535. Name must be an IANA_SVC_NAME.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#port PodV1#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#port | PodV1#port}
 
 ---
 
@@ -6704,7 +6706,7 @@ public readonly scheme: string;
 
 Scheme to use for connecting to the host.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#scheme PodV1#scheme}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#scheme | PodV1#scheme}
 
 ---
 
@@ -6737,7 +6739,7 @@ public readonly name: string;
 
 The header field name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#name PodV1#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#name | PodV1#name}
 
 ---
 
@@ -6751,7 +6753,7 @@ public readonly value: string;
 
 The header field value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#value PodV1#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#value | PodV1#value}
 
 ---
 
@@ -6785,7 +6787,7 @@ Number or name of the port to access on the container.
 
 Number must be in the range 1 to 65535. Name must be an IANA_SVC_NAME.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#port PodV1#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#port | PodV1#port}
 
 ---
 
@@ -6818,7 +6820,7 @@ public readonly devicePath: string;
 
 Path within the container at which the volume device should be attached. For example '/dev/xvda'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#device_path PodV1#device_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#device_path | PodV1#device_path}
 
 ---
 
@@ -6832,7 +6834,7 @@ public readonly name: string;
 
 This must match the Name of a PersistentVolumeClaim.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#name PodV1#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#name | PodV1#name}
 
 ---
 
@@ -6869,7 +6871,7 @@ public readonly mountPath: string;
 
 Path within the container at which the volume should be mounted. Must not contain ':'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#mount_path PodV1#mount_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#mount_path | PodV1#mount_path}
 
 ---
 
@@ -6883,7 +6885,7 @@ public readonly name: string;
 
 This must match the Name of a Volume.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#name PodV1#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#name | PodV1#name}
 
 ---
 
@@ -6899,7 +6901,7 @@ Mount propagation mode.
 
 mount_propagation determines how mounts are propagated from the host to container and the other way around. Valid values are None (default), HostToContainer and Bidirectional.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#mount_propagation PodV1#mount_propagation}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#mount_propagation | PodV1#mount_propagation}
 
 ---
 
@@ -6913,7 +6915,7 @@ public readonly readOnly: boolean | IResolvable;
 
 Mounted read-only if true, read-write otherwise (false or unspecified). Defaults to false.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#read_only PodV1#read_only}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#read_only | PodV1#read_only}
 
 ---
 
@@ -6927,7 +6929,7 @@ public readonly subPath: string;
 
 Path within the volume from which the container's volume should be mounted. Defaults to "" (volume's root).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#sub_path PodV1#sub_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#sub_path | PodV1#sub_path}
 
 ---
 
@@ -6941,7 +6943,7 @@ public readonly subPathExpr: string;
 
 Dynamic path within the volume from which the container's volume should be mounted. Defaults to "" (volume's root).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#sub_path_expr PodV1#sub_path_expr}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#sub_path_expr | PodV1#sub_path_expr}
 
 ---
 
@@ -6977,7 +6979,7 @@ A list of DNS name server IP addresses.
 
 This will be appended to the base nameservers generated from DNSPolicy. Duplicated nameservers will be removed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#nameservers PodV1#nameservers}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#nameservers | PodV1#nameservers}
 
 ---
 
@@ -6991,7 +6993,7 @@ public readonly option: IResolvable | PodV1SpecDnsConfigOption[];
 
 option block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#option PodV1#option}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#option | PodV1#option}
 
 ---
 
@@ -7007,7 +7009,7 @@ A list of DNS search domains for host-name lookup.
 
 This will be appended to the base search paths generated from DNSPolicy. Duplicated search paths will be removed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#searches PodV1#searches}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#searches | PodV1#searches}
 
 ---
 
@@ -7040,7 +7042,7 @@ public readonly name: string;
 
 Name of the option.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#name PodV1#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#name | PodV1#name}
 
 ---
 
@@ -7054,7 +7056,7 @@ public readonly value: string;
 
 Value of the option. Optional: Defaults to empty.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#value PodV1#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#value | PodV1#value}
 
 ---
 
@@ -7087,7 +7089,7 @@ public readonly hostnames: string[];
 
 Hostnames for the IP address.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#hostnames PodV1#hostnames}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#hostnames | PodV1#hostnames}
 
 ---
 
@@ -7101,7 +7103,7 @@ public readonly ip: string;
 
 IP address of the host file entry.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#ip PodV1#ip}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#ip | PodV1#ip}
 
 ---
 
@@ -7133,7 +7135,7 @@ public readonly name: string;
 
 Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#name PodV1#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#name | PodV1#name}
 
 ---
 
@@ -7189,7 +7191,7 @@ Name of the container specified as a DNS_LABEL.
 
 Each container in a pod must have a unique name (DNS_LABEL). Cannot be updated.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#name PodV1#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#name | PodV1#name}
 
 ---
 
@@ -7205,7 +7207,7 @@ Arguments to the entrypoint.
 
 The docker image's CMD is used if this is not provided. Variable references $(VAR_NAME) are expanded using the container's environment. If a variable cannot be resolved, the reference in the input string will be unchanged. The $(VAR_NAME) syntax can be escaped with a double $$, ie: $$(VAR_NAME). Escaped references will never be expanded, regardless of whether the variable exists or not. Cannot be updated. More info: https://kubernetes.io/docs/tasks/inject-data-application/define-command-argument-container/#running-a-command-in-a-shell
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#args PodV1#args}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#args | PodV1#args}
 
 ---
 
@@ -7221,7 +7223,7 @@ Entrypoint array.
 
 Not executed within a shell. The docker image's ENTRYPOINT is used if this is not provided. Variable references $(VAR_NAME) are expanded using the container's environment. If a variable cannot be resolved, the reference in the input string will be unchanged. The $(VAR_NAME) syntax can be escaped with a double $$, ie: $$(VAR_NAME). Escaped references will never be expanded, regardless of whether the variable exists or not. Cannot be updated. More info: https://kubernetes.io/docs/tasks/inject-data-application/define-command-argument-container/#running-a-command-in-a-shell
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#command PodV1#command}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#command | PodV1#command}
 
 ---
 
@@ -7235,7 +7237,7 @@ public readonly env: IResolvable | PodV1SpecInitContainerEnv[];
 
 env block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#env PodV1#env}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#env | PodV1#env}
 
 ---
 
@@ -7249,7 +7251,7 @@ public readonly envFrom: IResolvable | PodV1SpecInitContainerEnvFrom[];
 
 env_from block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#env_from PodV1#env_from}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#env_from | PodV1#env_from}
 
 ---
 
@@ -7263,7 +7265,7 @@ public readonly image: string;
 
 Docker image name. More info: https://kubernetes.io/docs/concepts/containers/images/.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#image PodV1#image}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#image | PodV1#image}
 
 ---
 
@@ -7279,7 +7281,7 @@ Image pull policy.
 
 One of Always, Never, IfNotPresent. Defaults to Always if :latest tag is specified, or IfNotPresent otherwise. Cannot be updated. More info: https://kubernetes.io/docs/concepts/containers/images/#updating-images
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#image_pull_policy PodV1#image_pull_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#image_pull_policy | PodV1#image_pull_policy}
 
 ---
 
@@ -7293,7 +7295,7 @@ public readonly lifecycle: PodV1SpecInitContainerLifecycle;
 
 lifecycle block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#lifecycle PodV1#lifecycle}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#lifecycle | PodV1#lifecycle}
 
 ---
 
@@ -7307,7 +7309,7 @@ public readonly livenessProbe: PodV1SpecInitContainerLivenessProbe;
 
 liveness_probe block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#liveness_probe PodV1#liveness_probe}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#liveness_probe | PodV1#liveness_probe}
 
 ---
 
@@ -7321,7 +7323,7 @@ public readonly port: IResolvable | PodV1SpecInitContainerPort[];
 
 port block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#port PodV1#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#port | PodV1#port}
 
 ---
 
@@ -7335,7 +7337,7 @@ public readonly readinessProbe: PodV1SpecInitContainerReadinessProbe;
 
 readiness_probe block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#readiness_probe PodV1#readiness_probe}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#readiness_probe | PodV1#readiness_probe}
 
 ---
 
@@ -7349,7 +7351,7 @@ public readonly resources: PodV1SpecInitContainerResources;
 
 resources block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#resources PodV1#resources}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#resources | PodV1#resources}
 
 ---
 
@@ -7363,7 +7365,7 @@ public readonly restartPolicy: string;
 
 Restart policy for designating init container as a sidecar. Can only be `Always`. More info: https://kubernetes.io/docs/concepts/workloads/pods/sidecar-containers/#pod-sidecar-containers.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#restart_policy PodV1#restart_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#restart_policy | PodV1#restart_policy}
 
 ---
 
@@ -7377,7 +7379,7 @@ public readonly securityContext: PodV1SpecInitContainerSecurityContext;
 
 security_context block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#security_context PodV1#security_context}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#security_context | PodV1#security_context}
 
 ---
 
@@ -7391,7 +7393,7 @@ public readonly startupProbe: PodV1SpecInitContainerStartupProbe;
 
 startup_probe block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#startup_probe PodV1#startup_probe}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#startup_probe | PodV1#startup_probe}
 
 ---
 
@@ -7407,7 +7409,7 @@ Whether this container should allocate a buffer for stdin in the container runti
 
 If this is not set, reads from stdin in the container will always result in EOF. 
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#stdin PodV1#stdin}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#stdin | PodV1#stdin}
 
 ---
 
@@ -7423,7 +7425,7 @@ Whether the container runtime should close the stdin channel after it has been o
 
 When stdin is true the stdin stream will remain open across multiple attach sessions. If stdinOnce is set to true, stdin is opened on container start, is empty until the first client attaches to stdin, and then remains open and accepts data until the client disconnects, at which time stdin is closed and remains closed until the container is restarted. If this flag is false, a container processes that reads from stdin will never receive an EOF.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#stdin_once PodV1#stdin_once}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#stdin_once | PodV1#stdin_once}
 
 ---
 
@@ -7439,7 +7441,7 @@ Optional: Path at which the file to which the container's termination message wi
 
 Message written is intended to be brief final status, such as an assertion failure message. Defaults to /dev/termination-log. Cannot be updated.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#termination_message_path PodV1#termination_message_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#termination_message_path | PodV1#termination_message_path}
 
 ---
 
@@ -7455,7 +7457,7 @@ Optional: Indicate how the termination message should be populated.
 
 File will use the contents of terminationMessagePath to populate the container status message on both success and failure. FallbackToLogsOnError will use the last chunk of container log output if the termination message file is empty and the container exited with an error. The log output is limited to 2048 bytes or 80 lines, whichever is smaller. Defaults to File. Cannot be updated.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#termination_message_policy PodV1#termination_message_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#termination_message_policy | PodV1#termination_message_policy}
 
 ---
 
@@ -7469,7 +7471,7 @@ public readonly tty: boolean | IResolvable;
 
 Whether this container should allocate a TTY for itself.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#tty PodV1#tty}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#tty | PodV1#tty}
 
 ---
 
@@ -7483,7 +7485,7 @@ public readonly volumeDevice: IResolvable | PodV1SpecInitContainerVolumeDevice[]
 
 volume_device block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#volume_device PodV1#volume_device}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#volume_device | PodV1#volume_device}
 
 ---
 
@@ -7497,7 +7499,7 @@ public readonly volumeMount: IResolvable | PodV1SpecInitContainerVolumeMount[];
 
 volume_mount block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#volume_mount PodV1#volume_mount}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#volume_mount | PodV1#volume_mount}
 
 ---
 
@@ -7513,7 +7515,7 @@ Container's working directory.
 
 If not specified, the container runtime's default will be used, which might be configured in the container image. Cannot be updated.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#working_dir PodV1#working_dir}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#working_dir | PodV1#working_dir}
 
 ---
 
@@ -7547,7 +7549,7 @@ public readonly name: string;
 
 Name of the environment variable. Must be a C_IDENTIFIER.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#name PodV1#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#name | PodV1#name}
 
 ---
 
@@ -7563,7 +7565,7 @@ Variable references $(VAR_NAME) are expanded using the previous defined environm
 
 If a variable cannot be resolved, the reference in the input string will be unchanged. The $(VAR_NAME) syntax can be escaped with a double $$, ie: $$(VAR_NAME). Escaped references will never be expanded, regardless of whether the variable exists or not. Defaults to "".
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#value PodV1#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#value | PodV1#value}
 
 ---
 
@@ -7577,7 +7579,7 @@ public readonly valueFrom: PodV1SpecInitContainerEnvValueFrom;
 
 value_from block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#value_from PodV1#value_from}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#value_from | PodV1#value_from}
 
 ---
 
@@ -7611,7 +7613,7 @@ public readonly configMapRef: PodV1SpecInitContainerEnvFromConfigMapRef;
 
 config_map_ref block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#config_map_ref PodV1#config_map_ref}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#config_map_ref | PodV1#config_map_ref}
 
 ---
 
@@ -7625,7 +7627,7 @@ public readonly prefix: string;
 
 An optional identifer to prepend to each key in the ConfigMap. Must be a C_IDENTIFIER.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#prefix PodV1#prefix}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#prefix | PodV1#prefix}
 
 ---
 
@@ -7639,7 +7641,7 @@ public readonly secretRef: PodV1SpecInitContainerEnvFromSecretRef;
 
 secret_ref block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#secret_ref PodV1#secret_ref}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#secret_ref | PodV1#secret_ref}
 
 ---
 
@@ -7672,7 +7674,7 @@ public readonly name: string;
 
 Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#name PodV1#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#name | PodV1#name}
 
 ---
 
@@ -7686,7 +7688,7 @@ public readonly optional: boolean | IResolvable;
 
 Specify whether the ConfigMap must be defined.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#optional PodV1#optional}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#optional | PodV1#optional}
 
 ---
 
@@ -7719,7 +7721,7 @@ public readonly name: string;
 
 Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#name PodV1#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#name | PodV1#name}
 
 ---
 
@@ -7733,7 +7735,7 @@ public readonly optional: boolean | IResolvable;
 
 Specify whether the Secret must be defined.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#optional PodV1#optional}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#optional | PodV1#optional}
 
 ---
 
@@ -7768,7 +7770,7 @@ public readonly configMapKeyRef: PodV1SpecInitContainerEnvValueFromConfigMapKeyR
 
 config_map_key_ref block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#config_map_key_ref PodV1#config_map_key_ref}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#config_map_key_ref | PodV1#config_map_key_ref}
 
 ---
 
@@ -7782,7 +7784,7 @@ public readonly fieldRef: PodV1SpecInitContainerEnvValueFromFieldRef;
 
 field_ref block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#field_ref PodV1#field_ref}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#field_ref | PodV1#field_ref}
 
 ---
 
@@ -7796,7 +7798,7 @@ public readonly resourceFieldRef: PodV1SpecInitContainerEnvValueFromResourceFiel
 
 resource_field_ref block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#resource_field_ref PodV1#resource_field_ref}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#resource_field_ref | PodV1#resource_field_ref}
 
 ---
 
@@ -7810,7 +7812,7 @@ public readonly secretKeyRef: PodV1SpecInitContainerEnvValueFromSecretKeyRef;
 
 secret_key_ref block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#secret_key_ref PodV1#secret_key_ref}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#secret_key_ref | PodV1#secret_key_ref}
 
 ---
 
@@ -7844,7 +7846,7 @@ public readonly key: string;
 
 The key to select.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#key PodV1#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#key | PodV1#key}
 
 ---
 
@@ -7858,7 +7860,7 @@ public readonly name: string;
 
 Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#name PodV1#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#name | PodV1#name}
 
 ---
 
@@ -7872,7 +7874,7 @@ public readonly optional: boolean | IResolvable;
 
 Specify whether the ConfigMap or its key must be defined.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#optional PodV1#optional}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#optional | PodV1#optional}
 
 ---
 
@@ -7905,7 +7907,7 @@ public readonly apiVersion: string;
 
 Version of the schema the FieldPath is written in terms of, defaults to "v1".
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#api_version PodV1#api_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#api_version | PodV1#api_version}
 
 ---
 
@@ -7919,7 +7921,7 @@ public readonly fieldPath: string;
 
 Path of the field to select in the specified API version.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#field_path PodV1#field_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#field_path | PodV1#field_path}
 
 ---
 
@@ -7938,8 +7940,8 @@ const podV1SpecInitContainerEnvValueFromResourceFieldRef: podV1.PodV1SpecInitCon
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
 | <code><a href="#@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerEnvValueFromResourceFieldRef.property.resource">resource</a></code> | <code>string</code> | Resource to select. |
-| <code><a href="#@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerEnvValueFromResourceFieldRef.property.containerName">containerName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#container_name PodV1#container_name}. |
-| <code><a href="#@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerEnvValueFromResourceFieldRef.property.divisor">divisor</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#divisor PodV1#divisor}. |
+| <code><a href="#@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerEnvValueFromResourceFieldRef.property.containerName">containerName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#container_name \| PodV1#container_name}. |
+| <code><a href="#@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerEnvValueFromResourceFieldRef.property.divisor">divisor</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#divisor \| PodV1#divisor}. |
 
 ---
 
@@ -7953,7 +7955,7 @@ public readonly resource: string;
 
 Resource to select.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#resource PodV1#resource}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#resource | PodV1#resource}
 
 ---
 
@@ -7965,7 +7967,7 @@ public readonly containerName: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#container_name PodV1#container_name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#container_name | PodV1#container_name}.
 
 ---
 
@@ -7977,7 +7979,7 @@ public readonly divisor: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#divisor PodV1#divisor}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#divisor | PodV1#divisor}.
 
 ---
 
@@ -8011,7 +8013,7 @@ public readonly key: string;
 
 The key of the secret to select from. Must be a valid secret key.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#key PodV1#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#key | PodV1#key}
 
 ---
 
@@ -8025,7 +8027,7 @@ public readonly name: string;
 
 Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#name PodV1#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#name | PodV1#name}
 
 ---
 
@@ -8039,7 +8041,7 @@ public readonly optional: boolean | IResolvable;
 
 Specify whether the Secret or its key must be defined.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#optional PodV1#optional}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#optional | PodV1#optional}
 
 ---
 
@@ -8072,7 +8074,7 @@ public readonly postStart: IResolvable | PodV1SpecInitContainerLifecyclePostStar
 
 post_start block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#post_start PodV1#post_start}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#post_start | PodV1#post_start}
 
 ---
 
@@ -8086,7 +8088,7 @@ public readonly preStop: IResolvable | PodV1SpecInitContainerLifecyclePreStop[];
 
 pre_stop block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#pre_stop PodV1#pre_stop}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#pre_stop | PodV1#pre_stop}
 
 ---
 
@@ -8120,7 +8122,7 @@ public readonly exec: PodV1SpecInitContainerLifecyclePostStartExec;
 
 exec block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#exec PodV1#exec}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#exec | PodV1#exec}
 
 ---
 
@@ -8134,7 +8136,7 @@ public readonly httpGet: PodV1SpecInitContainerLifecyclePostStartHttpGet;
 
 http_get block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#http_get PodV1#http_get}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#http_get | PodV1#http_get}
 
 ---
 
@@ -8148,7 +8150,7 @@ public readonly tcpSocket: IResolvable | PodV1SpecInitContainerLifecyclePostStar
 
 tcp_socket block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#tcp_socket PodV1#tcp_socket}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#tcp_socket | PodV1#tcp_socket}
 
 ---
 
@@ -8182,7 +8184,7 @@ Command is the command line to execute inside the container, the working directo
 
 The command is simply exec'd, it is not run inside a shell, so traditional shell instructions. To use a shell, you need to explicitly call out to that shell. Exit status of 0 is treated as live/healthy and non-zero is unhealthy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#command PodV1#command}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#command | PodV1#command}
 
 ---
 
@@ -8218,7 +8220,7 @@ public readonly host: string;
 
 Host name to connect to, defaults to the pod IP. You probably want to set "Host" in httpHeaders instead.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#host PodV1#host}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#host | PodV1#host}
 
 ---
 
@@ -8232,7 +8234,7 @@ public readonly httpHeader: IResolvable | PodV1SpecInitContainerLifecyclePostSta
 
 http_header block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#http_header PodV1#http_header}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#http_header | PodV1#http_header}
 
 ---
 
@@ -8246,7 +8248,7 @@ public readonly path: string;
 
 Path to access on the HTTP server.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#path PodV1#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#path | PodV1#path}
 
 ---
 
@@ -8262,7 +8264,7 @@ Name or number of the port to access on the container.
 
 Number must be in the range 1 to 65535. Name must be an IANA_SVC_NAME.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#port PodV1#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#port | PodV1#port}
 
 ---
 
@@ -8276,7 +8278,7 @@ public readonly scheme: string;
 
 Scheme to use for connecting to the host.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#scheme PodV1#scheme}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#scheme | PodV1#scheme}
 
 ---
 
@@ -8309,7 +8311,7 @@ public readonly name: string;
 
 The header field name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#name PodV1#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#name | PodV1#name}
 
 ---
 
@@ -8323,7 +8325,7 @@ public readonly value: string;
 
 The header field value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#value PodV1#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#value | PodV1#value}
 
 ---
 
@@ -8357,7 +8359,7 @@ Number or name of the port to access on the container.
 
 Number must be in the range 1 to 65535. Name must be an IANA_SVC_NAME.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#port PodV1#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#port | PodV1#port}
 
 ---
 
@@ -8391,7 +8393,7 @@ public readonly exec: PodV1SpecInitContainerLifecyclePreStopExec;
 
 exec block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#exec PodV1#exec}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#exec | PodV1#exec}
 
 ---
 
@@ -8405,7 +8407,7 @@ public readonly httpGet: PodV1SpecInitContainerLifecyclePreStopHttpGet;
 
 http_get block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#http_get PodV1#http_get}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#http_get | PodV1#http_get}
 
 ---
 
@@ -8419,7 +8421,7 @@ public readonly tcpSocket: IResolvable | PodV1SpecInitContainerLifecyclePreStopT
 
 tcp_socket block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#tcp_socket PodV1#tcp_socket}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#tcp_socket | PodV1#tcp_socket}
 
 ---
 
@@ -8453,7 +8455,7 @@ Command is the command line to execute inside the container, the working directo
 
 The command is simply exec'd, it is not run inside a shell, so traditional shell instructions. To use a shell, you need to explicitly call out to that shell. Exit status of 0 is treated as live/healthy and non-zero is unhealthy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#command PodV1#command}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#command | PodV1#command}
 
 ---
 
@@ -8489,7 +8491,7 @@ public readonly host: string;
 
 Host name to connect to, defaults to the pod IP. You probably want to set "Host" in httpHeaders instead.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#host PodV1#host}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#host | PodV1#host}
 
 ---
 
@@ -8503,7 +8505,7 @@ public readonly httpHeader: IResolvable | PodV1SpecInitContainerLifecyclePreStop
 
 http_header block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#http_header PodV1#http_header}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#http_header | PodV1#http_header}
 
 ---
 
@@ -8517,7 +8519,7 @@ public readonly path: string;
 
 Path to access on the HTTP server.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#path PodV1#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#path | PodV1#path}
 
 ---
 
@@ -8533,7 +8535,7 @@ Name or number of the port to access on the container.
 
 Number must be in the range 1 to 65535. Name must be an IANA_SVC_NAME.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#port PodV1#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#port | PodV1#port}
 
 ---
 
@@ -8547,7 +8549,7 @@ public readonly scheme: string;
 
 Scheme to use for connecting to the host.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#scheme PodV1#scheme}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#scheme | PodV1#scheme}
 
 ---
 
@@ -8580,7 +8582,7 @@ public readonly name: string;
 
 The header field name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#name PodV1#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#name | PodV1#name}
 
 ---
 
@@ -8594,7 +8596,7 @@ public readonly value: string;
 
 The header field value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#value PodV1#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#value | PodV1#value}
 
 ---
 
@@ -8628,7 +8630,7 @@ Number or name of the port to access on the container.
 
 Number must be in the range 1 to 65535. Name must be an IANA_SVC_NAME.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#port PodV1#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#port | PodV1#port}
 
 ---
 
@@ -8668,7 +8670,7 @@ public readonly exec: PodV1SpecInitContainerLivenessProbeExec;
 
 exec block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#exec PodV1#exec}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#exec | PodV1#exec}
 
 ---
 
@@ -8682,7 +8684,7 @@ public readonly failureThreshold: number;
 
 Minimum consecutive failures for the probe to be considered failed after having succeeded.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#failure_threshold PodV1#failure_threshold}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#failure_threshold | PodV1#failure_threshold}
 
 ---
 
@@ -8696,7 +8698,7 @@ public readonly grpc: IResolvable | PodV1SpecInitContainerLivenessProbeGrpc[];
 
 grpc block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#grpc PodV1#grpc}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#grpc | PodV1#grpc}
 
 ---
 
@@ -8710,7 +8712,7 @@ public readonly httpGet: PodV1SpecInitContainerLivenessProbeHttpGet;
 
 http_get block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#http_get PodV1#http_get}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#http_get | PodV1#http_get}
 
 ---
 
@@ -8724,7 +8726,7 @@ public readonly initialDelaySeconds: number;
 
 Number of seconds after the container has started before liveness probes are initiated. More info: https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/#container-probes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#initial_delay_seconds PodV1#initial_delay_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#initial_delay_seconds | PodV1#initial_delay_seconds}
 
 ---
 
@@ -8738,7 +8740,7 @@ public readonly periodSeconds: number;
 
 How often (in seconds) to perform the probe.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#period_seconds PodV1#period_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#period_seconds | PodV1#period_seconds}
 
 ---
 
@@ -8752,7 +8754,7 @@ public readonly successThreshold: number;
 
 Minimum consecutive successes for the probe to be considered successful after having failed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#success_threshold PodV1#success_threshold}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#success_threshold | PodV1#success_threshold}
 
 ---
 
@@ -8766,7 +8768,7 @@ public readonly tcpSocket: IResolvable | PodV1SpecInitContainerLivenessProbeTcpS
 
 tcp_socket block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#tcp_socket PodV1#tcp_socket}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#tcp_socket | PodV1#tcp_socket}
 
 ---
 
@@ -8780,7 +8782,7 @@ public readonly timeoutSeconds: number;
 
 Number of seconds after which the probe times out. More info: https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/#container-probes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#timeout_seconds PodV1#timeout_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#timeout_seconds | PodV1#timeout_seconds}
 
 ---
 
@@ -8814,7 +8816,7 @@ Command is the command line to execute inside the container, the working directo
 
 The command is simply exec'd, it is not run inside a shell, so traditional shell instructions. To use a shell, you need to explicitly call out to that shell. Exit status of 0 is treated as live/healthy and non-zero is unhealthy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#command PodV1#command}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#command | PodV1#command}
 
 ---
 
@@ -8847,7 +8849,7 @@ public readonly port: number;
 
 Number of the port to access on the container. Number must be in the range 1 to 65535.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#port PodV1#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#port | PodV1#port}
 
 ---
 
@@ -8861,7 +8863,7 @@ public readonly service: string;
 
 Name of the service to place in the gRPC HealthCheckRequest (see https://github.com/grpc/grpc/blob/master/doc/health-checking.md). If this is not specified, the default behavior is defined by gRPC.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#service PodV1#service}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#service | PodV1#service}
 
 ---
 
@@ -8897,7 +8899,7 @@ public readonly host: string;
 
 Host name to connect to, defaults to the pod IP. You probably want to set "Host" in httpHeaders instead.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#host PodV1#host}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#host | PodV1#host}
 
 ---
 
@@ -8911,7 +8913,7 @@ public readonly httpHeader: IResolvable | PodV1SpecInitContainerLivenessProbeHtt
 
 http_header block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#http_header PodV1#http_header}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#http_header | PodV1#http_header}
 
 ---
 
@@ -8925,7 +8927,7 @@ public readonly path: string;
 
 Path to access on the HTTP server.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#path PodV1#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#path | PodV1#path}
 
 ---
 
@@ -8941,7 +8943,7 @@ Name or number of the port to access on the container.
 
 Number must be in the range 1 to 65535. Name must be an IANA_SVC_NAME.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#port PodV1#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#port | PodV1#port}
 
 ---
 
@@ -8955,7 +8957,7 @@ public readonly scheme: string;
 
 Scheme to use for connecting to the host.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#scheme PodV1#scheme}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#scheme | PodV1#scheme}
 
 ---
 
@@ -8988,7 +8990,7 @@ public readonly name: string;
 
 The header field name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#name PodV1#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#name | PodV1#name}
 
 ---
 
@@ -9002,7 +9004,7 @@ public readonly value: string;
 
 The header field value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#value PodV1#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#value | PodV1#value}
 
 ---
 
@@ -9036,7 +9038,7 @@ Number or name of the port to access on the container.
 
 Number must be in the range 1 to 65535. Name must be an IANA_SVC_NAME.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#port PodV1#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#port | PodV1#port}
 
 ---
 
@@ -9074,7 +9076,7 @@ Number of port to expose on the pod's IP address.
 
 This must be a valid port number, 0 < x < 65536.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#container_port PodV1#container_port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#container_port | PodV1#container_port}
 
 ---
 
@@ -9088,7 +9090,7 @@ public readonly hostIp: string;
 
 What host IP to bind the external port to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#host_ip PodV1#host_ip}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#host_ip | PodV1#host_ip}
 
 ---
 
@@ -9104,7 +9106,7 @@ Number of port to expose on the host.
 
 If specified, this must be a valid port number, 0 < x < 65536. If HostNetwork is specified, this must match ContainerPort. Most containers do not need this.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#host_port PodV1#host_port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#host_port | PodV1#host_port}
 
 ---
 
@@ -9120,7 +9122,7 @@ If specified, this must be an IANA_SVC_NAME and unique within the pod.
 
 Each named port in a pod must have a unique name. Name for the port that can be referred to by services
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#name PodV1#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#name | PodV1#name}
 
 ---
 
@@ -9134,7 +9136,7 @@ public readonly protocol: string;
 
 Protocol for port. Must be UDP or TCP. Defaults to "TCP".
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#protocol PodV1#protocol}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#protocol | PodV1#protocol}
 
 ---
 
@@ -9174,7 +9176,7 @@ public readonly exec: PodV1SpecInitContainerReadinessProbeExec;
 
 exec block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#exec PodV1#exec}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#exec | PodV1#exec}
 
 ---
 
@@ -9188,7 +9190,7 @@ public readonly failureThreshold: number;
 
 Minimum consecutive failures for the probe to be considered failed after having succeeded.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#failure_threshold PodV1#failure_threshold}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#failure_threshold | PodV1#failure_threshold}
 
 ---
 
@@ -9202,7 +9204,7 @@ public readonly grpc: IResolvable | PodV1SpecInitContainerReadinessProbeGrpc[];
 
 grpc block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#grpc PodV1#grpc}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#grpc | PodV1#grpc}
 
 ---
 
@@ -9216,7 +9218,7 @@ public readonly httpGet: PodV1SpecInitContainerReadinessProbeHttpGet;
 
 http_get block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#http_get PodV1#http_get}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#http_get | PodV1#http_get}
 
 ---
 
@@ -9230,7 +9232,7 @@ public readonly initialDelaySeconds: number;
 
 Number of seconds after the container has started before liveness probes are initiated. More info: https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/#container-probes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#initial_delay_seconds PodV1#initial_delay_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#initial_delay_seconds | PodV1#initial_delay_seconds}
 
 ---
 
@@ -9244,7 +9246,7 @@ public readonly periodSeconds: number;
 
 How often (in seconds) to perform the probe.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#period_seconds PodV1#period_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#period_seconds | PodV1#period_seconds}
 
 ---
 
@@ -9258,7 +9260,7 @@ public readonly successThreshold: number;
 
 Minimum consecutive successes for the probe to be considered successful after having failed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#success_threshold PodV1#success_threshold}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#success_threshold | PodV1#success_threshold}
 
 ---
 
@@ -9272,7 +9274,7 @@ public readonly tcpSocket: IResolvable | PodV1SpecInitContainerReadinessProbeTcp
 
 tcp_socket block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#tcp_socket PodV1#tcp_socket}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#tcp_socket | PodV1#tcp_socket}
 
 ---
 
@@ -9286,7 +9288,7 @@ public readonly timeoutSeconds: number;
 
 Number of seconds after which the probe times out. More info: https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/#container-probes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#timeout_seconds PodV1#timeout_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#timeout_seconds | PodV1#timeout_seconds}
 
 ---
 
@@ -9320,7 +9322,7 @@ Command is the command line to execute inside the container, the working directo
 
 The command is simply exec'd, it is not run inside a shell, so traditional shell instructions. To use a shell, you need to explicitly call out to that shell. Exit status of 0 is treated as live/healthy and non-zero is unhealthy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#command PodV1#command}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#command | PodV1#command}
 
 ---
 
@@ -9353,7 +9355,7 @@ public readonly port: number;
 
 Number of the port to access on the container. Number must be in the range 1 to 65535.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#port PodV1#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#port | PodV1#port}
 
 ---
 
@@ -9367,7 +9369,7 @@ public readonly service: string;
 
 Name of the service to place in the gRPC HealthCheckRequest (see https://github.com/grpc/grpc/blob/master/doc/health-checking.md). If this is not specified, the default behavior is defined by gRPC.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#service PodV1#service}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#service | PodV1#service}
 
 ---
 
@@ -9403,7 +9405,7 @@ public readonly host: string;
 
 Host name to connect to, defaults to the pod IP. You probably want to set "Host" in httpHeaders instead.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#host PodV1#host}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#host | PodV1#host}
 
 ---
 
@@ -9417,7 +9419,7 @@ public readonly httpHeader: IResolvable | PodV1SpecInitContainerReadinessProbeHt
 
 http_header block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#http_header PodV1#http_header}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#http_header | PodV1#http_header}
 
 ---
 
@@ -9431,7 +9433,7 @@ public readonly path: string;
 
 Path to access on the HTTP server.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#path PodV1#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#path | PodV1#path}
 
 ---
 
@@ -9447,7 +9449,7 @@ Name or number of the port to access on the container.
 
 Number must be in the range 1 to 65535. Name must be an IANA_SVC_NAME.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#port PodV1#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#port | PodV1#port}
 
 ---
 
@@ -9461,7 +9463,7 @@ public readonly scheme: string;
 
 Scheme to use for connecting to the host.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#scheme PodV1#scheme}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#scheme | PodV1#scheme}
 
 ---
 
@@ -9494,7 +9496,7 @@ public readonly name: string;
 
 The header field name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#name PodV1#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#name | PodV1#name}
 
 ---
 
@@ -9508,7 +9510,7 @@ public readonly value: string;
 
 The header field value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#value PodV1#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#value | PodV1#value}
 
 ---
 
@@ -9542,7 +9544,7 @@ Number or name of the port to access on the container.
 
 Number must be in the range 1 to 65535. Name must be an IANA_SVC_NAME.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#port PodV1#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#port | PodV1#port}
 
 ---
 
@@ -9575,7 +9577,7 @@ public readonly limits: {[ key: string ]: string};
 
 Describes the maximum amount of compute resources allowed. More info: https://kubernetes.io/docs/concepts/configuration/manage-resources-containers/.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#limits PodV1#limits}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#limits | PodV1#limits}
 
 ---
 
@@ -9591,7 +9593,7 @@ Requests describes the minimum amount of compute resources required.
 
 If Requests is omitted for a container, it defaults to Limits if that is explicitly specified, otherwise to an implementation-defined value. More info: https://kubernetes.io/docs/concepts/configuration/manage-compute-resources-container/
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#requests PodV1#requests}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#requests | PodV1#requests}
 
 ---
 
@@ -9633,7 +9635,7 @@ AllowPrivilegeEscalation controls whether a process can gain more privileges tha
 
 This bool directly controls if the no_new_privs flag will be set on the container process. AllowPrivilegeEscalation is true always when the container is: 1) run as Privileged 2) has CAP_SYS_ADMIN
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#allow_privilege_escalation PodV1#allow_privilege_escalation}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#allow_privilege_escalation | PodV1#allow_privilege_escalation}
 
 ---
 
@@ -9647,7 +9649,7 @@ public readonly capabilities: PodV1SpecInitContainerSecurityContextCapabilities;
 
 capabilities block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#capabilities PodV1#capabilities}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#capabilities | PodV1#capabilities}
 
 ---
 
@@ -9663,7 +9665,7 @@ Run container in privileged mode.
 
 Processes in privileged containers are essentially equivalent to root on the host. Defaults to false.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#privileged PodV1#privileged}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#privileged | PodV1#privileged}
 
 ---
 
@@ -9677,7 +9679,7 @@ public readonly readOnlyRootFilesystem: boolean | IResolvable;
 
 Whether this container has a read-only root filesystem. Default is false.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#read_only_root_filesystem PodV1#read_only_root_filesystem}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#read_only_root_filesystem | PodV1#read_only_root_filesystem}
 
 ---
 
@@ -9693,7 +9695,7 @@ The GID to run the entrypoint of the container process.
 
 Uses runtime default if unset. May also be set in PodSecurityContext. If set in both SecurityContext and PodSecurityContext, the value specified in SecurityContext takes precedence.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#run_as_group PodV1#run_as_group}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#run_as_group | PodV1#run_as_group}
 
 ---
 
@@ -9709,7 +9711,7 @@ Indicates that the container must run as a non-root user.
 
 If true, the Kubelet will validate the image at runtime to ensure that it does not run as UID 0 (root) and fail to start the container if it does. If unset or false, no such validation will be performed. May also be set in PodSecurityContext. If set in both SecurityContext and PodSecurityContext, the value specified in SecurityContext takes precedence.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#run_as_non_root PodV1#run_as_non_root}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#run_as_non_root | PodV1#run_as_non_root}
 
 ---
 
@@ -9725,7 +9727,7 @@ The UID to run the entrypoint of the container process.
 
 Defaults to user specified in image metadata if unspecified. May also be set in PodSecurityContext. If set in both SecurityContext and PodSecurityContext, the value specified in SecurityContext takes precedence.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#run_as_user PodV1#run_as_user}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#run_as_user | PodV1#run_as_user}
 
 ---
 
@@ -9739,7 +9741,7 @@ public readonly seccompProfile: PodV1SpecInitContainerSecurityContextSeccompProf
 
 seccomp_profile block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#seccomp_profile PodV1#seccomp_profile}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#seccomp_profile | PodV1#seccomp_profile}
 
 ---
 
@@ -9753,7 +9755,7 @@ public readonly seLinuxOptions: PodV1SpecInitContainerSecurityContextSeLinuxOpti
 
 se_linux_options block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#se_linux_options PodV1#se_linux_options}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#se_linux_options | PodV1#se_linux_options}
 
 ---
 
@@ -9786,7 +9788,7 @@ public readonly add: string[];
 
 Added capabilities.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#add PodV1#add}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#add | PodV1#add}
 
 ---
 
@@ -9800,7 +9802,7 @@ public readonly drop: string[];
 
 Removed capabilities.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#drop PodV1#drop}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#drop | PodV1#drop}
 
 ---
 
@@ -9835,7 +9837,7 @@ Localhost Profile indicates a profile defined in a file on the node should be us
 
 The profile must be preconfigured on the node to work.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#localhost_profile PodV1#localhost_profile}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#localhost_profile | PodV1#localhost_profile}
 
 ---
 
@@ -9849,7 +9851,7 @@ public readonly type: string;
 
 Type indicates which kind of seccomp profile will be applied. Valid options are: Localhost, RuntimeDefault, Unconfined.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#type PodV1#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#type | PodV1#type}
 
 ---
 
@@ -9884,7 +9886,7 @@ public readonly level: string;
 
 Level is SELinux level label that applies to the container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#level PodV1#level}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#level | PodV1#level}
 
 ---
 
@@ -9898,7 +9900,7 @@ public readonly role: string;
 
 Role is a SELinux role label that applies to the container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#role PodV1#role}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#role | PodV1#role}
 
 ---
 
@@ -9912,7 +9914,7 @@ public readonly type: string;
 
 Type is a SELinux type label that applies to the container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#type PodV1#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#type | PodV1#type}
 
 ---
 
@@ -9926,7 +9928,7 @@ public readonly user: string;
 
 User is a SELinux user label that applies to the container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#user PodV1#user}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#user | PodV1#user}
 
 ---
 
@@ -9966,7 +9968,7 @@ public readonly exec: PodV1SpecInitContainerStartupProbeExec;
 
 exec block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#exec PodV1#exec}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#exec | PodV1#exec}
 
 ---
 
@@ -9980,7 +9982,7 @@ public readonly failureThreshold: number;
 
 Minimum consecutive failures for the probe to be considered failed after having succeeded.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#failure_threshold PodV1#failure_threshold}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#failure_threshold | PodV1#failure_threshold}
 
 ---
 
@@ -9994,7 +9996,7 @@ public readonly grpc: IResolvable | PodV1SpecInitContainerStartupProbeGrpc[];
 
 grpc block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#grpc PodV1#grpc}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#grpc | PodV1#grpc}
 
 ---
 
@@ -10008,7 +10010,7 @@ public readonly httpGet: PodV1SpecInitContainerStartupProbeHttpGet;
 
 http_get block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#http_get PodV1#http_get}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#http_get | PodV1#http_get}
 
 ---
 
@@ -10022,7 +10024,7 @@ public readonly initialDelaySeconds: number;
 
 Number of seconds after the container has started before liveness probes are initiated. More info: https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/#container-probes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#initial_delay_seconds PodV1#initial_delay_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#initial_delay_seconds | PodV1#initial_delay_seconds}
 
 ---
 
@@ -10036,7 +10038,7 @@ public readonly periodSeconds: number;
 
 How often (in seconds) to perform the probe.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#period_seconds PodV1#period_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#period_seconds | PodV1#period_seconds}
 
 ---
 
@@ -10050,7 +10052,7 @@ public readonly successThreshold: number;
 
 Minimum consecutive successes for the probe to be considered successful after having failed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#success_threshold PodV1#success_threshold}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#success_threshold | PodV1#success_threshold}
 
 ---
 
@@ -10064,7 +10066,7 @@ public readonly tcpSocket: IResolvable | PodV1SpecInitContainerStartupProbeTcpSo
 
 tcp_socket block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#tcp_socket PodV1#tcp_socket}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#tcp_socket | PodV1#tcp_socket}
 
 ---
 
@@ -10078,7 +10080,7 @@ public readonly timeoutSeconds: number;
 
 Number of seconds after which the probe times out. More info: https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/#container-probes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#timeout_seconds PodV1#timeout_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#timeout_seconds | PodV1#timeout_seconds}
 
 ---
 
@@ -10112,7 +10114,7 @@ Command is the command line to execute inside the container, the working directo
 
 The command is simply exec'd, it is not run inside a shell, so traditional shell instructions. To use a shell, you need to explicitly call out to that shell. Exit status of 0 is treated as live/healthy and non-zero is unhealthy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#command PodV1#command}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#command | PodV1#command}
 
 ---
 
@@ -10145,7 +10147,7 @@ public readonly port: number;
 
 Number of the port to access on the container. Number must be in the range 1 to 65535.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#port PodV1#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#port | PodV1#port}
 
 ---
 
@@ -10159,7 +10161,7 @@ public readonly service: string;
 
 Name of the service to place in the gRPC HealthCheckRequest (see https://github.com/grpc/grpc/blob/master/doc/health-checking.md). If this is not specified, the default behavior is defined by gRPC.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#service PodV1#service}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#service | PodV1#service}
 
 ---
 
@@ -10195,7 +10197,7 @@ public readonly host: string;
 
 Host name to connect to, defaults to the pod IP. You probably want to set "Host" in httpHeaders instead.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#host PodV1#host}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#host | PodV1#host}
 
 ---
 
@@ -10209,7 +10211,7 @@ public readonly httpHeader: IResolvable | PodV1SpecInitContainerStartupProbeHttp
 
 http_header block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#http_header PodV1#http_header}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#http_header | PodV1#http_header}
 
 ---
 
@@ -10223,7 +10225,7 @@ public readonly path: string;
 
 Path to access on the HTTP server.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#path PodV1#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#path | PodV1#path}
 
 ---
 
@@ -10239,7 +10241,7 @@ Name or number of the port to access on the container.
 
 Number must be in the range 1 to 65535. Name must be an IANA_SVC_NAME.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#port PodV1#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#port | PodV1#port}
 
 ---
 
@@ -10253,7 +10255,7 @@ public readonly scheme: string;
 
 Scheme to use for connecting to the host.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#scheme PodV1#scheme}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#scheme | PodV1#scheme}
 
 ---
 
@@ -10286,7 +10288,7 @@ public readonly name: string;
 
 The header field name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#name PodV1#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#name | PodV1#name}
 
 ---
 
@@ -10300,7 +10302,7 @@ public readonly value: string;
 
 The header field value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#value PodV1#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#value | PodV1#value}
 
 ---
 
@@ -10334,7 +10336,7 @@ Number or name of the port to access on the container.
 
 Number must be in the range 1 to 65535. Name must be an IANA_SVC_NAME.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#port PodV1#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#port | PodV1#port}
 
 ---
 
@@ -10367,7 +10369,7 @@ public readonly devicePath: string;
 
 Path within the container at which the volume device should be attached. For example '/dev/xvda'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#device_path PodV1#device_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#device_path | PodV1#device_path}
 
 ---
 
@@ -10381,7 +10383,7 @@ public readonly name: string;
 
 This must match the Name of a PersistentVolumeClaim.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#name PodV1#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#name | PodV1#name}
 
 ---
 
@@ -10418,7 +10420,7 @@ public readonly mountPath: string;
 
 Path within the container at which the volume should be mounted. Must not contain ':'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#mount_path PodV1#mount_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#mount_path | PodV1#mount_path}
 
 ---
 
@@ -10432,7 +10434,7 @@ public readonly name: string;
 
 This must match the Name of a Volume.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#name PodV1#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#name | PodV1#name}
 
 ---
 
@@ -10448,7 +10450,7 @@ Mount propagation mode.
 
 mount_propagation determines how mounts are propagated from the host to container and the other way around. Valid values are None (default), HostToContainer and Bidirectional.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#mount_propagation PodV1#mount_propagation}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#mount_propagation | PodV1#mount_propagation}
 
 ---
 
@@ -10462,7 +10464,7 @@ public readonly readOnly: boolean | IResolvable;
 
 Mounted read-only if true, read-write otherwise (false or unspecified). Defaults to false.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#read_only PodV1#read_only}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#read_only | PodV1#read_only}
 
 ---
 
@@ -10476,7 +10478,7 @@ public readonly subPath: string;
 
 Path within the volume from which the container's volume should be mounted. Defaults to "" (volume's root).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#sub_path PodV1#sub_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#sub_path | PodV1#sub_path}
 
 ---
 
@@ -10490,7 +10492,7 @@ public readonly subPathExpr: string;
 
 Dynamic path within the volume from which the container's volume should be mounted. Defaults to "" (volume's root).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#sub_path_expr PodV1#sub_path_expr}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#sub_path_expr | PodV1#sub_path_expr}
 
 ---
 
@@ -10522,7 +10524,7 @@ public readonly name: string;
 
 Name is the name of the operating system. The currently supported values are linux and windows.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#name PodV1#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#name | PodV1#name}
 
 ---
 
@@ -10554,7 +10556,7 @@ public readonly conditionType: string;
 
 refers to a condition in the pod's condition list with matching type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#condition_type PodV1#condition_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#condition_type | PodV1#condition_type}
 
 ---
 
@@ -10597,7 +10599,7 @@ A special supplemental group that applies to all containers in a pod.
 
 Some volume types allow the Kubelet to change the ownership of that volume to be owned by the pod: 1. The owning GID will be the FSGroup 2. The setgid bit is set (new files created in the volume will be owned by FSGroup) 3. The permission bits are OR'd with rw-rw---- If unset, the Kubelet will not modify the ownership and permissions of any volume.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#fs_group PodV1#fs_group}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#fs_group | PodV1#fs_group}
 
 ---
 
@@ -10613,7 +10615,7 @@ fsGroupChangePolicy defines behavior of changing ownership and permission of the
 
 This field will only apply to volume types which support fsGroup based ownership(and permissions). It will have no effect on ephemeral volume types such as: secret, configmaps and emptydir.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#fs_group_change_policy PodV1#fs_group_change_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#fs_group_change_policy | PodV1#fs_group_change_policy}
 
 ---
 
@@ -10629,7 +10631,7 @@ The GID to run the entrypoint of the container process.
 
 Uses runtime default if unset. May also be set in SecurityContext. If set in both SecurityContext and PodSecurityContext, the value specified in SecurityContext takes precedence for that container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#run_as_group PodV1#run_as_group}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#run_as_group | PodV1#run_as_group}
 
 ---
 
@@ -10645,7 +10647,7 @@ Indicates that the container must run as a non-root user.
 
 If true, the Kubelet will validate the image at runtime to ensure that it does not run as UID 0 (root) and fail to start the container if it does. If unset or false, no such validation will be performed. May also be set in SecurityContext. If set in both SecurityContext and PodSecurityContext, the value specified in SecurityContext takes precedence.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#run_as_non_root PodV1#run_as_non_root}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#run_as_non_root | PodV1#run_as_non_root}
 
 ---
 
@@ -10661,7 +10663,7 @@ The UID to run the entrypoint of the container process.
 
 Defaults to user specified in image metadata if unspecified. May also be set in SecurityContext. If set in both SecurityContext and PodSecurityContext, the value specified in SecurityContext takes precedence for that container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#run_as_user PodV1#run_as_user}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#run_as_user | PodV1#run_as_user}
 
 ---
 
@@ -10675,7 +10677,7 @@ public readonly seccompProfile: PodV1SpecSecurityContextSeccompProfile;
 
 seccomp_profile block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#seccomp_profile PodV1#seccomp_profile}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#seccomp_profile | PodV1#seccomp_profile}
 
 ---
 
@@ -10689,7 +10691,7 @@ public readonly seLinuxOptions: PodV1SpecSecurityContextSeLinuxOptions;
 
 se_linux_options block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#se_linux_options PodV1#se_linux_options}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#se_linux_options | PodV1#se_linux_options}
 
 ---
 
@@ -10705,7 +10707,7 @@ A list of groups applied to the first process run in each container, in addition
 
 If unspecified, no groups will be added to any container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#supplemental_groups PodV1#supplemental_groups}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#supplemental_groups | PodV1#supplemental_groups}
 
 ---
 
@@ -10719,7 +10721,7 @@ public readonly sysctl: IResolvable | PodV1SpecSecurityContextSysctl[];
 
 sysctl block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#sysctl PodV1#sysctl}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#sysctl | PodV1#sysctl}
 
 ---
 
@@ -10733,7 +10735,7 @@ public readonly windowsOptions: PodV1SpecSecurityContextWindowsOptions;
 
 windows_options block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#windows_options PodV1#windows_options}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#windows_options | PodV1#windows_options}
 
 ---
 
@@ -10768,7 +10770,7 @@ Localhost Profile indicates a profile defined in a file on the node should be us
 
 The profile must be preconfigured on the node to work.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#localhost_profile PodV1#localhost_profile}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#localhost_profile | PodV1#localhost_profile}
 
 ---
 
@@ -10782,7 +10784,7 @@ public readonly type: string;
 
 Type indicates which kind of seccomp profile will be applied. Valid options are: Localhost, RuntimeDefault, Unconfined.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#type PodV1#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#type | PodV1#type}
 
 ---
 
@@ -10817,7 +10819,7 @@ public readonly level: string;
 
 Level is SELinux level label that applies to the container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#level PodV1#level}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#level | PodV1#level}
 
 ---
 
@@ -10831,7 +10833,7 @@ public readonly role: string;
 
 Role is a SELinux role label that applies to the container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#role PodV1#role}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#role | PodV1#role}
 
 ---
 
@@ -10845,7 +10847,7 @@ public readonly type: string;
 
 Type is a SELinux type label that applies to the container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#type PodV1#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#type | PodV1#type}
 
 ---
 
@@ -10859,7 +10861,7 @@ public readonly user: string;
 
 User is a SELinux user label that applies to the container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#user PodV1#user}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#user | PodV1#user}
 
 ---
 
@@ -10892,7 +10894,7 @@ public readonly name: string;
 
 Name of a property to set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#name PodV1#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#name | PodV1#name}
 
 ---
 
@@ -10906,7 +10908,7 @@ public readonly value: string;
 
 Value of a property to set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#value PodV1#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#value | PodV1#value}
 
 ---
 
@@ -10941,7 +10943,7 @@ public readonly gmsaCredentialSpec: string;
 
 GMSACredentialSpec is where the GMSA admission webhook inlines the contents of the GMSA credential spec named by the GMSACredentialSpecName field.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#gmsa_credential_spec PodV1#gmsa_credential_spec}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#gmsa_credential_spec | PodV1#gmsa_credential_spec}
 
 ---
 
@@ -10955,7 +10957,7 @@ public readonly gmsaCredentialSpecName: string;
 
 GMSACredentialSpecName is the name of the GMSA credential spec to use.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#gmsa_credential_spec_name PodV1#gmsa_credential_spec_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#gmsa_credential_spec_name | PodV1#gmsa_credential_spec_name}
 
 ---
 
@@ -10969,7 +10971,7 @@ public readonly hostProcess: boolean | IResolvable;
 
 HostProcess determines if a container should be run as a 'Host Process' container. Default value is false.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#host_process PodV1#host_process}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#host_process | PodV1#host_process}
 
 ---
 
@@ -10985,7 +10987,7 @@ The UserName in Windows to run the entrypoint of the container process.
 
 Defaults to the user specified in image metadata if unspecified. May also be set in PodSecurityContext. If set in both SecurityContext and PodSecurityContext, the value specified in SecurityContext takes precedence.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#run_as_username PodV1#run_as_username}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#run_as_username | PodV1#run_as_username}
 
 ---
 
@@ -11023,7 +11025,7 @@ Effect indicates the taint effect to match.
 
 Empty means match all taint effects. When specified, allowed values are NoSchedule, PreferNoSchedule and NoExecute.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#effect PodV1#effect}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#effect | PodV1#effect}
 
 ---
 
@@ -11039,7 +11041,7 @@ Key is the taint key that the toleration applies to.
 
 Empty means match all taint keys. If the key is empty, operator must be Exists; this combination means to match all values and all keys.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#key PodV1#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#key | PodV1#key}
 
 ---
 
@@ -11055,7 +11057,7 @@ Operator represents a key's relationship to the value.
 
 Valid operators are Exists and Equal. Defaults to Equal. Exists is equivalent to wildcard for value, so that a pod can tolerate all taints of a particular category.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#operator PodV1#operator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#operator | PodV1#operator}
 
 ---
 
@@ -11071,7 +11073,7 @@ TolerationSeconds represents the period of time the toleration (which must be of
 
 By default, it is not set, which means tolerate the taint forever (do not evict). Zero and negative values will be treated as 0 (evict immediately) by the system.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#toleration_seconds PodV1#toleration_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#toleration_seconds | PodV1#toleration_seconds}
 
 ---
 
@@ -11087,7 +11089,7 @@ Value is the taint value the toleration matches to.
 
 If the operator is Exists, the value should be empty, otherwise just a regular string.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#value PodV1#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#value | PodV1#value}
 
 ---
 
@@ -11126,7 +11128,7 @@ public readonly labelSelector: IResolvable | PodV1SpecTopologySpreadConstraintLa
 
 label_selector block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#label_selector PodV1#label_selector}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#label_selector | PodV1#label_selector}
 
 ---
 
@@ -11140,7 +11142,7 @@ public readonly matchLabelKeys: string[];
 
 is a set of pod label keys to select the pods over which spreading will be calculated.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#match_label_keys PodV1#match_label_keys}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#match_label_keys | PodV1#match_label_keys}
 
 ---
 
@@ -11154,7 +11156,7 @@ public readonly maxSkew: number;
 
 describes the degree to which pods may be unevenly distributed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#max_skew PodV1#max_skew}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#max_skew | PodV1#max_skew}
 
 ---
 
@@ -11168,7 +11170,7 @@ public readonly minDomains: number;
 
 indicates a minimum number of eligible domains.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#min_domains PodV1#min_domains}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#min_domains | PodV1#min_domains}
 
 ---
 
@@ -11182,7 +11184,7 @@ public readonly nodeAffinityPolicy: string;
 
 indicates how we will treat Pod's nodeAffinity/nodeSelector when calculating pod topology spread skew.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#node_affinity_policy PodV1#node_affinity_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#node_affinity_policy | PodV1#node_affinity_policy}
 
 ---
 
@@ -11196,7 +11198,7 @@ public readonly nodeTaintsPolicy: string;
 
 indicates how we will treat node taints when calculating pod topology spread skew.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#node_taints_policy PodV1#node_taints_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#node_taints_policy | PodV1#node_taints_policy}
 
 ---
 
@@ -11212,7 +11214,7 @@ the key of node labels.
 
 Nodes that have a label with this key and identical values are considered to be in the same topology.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#topology_key PodV1#topology_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#topology_key | PodV1#topology_key}
 
 ---
 
@@ -11226,7 +11228,7 @@ public readonly whenUnsatisfiable: string;
 
 indicates how to deal with a pod if it doesn't satisfy the spread constraint.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#when_unsatisfiable PodV1#when_unsatisfiable}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#when_unsatisfiable | PodV1#when_unsatisfiable}
 
 ---
 
@@ -11259,7 +11261,7 @@ public readonly matchExpressions: IResolvable | PodV1SpecTopologySpreadConstrain
 
 match_expressions block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#match_expressions PodV1#match_expressions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#match_expressions | PodV1#match_expressions}
 
 ---
 
@@ -11275,7 +11277,7 @@ A map of {key,value} pairs.
 
 A single {key,value} in the matchLabels map is equivalent to an element of `match_expressions`, whose key field is "key", the operator is "In", and the values array contains only "value". The requirements are ANDed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#match_labels PodV1#match_labels}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#match_labels | PodV1#match_labels}
 
 ---
 
@@ -11309,7 +11311,7 @@ public readonly key: string;
 
 The label key that the selector applies to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#key PodV1#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#key | PodV1#key}
 
 ---
 
@@ -11323,7 +11325,7 @@ public readonly operator: string;
 
 A key's relationship to a set of values. Valid operators ard `In`, `NotIn`, `Exists` and `DoesNotExist`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#operator PodV1#operator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#operator | PodV1#operator}
 
 ---
 
@@ -11339,7 +11341,7 @@ An array of string values.
 
 If the operator is `In` or `NotIn`, the values array must be non-empty. If the operator is `Exists` or `DoesNotExist`, the values array must be empty. This array is replaced during a strategic merge patch.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#values PodV1#values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#values | PodV1#values}
 
 ---
 
@@ -11398,7 +11400,7 @@ public readonly awsElasticBlockStore: PodV1SpecVolumeAwsElasticBlockStore;
 
 aws_elastic_block_store block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#aws_elastic_block_store PodV1#aws_elastic_block_store}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#aws_elastic_block_store | PodV1#aws_elastic_block_store}
 
 ---
 
@@ -11412,7 +11414,7 @@ public readonly azureDisk: PodV1SpecVolumeAzureDisk;
 
 azure_disk block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#azure_disk PodV1#azure_disk}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#azure_disk | PodV1#azure_disk}
 
 ---
 
@@ -11426,7 +11428,7 @@ public readonly azureFile: PodV1SpecVolumeAzureFile;
 
 azure_file block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#azure_file PodV1#azure_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#azure_file | PodV1#azure_file}
 
 ---
 
@@ -11440,7 +11442,7 @@ public readonly cephFs: PodV1SpecVolumeCephFs;
 
 ceph_fs block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#ceph_fs PodV1#ceph_fs}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#ceph_fs | PodV1#ceph_fs}
 
 ---
 
@@ -11454,7 +11456,7 @@ public readonly cinder: PodV1SpecVolumeCinder;
 
 cinder block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#cinder PodV1#cinder}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#cinder | PodV1#cinder}
 
 ---
 
@@ -11468,7 +11470,7 @@ public readonly configMap: PodV1SpecVolumeConfigMap;
 
 config_map block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#config_map PodV1#config_map}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#config_map | PodV1#config_map}
 
 ---
 
@@ -11482,7 +11484,7 @@ public readonly csi: PodV1SpecVolumeCsi;
 
 csi block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#csi PodV1#csi}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#csi | PodV1#csi}
 
 ---
 
@@ -11496,7 +11498,7 @@ public readonly downwardApi: PodV1SpecVolumeDownwardApi;
 
 downward_api block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#downward_api PodV1#downward_api}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#downward_api | PodV1#downward_api}
 
 ---
 
@@ -11510,7 +11512,7 @@ public readonly emptyDir: PodV1SpecVolumeEmptyDir;
 
 empty_dir block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#empty_dir PodV1#empty_dir}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#empty_dir | PodV1#empty_dir}
 
 ---
 
@@ -11524,7 +11526,7 @@ public readonly ephemeral: PodV1SpecVolumeEphemeral;
 
 ephemeral block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#ephemeral PodV1#ephemeral}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#ephemeral | PodV1#ephemeral}
 
 ---
 
@@ -11538,7 +11540,7 @@ public readonly fc: PodV1SpecVolumeFc;
 
 fc block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#fc PodV1#fc}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#fc | PodV1#fc}
 
 ---
 
@@ -11552,7 +11554,7 @@ public readonly flexVolume: PodV1SpecVolumeFlexVolume;
 
 flex_volume block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#flex_volume PodV1#flex_volume}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#flex_volume | PodV1#flex_volume}
 
 ---
 
@@ -11566,7 +11568,7 @@ public readonly flocker: PodV1SpecVolumeFlocker;
 
 flocker block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#flocker PodV1#flocker}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#flocker | PodV1#flocker}
 
 ---
 
@@ -11580,7 +11582,7 @@ public readonly gcePersistentDisk: PodV1SpecVolumeGcePersistentDisk;
 
 gce_persistent_disk block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#gce_persistent_disk PodV1#gce_persistent_disk}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#gce_persistent_disk | PodV1#gce_persistent_disk}
 
 ---
 
@@ -11594,7 +11596,7 @@ public readonly gitRepo: PodV1SpecVolumeGitRepo;
 
 git_repo block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#git_repo PodV1#git_repo}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#git_repo | PodV1#git_repo}
 
 ---
 
@@ -11608,7 +11610,7 @@ public readonly glusterfs: PodV1SpecVolumeGlusterfs;
 
 glusterfs block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#glusterfs PodV1#glusterfs}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#glusterfs | PodV1#glusterfs}
 
 ---
 
@@ -11622,7 +11624,7 @@ public readonly hostPath: PodV1SpecVolumeHostPath;
 
 host_path block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#host_path PodV1#host_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#host_path | PodV1#host_path}
 
 ---
 
@@ -11636,7 +11638,7 @@ public readonly iscsi: PodV1SpecVolumeIscsi;
 
 iscsi block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#iscsi PodV1#iscsi}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#iscsi | PodV1#iscsi}
 
 ---
 
@@ -11650,7 +11652,7 @@ public readonly local: PodV1SpecVolumeLocal;
 
 local block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#local PodV1#local}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#local | PodV1#local}
 
 ---
 
@@ -11664,7 +11666,7 @@ public readonly name: string;
 
 Volume's name. Must be a DNS_LABEL and unique within the pod. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#name PodV1#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#name | PodV1#name}
 
 ---
 
@@ -11678,7 +11680,7 @@ public readonly nfs: PodV1SpecVolumeNfs;
 
 nfs block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#nfs PodV1#nfs}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#nfs | PodV1#nfs}
 
 ---
 
@@ -11692,7 +11694,7 @@ public readonly persistentVolumeClaim: PodV1SpecVolumePersistentVolumeClaim;
 
 persistent_volume_claim block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#persistent_volume_claim PodV1#persistent_volume_claim}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#persistent_volume_claim | PodV1#persistent_volume_claim}
 
 ---
 
@@ -11706,7 +11708,7 @@ public readonly photonPersistentDisk: PodV1SpecVolumePhotonPersistentDisk;
 
 photon_persistent_disk block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#photon_persistent_disk PodV1#photon_persistent_disk}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#photon_persistent_disk | PodV1#photon_persistent_disk}
 
 ---
 
@@ -11720,7 +11722,7 @@ public readonly projected: IResolvable | PodV1SpecVolumeProjected[];
 
 projected block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#projected PodV1#projected}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#projected | PodV1#projected}
 
 ---
 
@@ -11734,7 +11736,7 @@ public readonly quobyte: PodV1SpecVolumeQuobyte;
 
 quobyte block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#quobyte PodV1#quobyte}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#quobyte | PodV1#quobyte}
 
 ---
 
@@ -11748,7 +11750,7 @@ public readonly rbd: PodV1SpecVolumeRbd;
 
 rbd block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#rbd PodV1#rbd}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#rbd | PodV1#rbd}
 
 ---
 
@@ -11762,7 +11764,7 @@ public readonly secret: PodV1SpecVolumeSecret;
 
 secret block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#secret PodV1#secret}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#secret | PodV1#secret}
 
 ---
 
@@ -11776,7 +11778,7 @@ public readonly vsphereVolume: PodV1SpecVolumeVsphereVolume;
 
 vsphere_volume block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#vsphere_volume PodV1#vsphere_volume}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#vsphere_volume | PodV1#vsphere_volume}
 
 ---
 
@@ -11811,7 +11813,7 @@ public readonly volumeId: string;
 
 Unique ID of the persistent disk resource in AWS (Amazon EBS volume). More info: https://kubernetes.io/docs/concepts/storage/volumes#awselasticblockstore.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#volume_id PodV1#volume_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#volume_id | PodV1#volume_id}
 
 ---
 
@@ -11827,7 +11829,7 @@ Filesystem type of the volume that you want to mount.
 
 Tip: Ensure that the filesystem type is supported by the host operating system. Examples: "ext4", "xfs", "ntfs". Implicitly inferred to be "ext4" if unspecified. More info: https://kubernetes.io/docs/concepts/storage/volumes#awselasticblockstore
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#fs_type PodV1#fs_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#fs_type | PodV1#fs_type}
 
 ---
 
@@ -11843,7 +11845,7 @@ The partition in the volume that you want to mount.
 
 If omitted, the default is to mount by volume name. Examples: For volume /dev/sda1, you specify the partition as "1". Similarly, the volume partition for /dev/sda is "0" (or you can leave the property empty).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#partition PodV1#partition}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#partition | PodV1#partition}
 
 ---
 
@@ -11857,7 +11859,7 @@ public readonly readOnly: boolean | IResolvable;
 
 Whether to set the read-only property in VolumeMounts to "true". If omitted, the default is "false". More info: https://kubernetes.io/docs/concepts/storage/volumes#awselasticblockstore.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#read_only PodV1#read_only}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#read_only | PodV1#read_only}
 
 ---
 
@@ -11894,7 +11896,7 @@ public readonly cachingMode: string;
 
 Host Caching mode: None, Read Only, Read Write.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#caching_mode PodV1#caching_mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#caching_mode | PodV1#caching_mode}
 
 ---
 
@@ -11908,7 +11910,7 @@ public readonly dataDiskUri: string;
 
 The URI the data disk in the blob storage.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#data_disk_uri PodV1#data_disk_uri}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#data_disk_uri | PodV1#data_disk_uri}
 
 ---
 
@@ -11922,7 +11924,7 @@ public readonly diskName: string;
 
 The Name of the data disk in the blob storage.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#disk_name PodV1#disk_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#disk_name | PodV1#disk_name}
 
 ---
 
@@ -11938,7 +11940,7 @@ Filesystem type to mount.
 
 Must be a filesystem type supported by the host operating system. Ex. "ext4", "xfs", "ntfs". Implicitly inferred to be "ext4" if unspecified.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#fs_type PodV1#fs_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#fs_type | PodV1#fs_type}
 
 ---
 
@@ -11952,7 +11954,7 @@ public readonly kind: string;
 
 The type for the data disk. Expected values: Shared, Dedicated, Managed. Defaults to Shared.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#kind PodV1#kind}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#kind | PodV1#kind}
 
 ---
 
@@ -11966,7 +11968,7 @@ public readonly readOnly: boolean | IResolvable;
 
 Whether to force the read-only setting in VolumeMounts. Defaults to false (read/write).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#read_only PodV1#read_only}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#read_only | PodV1#read_only}
 
 ---
 
@@ -12001,7 +12003,7 @@ public readonly secretName: string;
 
 The name of secret that contains Azure Storage Account Name and Key.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#secret_name PodV1#secret_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#secret_name | PodV1#secret_name}
 
 ---
 
@@ -12015,7 +12017,7 @@ public readonly shareName: string;
 
 Share Name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#share_name PodV1#share_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#share_name | PodV1#share_name}
 
 ---
 
@@ -12029,7 +12031,7 @@ public readonly readOnly: boolean | IResolvable;
 
 Whether to force the read-only setting in VolumeMounts. Defaults to false (read/write).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#read_only PodV1#read_only}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#read_only | PodV1#read_only}
 
 ---
 
@@ -12045,7 +12047,7 @@ The namespace of the secret that contains Azure Storage Account Name and Key.
 
 For Kubernetes up to 1.18.x the default is the same as the Pod. For Kubernetes 1.19.x and later the default is "default" namespace.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#secret_namespace PodV1#secret_namespace}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#secret_namespace | PodV1#secret_namespace}
 
 ---
 
@@ -12082,7 +12084,7 @@ public readonly monitors: string[];
 
 Monitors is a collection of Ceph monitors. More info: https://examples.k8s.io/volumes/cephfs/README.md#how-to-use-it.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#monitors PodV1#monitors}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#monitors | PodV1#monitors}
 
 ---
 
@@ -12096,7 +12098,7 @@ public readonly path: string;
 
 Used as the mounted root, rather than the full Ceph tree, default is /.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#path PodV1#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#path | PodV1#path}
 
 ---
 
@@ -12110,7 +12112,7 @@ public readonly readOnly: boolean | IResolvable;
 
 Whether to force the read-only setting in VolumeMounts. Defaults to `false` (read/write). More info: https://examples.k8s.io/volumes/cephfs/README.md#how-to-use-it.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#read_only PodV1#read_only}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#read_only | PodV1#read_only}
 
 ---
 
@@ -12124,7 +12126,7 @@ public readonly secretFile: string;
 
 The path to key ring for User, default is `/etc/ceph/user.secret`. More info: https://examples.k8s.io/volumes/cephfs/README.md#how-to-use-it.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#secret_file PodV1#secret_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#secret_file | PodV1#secret_file}
 
 ---
 
@@ -12138,7 +12140,7 @@ public readonly secretRef: PodV1SpecVolumeCephFsSecretRef;
 
 secret_ref block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#secret_ref PodV1#secret_ref}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#secret_ref | PodV1#secret_ref}
 
 ---
 
@@ -12152,7 +12154,7 @@ public readonly user: string;
 
 User is the rados user name, default is admin. More info: https://examples.k8s.io/volumes/cephfs/README.md#how-to-use-it.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#user PodV1#user}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#user | PodV1#user}
 
 ---
 
@@ -12185,7 +12187,7 @@ public readonly name: string;
 
 Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#name PodV1#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#name | PodV1#name}
 
 ---
 
@@ -12199,7 +12201,7 @@ public readonly namespace: string;
 
 Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#namespace PodV1#namespace}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#namespace | PodV1#namespace}
 
 ---
 
@@ -12233,7 +12235,7 @@ public readonly volumeId: string;
 
 Volume ID used to identify the volume in Cinder. More info: https://examples.k8s.io/mysql-cinder-pd/README.md.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#volume_id PodV1#volume_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#volume_id | PodV1#volume_id}
 
 ---
 
@@ -12249,7 +12251,7 @@ Filesystem type to mount.
 
 Must be a filesystem type supported by the host operating system. Examples: "ext4", "xfs", "ntfs". Implicitly inferred to be "ext4" if unspecified. More info: https://examples.k8s.io/mysql-cinder-pd/README.md
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#fs_type PodV1#fs_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#fs_type | PodV1#fs_type}
 
 ---
 
@@ -12263,7 +12265,7 @@ public readonly readOnly: boolean | IResolvable;
 
 Whether to force the read-only setting in VolumeMounts. Defaults to false (read/write). More info: https://examples.k8s.io/mysql-cinder-pd/README.md.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#read_only PodV1#read_only}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#read_only | PodV1#read_only}
 
 ---
 
@@ -12300,7 +12302,7 @@ Optional: mode bits to use on created files by default.
 
 Must be a value between 0 and 0777. Defaults to 0644. Directories within the path are not affected by this setting. This might be in conflict with other options that affect the file mode, like fsGroup, and the result can be other mode bits set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#default_mode PodV1#default_mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#default_mode | PodV1#default_mode}
 
 ---
 
@@ -12314,7 +12316,7 @@ public readonly items: IResolvable | PodV1SpecVolumeConfigMapItems[];
 
 items block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#items PodV1#items}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#items | PodV1#items}
 
 ---
 
@@ -12328,7 +12330,7 @@ public readonly name: string;
 
 Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#name PodV1#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#name | PodV1#name}
 
 ---
 
@@ -12342,7 +12344,7 @@ public readonly optional: boolean | IResolvable;
 
 Optional: Specify whether the ConfigMap or its keys must be defined.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#optional PodV1#optional}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#optional | PodV1#optional}
 
 ---
 
@@ -12376,7 +12378,7 @@ public readonly key: string;
 
 The key to project.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#key PodV1#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#key | PodV1#key}
 
 ---
 
@@ -12392,7 +12394,7 @@ Optional: mode bits to use on this file, must be a value between 0 and 0777.
 
 If not specified, the volume defaultMode will be used. This might be in conflict with other options that affect the file mode, like fsGroup, and the result can be other mode bits set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#mode PodV1#mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#mode | PodV1#mode}
 
 ---
 
@@ -12408,7 +12410,7 @@ The relative path of the file to map the key to.
 
 May not be an absolute path. May not contain the path element '..'. May not start with the string '..'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#path PodV1#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#path | PodV1#path}
 
 ---
 
@@ -12444,7 +12446,7 @@ public readonly driver: string;
 
 the name of the volume driver to use. More info: https://kubernetes.io/docs/concepts/storage/volumes/#csi.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#driver PodV1#driver}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#driver | PodV1#driver}
 
 ---
 
@@ -12460,7 +12462,7 @@ Filesystem type to mount.
 
 Must be a filesystem type supported by the host operating system. Ex. "ext4", "xfs", "ntfs". Implicitly inferred to be "ext4" if unspecified.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#fs_type PodV1#fs_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#fs_type | PodV1#fs_type}
 
 ---
 
@@ -12474,7 +12476,7 @@ public readonly nodePublishSecretRef: PodV1SpecVolumeCsiNodePublishSecretRef;
 
 node_publish_secret_ref block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#node_publish_secret_ref PodV1#node_publish_secret_ref}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#node_publish_secret_ref | PodV1#node_publish_secret_ref}
 
 ---
 
@@ -12488,7 +12490,7 @@ public readonly readOnly: boolean | IResolvable;
 
 Whether to set the read-only property in VolumeMounts to "true". If omitted, the default is "false". More info: https://kubernetes.io/docs/concepts/storage/volumes#csi.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#read_only PodV1#read_only}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#read_only | PodV1#read_only}
 
 ---
 
@@ -12502,7 +12504,7 @@ public readonly volumeAttributes: {[ key: string ]: string};
 
 Attributes of the volume to publish.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#volume_attributes PodV1#volume_attributes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#volume_attributes | PodV1#volume_attributes}
 
 ---
 
@@ -12534,7 +12536,7 @@ public readonly name: string;
 
 Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#name PodV1#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#name | PodV1#name}
 
 ---
 
@@ -12569,7 +12571,7 @@ Optional: mode bits to use on created files by default.
 
 Must be a value between 0 and 0777. Defaults to 0644. Directories within the path are not affected by this setting. This might be in conflict with other options that affect the file mode, like fsGroup, and the result can be other mode bits set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#default_mode PodV1#default_mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#default_mode | PodV1#default_mode}
 
 ---
 
@@ -12583,7 +12585,7 @@ public readonly items: IResolvable | PodV1SpecVolumeDownwardApiItems[];
 
 items block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#items PodV1#items}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#items | PodV1#items}
 
 ---
 
@@ -12618,7 +12620,7 @@ public readonly fieldRef: PodV1SpecVolumeDownwardApiItemsFieldRef;
 
 field_ref block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#field_ref PodV1#field_ref}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#field_ref | PodV1#field_ref}
 
 ---
 
@@ -12634,7 +12636,7 @@ Path is the relative path name of the file to be created.
 
 Must not be absolute or contain the '..' path. Must be utf-8 encoded. The first item of the relative path must not start with '..'
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#path PodV1#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#path | PodV1#path}
 
 ---
 
@@ -12650,7 +12652,7 @@ Optional: mode bits to use on this file, must be a value between 0 and 0777.
 
 If not specified, the volume defaultMode will be used. This might be in conflict with other options that affect the file mode, like fsGroup, and the result can be other mode bits set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#mode PodV1#mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#mode | PodV1#mode}
 
 ---
 
@@ -12664,7 +12666,7 @@ public readonly resourceFieldRef: PodV1SpecVolumeDownwardApiItemsResourceFieldRe
 
 resource_field_ref block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#resource_field_ref PodV1#resource_field_ref}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#resource_field_ref | PodV1#resource_field_ref}
 
 ---
 
@@ -12697,7 +12699,7 @@ public readonly apiVersion: string;
 
 Version of the schema the FieldPath is written in terms of, defaults to "v1".
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#api_version PodV1#api_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#api_version | PodV1#api_version}
 
 ---
 
@@ -12711,7 +12713,7 @@ public readonly fieldPath: string;
 
 Path of the field to select in the specified API version.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#field_path PodV1#field_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#field_path | PodV1#field_path}
 
 ---
 
@@ -12729,9 +12731,9 @@ const podV1SpecVolumeDownwardApiItemsResourceFieldRef: podV1.PodV1SpecVolumeDown
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-kubernetes.podV1.PodV1SpecVolumeDownwardApiItemsResourceFieldRef.property.containerName">containerName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#container_name PodV1#container_name}. |
+| <code><a href="#@cdktn/provider-kubernetes.podV1.PodV1SpecVolumeDownwardApiItemsResourceFieldRef.property.containerName">containerName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#container_name \| PodV1#container_name}. |
 | <code><a href="#@cdktn/provider-kubernetes.podV1.PodV1SpecVolumeDownwardApiItemsResourceFieldRef.property.resource">resource</a></code> | <code>string</code> | Resource to select. |
-| <code><a href="#@cdktn/provider-kubernetes.podV1.PodV1SpecVolumeDownwardApiItemsResourceFieldRef.property.divisor">divisor</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#divisor PodV1#divisor}. |
+| <code><a href="#@cdktn/provider-kubernetes.podV1.PodV1SpecVolumeDownwardApiItemsResourceFieldRef.property.divisor">divisor</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#divisor \| PodV1#divisor}. |
 
 ---
 
@@ -12743,7 +12745,7 @@ public readonly containerName: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#container_name PodV1#container_name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#container_name | PodV1#container_name}.
 
 ---
 
@@ -12757,7 +12759,7 @@ public readonly resource: string;
 
 Resource to select.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#resource PodV1#resource}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#resource | PodV1#resource}
 
 ---
 
@@ -12769,7 +12771,7 @@ public readonly divisor: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#divisor PodV1#divisor}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#divisor | PodV1#divisor}.
 
 ---
 
@@ -12804,7 +12806,7 @@ What type of storage medium should back this directory.
 
 The default is "" which means to use the node's default medium. Must be one of ["" "Memory" "HugePages" "HugePages-2Mi" "HugePages-1Gi"]. More info: https://kubernetes.io/docs/concepts/storage/volumes#emptydir
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#medium PodV1#medium}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#medium | PodV1#medium}
 
 ---
 
@@ -12818,7 +12820,7 @@ public readonly sizeLimit: string;
 
 Total amount of local storage required for this EmptyDir volume.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#size_limit PodV1#size_limit}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#size_limit | PodV1#size_limit}
 
 ---
 
@@ -12850,7 +12852,7 @@ public readonly volumeClaimTemplate: PodV1SpecVolumeEphemeralVolumeClaimTemplate
 
 volume_claim_template block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#volume_claim_template PodV1#volume_claim_template}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#volume_claim_template | PodV1#volume_claim_template}
 
 ---
 
@@ -12883,7 +12885,7 @@ public readonly spec: PodV1SpecVolumeEphemeralVolumeClaimTemplateSpec;
 
 spec block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#spec PodV1#spec}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#spec | PodV1#spec}
 
 ---
 
@@ -12897,7 +12899,7 @@ public readonly metadata: PodV1SpecVolumeEphemeralVolumeClaimTemplateMetadata;
 
 metadata block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#metadata PodV1#metadata}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#metadata | PodV1#metadata}
 
 ---
 
@@ -12932,7 +12934,7 @@ An unstructured key value map stored with the persistent volume claim that may b
 
 More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/annotations/
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#annotations PodV1#annotations}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#annotations | PodV1#annotations}
 
 ---
 
@@ -12948,7 +12950,7 @@ Map of string keys and values that can be used to organize and categorize (scope
 
 May match selectors of replication controllers and services. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/labels/
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#labels PodV1#labels}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#labels | PodV1#labels}
 
 ---
 
@@ -12985,7 +12987,7 @@ public readonly accessModes: string[];
 
 A set of the desired access modes the volume should have. More info: https://kubernetes.io/docs/concepts/storage/persistent-volumes#access-modes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#access_modes PodV1#access_modes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#access_modes | PodV1#access_modes}
 
 ---
 
@@ -12999,7 +13001,7 @@ public readonly resources: PodV1SpecVolumeEphemeralVolumeClaimTemplateSpecResour
 
 resources block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#resources PodV1#resources}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#resources | PodV1#resources}
 
 ---
 
@@ -13013,7 +13015,7 @@ public readonly selector: PodV1SpecVolumeEphemeralVolumeClaimTemplateSpecSelecto
 
 selector block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#selector PodV1#selector}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#selector | PodV1#selector}
 
 ---
 
@@ -13027,7 +13029,7 @@ public readonly storageClassName: string;
 
 Name of the storage class requested by the claim.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#storage_class_name PodV1#storage_class_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#storage_class_name | PodV1#storage_class_name}
 
 ---
 
@@ -13041,7 +13043,7 @@ public readonly volumeMode: string;
 
 Defines what type of volume is required by the claim.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#volume_mode PodV1#volume_mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#volume_mode | PodV1#volume_mode}
 
 ---
 
@@ -13055,7 +13057,7 @@ public readonly volumeName: string;
 
 The binding reference to the PersistentVolume backing this claim.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#volume_name PodV1#volume_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#volume_name | PodV1#volume_name}
 
 ---
 
@@ -13088,7 +13090,7 @@ public readonly limits: {[ key: string ]: string};
 
 Map describing the maximum amount of compute resources allowed. More info: https://kubernetes.io/docs/concepts/configuration/manage-resources-containers/.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#limits PodV1#limits}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#limits | PodV1#limits}
 
 ---
 
@@ -13104,7 +13106,7 @@ Map describing the minimum amount of compute resources required.
 
 If this is omitted for a container, it defaults to `limits` if that is explicitly specified, otherwise to an implementation-defined value. More info: https://kubernetes.io/docs/concepts/configuration/manage-resources-containers/
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#requests PodV1#requests}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#requests | PodV1#requests}
 
 ---
 
@@ -13137,7 +13139,7 @@ public readonly matchExpressions: IResolvable | PodV1SpecVolumeEphemeralVolumeCl
 
 match_expressions block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#match_expressions PodV1#match_expressions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#match_expressions | PodV1#match_expressions}
 
 ---
 
@@ -13153,7 +13155,7 @@ A map of {key,value} pairs.
 
 A single {key,value} in the matchLabels map is equivalent to an element of `match_expressions`, whose key field is "key", the operator is "In", and the values array contains only "value". The requirements are ANDed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#match_labels PodV1#match_labels}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#match_labels | PodV1#match_labels}
 
 ---
 
@@ -13187,7 +13189,7 @@ public readonly key: string;
 
 The label key that the selector applies to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#key PodV1#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#key | PodV1#key}
 
 ---
 
@@ -13201,7 +13203,7 @@ public readonly operator: string;
 
 A key's relationship to a set of values. Valid operators ard `In`, `NotIn`, `Exists` and `DoesNotExist`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#operator PodV1#operator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#operator | PodV1#operator}
 
 ---
 
@@ -13217,7 +13219,7 @@ An array of string values.
 
 If the operator is `In` or `NotIn`, the values array must be non-empty. If the operator is `Exists` or `DoesNotExist`, the values array must be empty. This array is replaced during a strategic merge patch.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#values PodV1#values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#values | PodV1#values}
 
 ---
 
@@ -13252,7 +13254,7 @@ public readonly lun: number;
 
 FC target lun number.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#lun PodV1#lun}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#lun | PodV1#lun}
 
 ---
 
@@ -13266,7 +13268,7 @@ public readonly targetWwNs: string[];
 
 FC target worldwide names (WWNs).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#target_ww_ns PodV1#target_ww_ns}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#target_ww_ns | PodV1#target_ww_ns}
 
 ---
 
@@ -13282,7 +13284,7 @@ Filesystem type to mount.
 
 Must be a filesystem type supported by the host operating system. Ex. "ext4", "xfs", "ntfs". Implicitly inferred to be "ext4" if unspecified.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#fs_type PodV1#fs_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#fs_type | PodV1#fs_type}
 
 ---
 
@@ -13296,7 +13298,7 @@ public readonly readOnly: boolean | IResolvable;
 
 Whether to force the read-only setting in VolumeMounts. Defaults to false (read/write).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#read_only PodV1#read_only}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#read_only | PodV1#read_only}
 
 ---
 
@@ -13332,7 +13334,7 @@ public readonly driver: string;
 
 Driver is the name of the driver to use for this volume.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#driver PodV1#driver}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#driver | PodV1#driver}
 
 ---
 
@@ -13348,7 +13350,7 @@ Filesystem type to mount.
 
 Must be a filesystem type supported by the host operating system. Ex. "ext4", "xfs", "ntfs". The default filesystem depends on FlexVolume script.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#fs_type PodV1#fs_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#fs_type | PodV1#fs_type}
 
 ---
 
@@ -13362,7 +13364,7 @@ public readonly options: {[ key: string ]: string};
 
 Extra command options if any.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#options PodV1#options}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#options | PodV1#options}
 
 ---
 
@@ -13376,7 +13378,7 @@ public readonly readOnly: boolean | IResolvable;
 
 Whether to force the ReadOnly setting in VolumeMounts. Defaults to false (read/write).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#read_only PodV1#read_only}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#read_only | PodV1#read_only}
 
 ---
 
@@ -13390,7 +13392,7 @@ public readonly secretRef: PodV1SpecVolumeFlexVolumeSecretRef;
 
 secret_ref block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#secret_ref PodV1#secret_ref}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#secret_ref | PodV1#secret_ref}
 
 ---
 
@@ -13423,7 +13425,7 @@ public readonly name: string;
 
 Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#name PodV1#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#name | PodV1#name}
 
 ---
 
@@ -13437,7 +13439,7 @@ public readonly namespace: string;
 
 Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#namespace PodV1#namespace}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#namespace | PodV1#namespace}
 
 ---
 
@@ -13470,7 +13472,7 @@ public readonly datasetName: string;
 
 Name of the dataset stored as metadata -> name on the dataset for Flocker should be considered as deprecated.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#dataset_name PodV1#dataset_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#dataset_name | PodV1#dataset_name}
 
 ---
 
@@ -13484,7 +13486,7 @@ public readonly datasetUuid: string;
 
 UUID of the dataset. This is unique identifier of a Flocker dataset.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#dataset_uuid PodV1#dataset_uuid}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#dataset_uuid | PodV1#dataset_uuid}
 
 ---
 
@@ -13519,7 +13521,7 @@ public readonly pdName: string;
 
 Unique name of the PD resource in GCE. Used to identify the disk in GCE. More info: https://kubernetes.io/docs/concepts/storage/volumes#gcepersistentdisk.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#pd_name PodV1#pd_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#pd_name | PodV1#pd_name}
 
 ---
 
@@ -13535,7 +13537,7 @@ Filesystem type of the volume that you want to mount.
 
 Tip: Ensure that the filesystem type is supported by the host operating system. Examples: "ext4", "xfs", "ntfs". Implicitly inferred to be "ext4" if unspecified. More info: https://kubernetes.io/docs/concepts/storage/volumes#gcepersistentdisk
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#fs_type PodV1#fs_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#fs_type | PodV1#fs_type}
 
 ---
 
@@ -13551,7 +13553,7 @@ The partition in the volume that you want to mount.
 
 If omitted, the default is to mount by volume name. Examples: For volume /dev/sda1, you specify the partition as "1". Similarly, the volume partition for /dev/sda is "0" (or you can leave the property empty). More info: https://kubernetes.io/docs/concepts/storage/volumes#gcepersistentdisk
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#partition PodV1#partition}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#partition | PodV1#partition}
 
 ---
 
@@ -13565,7 +13567,7 @@ public readonly readOnly: boolean | IResolvable;
 
 Whether to force the ReadOnly setting in VolumeMounts. Defaults to false. More info: https://kubernetes.io/docs/concepts/storage/volumes#gcepersistentdisk.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#read_only PodV1#read_only}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#read_only | PodV1#read_only}
 
 ---
 
@@ -13601,7 +13603,7 @@ Target directory name.
 
 Must not contain or start with '..'. If '.' is supplied, the volume directory will be the git repository. Otherwise, if specified, the volume will contain the git repository in the subdirectory with the given name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#directory PodV1#directory}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#directory | PodV1#directory}
 
 ---
 
@@ -13615,7 +13617,7 @@ public readonly repository: string;
 
 Repository URL.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#repository PodV1#repository}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#repository | PodV1#repository}
 
 ---
 
@@ -13629,7 +13631,7 @@ public readonly revision: string;
 
 Commit hash for the specified revision.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#revision PodV1#revision}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#revision | PodV1#revision}
 
 ---
 
@@ -13663,7 +13665,7 @@ public readonly endpointsName: string;
 
 The endpoint name that details Glusterfs topology. More info: https://examples.k8s.io/volumes/glusterfs/README.md#create-a-pod.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#endpoints_name PodV1#endpoints_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#endpoints_name | PodV1#endpoints_name}
 
 ---
 
@@ -13677,7 +13679,7 @@ public readonly path: string;
 
 The Glusterfs volume path. More info: https://examples.k8s.io/volumes/glusterfs/README.md#create-a-pod.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#path PodV1#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#path | PodV1#path}
 
 ---
 
@@ -13691,7 +13693,7 @@ public readonly readOnly: boolean | IResolvable;
 
 Whether to force the Glusterfs volume to be mounted with read-only permissions. Defaults to false. More info: https://examples.k8s.io/volumes/glusterfs/README.md#create-a-pod.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#read_only PodV1#read_only}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#read_only | PodV1#read_only}
 
 ---
 
@@ -13724,7 +13726,7 @@ public readonly path: string;
 
 Path of the directory on the host. More info: https://kubernetes.io/docs/concepts/storage/volumes#hostpath.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#path PodV1#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#path | PodV1#path}
 
 ---
 
@@ -13738,7 +13740,7 @@ public readonly type: string;
 
 Type for HostPath volume. Allowed values are "" (default), DirectoryOrCreate, Directory, FileOrCreate, File, Socket, CharDevice and BlockDevice.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#type PodV1#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#type | PodV1#type}
 
 ---
 
@@ -13775,7 +13777,7 @@ public readonly iqn: string;
 
 Target iSCSI Qualified Name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#iqn PodV1#iqn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#iqn | PodV1#iqn}
 
 ---
 
@@ -13791,7 +13793,7 @@ iSCSI target portal.
 
 The portal is either an IP or ip_addr:port if the port is other than default (typically TCP ports 860 and 3260).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#target_portal PodV1#target_portal}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#target_portal | PodV1#target_portal}
 
 ---
 
@@ -13807,7 +13809,7 @@ Filesystem type of the volume that you want to mount.
 
 Tip: Ensure that the filesystem type is supported by the host operating system. Examples: "ext4", "xfs", "ntfs". Implicitly inferred to be "ext4" if unspecified. More info: https://kubernetes.io/docs/concepts/storage/volumes#iscsi
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#fs_type PodV1#fs_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#fs_type | PodV1#fs_type}
 
 ---
 
@@ -13821,7 +13823,7 @@ public readonly iscsiInterface: string;
 
 iSCSI interface name that uses an iSCSI transport. Defaults to 'default' (tcp).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#iscsi_interface PodV1#iscsi_interface}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#iscsi_interface | PodV1#iscsi_interface}
 
 ---
 
@@ -13835,7 +13837,7 @@ public readonly lun: number;
 
 iSCSI target lun number.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#lun PodV1#lun}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#lun | PodV1#lun}
 
 ---
 
@@ -13849,7 +13851,7 @@ public readonly readOnly: boolean | IResolvable;
 
 Whether to force the read-only setting in VolumeMounts. Defaults to false.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#read_only PodV1#read_only}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#read_only | PodV1#read_only}
 
 ---
 
@@ -13881,7 +13883,7 @@ public readonly path: string;
 
 Path of the directory on the host. More info: https://kubernetes.io/docs/concepts/storage/volumes#local.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#path PodV1#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#path | PodV1#path}
 
 ---
 
@@ -13915,7 +13917,7 @@ public readonly path: string;
 
 Path that is exported by the NFS server. More info: https://kubernetes.io/docs/concepts/storage/volumes#nfs.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#path PodV1#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#path | PodV1#path}
 
 ---
 
@@ -13929,7 +13931,7 @@ public readonly server: string;
 
 Server is the hostname or IP address of the NFS server. More info: https://kubernetes.io/docs/concepts/storage/volumes#nfs.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#server PodV1#server}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#server | PodV1#server}
 
 ---
 
@@ -13943,7 +13945,7 @@ public readonly readOnly: boolean | IResolvable;
 
 Whether to force the NFS export to be mounted with read-only permissions. Defaults to false. More info: https://kubernetes.io/docs/concepts/storage/volumes#nfs.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#read_only PodV1#read_only}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#read_only | PodV1#read_only}
 
 ---
 
@@ -13976,7 +13978,7 @@ public readonly claimName: string;
 
 ClaimName is the name of a PersistentVolumeClaim in the same.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#claim_name PodV1#claim_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#claim_name | PodV1#claim_name}
 
 ---
 
@@ -13990,7 +13992,7 @@ public readonly readOnly: boolean | IResolvable;
 
 Will force the ReadOnly setting in VolumeMounts.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#read_only PodV1#read_only}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#read_only | PodV1#read_only}
 
 ---
 
@@ -14023,7 +14025,7 @@ public readonly pdId: string;
 
 ID that identifies Photon Controller persistent disk.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#pd_id PodV1#pd_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#pd_id | PodV1#pd_id}
 
 ---
 
@@ -14039,7 +14041,7 @@ Filesystem type to mount.
 
 Must be a filesystem type supported by the host operating system. Ex. "ext4", "xfs", "ntfs". Implicitly inferred to be "ext4" if unspecified.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#fs_type PodV1#fs_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#fs_type | PodV1#fs_type}
 
 ---
 
@@ -14072,7 +14074,7 @@ public readonly sources: IResolvable | PodV1SpecVolumeProjectedSources[];
 
 sources block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#sources PodV1#sources}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#sources | PodV1#sources}
 
 ---
 
@@ -14088,7 +14090,7 @@ Optional: mode bits to use on created files by default.
 
 Must be a value between 0 and 0777. Defaults to 0644. Directories within the path are not affected by this setting. This might be in conflict with other options that affect the file mode, like fsGroup, and the result can be other mode bits set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#default_mode PodV1#default_mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#default_mode | PodV1#default_mode}
 
 ---
 
@@ -14123,7 +14125,7 @@ public readonly configMap: IResolvable | PodV1SpecVolumeProjectedSourcesConfigMa
 
 config_map block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#config_map PodV1#config_map}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#config_map | PodV1#config_map}
 
 ---
 
@@ -14137,7 +14139,7 @@ public readonly downwardApi: PodV1SpecVolumeProjectedSourcesDownwardApi;
 
 downward_api block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#downward_api PodV1#downward_api}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#downward_api | PodV1#downward_api}
 
 ---
 
@@ -14151,7 +14153,7 @@ public readonly secret: IResolvable | PodV1SpecVolumeProjectedSourcesSecret[];
 
 secret block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#secret PodV1#secret}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#secret | PodV1#secret}
 
 ---
 
@@ -14165,7 +14167,7 @@ public readonly serviceAccountToken: PodV1SpecVolumeProjectedSourcesServiceAccou
 
 service_account_token block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#service_account_token PodV1#service_account_token}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#service_account_token | PodV1#service_account_token}
 
 ---
 
@@ -14199,7 +14201,7 @@ public readonly items: IResolvable | PodV1SpecVolumeProjectedSourcesConfigMapIte
 
 items block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#items PodV1#items}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#items | PodV1#items}
 
 ---
 
@@ -14213,7 +14215,7 @@ public readonly name: string;
 
 Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#name PodV1#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#name | PodV1#name}
 
 ---
 
@@ -14227,7 +14229,7 @@ public readonly optional: boolean | IResolvable;
 
 Optional: Specify whether the ConfigMap or it's keys must be defined.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#optional PodV1#optional}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#optional | PodV1#optional}
 
 ---
 
@@ -14261,7 +14263,7 @@ public readonly key: string;
 
 The key to project.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#key PodV1#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#key | PodV1#key}
 
 ---
 
@@ -14277,7 +14279,7 @@ Optional: mode bits to use on this file, must be a value between 0 and 0777.
 
 If not specified, the volume defaultMode will be used. This might be in conflict with other options that affect the file mode, like fsGroup, and the result can be other mode bits set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#mode PodV1#mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#mode | PodV1#mode}
 
 ---
 
@@ -14293,7 +14295,7 @@ The relative path of the file to map the key to.
 
 May not be an absolute path. May not contain the path element '..'. May not start with the string '..'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#path PodV1#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#path | PodV1#path}
 
 ---
 
@@ -14325,7 +14327,7 @@ public readonly items: IResolvable | PodV1SpecVolumeProjectedSourcesDownwardApiI
 
 items block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#items PodV1#items}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#items | PodV1#items}
 
 ---
 
@@ -14362,7 +14364,7 @@ Path is the relative path name of the file to be created.
 
 Must not be absolute or contain the '..' path. Must be utf-8 encoded. The first item of the relative path must not start with '..'
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#path PodV1#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#path | PodV1#path}
 
 ---
 
@@ -14376,7 +14378,7 @@ public readonly fieldRef: PodV1SpecVolumeProjectedSourcesDownwardApiItemsFieldRe
 
 field_ref block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#field_ref PodV1#field_ref}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#field_ref | PodV1#field_ref}
 
 ---
 
@@ -14392,7 +14394,7 @@ Mode bits to use on this file, must be a value between 0 and 0777.
 
 If not specified, the volume defaultMode will be used. This might be in conflict with other options that affect the file mode, like fsGroup, and the result can be other mode bits set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#mode PodV1#mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#mode | PodV1#mode}
 
 ---
 
@@ -14406,7 +14408,7 @@ public readonly resourceFieldRef: PodV1SpecVolumeProjectedSourcesDownwardApiItem
 
 resource_field_ref block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#resource_field_ref PodV1#resource_field_ref}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#resource_field_ref | PodV1#resource_field_ref}
 
 ---
 
@@ -14439,7 +14441,7 @@ public readonly apiVersion: string;
 
 Version of the schema the FieldPath is written in terms of, defaults to 'v1'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#api_version PodV1#api_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#api_version | PodV1#api_version}
 
 ---
 
@@ -14453,7 +14455,7 @@ public readonly fieldPath: string;
 
 Path of the field to select in the specified API version.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#field_path PodV1#field_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#field_path | PodV1#field_path}
 
 ---
 
@@ -14471,9 +14473,9 @@ const podV1SpecVolumeProjectedSourcesDownwardApiItemsResourceFieldRef: podV1.Pod
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-kubernetes.podV1.PodV1SpecVolumeProjectedSourcesDownwardApiItemsResourceFieldRef.property.containerName">containerName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#container_name PodV1#container_name}. |
+| <code><a href="#@cdktn/provider-kubernetes.podV1.PodV1SpecVolumeProjectedSourcesDownwardApiItemsResourceFieldRef.property.containerName">containerName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#container_name \| PodV1#container_name}. |
 | <code><a href="#@cdktn/provider-kubernetes.podV1.PodV1SpecVolumeProjectedSourcesDownwardApiItemsResourceFieldRef.property.resource">resource</a></code> | <code>string</code> | Resource to select. |
-| <code><a href="#@cdktn/provider-kubernetes.podV1.PodV1SpecVolumeProjectedSourcesDownwardApiItemsResourceFieldRef.property.divisor">divisor</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#divisor PodV1#divisor}. |
+| <code><a href="#@cdktn/provider-kubernetes.podV1.PodV1SpecVolumeProjectedSourcesDownwardApiItemsResourceFieldRef.property.divisor">divisor</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#divisor \| PodV1#divisor}. |
 
 ---
 
@@ -14485,7 +14487,7 @@ public readonly containerName: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#container_name PodV1#container_name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#container_name | PodV1#container_name}.
 
 ---
 
@@ -14499,7 +14501,7 @@ public readonly resource: string;
 
 Resource to select.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#resource PodV1#resource}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#resource | PodV1#resource}
 
 ---
 
@@ -14511,7 +14513,7 @@ public readonly divisor: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#divisor PodV1#divisor}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#divisor | PodV1#divisor}.
 
 ---
 
@@ -14545,7 +14547,7 @@ public readonly items: IResolvable | PodV1SpecVolumeProjectedSourcesSecretItems[
 
 items block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#items PodV1#items}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#items | PodV1#items}
 
 ---
 
@@ -14559,7 +14561,7 @@ public readonly name: string;
 
 Name of the secret in the pod's namespace to use. More info: https://kubernetes.io/docs/concepts/storage/volumes#secrets.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#name PodV1#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#name | PodV1#name}
 
 ---
 
@@ -14573,7 +14575,7 @@ public readonly optional: boolean | IResolvable;
 
 Optional: Specify whether the Secret or it's keys must be defined.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#optional PodV1#optional}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#optional | PodV1#optional}
 
 ---
 
@@ -14607,7 +14609,7 @@ public readonly key: string;
 
 The key to project.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#key PodV1#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#key | PodV1#key}
 
 ---
 
@@ -14623,7 +14625,7 @@ Optional: mode bits to use on this file, must be a value between 0 and 0777.
 
 If not specified, the volume defaultMode will be used. This might be in conflict with other options that affect the file mode, like fsGroup, and the result can be other mode bits set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#mode PodV1#mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#mode | PodV1#mode}
 
 ---
 
@@ -14639,7 +14641,7 @@ The relative path of the file to map the key to.
 
 May not be an absolute path. May not contain the path element '..'. May not start with the string '..'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#path PodV1#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#path | PodV1#path}
 
 ---
 
@@ -14673,7 +14675,7 @@ public readonly path: string;
 
 Path specifies a relative path to the mount point of the projected volume.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#path PodV1#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#path | PodV1#path}
 
 ---
 
@@ -14687,7 +14689,7 @@ public readonly audience: string;
 
 Audience is the intended audience of the token.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#audience PodV1#audience}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#audience | PodV1#audience}
 
 ---
 
@@ -14703,7 +14705,7 @@ ExpirationSeconds is the expected duration of validity of the service account to
 
 It defaults to 1 hour and must be at least 10 minutes (600 seconds).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#expiration_seconds PodV1#expiration_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#expiration_seconds | PodV1#expiration_seconds}
 
 ---
 
@@ -14739,7 +14741,7 @@ public readonly registry: string;
 
 Registry represents a single or multiple Quobyte Registry services specified as a string as host:port pair (multiple entries are separated with commas) which acts as the central registry for volumes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#registry PodV1#registry}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#registry | PodV1#registry}
 
 ---
 
@@ -14753,7 +14755,7 @@ public readonly volume: string;
 
 Volume is a string that references an already created Quobyte volume by name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#volume PodV1#volume}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#volume | PodV1#volume}
 
 ---
 
@@ -14767,7 +14769,7 @@ public readonly group: string;
 
 Group to map volume access to Default is no group.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#group PodV1#group}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#group | PodV1#group}
 
 ---
 
@@ -14781,7 +14783,7 @@ public readonly readOnly: boolean | IResolvable;
 
 Whether to force the Quobyte volume to be mounted with read-only permissions. Defaults to false.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#read_only PodV1#read_only}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#read_only | PodV1#read_only}
 
 ---
 
@@ -14795,7 +14797,7 @@ public readonly user: string;
 
 User to map volume access to Defaults to serivceaccount user.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#user PodV1#user}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#user | PodV1#user}
 
 ---
 
@@ -14834,7 +14836,7 @@ public readonly cephMonitors: string[];
 
 A collection of Ceph monitors. More info: https://examples.k8s.io/volumes/rbd/README.md#how-to-use-it.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#ceph_monitors PodV1#ceph_monitors}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#ceph_monitors | PodV1#ceph_monitors}
 
 ---
 
@@ -14848,7 +14850,7 @@ public readonly rbdImage: string;
 
 The rados image name. More info: https://examples.k8s.io/volumes/rbd/README.md#how-to-use-it.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#rbd_image PodV1#rbd_image}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#rbd_image | PodV1#rbd_image}
 
 ---
 
@@ -14864,7 +14866,7 @@ Filesystem type of the volume that you want to mount.
 
 Tip: Ensure that the filesystem type is supported by the host operating system. Examples: "ext4", "xfs", "ntfs". Implicitly inferred to be "ext4" if unspecified. More info: https://kubernetes.io/docs/concepts/storage/volumes#rbd
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#fs_type PodV1#fs_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#fs_type | PodV1#fs_type}
 
 ---
 
@@ -14878,7 +14880,7 @@ public readonly keyring: string;
 
 Keyring is the path to key ring for RBDUser. Default is /etc/ceph/keyring. More info: https://examples.k8s.io/volumes/rbd/README.md#how-to-use-it.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#keyring PodV1#keyring}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#keyring | PodV1#keyring}
 
 ---
 
@@ -14892,7 +14894,7 @@ public readonly radosUser: string;
 
 The rados user name. Default is admin. More info: https://examples.k8s.io/volumes/rbd/README.md#how-to-use-it.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#rados_user PodV1#rados_user}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#rados_user | PodV1#rados_user}
 
 ---
 
@@ -14906,7 +14908,7 @@ public readonly rbdPool: string;
 
 The rados pool name. Default is rbd. More info: https://examples.k8s.io/volumes/rbd/README.md#how-to-use-it.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#rbd_pool PodV1#rbd_pool}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#rbd_pool | PodV1#rbd_pool}
 
 ---
 
@@ -14920,7 +14922,7 @@ public readonly readOnly: boolean | IResolvable;
 
 Whether to force the read-only setting in VolumeMounts. Defaults to false. More info: https://examples.k8s.io/volumes/rbd/README.md#how-to-use-it.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#read_only PodV1#read_only}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#read_only | PodV1#read_only}
 
 ---
 
@@ -14934,7 +14936,7 @@ public readonly secretRef: PodV1SpecVolumeRbdSecretRef;
 
 secret_ref block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#secret_ref PodV1#secret_ref}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#secret_ref | PodV1#secret_ref}
 
 ---
 
@@ -14967,7 +14969,7 @@ public readonly name: string;
 
 Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#name PodV1#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#name | PodV1#name}
 
 ---
 
@@ -14981,7 +14983,7 @@ public readonly namespace: string;
 
 Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#namespace PodV1#namespace}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#namespace | PodV1#namespace}
 
 ---
 
@@ -15018,7 +15020,7 @@ Optional: mode bits to use on created files by default.
 
 Must be a value between 0 and 0777. Defaults to 0644. Directories within the path are not affected by this setting. This might be in conflict with other options that affect the file mode, like fsGroup, and the result can be other mode bits set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#default_mode PodV1#default_mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#default_mode | PodV1#default_mode}
 
 ---
 
@@ -15032,7 +15034,7 @@ public readonly items: IResolvable | PodV1SpecVolumeSecretItems[];
 
 items block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#items PodV1#items}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#items | PodV1#items}
 
 ---
 
@@ -15046,7 +15048,7 @@ public readonly optional: boolean | IResolvable;
 
 Optional: Specify whether the Secret or its keys must be defined.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#optional PodV1#optional}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#optional | PodV1#optional}
 
 ---
 
@@ -15060,7 +15062,7 @@ public readonly secretName: string;
 
 Name of the secret in the pod's namespace to use. More info: https://kubernetes.io/docs/concepts/storage/volumes#secrets.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#secret_name PodV1#secret_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#secret_name | PodV1#secret_name}
 
 ---
 
@@ -15094,7 +15096,7 @@ public readonly key: string;
 
 The key to project.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#key PodV1#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#key | PodV1#key}
 
 ---
 
@@ -15110,7 +15112,7 @@ Optional: mode bits to use on this file, must be a value between 0 and 0777.
 
 If not specified, the volume defaultMode will be used. This might be in conflict with other options that affect the file mode, like fsGroup, and the result can be other mode bits set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#mode PodV1#mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#mode | PodV1#mode}
 
 ---
 
@@ -15126,7 +15128,7 @@ The relative path of the file to map the key to.
 
 May not be an absolute path. May not contain the path element '..'. May not start with the string '..'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#path PodV1#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#path | PodV1#path}
 
 ---
 
@@ -15159,7 +15161,7 @@ public readonly volumePath: string;
 
 Path that identifies vSphere volume vmdk.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#volume_path PodV1#volume_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#volume_path | PodV1#volume_path}
 
 ---
 
@@ -15175,7 +15177,7 @@ Filesystem type to mount.
 
 Must be a filesystem type supported by the host operating system. Ex. "ext4", "xfs", "ntfs". Implicitly inferred to be "ext4" if unspecified.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#fs_type PodV1#fs_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#fs_type | PodV1#fs_type}
 
 ---
 
@@ -15193,8 +15195,8 @@ const podV1Timeouts: podV1.PodV1Timeouts = { ... }
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-kubernetes.podV1.PodV1Timeouts.property.create">create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#create PodV1#create}. |
-| <code><a href="#@cdktn/provider-kubernetes.podV1.PodV1Timeouts.property.delete">delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#delete PodV1#delete}. |
+| <code><a href="#@cdktn/provider-kubernetes.podV1.PodV1Timeouts.property.create">create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#create \| PodV1#create}. |
+| <code><a href="#@cdktn/provider-kubernetes.podV1.PodV1Timeouts.property.delete">delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#delete \| PodV1#delete}. |
 
 ---
 
@@ -15206,7 +15208,7 @@ public readonly create: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#create PodV1#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#create | PodV1#create}.
 
 ---
 
@@ -15218,13 +15220,15 @@ public readonly delete: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#delete PodV1#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/pod_v1#delete | PodV1#delete}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### PodV1MetadataOutputReference <a name="PodV1MetadataOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1MetadataOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1MetadataOutputReference.Initializer"></a>
 
@@ -15653,6 +15657,8 @@ public readonly internalValue: PodV1Metadata;
 
 ### PodV1SpecAffinityNodeAffinityOutputReference <a name="PodV1SpecAffinityNodeAffinityOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecAffinityNodeAffinityOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecAffinityNodeAffinityOutputReference.Initializer"></a>
 
 ```typescript
@@ -15986,6 +15992,8 @@ public readonly internalValue: PodV1SpecAffinityNodeAffinity;
 
 ### PodV1SpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionList <a name="PodV1SpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionList" id="@cdktn/provider-kubernetes.podV1.PodV1SpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionList.Initializer"></a>
 
 ```typescript
@@ -16145,6 +16153,8 @@ public readonly internalValue: IResolvable | PodV1SpecAffinityNodeAffinityPrefer
 
 
 ### PodV1SpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionOutputReference <a name="PodV1SpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionOutputReference.Initializer"></a>
 
@@ -16470,6 +16480,8 @@ public readonly internalValue: IResolvable | PodV1SpecAffinityNodeAffinityPrefer
 
 ### PodV1SpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceMatchExpressionsList <a name="PodV1SpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceMatchExpressionsList" id="@cdktn/provider-kubernetes.podV1.PodV1SpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceMatchExpressionsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceMatchExpressionsList.Initializer"></a>
 
 ```typescript
@@ -16629,6 +16641,8 @@ public readonly internalValue: IResolvable | PodV1SpecAffinityNodeAffinityPrefer
 
 
 ### PodV1SpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceMatchExpressionsOutputReference <a name="PodV1SpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceMatchExpressionsOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceMatchExpressionsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceMatchExpressionsOutputReference.Initializer"></a>
 
@@ -16984,6 +16998,8 @@ public readonly internalValue: IResolvable | PodV1SpecAffinityNodeAffinityPrefer
 
 ### PodV1SpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceMatchFieldsList <a name="PodV1SpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceMatchFieldsList" id="@cdktn/provider-kubernetes.podV1.PodV1SpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceMatchFieldsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceMatchFieldsList.Initializer"></a>
 
 ```typescript
@@ -17143,6 +17159,8 @@ public readonly internalValue: IResolvable | PodV1SpecAffinityNodeAffinityPrefer
 
 
 ### PodV1SpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceMatchFieldsOutputReference <a name="PodV1SpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceMatchFieldsOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceMatchFieldsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceMatchFieldsOutputReference.Initializer"></a>
 
@@ -17484,6 +17502,8 @@ public readonly internalValue: IResolvable | PodV1SpecAffinityNodeAffinityPrefer
 
 ### PodV1SpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceOutputReference <a name="PodV1SpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceOutputReference.Initializer"></a>
 
 ```typescript
@@ -17817,6 +17837,8 @@ public readonly internalValue: PodV1SpecAffinityNodeAffinityPreferredDuringSched
 
 ### PodV1SpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermList <a name="PodV1SpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermList" id="@cdktn/provider-kubernetes.podV1.PodV1SpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermList.Initializer"></a>
 
 ```typescript
@@ -17977,6 +17999,8 @@ public readonly internalValue: IResolvable | PodV1SpecAffinityNodeAffinityRequir
 
 ### PodV1SpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermMatchExpressionsList <a name="PodV1SpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermMatchExpressionsList" id="@cdktn/provider-kubernetes.podV1.PodV1SpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermMatchExpressionsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermMatchExpressionsList.Initializer"></a>
 
 ```typescript
@@ -18136,6 +18160,8 @@ public readonly internalValue: IResolvable | PodV1SpecAffinityNodeAffinityRequir
 
 
 ### PodV1SpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermMatchExpressionsOutputReference <a name="PodV1SpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermMatchExpressionsOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermMatchExpressionsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermMatchExpressionsOutputReference.Initializer"></a>
 
@@ -18491,6 +18517,8 @@ public readonly internalValue: IResolvable | PodV1SpecAffinityNodeAffinityRequir
 
 ### PodV1SpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermMatchFieldsList <a name="PodV1SpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermMatchFieldsList" id="@cdktn/provider-kubernetes.podV1.PodV1SpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermMatchFieldsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermMatchFieldsList.Initializer"></a>
 
 ```typescript
@@ -18650,6 +18678,8 @@ public readonly internalValue: IResolvable | PodV1SpecAffinityNodeAffinityRequir
 
 
 ### PodV1SpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermMatchFieldsOutputReference <a name="PodV1SpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermMatchFieldsOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermMatchFieldsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermMatchFieldsOutputReference.Initializer"></a>
 
@@ -18990,6 +19020,8 @@ public readonly internalValue: IResolvable | PodV1SpecAffinityNodeAffinityRequir
 
 
 ### PodV1SpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermOutputReference <a name="PodV1SpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermOutputReference.Initializer"></a>
 
@@ -19342,6 +19374,8 @@ public readonly internalValue: IResolvable | PodV1SpecAffinityNodeAffinityRequir
 
 ### PodV1SpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionOutputReference <a name="PodV1SpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionOutputReference.Initializer"></a>
 
 ```typescript
@@ -19632,6 +19666,8 @@ public readonly internalValue: PodV1SpecAffinityNodeAffinityRequiredDuringSchedu
 
 
 ### PodV1SpecAffinityOutputReference <a name="PodV1SpecAffinityOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecAffinityOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecAffinityOutputReference.Initializer"></a>
 
@@ -20008,6 +20044,8 @@ public readonly internalValue: PodV1SpecAffinity;
 
 ### PodV1SpecAffinityPodAffinityOutputReference <a name="PodV1SpecAffinityPodAffinityOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecAffinityPodAffinityOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecAffinityPodAffinityOutputReference.Initializer"></a>
 
 ```typescript
@@ -20341,6 +20379,8 @@ public readonly internalValue: PodV1SpecAffinityPodAffinity;
 
 ### PodV1SpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionList <a name="PodV1SpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionList" id="@cdktn/provider-kubernetes.podV1.PodV1SpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionList.Initializer"></a>
 
 ```typescript
@@ -20500,6 +20540,8 @@ public readonly internalValue: IResolvable | PodV1SpecAffinityPodAffinityPreferr
 
 
 ### PodV1SpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionOutputReference <a name="PodV1SpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionOutputReference.Initializer"></a>
 
@@ -20825,6 +20867,8 @@ public readonly internalValue: IResolvable | PodV1SpecAffinityPodAffinityPreferr
 
 ### PodV1SpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorList <a name="PodV1SpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorList" id="@cdktn/provider-kubernetes.podV1.PodV1SpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorList.Initializer"></a>
 
 ```typescript
@@ -20985,6 +21029,8 @@ public readonly internalValue: IResolvable | PodV1SpecAffinityPodAffinityPreferr
 
 ### PodV1SpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorMatchExpressionsList <a name="PodV1SpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorMatchExpressionsList" id="@cdktn/provider-kubernetes.podV1.PodV1SpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorMatchExpressionsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorMatchExpressionsList.Initializer"></a>
 
 ```typescript
@@ -21144,6 +21190,8 @@ public readonly internalValue: IResolvable | PodV1SpecAffinityPodAffinityPreferr
 
 
 ### PodV1SpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorMatchExpressionsOutputReference <a name="PodV1SpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorMatchExpressionsOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorMatchExpressionsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorMatchExpressionsOutputReference.Initializer"></a>
 
@@ -21499,6 +21547,8 @@ public readonly internalValue: IResolvable | PodV1SpecAffinityPodAffinityPreferr
 
 ### PodV1SpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorOutputReference <a name="PodV1SpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorOutputReference.Initializer"></a>
 
 ```typescript
@@ -21837,6 +21887,8 @@ public readonly internalValue: IResolvable | PodV1SpecAffinityPodAffinityPreferr
 
 ### PodV1SpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorList <a name="PodV1SpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorList" id="@cdktn/provider-kubernetes.podV1.PodV1SpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorList.Initializer"></a>
 
 ```typescript
@@ -21997,6 +22049,8 @@ public readonly internalValue: IResolvable | PodV1SpecAffinityPodAffinityPreferr
 
 ### PodV1SpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorMatchExpressionsList <a name="PodV1SpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorMatchExpressionsList" id="@cdktn/provider-kubernetes.podV1.PodV1SpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorMatchExpressionsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorMatchExpressionsList.Initializer"></a>
 
 ```typescript
@@ -22156,6 +22210,8 @@ public readonly internalValue: IResolvable | PodV1SpecAffinityPodAffinityPreferr
 
 
 ### PodV1SpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorMatchExpressionsOutputReference <a name="PodV1SpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorMatchExpressionsOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorMatchExpressionsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorMatchExpressionsOutputReference.Initializer"></a>
 
@@ -22511,6 +22567,8 @@ public readonly internalValue: IResolvable | PodV1SpecAffinityPodAffinityPreferr
 
 ### PodV1SpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorOutputReference <a name="PodV1SpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorOutputReference.Initializer"></a>
 
 ```typescript
@@ -22848,6 +22906,8 @@ public readonly internalValue: IResolvable | PodV1SpecAffinityPodAffinityPreferr
 
 
 ### PodV1SpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermOutputReference <a name="PodV1SpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermOutputReference.Initializer"></a>
 
@@ -23233,6 +23293,8 @@ public readonly internalValue: PodV1SpecAffinityPodAffinityPreferredDuringSchedu
 
 ### PodV1SpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorList <a name="PodV1SpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorList" id="@cdktn/provider-kubernetes.podV1.PodV1SpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorList.Initializer"></a>
 
 ```typescript
@@ -23393,6 +23455,8 @@ public readonly internalValue: IResolvable | PodV1SpecAffinityPodAffinityRequire
 
 ### PodV1SpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorMatchExpressionsList <a name="PodV1SpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorMatchExpressionsList" id="@cdktn/provider-kubernetes.podV1.PodV1SpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorMatchExpressionsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorMatchExpressionsList.Initializer"></a>
 
 ```typescript
@@ -23552,6 +23616,8 @@ public readonly internalValue: IResolvable | PodV1SpecAffinityPodAffinityRequire
 
 
 ### PodV1SpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorMatchExpressionsOutputReference <a name="PodV1SpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorMatchExpressionsOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorMatchExpressionsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorMatchExpressionsOutputReference.Initializer"></a>
 
@@ -23907,6 +23973,8 @@ public readonly internalValue: IResolvable | PodV1SpecAffinityPodAffinityRequire
 
 ### PodV1SpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorOutputReference <a name="PodV1SpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorOutputReference.Initializer"></a>
 
 ```typescript
@@ -24245,6 +24313,8 @@ public readonly internalValue: IResolvable | PodV1SpecAffinityPodAffinityRequire
 
 ### PodV1SpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionList <a name="PodV1SpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionList" id="@cdktn/provider-kubernetes.podV1.PodV1SpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionList.Initializer"></a>
 
 ```typescript
@@ -24404,6 +24474,8 @@ public readonly internalValue: IResolvable | PodV1SpecAffinityPodAffinityRequire
 
 
 ### PodV1SpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorList <a name="PodV1SpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorList" id="@cdktn/provider-kubernetes.podV1.PodV1SpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorList.Initializer"></a>
 
@@ -24565,6 +24637,8 @@ public readonly internalValue: IResolvable | PodV1SpecAffinityPodAffinityRequire
 
 ### PodV1SpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorMatchExpressionsList <a name="PodV1SpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorMatchExpressionsList" id="@cdktn/provider-kubernetes.podV1.PodV1SpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorMatchExpressionsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorMatchExpressionsList.Initializer"></a>
 
 ```typescript
@@ -24724,6 +24798,8 @@ public readonly internalValue: IResolvable | PodV1SpecAffinityPodAffinityRequire
 
 
 ### PodV1SpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorMatchExpressionsOutputReference <a name="PodV1SpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorMatchExpressionsOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorMatchExpressionsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorMatchExpressionsOutputReference.Initializer"></a>
 
@@ -25079,6 +25155,8 @@ public readonly internalValue: IResolvable | PodV1SpecAffinityPodAffinityRequire
 
 ### PodV1SpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorOutputReference <a name="PodV1SpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorOutputReference.Initializer"></a>
 
 ```typescript
@@ -25416,6 +25494,8 @@ public readonly internalValue: IResolvable | PodV1SpecAffinityPodAffinityRequire
 
 
 ### PodV1SpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionOutputReference <a name="PodV1SpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionOutputReference.Initializer"></a>
 
@@ -25819,6 +25899,8 @@ public readonly internalValue: IResolvable | PodV1SpecAffinityPodAffinityRequire
 
 ### PodV1SpecAffinityPodAntiAffinityOutputReference <a name="PodV1SpecAffinityPodAntiAffinityOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecAffinityPodAntiAffinityOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecAffinityPodAntiAffinityOutputReference.Initializer"></a>
 
 ```typescript
@@ -26152,6 +26234,8 @@ public readonly internalValue: PodV1SpecAffinityPodAntiAffinity;
 
 ### PodV1SpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionList <a name="PodV1SpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionList" id="@cdktn/provider-kubernetes.podV1.PodV1SpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionList.Initializer"></a>
 
 ```typescript
@@ -26311,6 +26395,8 @@ public readonly internalValue: IResolvable | PodV1SpecAffinityPodAntiAffinityPre
 
 
 ### PodV1SpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionOutputReference <a name="PodV1SpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionOutputReference.Initializer"></a>
 
@@ -26636,6 +26722,8 @@ public readonly internalValue: IResolvable | PodV1SpecAffinityPodAntiAffinityPre
 
 ### PodV1SpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorList <a name="PodV1SpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorList" id="@cdktn/provider-kubernetes.podV1.PodV1SpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorList.Initializer"></a>
 
 ```typescript
@@ -26796,6 +26884,8 @@ public readonly internalValue: IResolvable | PodV1SpecAffinityPodAntiAffinityPre
 
 ### PodV1SpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorMatchExpressionsList <a name="PodV1SpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorMatchExpressionsList" id="@cdktn/provider-kubernetes.podV1.PodV1SpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorMatchExpressionsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorMatchExpressionsList.Initializer"></a>
 
 ```typescript
@@ -26955,6 +27045,8 @@ public readonly internalValue: IResolvable | PodV1SpecAffinityPodAntiAffinityPre
 
 
 ### PodV1SpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorMatchExpressionsOutputReference <a name="PodV1SpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorMatchExpressionsOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorMatchExpressionsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorMatchExpressionsOutputReference.Initializer"></a>
 
@@ -27310,6 +27402,8 @@ public readonly internalValue: IResolvable | PodV1SpecAffinityPodAntiAffinityPre
 
 ### PodV1SpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorOutputReference <a name="PodV1SpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorOutputReference.Initializer"></a>
 
 ```typescript
@@ -27648,6 +27742,8 @@ public readonly internalValue: IResolvable | PodV1SpecAffinityPodAntiAffinityPre
 
 ### PodV1SpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorList <a name="PodV1SpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorList" id="@cdktn/provider-kubernetes.podV1.PodV1SpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorList.Initializer"></a>
 
 ```typescript
@@ -27808,6 +27904,8 @@ public readonly internalValue: IResolvable | PodV1SpecAffinityPodAntiAffinityPre
 
 ### PodV1SpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorMatchExpressionsList <a name="PodV1SpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorMatchExpressionsList" id="@cdktn/provider-kubernetes.podV1.PodV1SpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorMatchExpressionsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorMatchExpressionsList.Initializer"></a>
 
 ```typescript
@@ -27967,6 +28065,8 @@ public readonly internalValue: IResolvable | PodV1SpecAffinityPodAntiAffinityPre
 
 
 ### PodV1SpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorMatchExpressionsOutputReference <a name="PodV1SpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorMatchExpressionsOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorMatchExpressionsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorMatchExpressionsOutputReference.Initializer"></a>
 
@@ -28322,6 +28422,8 @@ public readonly internalValue: IResolvable | PodV1SpecAffinityPodAntiAffinityPre
 
 ### PodV1SpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorOutputReference <a name="PodV1SpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorOutputReference.Initializer"></a>
 
 ```typescript
@@ -28659,6 +28761,8 @@ public readonly internalValue: IResolvable | PodV1SpecAffinityPodAntiAffinityPre
 
 
 ### PodV1SpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermOutputReference <a name="PodV1SpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermOutputReference.Initializer"></a>
 
@@ -29044,6 +29148,8 @@ public readonly internalValue: PodV1SpecAffinityPodAntiAffinityPreferredDuringSc
 
 ### PodV1SpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorList <a name="PodV1SpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorList" id="@cdktn/provider-kubernetes.podV1.PodV1SpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorList.Initializer"></a>
 
 ```typescript
@@ -29204,6 +29310,8 @@ public readonly internalValue: IResolvable | PodV1SpecAffinityPodAntiAffinityReq
 
 ### PodV1SpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorMatchExpressionsList <a name="PodV1SpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorMatchExpressionsList" id="@cdktn/provider-kubernetes.podV1.PodV1SpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorMatchExpressionsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorMatchExpressionsList.Initializer"></a>
 
 ```typescript
@@ -29363,6 +29471,8 @@ public readonly internalValue: IResolvable | PodV1SpecAffinityPodAntiAffinityReq
 
 
 ### PodV1SpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorMatchExpressionsOutputReference <a name="PodV1SpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorMatchExpressionsOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorMatchExpressionsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorMatchExpressionsOutputReference.Initializer"></a>
 
@@ -29718,6 +29828,8 @@ public readonly internalValue: IResolvable | PodV1SpecAffinityPodAntiAffinityReq
 
 ### PodV1SpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorOutputReference <a name="PodV1SpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorOutputReference.Initializer"></a>
 
 ```typescript
@@ -30056,6 +30168,8 @@ public readonly internalValue: IResolvable | PodV1SpecAffinityPodAntiAffinityReq
 
 ### PodV1SpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionList <a name="PodV1SpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionList" id="@cdktn/provider-kubernetes.podV1.PodV1SpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionList.Initializer"></a>
 
 ```typescript
@@ -30215,6 +30329,8 @@ public readonly internalValue: IResolvable | PodV1SpecAffinityPodAntiAffinityReq
 
 
 ### PodV1SpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorList <a name="PodV1SpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorList" id="@cdktn/provider-kubernetes.podV1.PodV1SpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorList.Initializer"></a>
 
@@ -30376,6 +30492,8 @@ public readonly internalValue: IResolvable | PodV1SpecAffinityPodAntiAffinityReq
 
 ### PodV1SpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorMatchExpressionsList <a name="PodV1SpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorMatchExpressionsList" id="@cdktn/provider-kubernetes.podV1.PodV1SpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorMatchExpressionsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorMatchExpressionsList.Initializer"></a>
 
 ```typescript
@@ -30535,6 +30653,8 @@ public readonly internalValue: IResolvable | PodV1SpecAffinityPodAntiAffinityReq
 
 
 ### PodV1SpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorMatchExpressionsOutputReference <a name="PodV1SpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorMatchExpressionsOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorMatchExpressionsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorMatchExpressionsOutputReference.Initializer"></a>
 
@@ -30890,6 +31010,8 @@ public readonly internalValue: IResolvable | PodV1SpecAffinityPodAntiAffinityReq
 
 ### PodV1SpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorOutputReference <a name="PodV1SpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorOutputReference.Initializer"></a>
 
 ```typescript
@@ -31227,6 +31349,8 @@ public readonly internalValue: IResolvable | PodV1SpecAffinityPodAntiAffinityReq
 
 
 ### PodV1SpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionOutputReference <a name="PodV1SpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionOutputReference.Initializer"></a>
 
@@ -31630,6 +31754,8 @@ public readonly internalValue: IResolvable | PodV1SpecAffinityPodAntiAffinityReq
 
 ### PodV1SpecContainerEnvFromConfigMapRefOutputReference <a name="PodV1SpecContainerEnvFromConfigMapRefOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecContainerEnvFromConfigMapRefOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecContainerEnvFromConfigMapRefOutputReference.Initializer"></a>
 
 ```typescript
@@ -31930,6 +32056,8 @@ public readonly internalValue: PodV1SpecContainerEnvFromConfigMapRef;
 
 ### PodV1SpecContainerEnvFromList <a name="PodV1SpecContainerEnvFromList" id="@cdktn/provider-kubernetes.podV1.PodV1SpecContainerEnvFromList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecContainerEnvFromList.Initializer"></a>
 
 ```typescript
@@ -32089,6 +32217,8 @@ public readonly internalValue: IResolvable | PodV1SpecContainerEnvFrom[];
 
 
 ### PodV1SpecContainerEnvFromOutputReference <a name="PodV1SpecContainerEnvFromOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecContainerEnvFromOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecContainerEnvFromOutputReference.Initializer"></a>
 
@@ -32470,6 +32600,8 @@ public readonly internalValue: IResolvable | PodV1SpecContainerEnvFrom;
 
 ### PodV1SpecContainerEnvFromSecretRefOutputReference <a name="PodV1SpecContainerEnvFromSecretRefOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecContainerEnvFromSecretRefOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecContainerEnvFromSecretRefOutputReference.Initializer"></a>
 
 ```typescript
@@ -32770,6 +32902,8 @@ public readonly internalValue: PodV1SpecContainerEnvFromSecretRef;
 
 ### PodV1SpecContainerEnvList <a name="PodV1SpecContainerEnvList" id="@cdktn/provider-kubernetes.podV1.PodV1SpecContainerEnvList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecContainerEnvList.Initializer"></a>
 
 ```typescript
@@ -32929,6 +33063,8 @@ public readonly internalValue: IResolvable | PodV1SpecContainerEnv[];
 
 
 ### PodV1SpecContainerEnvOutputReference <a name="PodV1SpecContainerEnvOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecContainerEnvOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecContainerEnvOutputReference.Initializer"></a>
 
@@ -33290,6 +33426,8 @@ public readonly internalValue: IResolvable | PodV1SpecContainerEnv;
 
 ### PodV1SpecContainerEnvValueFromConfigMapKeyRefOutputReference <a name="PodV1SpecContainerEnvValueFromConfigMapKeyRefOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecContainerEnvValueFromConfigMapKeyRefOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecContainerEnvValueFromConfigMapKeyRefOutputReference.Initializer"></a>
 
 ```typescript
@@ -33626,6 +33764,8 @@ public readonly internalValue: PodV1SpecContainerEnvValueFromConfigMapKeyRef;
 
 ### PodV1SpecContainerEnvValueFromFieldRefOutputReference <a name="PodV1SpecContainerEnvValueFromFieldRefOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecContainerEnvValueFromFieldRefOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecContainerEnvValueFromFieldRefOutputReference.Initializer"></a>
 
 ```typescript
@@ -33932,6 +34072,8 @@ public readonly internalValue: PodV1SpecContainerEnvValueFromFieldRef;
 
 
 ### PodV1SpecContainerEnvValueFromOutputReference <a name="PodV1SpecContainerEnvValueFromOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecContainerEnvValueFromOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecContainerEnvValueFromOutputReference.Initializer"></a>
 
@@ -34350,6 +34492,8 @@ public readonly internalValue: PodV1SpecContainerEnvValueFrom;
 
 ### PodV1SpecContainerEnvValueFromResourceFieldRefOutputReference <a name="PodV1SpecContainerEnvValueFromResourceFieldRefOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecContainerEnvValueFromResourceFieldRefOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecContainerEnvValueFromResourceFieldRefOutputReference.Initializer"></a>
 
 ```typescript
@@ -34678,6 +34822,8 @@ public readonly internalValue: PodV1SpecContainerEnvValueFromResourceFieldRef;
 
 
 ### PodV1SpecContainerEnvValueFromSecretKeyRefOutputReference <a name="PodV1SpecContainerEnvValueFromSecretKeyRefOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecContainerEnvValueFromSecretKeyRefOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecContainerEnvValueFromSecretKeyRefOutputReference.Initializer"></a>
 
@@ -35015,6 +35161,8 @@ public readonly internalValue: PodV1SpecContainerEnvValueFromSecretKeyRef;
 
 ### PodV1SpecContainerLifecycleOutputReference <a name="PodV1SpecContainerLifecycleOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecContainerLifecycleOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecContainerLifecycleOutputReference.Initializer"></a>
 
 ```typescript
@@ -35348,6 +35496,8 @@ public readonly internalValue: PodV1SpecContainerLifecycle;
 
 ### PodV1SpecContainerLifecyclePostStartExecOutputReference <a name="PodV1SpecContainerLifecyclePostStartExecOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecContainerLifecyclePostStartExecOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecContainerLifecyclePostStartExecOutputReference.Initializer"></a>
 
 ```typescript
@@ -35626,6 +35776,8 @@ public readonly internalValue: PodV1SpecContainerLifecyclePostStartExec;
 
 ### PodV1SpecContainerLifecyclePostStartHttpGetHttpHeaderList <a name="PodV1SpecContainerLifecyclePostStartHttpGetHttpHeaderList" id="@cdktn/provider-kubernetes.podV1.PodV1SpecContainerLifecyclePostStartHttpGetHttpHeaderList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecContainerLifecyclePostStartHttpGetHttpHeaderList.Initializer"></a>
 
 ```typescript
@@ -35785,6 +35937,8 @@ public readonly internalValue: IResolvable | PodV1SpecContainerLifecyclePostStar
 
 
 ### PodV1SpecContainerLifecyclePostStartHttpGetHttpHeaderOutputReference <a name="PodV1SpecContainerLifecyclePostStartHttpGetHttpHeaderOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecContainerLifecyclePostStartHttpGetHttpHeaderOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecContainerLifecyclePostStartHttpGetHttpHeaderOutputReference.Initializer"></a>
 
@@ -36110,6 +36264,8 @@ public readonly internalValue: IResolvable | PodV1SpecContainerLifecyclePostStar
 
 
 ### PodV1SpecContainerLifecyclePostStartHttpGetOutputReference <a name="PodV1SpecContainerLifecyclePostStartHttpGetOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecContainerLifecyclePostStartHttpGetOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecContainerLifecyclePostStartHttpGetOutputReference.Initializer"></a>
 
@@ -36518,6 +36674,8 @@ public readonly internalValue: PodV1SpecContainerLifecyclePostStartHttpGet;
 
 ### PodV1SpecContainerLifecyclePostStartList <a name="PodV1SpecContainerLifecyclePostStartList" id="@cdktn/provider-kubernetes.podV1.PodV1SpecContainerLifecyclePostStartList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecContainerLifecyclePostStartList.Initializer"></a>
 
 ```typescript
@@ -36677,6 +36835,8 @@ public readonly internalValue: IResolvable | PodV1SpecContainerLifecyclePostStar
 
 
 ### PodV1SpecContainerLifecyclePostStartOutputReference <a name="PodV1SpecContainerLifecyclePostStartOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecContainerLifecyclePostStartOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecContainerLifecyclePostStartOutputReference.Initializer"></a>
 
@@ -37071,6 +37231,8 @@ public readonly internalValue: IResolvable | PodV1SpecContainerLifecyclePostStar
 
 ### PodV1SpecContainerLifecyclePostStartTcpSocketList <a name="PodV1SpecContainerLifecyclePostStartTcpSocketList" id="@cdktn/provider-kubernetes.podV1.PodV1SpecContainerLifecyclePostStartTcpSocketList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecContainerLifecyclePostStartTcpSocketList.Initializer"></a>
 
 ```typescript
@@ -37230,6 +37392,8 @@ public readonly internalValue: IResolvable | PodV1SpecContainerLifecyclePostStar
 
 
 ### PodV1SpecContainerLifecyclePostStartTcpSocketOutputReference <a name="PodV1SpecContainerLifecyclePostStartTcpSocketOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecContainerLifecyclePostStartTcpSocketOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecContainerLifecyclePostStartTcpSocketOutputReference.Initializer"></a>
 
@@ -37520,6 +37684,8 @@ public readonly internalValue: IResolvable | PodV1SpecContainerLifecyclePostStar
 
 ### PodV1SpecContainerLifecyclePreStopExecOutputReference <a name="PodV1SpecContainerLifecyclePreStopExecOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecContainerLifecyclePreStopExecOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecContainerLifecyclePreStopExecOutputReference.Initializer"></a>
 
 ```typescript
@@ -37798,6 +37964,8 @@ public readonly internalValue: PodV1SpecContainerLifecyclePreStopExec;
 
 ### PodV1SpecContainerLifecyclePreStopHttpGetHttpHeaderList <a name="PodV1SpecContainerLifecyclePreStopHttpGetHttpHeaderList" id="@cdktn/provider-kubernetes.podV1.PodV1SpecContainerLifecyclePreStopHttpGetHttpHeaderList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecContainerLifecyclePreStopHttpGetHttpHeaderList.Initializer"></a>
 
 ```typescript
@@ -37957,6 +38125,8 @@ public readonly internalValue: IResolvable | PodV1SpecContainerLifecyclePreStopH
 
 
 ### PodV1SpecContainerLifecyclePreStopHttpGetHttpHeaderOutputReference <a name="PodV1SpecContainerLifecyclePreStopHttpGetHttpHeaderOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecContainerLifecyclePreStopHttpGetHttpHeaderOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecContainerLifecyclePreStopHttpGetHttpHeaderOutputReference.Initializer"></a>
 
@@ -38282,6 +38452,8 @@ public readonly internalValue: IResolvable | PodV1SpecContainerLifecyclePreStopH
 
 
 ### PodV1SpecContainerLifecyclePreStopHttpGetOutputReference <a name="PodV1SpecContainerLifecyclePreStopHttpGetOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecContainerLifecyclePreStopHttpGetOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecContainerLifecyclePreStopHttpGetOutputReference.Initializer"></a>
 
@@ -38690,6 +38862,8 @@ public readonly internalValue: PodV1SpecContainerLifecyclePreStopHttpGet;
 
 ### PodV1SpecContainerLifecyclePreStopList <a name="PodV1SpecContainerLifecyclePreStopList" id="@cdktn/provider-kubernetes.podV1.PodV1SpecContainerLifecyclePreStopList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecContainerLifecyclePreStopList.Initializer"></a>
 
 ```typescript
@@ -38849,6 +39023,8 @@ public readonly internalValue: IResolvable | PodV1SpecContainerLifecyclePreStop[
 
 
 ### PodV1SpecContainerLifecyclePreStopOutputReference <a name="PodV1SpecContainerLifecyclePreStopOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecContainerLifecyclePreStopOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecContainerLifecyclePreStopOutputReference.Initializer"></a>
 
@@ -39243,6 +39419,8 @@ public readonly internalValue: IResolvable | PodV1SpecContainerLifecyclePreStop;
 
 ### PodV1SpecContainerLifecyclePreStopTcpSocketList <a name="PodV1SpecContainerLifecyclePreStopTcpSocketList" id="@cdktn/provider-kubernetes.podV1.PodV1SpecContainerLifecyclePreStopTcpSocketList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecContainerLifecyclePreStopTcpSocketList.Initializer"></a>
 
 ```typescript
@@ -39402,6 +39580,8 @@ public readonly internalValue: IResolvable | PodV1SpecContainerLifecyclePreStopT
 
 
 ### PodV1SpecContainerLifecyclePreStopTcpSocketOutputReference <a name="PodV1SpecContainerLifecyclePreStopTcpSocketOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecContainerLifecyclePreStopTcpSocketOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecContainerLifecyclePreStopTcpSocketOutputReference.Initializer"></a>
 
@@ -39692,6 +39872,8 @@ public readonly internalValue: IResolvable | PodV1SpecContainerLifecyclePreStopT
 
 ### PodV1SpecContainerList <a name="PodV1SpecContainerList" id="@cdktn/provider-kubernetes.podV1.PodV1SpecContainerList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecContainerList.Initializer"></a>
 
 ```typescript
@@ -39851,6 +40033,8 @@ public readonly internalValue: IResolvable | PodV1SpecContainer[];
 
 
 ### PodV1SpecContainerLivenessProbeExecOutputReference <a name="PodV1SpecContainerLivenessProbeExecOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecContainerLivenessProbeExecOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecContainerLivenessProbeExecOutputReference.Initializer"></a>
 
@@ -40130,6 +40314,8 @@ public readonly internalValue: PodV1SpecContainerLivenessProbeExec;
 
 ### PodV1SpecContainerLivenessProbeGrpcList <a name="PodV1SpecContainerLivenessProbeGrpcList" id="@cdktn/provider-kubernetes.podV1.PodV1SpecContainerLivenessProbeGrpcList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecContainerLivenessProbeGrpcList.Initializer"></a>
 
 ```typescript
@@ -40289,6 +40475,8 @@ public readonly internalValue: IResolvable | PodV1SpecContainerLivenessProbeGrpc
 
 
 ### PodV1SpecContainerLivenessProbeGrpcOutputReference <a name="PodV1SpecContainerLivenessProbeGrpcOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecContainerLivenessProbeGrpcOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecContainerLivenessProbeGrpcOutputReference.Initializer"></a>
 
@@ -40608,6 +40796,8 @@ public readonly internalValue: IResolvable | PodV1SpecContainerLivenessProbeGrpc
 
 ### PodV1SpecContainerLivenessProbeHttpGetHttpHeaderList <a name="PodV1SpecContainerLivenessProbeHttpGetHttpHeaderList" id="@cdktn/provider-kubernetes.podV1.PodV1SpecContainerLivenessProbeHttpGetHttpHeaderList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecContainerLivenessProbeHttpGetHttpHeaderList.Initializer"></a>
 
 ```typescript
@@ -40767,6 +40957,8 @@ public readonly internalValue: IResolvable | PodV1SpecContainerLivenessProbeHttp
 
 
 ### PodV1SpecContainerLivenessProbeHttpGetHttpHeaderOutputReference <a name="PodV1SpecContainerLivenessProbeHttpGetHttpHeaderOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecContainerLivenessProbeHttpGetHttpHeaderOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecContainerLivenessProbeHttpGetHttpHeaderOutputReference.Initializer"></a>
 
@@ -41092,6 +41284,8 @@ public readonly internalValue: IResolvable | PodV1SpecContainerLivenessProbeHttp
 
 
 ### PodV1SpecContainerLivenessProbeHttpGetOutputReference <a name="PodV1SpecContainerLivenessProbeHttpGetOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecContainerLivenessProbeHttpGetOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecContainerLivenessProbeHttpGetOutputReference.Initializer"></a>
 
@@ -41499,6 +41693,8 @@ public readonly internalValue: PodV1SpecContainerLivenessProbeHttpGet;
 
 
 ### PodV1SpecContainerLivenessProbeOutputReference <a name="PodV1SpecContainerLivenessProbeOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecContainerLivenessProbeOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecContainerLivenessProbeOutputReference.Initializer"></a>
 
@@ -42062,6 +42258,8 @@ public readonly internalValue: PodV1SpecContainerLivenessProbe;
 
 ### PodV1SpecContainerLivenessProbeTcpSocketList <a name="PodV1SpecContainerLivenessProbeTcpSocketList" id="@cdktn/provider-kubernetes.podV1.PodV1SpecContainerLivenessProbeTcpSocketList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecContainerLivenessProbeTcpSocketList.Initializer"></a>
 
 ```typescript
@@ -42221,6 +42419,8 @@ public readonly internalValue: IResolvable | PodV1SpecContainerLivenessProbeTcpS
 
 
 ### PodV1SpecContainerLivenessProbeTcpSocketOutputReference <a name="PodV1SpecContainerLivenessProbeTcpSocketOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecContainerLivenessProbeTcpSocketOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecContainerLivenessProbeTcpSocketOutputReference.Initializer"></a>
 
@@ -42510,6 +42710,8 @@ public readonly internalValue: IResolvable | PodV1SpecContainerLivenessProbeTcpS
 
 
 ### PodV1SpecContainerOutputReference <a name="PodV1SpecContainerOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecContainerOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecContainerOutputReference.Initializer"></a>
 
@@ -43581,6 +43783,8 @@ public readonly internalValue: IResolvable | PodV1SpecContainer;
 
 ### PodV1SpecContainerPortList <a name="PodV1SpecContainerPortList" id="@cdktn/provider-kubernetes.podV1.PodV1SpecContainerPortList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecContainerPortList.Initializer"></a>
 
 ```typescript
@@ -43740,6 +43944,8 @@ public readonly internalValue: IResolvable | PodV1SpecContainerPort[];
 
 
 ### PodV1SpecContainerPortOutputReference <a name="PodV1SpecContainerPortOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecContainerPortOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecContainerPortOutputReference.Initializer"></a>
 
@@ -44146,6 +44352,8 @@ public readonly internalValue: IResolvable | PodV1SpecContainerPort;
 
 ### PodV1SpecContainerReadinessProbeExecOutputReference <a name="PodV1SpecContainerReadinessProbeExecOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecContainerReadinessProbeExecOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecContainerReadinessProbeExecOutputReference.Initializer"></a>
 
 ```typescript
@@ -44424,6 +44632,8 @@ public readonly internalValue: PodV1SpecContainerReadinessProbeExec;
 
 ### PodV1SpecContainerReadinessProbeGrpcList <a name="PodV1SpecContainerReadinessProbeGrpcList" id="@cdktn/provider-kubernetes.podV1.PodV1SpecContainerReadinessProbeGrpcList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecContainerReadinessProbeGrpcList.Initializer"></a>
 
 ```typescript
@@ -44583,6 +44793,8 @@ public readonly internalValue: IResolvable | PodV1SpecContainerReadinessProbeGrp
 
 
 ### PodV1SpecContainerReadinessProbeGrpcOutputReference <a name="PodV1SpecContainerReadinessProbeGrpcOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecContainerReadinessProbeGrpcOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecContainerReadinessProbeGrpcOutputReference.Initializer"></a>
 
@@ -44902,6 +45114,8 @@ public readonly internalValue: IResolvable | PodV1SpecContainerReadinessProbeGrp
 
 ### PodV1SpecContainerReadinessProbeHttpGetHttpHeaderList <a name="PodV1SpecContainerReadinessProbeHttpGetHttpHeaderList" id="@cdktn/provider-kubernetes.podV1.PodV1SpecContainerReadinessProbeHttpGetHttpHeaderList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecContainerReadinessProbeHttpGetHttpHeaderList.Initializer"></a>
 
 ```typescript
@@ -45061,6 +45275,8 @@ public readonly internalValue: IResolvable | PodV1SpecContainerReadinessProbeHtt
 
 
 ### PodV1SpecContainerReadinessProbeHttpGetHttpHeaderOutputReference <a name="PodV1SpecContainerReadinessProbeHttpGetHttpHeaderOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecContainerReadinessProbeHttpGetHttpHeaderOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecContainerReadinessProbeHttpGetHttpHeaderOutputReference.Initializer"></a>
 
@@ -45386,6 +45602,8 @@ public readonly internalValue: IResolvable | PodV1SpecContainerReadinessProbeHtt
 
 
 ### PodV1SpecContainerReadinessProbeHttpGetOutputReference <a name="PodV1SpecContainerReadinessProbeHttpGetOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecContainerReadinessProbeHttpGetOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecContainerReadinessProbeHttpGetOutputReference.Initializer"></a>
 
@@ -45793,6 +46011,8 @@ public readonly internalValue: PodV1SpecContainerReadinessProbeHttpGet;
 
 
 ### PodV1SpecContainerReadinessProbeOutputReference <a name="PodV1SpecContainerReadinessProbeOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecContainerReadinessProbeOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecContainerReadinessProbeOutputReference.Initializer"></a>
 
@@ -46356,6 +46576,8 @@ public readonly internalValue: PodV1SpecContainerReadinessProbe;
 
 ### PodV1SpecContainerReadinessProbeTcpSocketList <a name="PodV1SpecContainerReadinessProbeTcpSocketList" id="@cdktn/provider-kubernetes.podV1.PodV1SpecContainerReadinessProbeTcpSocketList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecContainerReadinessProbeTcpSocketList.Initializer"></a>
 
 ```typescript
@@ -46515,6 +46737,8 @@ public readonly internalValue: IResolvable | PodV1SpecContainerReadinessProbeTcp
 
 
 ### PodV1SpecContainerReadinessProbeTcpSocketOutputReference <a name="PodV1SpecContainerReadinessProbeTcpSocketOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecContainerReadinessProbeTcpSocketOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecContainerReadinessProbeTcpSocketOutputReference.Initializer"></a>
 
@@ -46804,6 +47028,8 @@ public readonly internalValue: IResolvable | PodV1SpecContainerReadinessProbeTcp
 
 
 ### PodV1SpecContainerResourcesOutputReference <a name="PodV1SpecContainerResourcesOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecContainerResourcesOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecContainerResourcesOutputReference.Initializer"></a>
 
@@ -47112,6 +47338,8 @@ public readonly internalValue: PodV1SpecContainerResources;
 
 ### PodV1SpecContainerSecurityContextCapabilitiesOutputReference <a name="PodV1SpecContainerSecurityContextCapabilitiesOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecContainerSecurityContextCapabilitiesOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecContainerSecurityContextCapabilitiesOutputReference.Initializer"></a>
 
 ```typescript
@@ -47418,6 +47646,8 @@ public readonly internalValue: PodV1SpecContainerSecurityContextCapabilities;
 
 
 ### PodV1SpecContainerSecurityContextOutputReference <a name="PodV1SpecContainerSecurityContextOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecContainerSecurityContextOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecContainerSecurityContextOutputReference.Initializer"></a>
 
@@ -47968,6 +48198,8 @@ public readonly internalValue: PodV1SpecContainerSecurityContext;
 
 ### PodV1SpecContainerSecurityContextSeccompProfileOutputReference <a name="PodV1SpecContainerSecurityContextSeccompProfileOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecContainerSecurityContextSeccompProfileOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecContainerSecurityContextSeccompProfileOutputReference.Initializer"></a>
 
 ```typescript
@@ -48274,6 +48506,8 @@ public readonly internalValue: PodV1SpecContainerSecurityContextSeccompProfile;
 
 
 ### PodV1SpecContainerSecurityContextSeLinuxOptionsOutputReference <a name="PodV1SpecContainerSecurityContextSeLinuxOptionsOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecContainerSecurityContextSeLinuxOptionsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecContainerSecurityContextSeLinuxOptionsOutputReference.Initializer"></a>
 
@@ -48640,6 +48874,8 @@ public readonly internalValue: PodV1SpecContainerSecurityContextSeLinuxOptions;
 
 ### PodV1SpecContainerStartupProbeExecOutputReference <a name="PodV1SpecContainerStartupProbeExecOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecContainerStartupProbeExecOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecContainerStartupProbeExecOutputReference.Initializer"></a>
 
 ```typescript
@@ -48918,6 +49154,8 @@ public readonly internalValue: PodV1SpecContainerStartupProbeExec;
 
 ### PodV1SpecContainerStartupProbeGrpcList <a name="PodV1SpecContainerStartupProbeGrpcList" id="@cdktn/provider-kubernetes.podV1.PodV1SpecContainerStartupProbeGrpcList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecContainerStartupProbeGrpcList.Initializer"></a>
 
 ```typescript
@@ -49077,6 +49315,8 @@ public readonly internalValue: IResolvable | PodV1SpecContainerStartupProbeGrpc[
 
 
 ### PodV1SpecContainerStartupProbeGrpcOutputReference <a name="PodV1SpecContainerStartupProbeGrpcOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecContainerStartupProbeGrpcOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecContainerStartupProbeGrpcOutputReference.Initializer"></a>
 
@@ -49396,6 +49636,8 @@ public readonly internalValue: IResolvable | PodV1SpecContainerStartupProbeGrpc;
 
 ### PodV1SpecContainerStartupProbeHttpGetHttpHeaderList <a name="PodV1SpecContainerStartupProbeHttpGetHttpHeaderList" id="@cdktn/provider-kubernetes.podV1.PodV1SpecContainerStartupProbeHttpGetHttpHeaderList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecContainerStartupProbeHttpGetHttpHeaderList.Initializer"></a>
 
 ```typescript
@@ -49555,6 +49797,8 @@ public readonly internalValue: IResolvable | PodV1SpecContainerStartupProbeHttpG
 
 
 ### PodV1SpecContainerStartupProbeHttpGetHttpHeaderOutputReference <a name="PodV1SpecContainerStartupProbeHttpGetHttpHeaderOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecContainerStartupProbeHttpGetHttpHeaderOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecContainerStartupProbeHttpGetHttpHeaderOutputReference.Initializer"></a>
 
@@ -49880,6 +50124,8 @@ public readonly internalValue: IResolvable | PodV1SpecContainerStartupProbeHttpG
 
 
 ### PodV1SpecContainerStartupProbeHttpGetOutputReference <a name="PodV1SpecContainerStartupProbeHttpGetOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecContainerStartupProbeHttpGetOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecContainerStartupProbeHttpGetOutputReference.Initializer"></a>
 
@@ -50287,6 +50533,8 @@ public readonly internalValue: PodV1SpecContainerStartupProbeHttpGet;
 
 
 ### PodV1SpecContainerStartupProbeOutputReference <a name="PodV1SpecContainerStartupProbeOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecContainerStartupProbeOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecContainerStartupProbeOutputReference.Initializer"></a>
 
@@ -50850,6 +51098,8 @@ public readonly internalValue: PodV1SpecContainerStartupProbe;
 
 ### PodV1SpecContainerStartupProbeTcpSocketList <a name="PodV1SpecContainerStartupProbeTcpSocketList" id="@cdktn/provider-kubernetes.podV1.PodV1SpecContainerStartupProbeTcpSocketList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecContainerStartupProbeTcpSocketList.Initializer"></a>
 
 ```typescript
@@ -51009,6 +51259,8 @@ public readonly internalValue: IResolvable | PodV1SpecContainerStartupProbeTcpSo
 
 
 ### PodV1SpecContainerStartupProbeTcpSocketOutputReference <a name="PodV1SpecContainerStartupProbeTcpSocketOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecContainerStartupProbeTcpSocketOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecContainerStartupProbeTcpSocketOutputReference.Initializer"></a>
 
@@ -51299,6 +51551,8 @@ public readonly internalValue: IResolvable | PodV1SpecContainerStartupProbeTcpSo
 
 ### PodV1SpecContainerVolumeDeviceList <a name="PodV1SpecContainerVolumeDeviceList" id="@cdktn/provider-kubernetes.podV1.PodV1SpecContainerVolumeDeviceList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecContainerVolumeDeviceList.Initializer"></a>
 
 ```typescript
@@ -51458,6 +51712,8 @@ public readonly internalValue: IResolvable | PodV1SpecContainerVolumeDevice[];
 
 
 ### PodV1SpecContainerVolumeDeviceOutputReference <a name="PodV1SpecContainerVolumeDeviceOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecContainerVolumeDeviceOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecContainerVolumeDeviceOutputReference.Initializer"></a>
 
@@ -51770,6 +52026,8 @@ public readonly internalValue: IResolvable | PodV1SpecContainerVolumeDevice;
 
 ### PodV1SpecContainerVolumeMountList <a name="PodV1SpecContainerVolumeMountList" id="@cdktn/provider-kubernetes.podV1.PodV1SpecContainerVolumeMountList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecContainerVolumeMountList.Initializer"></a>
 
 ```typescript
@@ -51929,6 +52187,8 @@ public readonly internalValue: IResolvable | PodV1SpecContainerVolumeMount[];
 
 
 ### PodV1SpecContainerVolumeMountOutputReference <a name="PodV1SpecContainerVolumeMountOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecContainerVolumeMountOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecContainerVolumeMountOutputReference.Initializer"></a>
 
@@ -52357,6 +52617,8 @@ public readonly internalValue: IResolvable | PodV1SpecContainerVolumeMount;
 
 ### PodV1SpecDnsConfigOptionList <a name="PodV1SpecDnsConfigOptionList" id="@cdktn/provider-kubernetes.podV1.PodV1SpecDnsConfigOptionList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecDnsConfigOptionList.Initializer"></a>
 
 ```typescript
@@ -52516,6 +52778,8 @@ public readonly internalValue: IResolvable | PodV1SpecDnsConfigOption[];
 
 
 ### PodV1SpecDnsConfigOptionOutputReference <a name="PodV1SpecDnsConfigOptionOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecDnsConfigOptionOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecDnsConfigOptionOutputReference.Initializer"></a>
 
@@ -52834,6 +53098,8 @@ public readonly internalValue: IResolvable | PodV1SpecDnsConfigOption;
 
 
 ### PodV1SpecDnsConfigOutputReference <a name="PodV1SpecDnsConfigOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecDnsConfigOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecDnsConfigOutputReference.Initializer"></a>
 
@@ -53184,6 +53450,8 @@ public readonly internalValue: PodV1SpecDnsConfig;
 
 ### PodV1SpecHostAliasesList <a name="PodV1SpecHostAliasesList" id="@cdktn/provider-kubernetes.podV1.PodV1SpecHostAliasesList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecHostAliasesList.Initializer"></a>
 
 ```typescript
@@ -53343,6 +53611,8 @@ public readonly internalValue: IResolvable | PodV1SpecHostAliases[];
 
 
 ### PodV1SpecHostAliasesOutputReference <a name="PodV1SpecHostAliasesOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecHostAliasesOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecHostAliasesOutputReference.Initializer"></a>
 
@@ -53655,6 +53925,8 @@ public readonly internalValue: IResolvable | PodV1SpecHostAliases;
 
 ### PodV1SpecImagePullSecretsList <a name="PodV1SpecImagePullSecretsList" id="@cdktn/provider-kubernetes.podV1.PodV1SpecImagePullSecretsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecImagePullSecretsList.Initializer"></a>
 
 ```typescript
@@ -53814,6 +54086,8 @@ public readonly internalValue: IResolvable | PodV1SpecImagePullSecrets[];
 
 
 ### PodV1SpecImagePullSecretsOutputReference <a name="PodV1SpecImagePullSecretsOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecImagePullSecretsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecImagePullSecretsOutputReference.Initializer"></a>
 
@@ -54103,6 +54377,8 @@ public readonly internalValue: IResolvable | PodV1SpecImagePullSecrets;
 
 
 ### PodV1SpecInitContainerEnvFromConfigMapRefOutputReference <a name="PodV1SpecInitContainerEnvFromConfigMapRefOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerEnvFromConfigMapRefOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerEnvFromConfigMapRefOutputReference.Initializer"></a>
 
@@ -54404,6 +54680,8 @@ public readonly internalValue: PodV1SpecInitContainerEnvFromConfigMapRef;
 
 ### PodV1SpecInitContainerEnvFromList <a name="PodV1SpecInitContainerEnvFromList" id="@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerEnvFromList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerEnvFromList.Initializer"></a>
 
 ```typescript
@@ -54563,6 +54841,8 @@ public readonly internalValue: IResolvable | PodV1SpecInitContainerEnvFrom[];
 
 
 ### PodV1SpecInitContainerEnvFromOutputReference <a name="PodV1SpecInitContainerEnvFromOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerEnvFromOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerEnvFromOutputReference.Initializer"></a>
 
@@ -54944,6 +55224,8 @@ public readonly internalValue: IResolvable | PodV1SpecInitContainerEnvFrom;
 
 ### PodV1SpecInitContainerEnvFromSecretRefOutputReference <a name="PodV1SpecInitContainerEnvFromSecretRefOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerEnvFromSecretRefOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerEnvFromSecretRefOutputReference.Initializer"></a>
 
 ```typescript
@@ -55244,6 +55526,8 @@ public readonly internalValue: PodV1SpecInitContainerEnvFromSecretRef;
 
 ### PodV1SpecInitContainerEnvList <a name="PodV1SpecInitContainerEnvList" id="@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerEnvList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerEnvList.Initializer"></a>
 
 ```typescript
@@ -55403,6 +55687,8 @@ public readonly internalValue: IResolvable | PodV1SpecInitContainerEnv[];
 
 
 ### PodV1SpecInitContainerEnvOutputReference <a name="PodV1SpecInitContainerEnvOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerEnvOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerEnvOutputReference.Initializer"></a>
 
@@ -55764,6 +56050,8 @@ public readonly internalValue: IResolvable | PodV1SpecInitContainerEnv;
 
 ### PodV1SpecInitContainerEnvValueFromConfigMapKeyRefOutputReference <a name="PodV1SpecInitContainerEnvValueFromConfigMapKeyRefOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerEnvValueFromConfigMapKeyRefOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerEnvValueFromConfigMapKeyRefOutputReference.Initializer"></a>
 
 ```typescript
@@ -56100,6 +56388,8 @@ public readonly internalValue: PodV1SpecInitContainerEnvValueFromConfigMapKeyRef
 
 ### PodV1SpecInitContainerEnvValueFromFieldRefOutputReference <a name="PodV1SpecInitContainerEnvValueFromFieldRefOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerEnvValueFromFieldRefOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerEnvValueFromFieldRefOutputReference.Initializer"></a>
 
 ```typescript
@@ -56406,6 +56696,8 @@ public readonly internalValue: PodV1SpecInitContainerEnvValueFromFieldRef;
 
 
 ### PodV1SpecInitContainerEnvValueFromOutputReference <a name="PodV1SpecInitContainerEnvValueFromOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerEnvValueFromOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerEnvValueFromOutputReference.Initializer"></a>
 
@@ -56824,6 +57116,8 @@ public readonly internalValue: PodV1SpecInitContainerEnvValueFrom;
 
 ### PodV1SpecInitContainerEnvValueFromResourceFieldRefOutputReference <a name="PodV1SpecInitContainerEnvValueFromResourceFieldRefOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerEnvValueFromResourceFieldRefOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerEnvValueFromResourceFieldRefOutputReference.Initializer"></a>
 
 ```typescript
@@ -57152,6 +57446,8 @@ public readonly internalValue: PodV1SpecInitContainerEnvValueFromResourceFieldRe
 
 
 ### PodV1SpecInitContainerEnvValueFromSecretKeyRefOutputReference <a name="PodV1SpecInitContainerEnvValueFromSecretKeyRefOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerEnvValueFromSecretKeyRefOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerEnvValueFromSecretKeyRefOutputReference.Initializer"></a>
 
@@ -57489,6 +57785,8 @@ public readonly internalValue: PodV1SpecInitContainerEnvValueFromSecretKeyRef;
 
 ### PodV1SpecInitContainerLifecycleOutputReference <a name="PodV1SpecInitContainerLifecycleOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerLifecycleOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerLifecycleOutputReference.Initializer"></a>
 
 ```typescript
@@ -57822,6 +58120,8 @@ public readonly internalValue: PodV1SpecInitContainerLifecycle;
 
 ### PodV1SpecInitContainerLifecyclePostStartExecOutputReference <a name="PodV1SpecInitContainerLifecyclePostStartExecOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerLifecyclePostStartExecOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerLifecyclePostStartExecOutputReference.Initializer"></a>
 
 ```typescript
@@ -58100,6 +58400,8 @@ public readonly internalValue: PodV1SpecInitContainerLifecyclePostStartExec;
 
 ### PodV1SpecInitContainerLifecyclePostStartHttpGetHttpHeaderList <a name="PodV1SpecInitContainerLifecyclePostStartHttpGetHttpHeaderList" id="@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerLifecyclePostStartHttpGetHttpHeaderList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerLifecyclePostStartHttpGetHttpHeaderList.Initializer"></a>
 
 ```typescript
@@ -58259,6 +58561,8 @@ public readonly internalValue: IResolvable | PodV1SpecInitContainerLifecyclePost
 
 
 ### PodV1SpecInitContainerLifecyclePostStartHttpGetHttpHeaderOutputReference <a name="PodV1SpecInitContainerLifecyclePostStartHttpGetHttpHeaderOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerLifecyclePostStartHttpGetHttpHeaderOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerLifecyclePostStartHttpGetHttpHeaderOutputReference.Initializer"></a>
 
@@ -58584,6 +58888,8 @@ public readonly internalValue: IResolvable | PodV1SpecInitContainerLifecyclePost
 
 
 ### PodV1SpecInitContainerLifecyclePostStartHttpGetOutputReference <a name="PodV1SpecInitContainerLifecyclePostStartHttpGetOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerLifecyclePostStartHttpGetOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerLifecyclePostStartHttpGetOutputReference.Initializer"></a>
 
@@ -58992,6 +59298,8 @@ public readonly internalValue: PodV1SpecInitContainerLifecyclePostStartHttpGet;
 
 ### PodV1SpecInitContainerLifecyclePostStartList <a name="PodV1SpecInitContainerLifecyclePostStartList" id="@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerLifecyclePostStartList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerLifecyclePostStartList.Initializer"></a>
 
 ```typescript
@@ -59151,6 +59459,8 @@ public readonly internalValue: IResolvable | PodV1SpecInitContainerLifecyclePost
 
 
 ### PodV1SpecInitContainerLifecyclePostStartOutputReference <a name="PodV1SpecInitContainerLifecyclePostStartOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerLifecyclePostStartOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerLifecyclePostStartOutputReference.Initializer"></a>
 
@@ -59545,6 +59855,8 @@ public readonly internalValue: IResolvable | PodV1SpecInitContainerLifecyclePost
 
 ### PodV1SpecInitContainerLifecyclePostStartTcpSocketList <a name="PodV1SpecInitContainerLifecyclePostStartTcpSocketList" id="@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerLifecyclePostStartTcpSocketList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerLifecyclePostStartTcpSocketList.Initializer"></a>
 
 ```typescript
@@ -59704,6 +60016,8 @@ public readonly internalValue: IResolvable | PodV1SpecInitContainerLifecyclePost
 
 
 ### PodV1SpecInitContainerLifecyclePostStartTcpSocketOutputReference <a name="PodV1SpecInitContainerLifecyclePostStartTcpSocketOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerLifecyclePostStartTcpSocketOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerLifecyclePostStartTcpSocketOutputReference.Initializer"></a>
 
@@ -59994,6 +60308,8 @@ public readonly internalValue: IResolvable | PodV1SpecInitContainerLifecyclePost
 
 ### PodV1SpecInitContainerLifecyclePreStopExecOutputReference <a name="PodV1SpecInitContainerLifecyclePreStopExecOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerLifecyclePreStopExecOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerLifecyclePreStopExecOutputReference.Initializer"></a>
 
 ```typescript
@@ -60272,6 +60588,8 @@ public readonly internalValue: PodV1SpecInitContainerLifecyclePreStopExec;
 
 ### PodV1SpecInitContainerLifecyclePreStopHttpGetHttpHeaderList <a name="PodV1SpecInitContainerLifecyclePreStopHttpGetHttpHeaderList" id="@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerLifecyclePreStopHttpGetHttpHeaderList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerLifecyclePreStopHttpGetHttpHeaderList.Initializer"></a>
 
 ```typescript
@@ -60431,6 +60749,8 @@ public readonly internalValue: IResolvable | PodV1SpecInitContainerLifecyclePreS
 
 
 ### PodV1SpecInitContainerLifecyclePreStopHttpGetHttpHeaderOutputReference <a name="PodV1SpecInitContainerLifecyclePreStopHttpGetHttpHeaderOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerLifecyclePreStopHttpGetHttpHeaderOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerLifecyclePreStopHttpGetHttpHeaderOutputReference.Initializer"></a>
 
@@ -60756,6 +61076,8 @@ public readonly internalValue: IResolvable | PodV1SpecInitContainerLifecyclePreS
 
 
 ### PodV1SpecInitContainerLifecyclePreStopHttpGetOutputReference <a name="PodV1SpecInitContainerLifecyclePreStopHttpGetOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerLifecyclePreStopHttpGetOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerLifecyclePreStopHttpGetOutputReference.Initializer"></a>
 
@@ -61164,6 +61486,8 @@ public readonly internalValue: PodV1SpecInitContainerLifecyclePreStopHttpGet;
 
 ### PodV1SpecInitContainerLifecyclePreStopList <a name="PodV1SpecInitContainerLifecyclePreStopList" id="@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerLifecyclePreStopList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerLifecyclePreStopList.Initializer"></a>
 
 ```typescript
@@ -61323,6 +61647,8 @@ public readonly internalValue: IResolvable | PodV1SpecInitContainerLifecyclePreS
 
 
 ### PodV1SpecInitContainerLifecyclePreStopOutputReference <a name="PodV1SpecInitContainerLifecyclePreStopOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerLifecyclePreStopOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerLifecyclePreStopOutputReference.Initializer"></a>
 
@@ -61717,6 +62043,8 @@ public readonly internalValue: IResolvable | PodV1SpecInitContainerLifecyclePreS
 
 ### PodV1SpecInitContainerLifecyclePreStopTcpSocketList <a name="PodV1SpecInitContainerLifecyclePreStopTcpSocketList" id="@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerLifecyclePreStopTcpSocketList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerLifecyclePreStopTcpSocketList.Initializer"></a>
 
 ```typescript
@@ -61876,6 +62204,8 @@ public readonly internalValue: IResolvable | PodV1SpecInitContainerLifecyclePreS
 
 
 ### PodV1SpecInitContainerLifecyclePreStopTcpSocketOutputReference <a name="PodV1SpecInitContainerLifecyclePreStopTcpSocketOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerLifecyclePreStopTcpSocketOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerLifecyclePreStopTcpSocketOutputReference.Initializer"></a>
 
@@ -62166,6 +62496,8 @@ public readonly internalValue: IResolvable | PodV1SpecInitContainerLifecyclePreS
 
 ### PodV1SpecInitContainerList <a name="PodV1SpecInitContainerList" id="@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerList.Initializer"></a>
 
 ```typescript
@@ -62325,6 +62657,8 @@ public readonly internalValue: IResolvable | PodV1SpecInitContainer[];
 
 
 ### PodV1SpecInitContainerLivenessProbeExecOutputReference <a name="PodV1SpecInitContainerLivenessProbeExecOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerLivenessProbeExecOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerLivenessProbeExecOutputReference.Initializer"></a>
 
@@ -62604,6 +62938,8 @@ public readonly internalValue: PodV1SpecInitContainerLivenessProbeExec;
 
 ### PodV1SpecInitContainerLivenessProbeGrpcList <a name="PodV1SpecInitContainerLivenessProbeGrpcList" id="@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerLivenessProbeGrpcList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerLivenessProbeGrpcList.Initializer"></a>
 
 ```typescript
@@ -62763,6 +63099,8 @@ public readonly internalValue: IResolvable | PodV1SpecInitContainerLivenessProbe
 
 
 ### PodV1SpecInitContainerLivenessProbeGrpcOutputReference <a name="PodV1SpecInitContainerLivenessProbeGrpcOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerLivenessProbeGrpcOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerLivenessProbeGrpcOutputReference.Initializer"></a>
 
@@ -63082,6 +63420,8 @@ public readonly internalValue: IResolvable | PodV1SpecInitContainerLivenessProbe
 
 ### PodV1SpecInitContainerLivenessProbeHttpGetHttpHeaderList <a name="PodV1SpecInitContainerLivenessProbeHttpGetHttpHeaderList" id="@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerLivenessProbeHttpGetHttpHeaderList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerLivenessProbeHttpGetHttpHeaderList.Initializer"></a>
 
 ```typescript
@@ -63241,6 +63581,8 @@ public readonly internalValue: IResolvable | PodV1SpecInitContainerLivenessProbe
 
 
 ### PodV1SpecInitContainerLivenessProbeHttpGetHttpHeaderOutputReference <a name="PodV1SpecInitContainerLivenessProbeHttpGetHttpHeaderOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerLivenessProbeHttpGetHttpHeaderOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerLivenessProbeHttpGetHttpHeaderOutputReference.Initializer"></a>
 
@@ -63566,6 +63908,8 @@ public readonly internalValue: IResolvable | PodV1SpecInitContainerLivenessProbe
 
 
 ### PodV1SpecInitContainerLivenessProbeHttpGetOutputReference <a name="PodV1SpecInitContainerLivenessProbeHttpGetOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerLivenessProbeHttpGetOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerLivenessProbeHttpGetOutputReference.Initializer"></a>
 
@@ -63973,6 +64317,8 @@ public readonly internalValue: PodV1SpecInitContainerLivenessProbeHttpGet;
 
 
 ### PodV1SpecInitContainerLivenessProbeOutputReference <a name="PodV1SpecInitContainerLivenessProbeOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerLivenessProbeOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerLivenessProbeOutputReference.Initializer"></a>
 
@@ -64536,6 +64882,8 @@ public readonly internalValue: PodV1SpecInitContainerLivenessProbe;
 
 ### PodV1SpecInitContainerLivenessProbeTcpSocketList <a name="PodV1SpecInitContainerLivenessProbeTcpSocketList" id="@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerLivenessProbeTcpSocketList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerLivenessProbeTcpSocketList.Initializer"></a>
 
 ```typescript
@@ -64695,6 +65043,8 @@ public readonly internalValue: IResolvable | PodV1SpecInitContainerLivenessProbe
 
 
 ### PodV1SpecInitContainerLivenessProbeTcpSocketOutputReference <a name="PodV1SpecInitContainerLivenessProbeTcpSocketOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerLivenessProbeTcpSocketOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerLivenessProbeTcpSocketOutputReference.Initializer"></a>
 
@@ -64984,6 +65334,8 @@ public readonly internalValue: IResolvable | PodV1SpecInitContainerLivenessProbe
 
 
 ### PodV1SpecInitContainerOutputReference <a name="PodV1SpecInitContainerOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerOutputReference.Initializer"></a>
 
@@ -66055,6 +66407,8 @@ public readonly internalValue: IResolvable | PodV1SpecInitContainer;
 
 ### PodV1SpecInitContainerPortList <a name="PodV1SpecInitContainerPortList" id="@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerPortList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerPortList.Initializer"></a>
 
 ```typescript
@@ -66214,6 +66568,8 @@ public readonly internalValue: IResolvable | PodV1SpecInitContainerPort[];
 
 
 ### PodV1SpecInitContainerPortOutputReference <a name="PodV1SpecInitContainerPortOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerPortOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerPortOutputReference.Initializer"></a>
 
@@ -66620,6 +66976,8 @@ public readonly internalValue: IResolvable | PodV1SpecInitContainerPort;
 
 ### PodV1SpecInitContainerReadinessProbeExecOutputReference <a name="PodV1SpecInitContainerReadinessProbeExecOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerReadinessProbeExecOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerReadinessProbeExecOutputReference.Initializer"></a>
 
 ```typescript
@@ -66898,6 +67256,8 @@ public readonly internalValue: PodV1SpecInitContainerReadinessProbeExec;
 
 ### PodV1SpecInitContainerReadinessProbeGrpcList <a name="PodV1SpecInitContainerReadinessProbeGrpcList" id="@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerReadinessProbeGrpcList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerReadinessProbeGrpcList.Initializer"></a>
 
 ```typescript
@@ -67057,6 +67417,8 @@ public readonly internalValue: IResolvable | PodV1SpecInitContainerReadinessProb
 
 
 ### PodV1SpecInitContainerReadinessProbeGrpcOutputReference <a name="PodV1SpecInitContainerReadinessProbeGrpcOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerReadinessProbeGrpcOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerReadinessProbeGrpcOutputReference.Initializer"></a>
 
@@ -67376,6 +67738,8 @@ public readonly internalValue: IResolvable | PodV1SpecInitContainerReadinessProb
 
 ### PodV1SpecInitContainerReadinessProbeHttpGetHttpHeaderList <a name="PodV1SpecInitContainerReadinessProbeHttpGetHttpHeaderList" id="@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerReadinessProbeHttpGetHttpHeaderList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerReadinessProbeHttpGetHttpHeaderList.Initializer"></a>
 
 ```typescript
@@ -67535,6 +67899,8 @@ public readonly internalValue: IResolvable | PodV1SpecInitContainerReadinessProb
 
 
 ### PodV1SpecInitContainerReadinessProbeHttpGetHttpHeaderOutputReference <a name="PodV1SpecInitContainerReadinessProbeHttpGetHttpHeaderOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerReadinessProbeHttpGetHttpHeaderOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerReadinessProbeHttpGetHttpHeaderOutputReference.Initializer"></a>
 
@@ -67860,6 +68226,8 @@ public readonly internalValue: IResolvable | PodV1SpecInitContainerReadinessProb
 
 
 ### PodV1SpecInitContainerReadinessProbeHttpGetOutputReference <a name="PodV1SpecInitContainerReadinessProbeHttpGetOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerReadinessProbeHttpGetOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerReadinessProbeHttpGetOutputReference.Initializer"></a>
 
@@ -68267,6 +68635,8 @@ public readonly internalValue: PodV1SpecInitContainerReadinessProbeHttpGet;
 
 
 ### PodV1SpecInitContainerReadinessProbeOutputReference <a name="PodV1SpecInitContainerReadinessProbeOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerReadinessProbeOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerReadinessProbeOutputReference.Initializer"></a>
 
@@ -68830,6 +69200,8 @@ public readonly internalValue: PodV1SpecInitContainerReadinessProbe;
 
 ### PodV1SpecInitContainerReadinessProbeTcpSocketList <a name="PodV1SpecInitContainerReadinessProbeTcpSocketList" id="@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerReadinessProbeTcpSocketList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerReadinessProbeTcpSocketList.Initializer"></a>
 
 ```typescript
@@ -68989,6 +69361,8 @@ public readonly internalValue: IResolvable | PodV1SpecInitContainerReadinessProb
 
 
 ### PodV1SpecInitContainerReadinessProbeTcpSocketOutputReference <a name="PodV1SpecInitContainerReadinessProbeTcpSocketOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerReadinessProbeTcpSocketOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerReadinessProbeTcpSocketOutputReference.Initializer"></a>
 
@@ -69278,6 +69652,8 @@ public readonly internalValue: IResolvable | PodV1SpecInitContainerReadinessProb
 
 
 ### PodV1SpecInitContainerResourcesOutputReference <a name="PodV1SpecInitContainerResourcesOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerResourcesOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerResourcesOutputReference.Initializer"></a>
 
@@ -69586,6 +69962,8 @@ public readonly internalValue: PodV1SpecInitContainerResources;
 
 ### PodV1SpecInitContainerSecurityContextCapabilitiesOutputReference <a name="PodV1SpecInitContainerSecurityContextCapabilitiesOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerSecurityContextCapabilitiesOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerSecurityContextCapabilitiesOutputReference.Initializer"></a>
 
 ```typescript
@@ -69892,6 +70270,8 @@ public readonly internalValue: PodV1SpecInitContainerSecurityContextCapabilities
 
 
 ### PodV1SpecInitContainerSecurityContextOutputReference <a name="PodV1SpecInitContainerSecurityContextOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerSecurityContextOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerSecurityContextOutputReference.Initializer"></a>
 
@@ -70442,6 +70822,8 @@ public readonly internalValue: PodV1SpecInitContainerSecurityContext;
 
 ### PodV1SpecInitContainerSecurityContextSeccompProfileOutputReference <a name="PodV1SpecInitContainerSecurityContextSeccompProfileOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerSecurityContextSeccompProfileOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerSecurityContextSeccompProfileOutputReference.Initializer"></a>
 
 ```typescript
@@ -70748,6 +71130,8 @@ public readonly internalValue: PodV1SpecInitContainerSecurityContextSeccompProfi
 
 
 ### PodV1SpecInitContainerSecurityContextSeLinuxOptionsOutputReference <a name="PodV1SpecInitContainerSecurityContextSeLinuxOptionsOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerSecurityContextSeLinuxOptionsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerSecurityContextSeLinuxOptionsOutputReference.Initializer"></a>
 
@@ -71114,6 +71498,8 @@ public readonly internalValue: PodV1SpecInitContainerSecurityContextSeLinuxOptio
 
 ### PodV1SpecInitContainerStartupProbeExecOutputReference <a name="PodV1SpecInitContainerStartupProbeExecOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerStartupProbeExecOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerStartupProbeExecOutputReference.Initializer"></a>
 
 ```typescript
@@ -71392,6 +71778,8 @@ public readonly internalValue: PodV1SpecInitContainerStartupProbeExec;
 
 ### PodV1SpecInitContainerStartupProbeGrpcList <a name="PodV1SpecInitContainerStartupProbeGrpcList" id="@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerStartupProbeGrpcList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerStartupProbeGrpcList.Initializer"></a>
 
 ```typescript
@@ -71551,6 +71939,8 @@ public readonly internalValue: IResolvable | PodV1SpecInitContainerStartupProbeG
 
 
 ### PodV1SpecInitContainerStartupProbeGrpcOutputReference <a name="PodV1SpecInitContainerStartupProbeGrpcOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerStartupProbeGrpcOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerStartupProbeGrpcOutputReference.Initializer"></a>
 
@@ -71870,6 +72260,8 @@ public readonly internalValue: IResolvable | PodV1SpecInitContainerStartupProbeG
 
 ### PodV1SpecInitContainerStartupProbeHttpGetHttpHeaderList <a name="PodV1SpecInitContainerStartupProbeHttpGetHttpHeaderList" id="@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerStartupProbeHttpGetHttpHeaderList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerStartupProbeHttpGetHttpHeaderList.Initializer"></a>
 
 ```typescript
@@ -72029,6 +72421,8 @@ public readonly internalValue: IResolvable | PodV1SpecInitContainerStartupProbeH
 
 
 ### PodV1SpecInitContainerStartupProbeHttpGetHttpHeaderOutputReference <a name="PodV1SpecInitContainerStartupProbeHttpGetHttpHeaderOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerStartupProbeHttpGetHttpHeaderOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerStartupProbeHttpGetHttpHeaderOutputReference.Initializer"></a>
 
@@ -72354,6 +72748,8 @@ public readonly internalValue: IResolvable | PodV1SpecInitContainerStartupProbeH
 
 
 ### PodV1SpecInitContainerStartupProbeHttpGetOutputReference <a name="PodV1SpecInitContainerStartupProbeHttpGetOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerStartupProbeHttpGetOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerStartupProbeHttpGetOutputReference.Initializer"></a>
 
@@ -72761,6 +73157,8 @@ public readonly internalValue: PodV1SpecInitContainerStartupProbeHttpGet;
 
 
 ### PodV1SpecInitContainerStartupProbeOutputReference <a name="PodV1SpecInitContainerStartupProbeOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerStartupProbeOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerStartupProbeOutputReference.Initializer"></a>
 
@@ -73324,6 +73722,8 @@ public readonly internalValue: PodV1SpecInitContainerStartupProbe;
 
 ### PodV1SpecInitContainerStartupProbeTcpSocketList <a name="PodV1SpecInitContainerStartupProbeTcpSocketList" id="@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerStartupProbeTcpSocketList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerStartupProbeTcpSocketList.Initializer"></a>
 
 ```typescript
@@ -73483,6 +73883,8 @@ public readonly internalValue: IResolvable | PodV1SpecInitContainerStartupProbeT
 
 
 ### PodV1SpecInitContainerStartupProbeTcpSocketOutputReference <a name="PodV1SpecInitContainerStartupProbeTcpSocketOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerStartupProbeTcpSocketOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerStartupProbeTcpSocketOutputReference.Initializer"></a>
 
@@ -73773,6 +74175,8 @@ public readonly internalValue: IResolvable | PodV1SpecInitContainerStartupProbeT
 
 ### PodV1SpecInitContainerVolumeDeviceList <a name="PodV1SpecInitContainerVolumeDeviceList" id="@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerVolumeDeviceList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerVolumeDeviceList.Initializer"></a>
 
 ```typescript
@@ -73932,6 +74336,8 @@ public readonly internalValue: IResolvable | PodV1SpecInitContainerVolumeDevice[
 
 
 ### PodV1SpecInitContainerVolumeDeviceOutputReference <a name="PodV1SpecInitContainerVolumeDeviceOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerVolumeDeviceOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerVolumeDeviceOutputReference.Initializer"></a>
 
@@ -74244,6 +74650,8 @@ public readonly internalValue: IResolvable | PodV1SpecInitContainerVolumeDevice;
 
 ### PodV1SpecInitContainerVolumeMountList <a name="PodV1SpecInitContainerVolumeMountList" id="@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerVolumeMountList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerVolumeMountList.Initializer"></a>
 
 ```typescript
@@ -74403,6 +74811,8 @@ public readonly internalValue: IResolvable | PodV1SpecInitContainerVolumeMount[]
 
 
 ### PodV1SpecInitContainerVolumeMountOutputReference <a name="PodV1SpecInitContainerVolumeMountOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerVolumeMountOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecInitContainerVolumeMountOutputReference.Initializer"></a>
 
@@ -74831,6 +75241,8 @@ public readonly internalValue: IResolvable | PodV1SpecInitContainerVolumeMount;
 
 ### PodV1SpecOsOutputReference <a name="PodV1SpecOsOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecOsOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecOsOutputReference.Initializer"></a>
 
 ```typescript
@@ -75101,6 +75513,8 @@ public readonly internalValue: PodV1SpecOs;
 
 
 ### PodV1SpecOutputReference <a name="PodV1SpecOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecOutputReference.Initializer"></a>
 
@@ -76377,6 +76791,8 @@ public readonly internalValue: PodV1Spec;
 
 ### PodV1SpecReadinessGateList <a name="PodV1SpecReadinessGateList" id="@cdktn/provider-kubernetes.podV1.PodV1SpecReadinessGateList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecReadinessGateList.Initializer"></a>
 
 ```typescript
@@ -76536,6 +76952,8 @@ public readonly internalValue: IResolvable | PodV1SpecReadinessGate[];
 
 
 ### PodV1SpecReadinessGateOutputReference <a name="PodV1SpecReadinessGateOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecReadinessGateOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecReadinessGateOutputReference.Initializer"></a>
 
@@ -76825,6 +77243,8 @@ public readonly internalValue: IResolvable | PodV1SpecReadinessGate;
 
 
 ### PodV1SpecSecurityContextOutputReference <a name="PodV1SpecSecurityContextOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecSecurityContextOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecSecurityContextOutputReference.Initializer"></a>
 
@@ -77417,6 +77837,8 @@ public readonly internalValue: PodV1SpecSecurityContext;
 
 ### PodV1SpecSecurityContextSeccompProfileOutputReference <a name="PodV1SpecSecurityContextSeccompProfileOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecSecurityContextSeccompProfileOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecSecurityContextSeccompProfileOutputReference.Initializer"></a>
 
 ```typescript
@@ -77723,6 +78145,8 @@ public readonly internalValue: PodV1SpecSecurityContextSeccompProfile;
 
 
 ### PodV1SpecSecurityContextSeLinuxOptionsOutputReference <a name="PodV1SpecSecurityContextSeLinuxOptionsOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecSecurityContextSeLinuxOptionsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecSecurityContextSeLinuxOptionsOutputReference.Initializer"></a>
 
@@ -78089,6 +78513,8 @@ public readonly internalValue: PodV1SpecSecurityContextSeLinuxOptions;
 
 ### PodV1SpecSecurityContextSysctlList <a name="PodV1SpecSecurityContextSysctlList" id="@cdktn/provider-kubernetes.podV1.PodV1SpecSecurityContextSysctlList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecSecurityContextSysctlList.Initializer"></a>
 
 ```typescript
@@ -78248,6 +78674,8 @@ public readonly internalValue: IResolvable | PodV1SpecSecurityContextSysctl[];
 
 
 ### PodV1SpecSecurityContextSysctlOutputReference <a name="PodV1SpecSecurityContextSysctlOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecSecurityContextSysctlOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecSecurityContextSysctlOutputReference.Initializer"></a>
 
@@ -78559,6 +78987,8 @@ public readonly internalValue: IResolvable | PodV1SpecSecurityContextSysctl;
 
 
 ### PodV1SpecSecurityContextWindowsOptionsOutputReference <a name="PodV1SpecSecurityContextWindowsOptionsOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecSecurityContextWindowsOptionsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecSecurityContextWindowsOptionsOutputReference.Initializer"></a>
 
@@ -78925,6 +79355,8 @@ public readonly internalValue: PodV1SpecSecurityContextWindowsOptions;
 
 ### PodV1SpecTolerationList <a name="PodV1SpecTolerationList" id="@cdktn/provider-kubernetes.podV1.PodV1SpecTolerationList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecTolerationList.Initializer"></a>
 
 ```typescript
@@ -79084,6 +79516,8 @@ public readonly internalValue: IResolvable | PodV1SpecToleration[];
 
 
 ### PodV1SpecTolerationOutputReference <a name="PodV1SpecTolerationOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecTolerationOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecTolerationOutputReference.Initializer"></a>
 
@@ -79497,6 +79931,8 @@ public readonly internalValue: IResolvable | PodV1SpecToleration;
 
 ### PodV1SpecTopologySpreadConstraintLabelSelectorList <a name="PodV1SpecTopologySpreadConstraintLabelSelectorList" id="@cdktn/provider-kubernetes.podV1.PodV1SpecTopologySpreadConstraintLabelSelectorList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecTopologySpreadConstraintLabelSelectorList.Initializer"></a>
 
 ```typescript
@@ -79657,6 +80093,8 @@ public readonly internalValue: IResolvable | PodV1SpecTopologySpreadConstraintLa
 
 ### PodV1SpecTopologySpreadConstraintLabelSelectorMatchExpressionsList <a name="PodV1SpecTopologySpreadConstraintLabelSelectorMatchExpressionsList" id="@cdktn/provider-kubernetes.podV1.PodV1SpecTopologySpreadConstraintLabelSelectorMatchExpressionsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecTopologySpreadConstraintLabelSelectorMatchExpressionsList.Initializer"></a>
 
 ```typescript
@@ -79816,6 +80254,8 @@ public readonly internalValue: IResolvable | PodV1SpecTopologySpreadConstraintLa
 
 
 ### PodV1SpecTopologySpreadConstraintLabelSelectorMatchExpressionsOutputReference <a name="PodV1SpecTopologySpreadConstraintLabelSelectorMatchExpressionsOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecTopologySpreadConstraintLabelSelectorMatchExpressionsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecTopologySpreadConstraintLabelSelectorMatchExpressionsOutputReference.Initializer"></a>
 
@@ -80171,6 +80611,8 @@ public readonly internalValue: IResolvable | PodV1SpecTopologySpreadConstraintLa
 
 ### PodV1SpecTopologySpreadConstraintLabelSelectorOutputReference <a name="PodV1SpecTopologySpreadConstraintLabelSelectorOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecTopologySpreadConstraintLabelSelectorOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecTopologySpreadConstraintLabelSelectorOutputReference.Initializer"></a>
 
 ```typescript
@@ -80509,6 +80951,8 @@ public readonly internalValue: IResolvable | PodV1SpecTopologySpreadConstraintLa
 
 ### PodV1SpecTopologySpreadConstraintList <a name="PodV1SpecTopologySpreadConstraintList" id="@cdktn/provider-kubernetes.podV1.PodV1SpecTopologySpreadConstraintList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecTopologySpreadConstraintList.Initializer"></a>
 
 ```typescript
@@ -80668,6 +81112,8 @@ public readonly internalValue: IResolvable | PodV1SpecTopologySpreadConstraint[]
 
 
 ### PodV1SpecTopologySpreadConstraintOutputReference <a name="PodV1SpecTopologySpreadConstraintOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecTopologySpreadConstraintOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecTopologySpreadConstraintOutputReference.Initializer"></a>
 
@@ -81181,6 +81627,8 @@ public readonly internalValue: IResolvable | PodV1SpecTopologySpreadConstraint;
 
 ### PodV1SpecVolumeAwsElasticBlockStoreOutputReference <a name="PodV1SpecVolumeAwsElasticBlockStoreOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecVolumeAwsElasticBlockStoreOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecVolumeAwsElasticBlockStoreOutputReference.Initializer"></a>
 
 ```typescript
@@ -81538,6 +81986,8 @@ public readonly internalValue: PodV1SpecVolumeAwsElasticBlockStore;
 
 
 ### PodV1SpecVolumeAzureDiskOutputReference <a name="PodV1SpecVolumeAzureDiskOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecVolumeAzureDiskOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecVolumeAzureDiskOutputReference.Initializer"></a>
 
@@ -81941,6 +82391,8 @@ public readonly internalValue: PodV1SpecVolumeAzureDisk;
 
 ### PodV1SpecVolumeAzureFileOutputReference <a name="PodV1SpecVolumeAzureFileOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecVolumeAzureFileOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecVolumeAzureFileOutputReference.Initializer"></a>
 
 ```typescript
@@ -82291,6 +82743,8 @@ public readonly internalValue: PodV1SpecVolumeAzureFile;
 
 
 ### PodV1SpecVolumeCephFsOutputReference <a name="PodV1SpecVolumeCephFsOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecVolumeCephFsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecVolumeCephFsOutputReference.Initializer"></a>
 
@@ -82721,6 +83175,8 @@ public readonly internalValue: PodV1SpecVolumeCephFs;
 
 ### PodV1SpecVolumeCephFsSecretRefOutputReference <a name="PodV1SpecVolumeCephFsSecretRefOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecVolumeCephFsSecretRefOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecVolumeCephFsSecretRefOutputReference.Initializer"></a>
 
 ```typescript
@@ -83027,6 +83483,8 @@ public readonly internalValue: PodV1SpecVolumeCephFsSecretRef;
 
 
 ### PodV1SpecVolumeCinderOutputReference <a name="PodV1SpecVolumeCinderOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecVolumeCinderOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecVolumeCinderOutputReference.Initializer"></a>
 
@@ -83357,6 +83815,8 @@ public readonly internalValue: PodV1SpecVolumeCinder;
 
 ### PodV1SpecVolumeConfigMapItemsList <a name="PodV1SpecVolumeConfigMapItemsList" id="@cdktn/provider-kubernetes.podV1.PodV1SpecVolumeConfigMapItemsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecVolumeConfigMapItemsList.Initializer"></a>
 
 ```typescript
@@ -83516,6 +83976,8 @@ public readonly internalValue: IResolvable | PodV1SpecVolumeConfigMapItems[];
 
 
 ### PodV1SpecVolumeConfigMapItemsOutputReference <a name="PodV1SpecVolumeConfigMapItemsOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecVolumeConfigMapItemsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecVolumeConfigMapItemsOutputReference.Initializer"></a>
 
@@ -83870,6 +84332,8 @@ public readonly internalValue: IResolvable | PodV1SpecVolumeConfigMapItems;
 
 
 ### PodV1SpecVolumeConfigMapOutputReference <a name="PodV1SpecVolumeConfigMapOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecVolumeConfigMapOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecVolumeConfigMapOutputReference.Initializer"></a>
 
@@ -84249,6 +84713,8 @@ public readonly internalValue: PodV1SpecVolumeConfigMap;
 
 ### PodV1SpecVolumeCsiNodePublishSecretRefOutputReference <a name="PodV1SpecVolumeCsiNodePublishSecretRefOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecVolumeCsiNodePublishSecretRefOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecVolumeCsiNodePublishSecretRefOutputReference.Initializer"></a>
 
 ```typescript
@@ -84526,6 +84992,8 @@ public readonly internalValue: PodV1SpecVolumeCsiNodePublishSecretRef;
 
 
 ### PodV1SpecVolumeCsiOutputReference <a name="PodV1SpecVolumeCsiOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecVolumeCsiOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecVolumeCsiOutputReference.Initializer"></a>
 
@@ -84927,6 +85395,8 @@ public readonly internalValue: PodV1SpecVolumeCsi;
 
 ### PodV1SpecVolumeDownwardApiItemsFieldRefOutputReference <a name="PodV1SpecVolumeDownwardApiItemsFieldRefOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecVolumeDownwardApiItemsFieldRefOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecVolumeDownwardApiItemsFieldRefOutputReference.Initializer"></a>
 
 ```typescript
@@ -85234,6 +85704,8 @@ public readonly internalValue: PodV1SpecVolumeDownwardApiItemsFieldRef;
 
 ### PodV1SpecVolumeDownwardApiItemsList <a name="PodV1SpecVolumeDownwardApiItemsList" id="@cdktn/provider-kubernetes.podV1.PodV1SpecVolumeDownwardApiItemsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecVolumeDownwardApiItemsList.Initializer"></a>
 
 ```typescript
@@ -85393,6 +85865,8 @@ public readonly internalValue: IResolvable | PodV1SpecVolumeDownwardApiItems[];
 
 
 ### PodV1SpecVolumeDownwardApiItemsOutputReference <a name="PodV1SpecVolumeDownwardApiItemsOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecVolumeDownwardApiItemsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecVolumeDownwardApiItemsOutputReference.Initializer"></a>
 
@@ -85789,6 +86263,8 @@ public readonly internalValue: IResolvable | PodV1SpecVolumeDownwardApiItems;
 
 ### PodV1SpecVolumeDownwardApiItemsResourceFieldRefOutputReference <a name="PodV1SpecVolumeDownwardApiItemsResourceFieldRefOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecVolumeDownwardApiItemsResourceFieldRefOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecVolumeDownwardApiItemsResourceFieldRefOutputReference.Initializer"></a>
 
 ```typescript
@@ -86111,6 +86587,8 @@ public readonly internalValue: PodV1SpecVolumeDownwardApiItemsResourceFieldRef;
 
 ### PodV1SpecVolumeDownwardApiOutputReference <a name="PodV1SpecVolumeDownwardApiOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecVolumeDownwardApiOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecVolumeDownwardApiOutputReference.Initializer"></a>
 
 ```typescript
@@ -86431,6 +86909,8 @@ public readonly internalValue: PodV1SpecVolumeDownwardApi;
 
 ### PodV1SpecVolumeEmptyDirOutputReference <a name="PodV1SpecVolumeEmptyDirOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecVolumeEmptyDirOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecVolumeEmptyDirOutputReference.Initializer"></a>
 
 ```typescript
@@ -86738,6 +87218,8 @@ public readonly internalValue: PodV1SpecVolumeEmptyDir;
 
 ### PodV1SpecVolumeEphemeralOutputReference <a name="PodV1SpecVolumeEphemeralOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecVolumeEphemeralOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecVolumeEphemeralOutputReference.Initializer"></a>
 
 ```typescript
@@ -87021,6 +87503,8 @@ public readonly internalValue: PodV1SpecVolumeEphemeral;
 
 
 ### PodV1SpecVolumeEphemeralVolumeClaimTemplateMetadataOutputReference <a name="PodV1SpecVolumeEphemeralVolumeClaimTemplateMetadataOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecVolumeEphemeralVolumeClaimTemplateMetadataOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecVolumeEphemeralVolumeClaimTemplateMetadataOutputReference.Initializer"></a>
 
@@ -87328,6 +87812,8 @@ public readonly internalValue: PodV1SpecVolumeEphemeralVolumeClaimTemplateMetada
 
 
 ### PodV1SpecVolumeEphemeralVolumeClaimTemplateOutputReference <a name="PodV1SpecVolumeEphemeralVolumeClaimTemplateOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecVolumeEphemeralVolumeClaimTemplateOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecVolumeEphemeralVolumeClaimTemplateOutputReference.Initializer"></a>
 
@@ -87654,6 +88140,8 @@ public readonly internalValue: PodV1SpecVolumeEphemeralVolumeClaimTemplate;
 
 
 ### PodV1SpecVolumeEphemeralVolumeClaimTemplateSpecOutputReference <a name="PodV1SpecVolumeEphemeralVolumeClaimTemplateSpecOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecVolumeEphemeralVolumeClaimTemplateSpecOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecVolumeEphemeralVolumeClaimTemplateSpecOutputReference.Initializer"></a>
 
@@ -88090,6 +88578,8 @@ public readonly internalValue: PodV1SpecVolumeEphemeralVolumeClaimTemplateSpec;
 
 ### PodV1SpecVolumeEphemeralVolumeClaimTemplateSpecResourcesOutputReference <a name="PodV1SpecVolumeEphemeralVolumeClaimTemplateSpecResourcesOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecVolumeEphemeralVolumeClaimTemplateSpecResourcesOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecVolumeEphemeralVolumeClaimTemplateSpecResourcesOutputReference.Initializer"></a>
 
 ```typescript
@@ -88397,6 +88887,8 @@ public readonly internalValue: PodV1SpecVolumeEphemeralVolumeClaimTemplateSpecRe
 
 ### PodV1SpecVolumeEphemeralVolumeClaimTemplateSpecSelectorMatchExpressionsList <a name="PodV1SpecVolumeEphemeralVolumeClaimTemplateSpecSelectorMatchExpressionsList" id="@cdktn/provider-kubernetes.podV1.PodV1SpecVolumeEphemeralVolumeClaimTemplateSpecSelectorMatchExpressionsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecVolumeEphemeralVolumeClaimTemplateSpecSelectorMatchExpressionsList.Initializer"></a>
 
 ```typescript
@@ -88556,6 +89048,8 @@ public readonly internalValue: IResolvable | PodV1SpecVolumeEphemeralVolumeClaim
 
 
 ### PodV1SpecVolumeEphemeralVolumeClaimTemplateSpecSelectorMatchExpressionsOutputReference <a name="PodV1SpecVolumeEphemeralVolumeClaimTemplateSpecSelectorMatchExpressionsOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecVolumeEphemeralVolumeClaimTemplateSpecSelectorMatchExpressionsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecVolumeEphemeralVolumeClaimTemplateSpecSelectorMatchExpressionsOutputReference.Initializer"></a>
 
@@ -88911,6 +89405,8 @@ public readonly internalValue: IResolvable | PodV1SpecVolumeEphemeralVolumeClaim
 
 ### PodV1SpecVolumeEphemeralVolumeClaimTemplateSpecSelectorOutputReference <a name="PodV1SpecVolumeEphemeralVolumeClaimTemplateSpecSelectorOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecVolumeEphemeralVolumeClaimTemplateSpecSelectorOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecVolumeEphemeralVolumeClaimTemplateSpecSelectorOutputReference.Initializer"></a>
 
 ```typescript
@@ -89230,6 +89726,8 @@ public readonly internalValue: PodV1SpecVolumeEphemeralVolumeClaimTemplateSpecSe
 
 
 ### PodV1SpecVolumeFcOutputReference <a name="PodV1SpecVolumeFcOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecVolumeFcOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecVolumeFcOutputReference.Initializer"></a>
 
@@ -89581,6 +90079,8 @@ public readonly internalValue: PodV1SpecVolumeFc;
 
 
 ### PodV1SpecVolumeFlexVolumeOutputReference <a name="PodV1SpecVolumeFlexVolumeOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecVolumeFlexVolumeOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecVolumeFlexVolumeOutputReference.Initializer"></a>
 
@@ -89982,6 +90482,8 @@ public readonly internalValue: PodV1SpecVolumeFlexVolume;
 
 ### PodV1SpecVolumeFlexVolumeSecretRefOutputReference <a name="PodV1SpecVolumeFlexVolumeSecretRefOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecVolumeFlexVolumeSecretRefOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecVolumeFlexVolumeSecretRefOutputReference.Initializer"></a>
 
 ```typescript
@@ -90289,6 +90791,8 @@ public readonly internalValue: PodV1SpecVolumeFlexVolumeSecretRef;
 
 ### PodV1SpecVolumeFlockerOutputReference <a name="PodV1SpecVolumeFlockerOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecVolumeFlockerOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecVolumeFlockerOutputReference.Initializer"></a>
 
 ```typescript
@@ -90595,6 +91099,8 @@ public readonly internalValue: PodV1SpecVolumeFlocker;
 
 
 ### PodV1SpecVolumeGcePersistentDiskOutputReference <a name="PodV1SpecVolumeGcePersistentDiskOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecVolumeGcePersistentDiskOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecVolumeGcePersistentDiskOutputReference.Initializer"></a>
 
@@ -90954,6 +91460,8 @@ public readonly internalValue: PodV1SpecVolumeGcePersistentDisk;
 
 ### PodV1SpecVolumeGitRepoOutputReference <a name="PodV1SpecVolumeGitRepoOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecVolumeGitRepoOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecVolumeGitRepoOutputReference.Initializer"></a>
 
 ```typescript
@@ -91290,6 +91798,8 @@ public readonly internalValue: PodV1SpecVolumeGitRepo;
 
 ### PodV1SpecVolumeGlusterfsOutputReference <a name="PodV1SpecVolumeGlusterfsOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecVolumeGlusterfsOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecVolumeGlusterfsOutputReference.Initializer"></a>
 
 ```typescript
@@ -91612,6 +92122,8 @@ public readonly internalValue: PodV1SpecVolumeGlusterfs;
 
 ### PodV1SpecVolumeHostPathOutputReference <a name="PodV1SpecVolumeHostPathOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecVolumeHostPathOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecVolumeHostPathOutputReference.Initializer"></a>
 
 ```typescript
@@ -91918,6 +92430,8 @@ public readonly internalValue: PodV1SpecVolumeHostPath;
 
 
 ### PodV1SpecVolumeIscsiOutputReference <a name="PodV1SpecVolumeIscsiOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecVolumeIscsiOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecVolumeIscsiOutputReference.Initializer"></a>
 
@@ -92328,6 +92842,8 @@ public readonly internalValue: PodV1SpecVolumeIscsi;
 
 ### PodV1SpecVolumeList <a name="PodV1SpecVolumeList" id="@cdktn/provider-kubernetes.podV1.PodV1SpecVolumeList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecVolumeList.Initializer"></a>
 
 ```typescript
@@ -92487,6 +93003,8 @@ public readonly internalValue: IResolvable | PodV1SpecVolume[];
 
 
 ### PodV1SpecVolumeLocalOutputReference <a name="PodV1SpecVolumeLocalOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecVolumeLocalOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecVolumeLocalOutputReference.Initializer"></a>
 
@@ -92765,6 +93283,8 @@ public readonly internalValue: PodV1SpecVolumeLocal;
 
 
 ### PodV1SpecVolumeNfsOutputReference <a name="PodV1SpecVolumeNfsOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecVolumeNfsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecVolumeNfsOutputReference.Initializer"></a>
 
@@ -93087,6 +93607,8 @@ public readonly internalValue: PodV1SpecVolumeNfs;
 
 
 ### PodV1SpecVolumeOutputReference <a name="PodV1SpecVolumeOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecVolumeOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecVolumeOutputReference.Initializer"></a>
 
@@ -94518,6 +95040,8 @@ public readonly internalValue: IResolvable | PodV1SpecVolume;
 
 ### PodV1SpecVolumePersistentVolumeClaimOutputReference <a name="PodV1SpecVolumePersistentVolumeClaimOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecVolumePersistentVolumeClaimOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecVolumePersistentVolumeClaimOutputReference.Initializer"></a>
 
 ```typescript
@@ -94825,6 +95349,8 @@ public readonly internalValue: PodV1SpecVolumePersistentVolumeClaim;
 
 ### PodV1SpecVolumePhotonPersistentDiskOutputReference <a name="PodV1SpecVolumePhotonPersistentDiskOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecVolumePhotonPersistentDiskOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecVolumePhotonPersistentDiskOutputReference.Initializer"></a>
 
 ```typescript
@@ -95125,6 +95651,8 @@ public readonly internalValue: PodV1SpecVolumePhotonPersistentDisk;
 
 ### PodV1SpecVolumeProjectedList <a name="PodV1SpecVolumeProjectedList" id="@cdktn/provider-kubernetes.podV1.PodV1SpecVolumeProjectedList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecVolumeProjectedList.Initializer"></a>
 
 ```typescript
@@ -95284,6 +95812,8 @@ public readonly internalValue: IResolvable | PodV1SpecVolumeProjected[];
 
 
 ### PodV1SpecVolumeProjectedOutputReference <a name="PodV1SpecVolumeProjectedOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecVolumeProjectedOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecVolumeProjectedOutputReference.Initializer"></a>
 
@@ -95616,6 +96146,8 @@ public readonly internalValue: IResolvable | PodV1SpecVolumeProjected;
 
 ### PodV1SpecVolumeProjectedSourcesConfigMapItemsList <a name="PodV1SpecVolumeProjectedSourcesConfigMapItemsList" id="@cdktn/provider-kubernetes.podV1.PodV1SpecVolumeProjectedSourcesConfigMapItemsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecVolumeProjectedSourcesConfigMapItemsList.Initializer"></a>
 
 ```typescript
@@ -95775,6 +96307,8 @@ public readonly internalValue: IResolvable | PodV1SpecVolumeProjectedSourcesConf
 
 
 ### PodV1SpecVolumeProjectedSourcesConfigMapItemsOutputReference <a name="PodV1SpecVolumeProjectedSourcesConfigMapItemsOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecVolumeProjectedSourcesConfigMapItemsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecVolumeProjectedSourcesConfigMapItemsOutputReference.Initializer"></a>
 
@@ -96130,6 +96664,8 @@ public readonly internalValue: IResolvable | PodV1SpecVolumeProjectedSourcesConf
 
 ### PodV1SpecVolumeProjectedSourcesConfigMapList <a name="PodV1SpecVolumeProjectedSourcesConfigMapList" id="@cdktn/provider-kubernetes.podV1.PodV1SpecVolumeProjectedSourcesConfigMapList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecVolumeProjectedSourcesConfigMapList.Initializer"></a>
 
 ```typescript
@@ -96289,6 +96825,8 @@ public readonly internalValue: IResolvable | PodV1SpecVolumeProjectedSourcesConf
 
 
 ### PodV1SpecVolumeProjectedSourcesConfigMapOutputReference <a name="PodV1SpecVolumeProjectedSourcesConfigMapOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecVolumeProjectedSourcesConfigMapOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecVolumeProjectedSourcesConfigMapOutputReference.Initializer"></a>
 
@@ -96657,6 +97195,8 @@ public readonly internalValue: IResolvable | PodV1SpecVolumeProjectedSourcesConf
 
 ### PodV1SpecVolumeProjectedSourcesDownwardApiItemsFieldRefOutputReference <a name="PodV1SpecVolumeProjectedSourcesDownwardApiItemsFieldRefOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecVolumeProjectedSourcesDownwardApiItemsFieldRefOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecVolumeProjectedSourcesDownwardApiItemsFieldRefOutputReference.Initializer"></a>
 
 ```typescript
@@ -96964,6 +97504,8 @@ public readonly internalValue: PodV1SpecVolumeProjectedSourcesDownwardApiItemsFi
 
 ### PodV1SpecVolumeProjectedSourcesDownwardApiItemsList <a name="PodV1SpecVolumeProjectedSourcesDownwardApiItemsList" id="@cdktn/provider-kubernetes.podV1.PodV1SpecVolumeProjectedSourcesDownwardApiItemsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecVolumeProjectedSourcesDownwardApiItemsList.Initializer"></a>
 
 ```typescript
@@ -97123,6 +97665,8 @@ public readonly internalValue: IResolvable | PodV1SpecVolumeProjectedSourcesDown
 
 
 ### PodV1SpecVolumeProjectedSourcesDownwardApiItemsOutputReference <a name="PodV1SpecVolumeProjectedSourcesDownwardApiItemsOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecVolumeProjectedSourcesDownwardApiItemsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecVolumeProjectedSourcesDownwardApiItemsOutputReference.Initializer"></a>
 
@@ -97526,6 +98070,8 @@ public readonly internalValue: IResolvable | PodV1SpecVolumeProjectedSourcesDown
 
 ### PodV1SpecVolumeProjectedSourcesDownwardApiItemsResourceFieldRefOutputReference <a name="PodV1SpecVolumeProjectedSourcesDownwardApiItemsResourceFieldRefOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecVolumeProjectedSourcesDownwardApiItemsResourceFieldRefOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecVolumeProjectedSourcesDownwardApiItemsResourceFieldRefOutputReference.Initializer"></a>
 
 ```typescript
@@ -97848,6 +98394,8 @@ public readonly internalValue: PodV1SpecVolumeProjectedSourcesDownwardApiItemsRe
 
 ### PodV1SpecVolumeProjectedSourcesDownwardApiOutputReference <a name="PodV1SpecVolumeProjectedSourcesDownwardApiOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecVolumeProjectedSourcesDownwardApiOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecVolumeProjectedSourcesDownwardApiOutputReference.Initializer"></a>
 
 ```typescript
@@ -98139,6 +98687,8 @@ public readonly internalValue: PodV1SpecVolumeProjectedSourcesDownwardApi;
 
 ### PodV1SpecVolumeProjectedSourcesList <a name="PodV1SpecVolumeProjectedSourcesList" id="@cdktn/provider-kubernetes.podV1.PodV1SpecVolumeProjectedSourcesList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecVolumeProjectedSourcesList.Initializer"></a>
 
 ```typescript
@@ -98298,6 +98848,8 @@ public readonly internalValue: IResolvable | PodV1SpecVolumeProjectedSources[];
 
 
 ### PodV1SpecVolumeProjectedSourcesOutputReference <a name="PodV1SpecVolumeProjectedSourcesOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecVolumeProjectedSourcesOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecVolumeProjectedSourcesOutputReference.Initializer"></a>
 
@@ -98734,6 +99286,8 @@ public readonly internalValue: IResolvable | PodV1SpecVolumeProjectedSources;
 
 ### PodV1SpecVolumeProjectedSourcesSecretItemsList <a name="PodV1SpecVolumeProjectedSourcesSecretItemsList" id="@cdktn/provider-kubernetes.podV1.PodV1SpecVolumeProjectedSourcesSecretItemsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecVolumeProjectedSourcesSecretItemsList.Initializer"></a>
 
 ```typescript
@@ -98893,6 +99447,8 @@ public readonly internalValue: IResolvable | PodV1SpecVolumeProjectedSourcesSecr
 
 
 ### PodV1SpecVolumeProjectedSourcesSecretItemsOutputReference <a name="PodV1SpecVolumeProjectedSourcesSecretItemsOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecVolumeProjectedSourcesSecretItemsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecVolumeProjectedSourcesSecretItemsOutputReference.Initializer"></a>
 
@@ -99248,6 +99804,8 @@ public readonly internalValue: IResolvable | PodV1SpecVolumeProjectedSourcesSecr
 
 ### PodV1SpecVolumeProjectedSourcesSecretList <a name="PodV1SpecVolumeProjectedSourcesSecretList" id="@cdktn/provider-kubernetes.podV1.PodV1SpecVolumeProjectedSourcesSecretList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecVolumeProjectedSourcesSecretList.Initializer"></a>
 
 ```typescript
@@ -99407,6 +99965,8 @@ public readonly internalValue: IResolvable | PodV1SpecVolumeProjectedSourcesSecr
 
 
 ### PodV1SpecVolumeProjectedSourcesSecretOutputReference <a name="PodV1SpecVolumeProjectedSourcesSecretOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecVolumeProjectedSourcesSecretOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecVolumeProjectedSourcesSecretOutputReference.Initializer"></a>
 
@@ -99775,6 +100335,8 @@ public readonly internalValue: IResolvable | PodV1SpecVolumeProjectedSourcesSecr
 
 ### PodV1SpecVolumeProjectedSourcesServiceAccountTokenOutputReference <a name="PodV1SpecVolumeProjectedSourcesServiceAccountTokenOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecVolumeProjectedSourcesServiceAccountTokenOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecVolumeProjectedSourcesServiceAccountTokenOutputReference.Initializer"></a>
 
 ```typescript
@@ -100103,6 +100665,8 @@ public readonly internalValue: PodV1SpecVolumeProjectedSourcesServiceAccountToke
 
 
 ### PodV1SpecVolumeQuobyteOutputReference <a name="PodV1SpecVolumeQuobyteOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecVolumeQuobyteOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecVolumeQuobyteOutputReference.Initializer"></a>
 
@@ -100483,6 +101047,8 @@ public readonly internalValue: PodV1SpecVolumeQuobyte;
 
 
 ### PodV1SpecVolumeRbdOutputReference <a name="PodV1SpecVolumeRbdOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecVolumeRbdOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecVolumeRbdOutputReference.Initializer"></a>
 
@@ -100964,6 +101530,8 @@ public readonly internalValue: PodV1SpecVolumeRbd;
 
 ### PodV1SpecVolumeRbdSecretRefOutputReference <a name="PodV1SpecVolumeRbdSecretRefOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecVolumeRbdSecretRefOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecVolumeRbdSecretRefOutputReference.Initializer"></a>
 
 ```typescript
@@ -101271,6 +101839,8 @@ public readonly internalValue: PodV1SpecVolumeRbdSecretRef;
 
 ### PodV1SpecVolumeSecretItemsList <a name="PodV1SpecVolumeSecretItemsList" id="@cdktn/provider-kubernetes.podV1.PodV1SpecVolumeSecretItemsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecVolumeSecretItemsList.Initializer"></a>
 
 ```typescript
@@ -101430,6 +102000,8 @@ public readonly internalValue: IResolvable | PodV1SpecVolumeSecretItems[];
 
 
 ### PodV1SpecVolumeSecretItemsOutputReference <a name="PodV1SpecVolumeSecretItemsOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecVolumeSecretItemsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecVolumeSecretItemsOutputReference.Initializer"></a>
 
@@ -101784,6 +102356,8 @@ public readonly internalValue: IResolvable | PodV1SpecVolumeSecretItems;
 
 
 ### PodV1SpecVolumeSecretOutputReference <a name="PodV1SpecVolumeSecretOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecVolumeSecretOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecVolumeSecretOutputReference.Initializer"></a>
 
@@ -102163,6 +102737,8 @@ public readonly internalValue: PodV1SpecVolumeSecret;
 
 ### PodV1SpecVolumeVsphereVolumeOutputReference <a name="PodV1SpecVolumeVsphereVolumeOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1SpecVolumeVsphereVolumeOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1SpecVolumeVsphereVolumeOutputReference.Initializer"></a>
 
 ```typescript
@@ -102462,6 +103038,8 @@ public readonly internalValue: PodV1SpecVolumeVsphereVolume;
 
 
 ### PodV1TimeoutsOutputReference <a name="PodV1TimeoutsOutputReference" id="@cdktn/provider-kubernetes.podV1.PodV1TimeoutsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.podV1.PodV1TimeoutsOutputReference.Initializer"></a>
 
