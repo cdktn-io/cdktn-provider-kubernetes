@@ -4,7 +4,9 @@
 
 ### Job <a name="Job" id="@cdktn/provider-kubernetes.job.Job"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job kubernetes_job}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job | kubernetes_job}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.Job.Initializer"></a>
 
@@ -584,7 +586,7 @@ The construct id used in the generated config for the Job to import.
 
 The id of the existing Job that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -912,9 +914,9 @@ const jobConfig: job.JobConfig = { ... }
 | <code><a href="#@cdktn/provider-kubernetes.job.JobConfig.property.provisioners">provisioners</a></code> | <code>cdktn.FileProvisioner \| cdktn.LocalExecProvisioner \| cdktn.RemoteExecProvisioner[]</code> | *No description.* |
 | <code><a href="#@cdktn/provider-kubernetes.job.JobConfig.property.metadata">metadata</a></code> | <code><a href="#@cdktn/provider-kubernetes.job.JobMetadata">JobMetadata</a></code> | metadata block. |
 | <code><a href="#@cdktn/provider-kubernetes.job.JobConfig.property.spec">spec</a></code> | <code><a href="#@cdktn/provider-kubernetes.job.JobSpec">JobSpec</a></code> | spec block. |
-| <code><a href="#@cdktn/provider-kubernetes.job.JobConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#id Job#id}. |
+| <code><a href="#@cdktn/provider-kubernetes.job.JobConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#id \| Job#id}. |
 | <code><a href="#@cdktn/provider-kubernetes.job.JobConfig.property.timeouts">timeouts</a></code> | <code><a href="#@cdktn/provider-kubernetes.job.JobTimeouts">JobTimeouts</a></code> | timeouts block. |
-| <code><a href="#@cdktn/provider-kubernetes.job.JobConfig.property.waitForCompletion">waitForCompletion</a></code> | <code>boolean \| cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#wait_for_completion Job#wait_for_completion}. |
+| <code><a href="#@cdktn/provider-kubernetes.job.JobConfig.property.waitForCompletion">waitForCompletion</a></code> | <code>boolean \| cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#wait_for_completion \| Job#wait_for_completion}. |
 
 ---
 
@@ -998,7 +1000,7 @@ public readonly metadata: JobMetadata;
 
 metadata block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#metadata Job#metadata}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#metadata | Job#metadata}
 
 ---
 
@@ -1012,7 +1014,7 @@ public readonly spec: JobSpec;
 
 spec block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#spec Job#spec}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#spec | Job#spec}
 
 ---
 
@@ -1024,7 +1026,7 @@ public readonly id: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#id Job#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#id | Job#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1041,7 +1043,7 @@ public readonly timeouts: JobTimeouts;
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#timeouts Job#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#timeouts | Job#timeouts}
 
 ---
 
@@ -1053,7 +1055,7 @@ public readonly waitForCompletion: boolean | IResolvable;
 
 - *Type:* boolean | cdktn.IResolvable
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#wait_for_completion Job#wait_for_completion}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#wait_for_completion | Job#wait_for_completion}.
 
 ---
 
@@ -1091,7 +1093,7 @@ An unstructured key value map stored with the job that may be used to store arbi
 
 More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/annotations/
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#annotations Job#annotations}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#annotations | Job#annotations}
 
 ---
 
@@ -1107,7 +1109,7 @@ Prefix, used by the server, to generate a unique name ONLY IF the `name` field h
 
 This value will also be combined with a unique suffix. More info: https://github.com/kubernetes/community/blob/master/contributors/devel/sig-architecture/api-conventions.md#idempotency
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#generate_name Job#generate_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#generate_name | Job#generate_name}
 
 ---
 
@@ -1123,7 +1125,7 @@ Map of string keys and values that can be used to organize and categorize (scope
 
 May match selectors of replication controllers and services. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/labels/
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#labels Job#labels}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#labels | Job#labels}
 
 ---
 
@@ -1137,7 +1139,7 @@ public readonly name: string;
 
 Name of the job, must be unique. Cannot be updated. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#name Job#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#name | Job#name}
 
 ---
 
@@ -1151,7 +1153,7 @@ public readonly namespace: string;
 
 Namespace defines the space within which name of the job must be unique.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#namespace Job#namespace}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#namespace | Job#namespace}
 
 ---
 
@@ -1194,7 +1196,7 @@ public readonly template: JobSpecTemplate;
 
 template block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#template Job#template}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#template | Job#template}
 
 ---
 
@@ -1210,7 +1212,7 @@ Optional duration in seconds the pod may be active on the node relative to Start
 
 Value must be a positive integer.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#active_deadline_seconds Job#active_deadline_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#active_deadline_seconds | Job#active_deadline_seconds}
 
 ---
 
@@ -1224,7 +1226,7 @@ public readonly backoffLimit: number;
 
 Specifies the number of retries before marking this job failed. Defaults to 6.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#backoff_limit Job#backoff_limit}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#backoff_limit | Job#backoff_limit}
 
 ---
 
@@ -1240,7 +1242,7 @@ Specifies the limit for the number of retries within an index before marking thi
 
 When enabled the number of failures per index is kept in the pod's batch.kubernetes.io/job-index-failure-count annotation. It can only be set when Job's completionMode=Indexed, and the Pod's restart policy is Never. The field is immutable.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#backoff_limit_per_index Job#backoff_limit_per_index}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#backoff_limit_per_index | Job#backoff_limit_per_index}
 
 ---
 
@@ -1254,7 +1256,7 @@ public readonly completionMode: string;
 
 Specifies how Pod completions are tracked. It can be `NonIndexed` (default) or `Indexed`. More info: https://kubernetes.io/docs/concepts/workloads/controllers/job/#completion-mode.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#completion_mode Job#completion_mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#completion_mode | Job#completion_mode}
 
 ---
 
@@ -1270,7 +1272,7 @@ Specifies the desired number of successfully finished pods the job should be run
 
 Setting to nil means that the success of any pod signals the success of all pods, and allows parallelism to have any positive value. Setting to 1 means that parallelism is limited to 1 and the success of that pod signals the success of the job. More info: https://kubernetes.io/docs/concepts/workloads/controllers/jobs-run-to-completion/
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#completions Job#completions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#completions | Job#completions}
 
 ---
 
@@ -1286,7 +1288,7 @@ Controls generation of pod labels and pod selectors.
 
 Leave unset unless you are certain what you are doing. When false or unset, the system pick labels unique to this job and appends those labels to the pod template. When true, the user is responsible for picking unique labels and specifying the selector. Failure to pick a unique label may cause this and other jobs to not function correctly. More info: https://git.k8s.io/community/contributors/design-proposals/selector-generation.md
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#manual_selector Job#manual_selector}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#manual_selector | Job#manual_selector}
 
 ---
 
@@ -1302,7 +1304,7 @@ Controls generation of pod labels and pod selectors.
 
 Leave unset unless you are certain what you are doing. When false or unset, the system pick labels unique to this job and appends those labels to the pod template. When true, the user is responsible for picking unique labels and specifying the selector. Failure to pick a unique label may cause this and other jobs to not function correctly. More info: https://git.k8s.io/community/contributors/design-proposals/selector-generation.md
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#max_failed_indexes Job#max_failed_indexes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#max_failed_indexes | Job#max_failed_indexes}
 
 ---
 
@@ -1318,7 +1320,7 @@ Specifies the maximum desired number of pods the job should run at any given tim
 
 The actual number of pods running in steady state will be less than this number when ((.spec.completions - .status.successful) < .spec.parallelism), i.e. when the work left to do is less than max parallelism. More info: https://kubernetes.io/docs/concepts/workloads/controllers/jobs-run-to-completion/
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#parallelism Job#parallelism}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#parallelism | Job#parallelism}
 
 ---
 
@@ -1332,7 +1334,7 @@ public readonly podFailurePolicy: JobSpecPodFailurePolicy;
 
 pod_failure_policy block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#pod_failure_policy Job#pod_failure_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#pod_failure_policy | Job#pod_failure_policy}
 
 ---
 
@@ -1346,7 +1348,7 @@ public readonly selector: JobSpecSelector;
 
 selector block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#selector Job#selector}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#selector | Job#selector}
 
 ---
 
@@ -1362,7 +1364,7 @@ ttlSecondsAfterFinished limits the lifetime of a Job that has finished execution
 
 If this field is set, ttlSecondsAfterFinished after the Job finishes, it is eligible to be automatically deleted. When the Job is being deleted, its lifecycle guarantees (e.g. finalizers) will be honored. If this field is unset, the Job won't be automatically deleted. If this field is set to zero, the Job becomes eligible to be deleted immediately after it finishes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#ttl_seconds_after_finished Job#ttl_seconds_after_finished}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#ttl_seconds_after_finished | Job#ttl_seconds_after_finished}
 
 ---
 
@@ -1394,7 +1396,7 @@ public readonly rule: IResolvable | JobSpecPodFailurePolicyRule[];
 
 rule block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#rule Job#rule}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#rule | Job#rule}
 
 ---
 
@@ -1412,7 +1414,7 @@ const jobSpecPodFailurePolicyRule: job.JobSpecPodFailurePolicyRule = { ... }
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-kubernetes.job.JobSpecPodFailurePolicyRule.property.action">action</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#action Job#action}. |
+| <code><a href="#@cdktn/provider-kubernetes.job.JobSpecPodFailurePolicyRule.property.action">action</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#action \| Job#action}. |
 | <code><a href="#@cdktn/provider-kubernetes.job.JobSpecPodFailurePolicyRule.property.onExitCodes">onExitCodes</a></code> | <code><a href="#@cdktn/provider-kubernetes.job.JobSpecPodFailurePolicyRuleOnExitCodes">JobSpecPodFailurePolicyRuleOnExitCodes</a></code> | on_exit_codes block. |
 | <code><a href="#@cdktn/provider-kubernetes.job.JobSpecPodFailurePolicyRule.property.onPodCondition">onPodCondition</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-kubernetes.job.JobSpecPodFailurePolicyRuleOnPodCondition">JobSpecPodFailurePolicyRuleOnPodCondition</a>[]</code> | on_pod_condition block. |
 
@@ -1426,7 +1428,7 @@ public readonly action: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#action Job#action}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#action | Job#action}.
 
 ---
 
@@ -1440,7 +1442,7 @@ public readonly onExitCodes: JobSpecPodFailurePolicyRuleOnExitCodes;
 
 on_exit_codes block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#on_exit_codes Job#on_exit_codes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#on_exit_codes | Job#on_exit_codes}
 
 ---
 
@@ -1454,7 +1456,7 @@ public readonly onPodCondition: IResolvable | JobSpecPodFailurePolicyRuleOnPodCo
 
 on_pod_condition block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#on_pod_condition Job#on_pod_condition}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#on_pod_condition | Job#on_pod_condition}
 
 ---
 
@@ -1472,9 +1474,9 @@ const jobSpecPodFailurePolicyRuleOnExitCodes: job.JobSpecPodFailurePolicyRuleOnE
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-kubernetes.job.JobSpecPodFailurePolicyRuleOnExitCodes.property.values">values</a></code> | <code>number[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#values Job#values}. |
-| <code><a href="#@cdktn/provider-kubernetes.job.JobSpecPodFailurePolicyRuleOnExitCodes.property.containerName">containerName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#container_name Job#container_name}. |
-| <code><a href="#@cdktn/provider-kubernetes.job.JobSpecPodFailurePolicyRuleOnExitCodes.property.operator">operator</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#operator Job#operator}. |
+| <code><a href="#@cdktn/provider-kubernetes.job.JobSpecPodFailurePolicyRuleOnExitCodes.property.values">values</a></code> | <code>number[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#values \| Job#values}. |
+| <code><a href="#@cdktn/provider-kubernetes.job.JobSpecPodFailurePolicyRuleOnExitCodes.property.containerName">containerName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#container_name \| Job#container_name}. |
+| <code><a href="#@cdktn/provider-kubernetes.job.JobSpecPodFailurePolicyRuleOnExitCodes.property.operator">operator</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#operator \| Job#operator}. |
 
 ---
 
@@ -1486,7 +1488,7 @@ public readonly values: number[];
 
 - *Type:* number[]
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#values Job#values}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#values | Job#values}.
 
 ---
 
@@ -1498,7 +1500,7 @@ public readonly containerName: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#container_name Job#container_name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#container_name | Job#container_name}.
 
 ---
 
@@ -1510,7 +1512,7 @@ public readonly operator: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#operator Job#operator}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#operator | Job#operator}.
 
 ---
 
@@ -1528,8 +1530,8 @@ const jobSpecPodFailurePolicyRuleOnPodCondition: job.JobSpecPodFailurePolicyRule
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-kubernetes.job.JobSpecPodFailurePolicyRuleOnPodCondition.property.status">status</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#status Job#status}. |
-| <code><a href="#@cdktn/provider-kubernetes.job.JobSpecPodFailurePolicyRuleOnPodCondition.property.type">type</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#type Job#type}. |
+| <code><a href="#@cdktn/provider-kubernetes.job.JobSpecPodFailurePolicyRuleOnPodCondition.property.status">status</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#status \| Job#status}. |
+| <code><a href="#@cdktn/provider-kubernetes.job.JobSpecPodFailurePolicyRuleOnPodCondition.property.type">type</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#type \| Job#type}. |
 
 ---
 
@@ -1541,7 +1543,7 @@ public readonly status: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#status Job#status}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#status | Job#status}.
 
 ---
 
@@ -1553,7 +1555,7 @@ public readonly type: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#type Job#type}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#type | Job#type}.
 
 ---
 
@@ -1586,7 +1588,7 @@ public readonly matchExpressions: IResolvable | JobSpecSelectorMatchExpressions[
 
 match_expressions block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#match_expressions Job#match_expressions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#match_expressions | Job#match_expressions}
 
 ---
 
@@ -1602,7 +1604,7 @@ A map of {key,value} pairs.
 
 A single {key,value} in the matchLabels map is equivalent to an element of `match_expressions`, whose key field is "key", the operator is "In", and the values array contains only "value". The requirements are ANDed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#match_labels Job#match_labels}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#match_labels | Job#match_labels}
 
 ---
 
@@ -1636,7 +1638,7 @@ public readonly key: string;
 
 The label key that the selector applies to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#key Job#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#key | Job#key}
 
 ---
 
@@ -1650,7 +1652,7 @@ public readonly operator: string;
 
 A key's relationship to a set of values. Valid operators ard `In`, `NotIn`, `Exists` and `DoesNotExist`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#operator Job#operator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#operator | Job#operator}
 
 ---
 
@@ -1666,7 +1668,7 @@ An array of string values.
 
 If the operator is `In` or `NotIn`, the values array must be non-empty. If the operator is `Exists` or `DoesNotExist`, the values array must be empty. This array is replaced during a strategic merge patch.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#values Job#values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#values | Job#values}
 
 ---
 
@@ -1699,7 +1701,7 @@ public readonly metadata: JobSpecTemplateMetadata;
 
 metadata block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#metadata Job#metadata}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#metadata | Job#metadata}
 
 ---
 
@@ -1713,7 +1715,7 @@ public readonly spec: JobSpecTemplateSpec;
 
 spec block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#spec Job#spec}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#spec | Job#spec}
 
 ---
 
@@ -1750,7 +1752,7 @@ An unstructured key value map stored with the job that may be used to store arbi
 
 More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/annotations/
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#annotations Job#annotations}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#annotations | Job#annotations}
 
 ---
 
@@ -1766,7 +1768,7 @@ Prefix, used by the server, to generate a unique name ONLY IF the `name` field h
 
 This value will also be combined with a unique suffix. More info: https://github.com/kubernetes/community/blob/master/contributors/devel/sig-architecture/api-conventions.md#idempotency
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#generate_name Job#generate_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#generate_name | Job#generate_name}
 
 ---
 
@@ -1782,7 +1784,7 @@ Map of string keys and values that can be used to organize and categorize (scope
 
 May match selectors of replication controllers and services. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/labels/
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#labels Job#labels}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#labels | Job#labels}
 
 ---
 
@@ -1796,7 +1798,7 @@ public readonly name: string;
 
 Name of the job, must be unique. Cannot be updated. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#name Job#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#name | Job#name}
 
 ---
 
@@ -1859,7 +1861,7 @@ Optional duration in seconds the pod may be active on the node relative to Start
 
 Value must be a positive integer.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#active_deadline_seconds Job#active_deadline_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#active_deadline_seconds | Job#active_deadline_seconds}
 
 ---
 
@@ -1873,7 +1875,7 @@ public readonly affinity: JobSpecTemplateSpecAffinity;
 
 affinity block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#affinity Job#affinity}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#affinity | Job#affinity}
 
 ---
 
@@ -1887,7 +1889,7 @@ public readonly automountServiceAccountToken: boolean | IResolvable;
 
 AutomountServiceAccountToken indicates whether a service account token should be automatically mounted.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#automount_service_account_token Job#automount_service_account_token}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#automount_service_account_token | Job#automount_service_account_token}
 
 ---
 
@@ -1901,7 +1903,7 @@ public readonly container: IResolvable | JobSpecTemplateSpecContainer[];
 
 container block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#container Job#container}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#container | Job#container}
 
 ---
 
@@ -1915,7 +1917,7 @@ public readonly dnsConfig: JobSpecTemplateSpecDnsConfig;
 
 dns_config block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#dns_config Job#dns_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#dns_config | Job#dns_config}
 
 ---
 
@@ -1931,7 +1933,7 @@ Set DNS policy for containers within the pod.
 
 Valid values are 'ClusterFirstWithHostNet', 'ClusterFirst', 'Default' or 'None'. DNS parameters given in DNSConfig will be merged with the policy selected with DNSPolicy. To have DNS options set along with hostNetwork, you have to specify DNS policy explicitly to 'ClusterFirstWithHostNet'. Defaults to 'ClusterFirst'. More info: https://kubernetes.io/docs/concepts/services-networking/dns-pod-service/#pod-s-dns-policy
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#dns_policy Job#dns_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#dns_policy | Job#dns_policy}
 
 ---
 
@@ -1945,7 +1947,7 @@ public readonly enableServiceLinks: boolean | IResolvable;
 
 Enables generating environment variables for service discovery. Defaults to true.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#enable_service_links Job#enable_service_links}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#enable_service_links | Job#enable_service_links}
 
 ---
 
@@ -1959,7 +1961,7 @@ public readonly hostAliases: IResolvable | JobSpecTemplateSpecHostAliases[];
 
 host_aliases block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#host_aliases Job#host_aliases}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#host_aliases | Job#host_aliases}
 
 ---
 
@@ -1973,7 +1975,7 @@ public readonly hostIpc: boolean | IResolvable;
 
 Use the host's ipc namespace. Optional: Defaults to false.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#host_ipc Job#host_ipc}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#host_ipc | Job#host_ipc}
 
 ---
 
@@ -1987,7 +1989,7 @@ public readonly hostname: string;
 
 Specifies the hostname of the Pod If not specified, the pod's hostname will be set to a system-defined value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#hostname Job#hostname}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#hostname | Job#hostname}
 
 ---
 
@@ -2003,7 +2005,7 @@ Host networking requested for this pod.
 
 Use the host's network namespace. If this option is set, the ports that will be used must be specified.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#host_network Job#host_network}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#host_network | Job#host_network}
 
 ---
 
@@ -2017,7 +2019,7 @@ public readonly hostPid: boolean | IResolvable;
 
 Use the host's pid namespace.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#host_pid Job#host_pid}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#host_pid | Job#host_pid}
 
 ---
 
@@ -2031,7 +2033,7 @@ public readonly imagePullSecrets: IResolvable | JobSpecTemplateSpecImagePullSecr
 
 image_pull_secrets block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#image_pull_secrets Job#image_pull_secrets}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#image_pull_secrets | Job#image_pull_secrets}
 
 ---
 
@@ -2045,7 +2047,7 @@ public readonly initContainer: IResolvable | JobSpecTemplateSpecInitContainer[];
 
 init_container block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#init_container Job#init_container}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#init_container | Job#init_container}
 
 ---
 
@@ -2061,7 +2063,7 @@ NodeName is a request to schedule this pod onto a specific node.
 
 If it is non-empty, the scheduler simply schedules this pod onto that node, assuming that it fits resource requirements.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#node_name Job#node_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#node_name | Job#node_name}
 
 ---
 
@@ -2077,7 +2079,7 @@ NodeSelector is a selector which must be true for the pod to fit on a node.
 
 Selector which must match a node's labels for the pod to be scheduled on that node. More info: https://kubernetes.io/docs/concepts/configuration/assign-pod-node/.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#node_selector Job#node_selector}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#node_selector | Job#node_selector}
 
 ---
 
@@ -2091,7 +2093,7 @@ public readonly os: JobSpecTemplateSpecOs;
 
 os block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#os Job#os}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#os | Job#os}
 
 ---
 
@@ -2107,7 +2109,7 @@ If specified, indicates the pod's priority.
 
 "system-node-critical" and "system-cluster-critical" are two special keywords which indicate the highest priorities with the former being the highest priority. Any other name must be defined by creating a PriorityClass object with that name. If not specified, the pod priority will be default or zero if there is no default.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#priority_class_name Job#priority_class_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#priority_class_name | Job#priority_class_name}
 
 ---
 
@@ -2121,7 +2123,7 @@ public readonly readinessGate: IResolvable | JobSpecTemplateSpecReadinessGate[];
 
 readiness_gate block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#readiness_gate Job#readiness_gate}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#readiness_gate | Job#readiness_gate}
 
 ---
 
@@ -2135,7 +2137,7 @@ public readonly restartPolicy: string;
 
 Restart policy for all containers within the pod. One of Always, OnFailure, Never. More info: https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/#restart-policy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#restart_policy Job#restart_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#restart_policy | Job#restart_policy}
 
 ---
 
@@ -2151,7 +2153,7 @@ RuntimeClassName is a feature for selecting the container runtime configuration.
 
 The container runtime configuration is used to run a Pod's containers. More info: https://kubernetes.io/docs/concepts/containers/runtime-class
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#runtime_class_name Job#runtime_class_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#runtime_class_name | Job#runtime_class_name}
 
 ---
 
@@ -2167,7 +2169,7 @@ If specified, the pod will be dispatched by specified scheduler.
 
 If not specified, the pod will be dispatched by default scheduler.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#scheduler_name Job#scheduler_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#scheduler_name | Job#scheduler_name}
 
 ---
 
@@ -2181,7 +2183,7 @@ public readonly securityContext: JobSpecTemplateSpecSecurityContext;
 
 security_context block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#security_context Job#security_context}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#security_context | Job#security_context}
 
 ---
 
@@ -2195,7 +2197,7 @@ public readonly serviceAccountName: string;
 
 ServiceAccountName is the name of the ServiceAccount to use to run this pod. More info: http://releases.k8s.io/HEAD/docs/design/service_accounts.md.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#service_account_name Job#service_account_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#service_account_name | Job#service_account_name}
 
 ---
 
@@ -2211,7 +2213,7 @@ Share a single process namespace between all of the containers in a pod.
 
 When this is set containers will be able to view and signal processes from other containers in the same pod, and the first process in each container will not be assigned PID 1. HostPID and ShareProcessNamespace cannot both be set. Optional: Defaults to false.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#share_process_namespace Job#share_process_namespace}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#share_process_namespace | Job#share_process_namespace}
 
 ---
 
@@ -2225,7 +2227,7 @@ public readonly subdomain: string;
 
 If specified, the fully qualified Pod hostname will be "...svc.". If not specified, the pod will not have a domainname at all..
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#subdomain Job#subdomain}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#subdomain | Job#subdomain}
 
 ---
 
@@ -2241,7 +2243,7 @@ Optional duration in seconds the pod needs to terminate gracefully.
 
 May be decreased in delete request. Value must be non-negative integer. The value zero indicates delete immediately. If this value is nil, the default grace period will be used instead. The grace period is the duration in seconds after the processes running in the pod are sent a termination signal and the time when the processes are forcibly halted with a kill signal. Set this value longer than the expected cleanup time for your process.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#termination_grace_period_seconds Job#termination_grace_period_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#termination_grace_period_seconds | Job#termination_grace_period_seconds}
 
 ---
 
@@ -2255,7 +2257,7 @@ public readonly toleration: IResolvable | JobSpecTemplateSpecToleration[];
 
 toleration block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#toleration Job#toleration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#toleration | Job#toleration}
 
 ---
 
@@ -2269,7 +2271,7 @@ public readonly topologySpreadConstraint: IResolvable | JobSpecTemplateSpecTopol
 
 topology_spread_constraint block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#topology_spread_constraint Job#topology_spread_constraint}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#topology_spread_constraint | Job#topology_spread_constraint}
 
 ---
 
@@ -2283,7 +2285,7 @@ public readonly volume: IResolvable | JobSpecTemplateSpecVolume[];
 
 volume block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#volume Job#volume}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#volume | Job#volume}
 
 ---
 
@@ -2317,7 +2319,7 @@ public readonly nodeAffinity: JobSpecTemplateSpecAffinityNodeAffinity;
 
 node_affinity block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#node_affinity Job#node_affinity}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#node_affinity | Job#node_affinity}
 
 ---
 
@@ -2331,7 +2333,7 @@ public readonly podAffinity: JobSpecTemplateSpecAffinityPodAffinity;
 
 pod_affinity block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#pod_affinity Job#pod_affinity}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#pod_affinity | Job#pod_affinity}
 
 ---
 
@@ -2345,7 +2347,7 @@ public readonly podAntiAffinity: JobSpecTemplateSpecAffinityPodAntiAffinity;
 
 pod_anti_affinity block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#pod_anti_affinity Job#pod_anti_affinity}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#pod_anti_affinity | Job#pod_anti_affinity}
 
 ---
 
@@ -2378,7 +2380,7 @@ public readonly preferredDuringSchedulingIgnoredDuringExecution: IResolvable | J
 
 preferred_during_scheduling_ignored_during_execution block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#preferred_during_scheduling_ignored_during_execution Job#preferred_during_scheduling_ignored_during_execution}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#preferred_during_scheduling_ignored_during_execution | Job#preferred_during_scheduling_ignored_during_execution}
 
 ---
 
@@ -2392,7 +2394,7 @@ public readonly requiredDuringSchedulingIgnoredDuringExecution: JobSpecTemplateS
 
 required_during_scheduling_ignored_during_execution block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#required_during_scheduling_ignored_during_execution Job#required_during_scheduling_ignored_during_execution}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#required_during_scheduling_ignored_during_execution | Job#required_during_scheduling_ignored_during_execution}
 
 ---
 
@@ -2425,7 +2427,7 @@ public readonly preference: JobSpecTemplateSpecAffinityNodeAffinityPreferredDuri
 
 preference block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#preference Job#preference}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#preference | Job#preference}
 
 ---
 
@@ -2439,7 +2441,7 @@ public readonly weight: number;
 
 weight is in the range 1-100.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#weight Job#weight}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#weight | Job#weight}
 
 ---
 
@@ -2472,7 +2474,7 @@ public readonly matchExpressions: IResolvable | JobSpecTemplateSpecAffinityNodeA
 
 match_expressions block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#match_expressions Job#match_expressions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#match_expressions | Job#match_expressions}
 
 ---
 
@@ -2486,7 +2488,7 @@ public readonly matchFields: IResolvable | JobSpecTemplateSpecAffinityNodeAffini
 
 match_fields block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#match_fields Job#match_fields}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#match_fields | Job#match_fields}
 
 ---
 
@@ -2520,7 +2522,7 @@ public readonly key: string;
 
 The label key that the selector applies to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#key Job#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#key | Job#key}
 
 ---
 
@@ -2536,7 +2538,7 @@ Operator represents a key's relationship to a set of values.
 
 Valid operators are In, NotIn, Exists, DoesNotExist. Gt, and Lt.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#operator Job#operator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#operator | Job#operator}
 
 ---
 
@@ -2552,7 +2554,7 @@ Values is an array of string values.
 
 If the operator is In or NotIn, the values array must be non-empty. If the operator is Exists or DoesNotExist, the values array must be empty. If the operator is Gt or Lt, the values array must have a single element, which will be interpreted as an integer. This array is replaced during a strategic merge patch.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#values Job#values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#values | Job#values}
 
 ---
 
@@ -2586,7 +2588,7 @@ public readonly key: string;
 
 The label key that the selector applies to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#key Job#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#key | Job#key}
 
 ---
 
@@ -2600,7 +2602,7 @@ public readonly operator: string;
 
 A key's relationship to a set of values. Valid operators ard `In`, `NotIn`, `Exists`, `DoesNotExist`, `Gt`, and `Lt`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#operator Job#operator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#operator | Job#operator}
 
 ---
 
@@ -2616,7 +2618,7 @@ An array of string values.
 
 If the operator is `In` or `NotIn`, the values array must be non-empty. If the operator is `Exists` or `DoesNotExist`, the values array must be empty. This array is replaced during a strategic merge patch.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#values Job#values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#values | Job#values}
 
 ---
 
@@ -2648,7 +2650,7 @@ public readonly nodeSelectorTerm: IResolvable | JobSpecTemplateSpecAffinityNodeA
 
 node_selector_term block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#node_selector_term Job#node_selector_term}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#node_selector_term | Job#node_selector_term}
 
 ---
 
@@ -2681,7 +2683,7 @@ public readonly matchExpressions: IResolvable | JobSpecTemplateSpecAffinityNodeA
 
 match_expressions block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#match_expressions Job#match_expressions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#match_expressions | Job#match_expressions}
 
 ---
 
@@ -2695,7 +2697,7 @@ public readonly matchFields: IResolvable | JobSpecTemplateSpecAffinityNodeAffini
 
 match_fields block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#match_fields Job#match_fields}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#match_fields | Job#match_fields}
 
 ---
 
@@ -2729,7 +2731,7 @@ public readonly key: string;
 
 The label key that the selector applies to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#key Job#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#key | Job#key}
 
 ---
 
@@ -2745,7 +2747,7 @@ Operator represents a key's relationship to a set of values.
 
 Valid operators are In, NotIn, Exists, DoesNotExist. Gt, and Lt.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#operator Job#operator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#operator | Job#operator}
 
 ---
 
@@ -2761,7 +2763,7 @@ Values is an array of string values.
 
 If the operator is In or NotIn, the values array must be non-empty. If the operator is Exists or DoesNotExist, the values array must be empty. If the operator is Gt or Lt, the values array must have a single element, which will be interpreted as an integer. This array is replaced during a strategic merge patch.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#values Job#values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#values | Job#values}
 
 ---
 
@@ -2795,7 +2797,7 @@ public readonly key: string;
 
 The label key that the selector applies to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#key Job#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#key | Job#key}
 
 ---
 
@@ -2809,7 +2811,7 @@ public readonly operator: string;
 
 A key's relationship to a set of values. Valid operators ard `In`, `NotIn`, `Exists`, `DoesNotExist`, `Gt`, and `Lt`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#operator Job#operator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#operator | Job#operator}
 
 ---
 
@@ -2825,7 +2827,7 @@ An array of string values.
 
 If the operator is `In` or `NotIn`, the values array must be non-empty. If the operator is `Exists` or `DoesNotExist`, the values array must be empty. This array is replaced during a strategic merge patch.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#values Job#values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#values | Job#values}
 
 ---
 
@@ -2858,7 +2860,7 @@ public readonly preferredDuringSchedulingIgnoredDuringExecution: IResolvable | J
 
 preferred_during_scheduling_ignored_during_execution block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#preferred_during_scheduling_ignored_during_execution Job#preferred_during_scheduling_ignored_during_execution}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#preferred_during_scheduling_ignored_during_execution | Job#preferred_during_scheduling_ignored_during_execution}
 
 ---
 
@@ -2872,7 +2874,7 @@ public readonly requiredDuringSchedulingIgnoredDuringExecution: IResolvable | Jo
 
 required_during_scheduling_ignored_during_execution block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#required_during_scheduling_ignored_during_execution Job#required_during_scheduling_ignored_during_execution}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#required_during_scheduling_ignored_during_execution | Job#required_during_scheduling_ignored_during_execution}
 
 ---
 
@@ -2905,7 +2907,7 @@ public readonly podAffinityTerm: JobSpecTemplateSpecAffinityPodAffinityPreferred
 
 pod_affinity_term block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#pod_affinity_term Job#pod_affinity_term}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#pod_affinity_term | Job#pod_affinity_term}
 
 ---
 
@@ -2919,7 +2921,7 @@ public readonly weight: number;
 
 weight associated with matching the corresponding podAffinityTerm, in the range 1-100.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#weight Job#weight}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#weight | Job#weight}
 
 ---
 
@@ -2954,7 +2956,7 @@ public readonly topologyKey: string;
 
 empty topology key is interpreted by the scheduler as 'all topologies'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#topology_key Job#topology_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#topology_key | Job#topology_key}
 
 ---
 
@@ -2968,7 +2970,7 @@ public readonly labelSelector: IResolvable | JobSpecTemplateSpecAffinityPodAffin
 
 label_selector block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#label_selector Job#label_selector}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#label_selector | Job#label_selector}
 
 ---
 
@@ -2982,7 +2984,7 @@ public readonly namespaces: string[];
 
 namespaces specifies which namespaces the labelSelector applies to (matches against); null or empty list means 'this pod's namespace'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#namespaces Job#namespaces}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#namespaces | Job#namespaces}
 
 ---
 
@@ -2996,7 +2998,7 @@ public readonly namespaceSelector: IResolvable | JobSpecTemplateSpecAffinityPodA
 
 namespace_selector block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#namespace_selector Job#namespace_selector}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#namespace_selector | Job#namespace_selector}
 
 ---
 
@@ -3029,7 +3031,7 @@ public readonly matchExpressions: IResolvable | JobSpecTemplateSpecAffinityPodAf
 
 match_expressions block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#match_expressions Job#match_expressions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#match_expressions | Job#match_expressions}
 
 ---
 
@@ -3045,7 +3047,7 @@ A map of {key,value} pairs.
 
 A single {key,value} in the matchLabels map is equivalent to an element of `match_expressions`, whose key field is "key", the operator is "In", and the values array contains only "value". The requirements are ANDed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#match_labels Job#match_labels}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#match_labels | Job#match_labels}
 
 ---
 
@@ -3079,7 +3081,7 @@ public readonly key: string;
 
 The label key that the selector applies to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#key Job#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#key | Job#key}
 
 ---
 
@@ -3093,7 +3095,7 @@ public readonly operator: string;
 
 A key's relationship to a set of values. Valid operators ard `In`, `NotIn`, `Exists` and `DoesNotExist`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#operator Job#operator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#operator | Job#operator}
 
 ---
 
@@ -3109,7 +3111,7 @@ An array of string values.
 
 If the operator is `In` or `NotIn`, the values array must be non-empty. If the operator is `Exists` or `DoesNotExist`, the values array must be empty. This array is replaced during a strategic merge patch.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#values Job#values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#values | Job#values}
 
 ---
 
@@ -3142,7 +3144,7 @@ public readonly matchExpressions: IResolvable | JobSpecTemplateSpecAffinityPodAf
 
 match_expressions block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#match_expressions Job#match_expressions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#match_expressions | Job#match_expressions}
 
 ---
 
@@ -3158,7 +3160,7 @@ A map of {key,value} pairs.
 
 A single {key,value} in the matchLabels map is equivalent to an element of `match_expressions`, whose key field is "key", the operator is "In", and the values array contains only "value". The requirements are ANDed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#match_labels Job#match_labels}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#match_labels | Job#match_labels}
 
 ---
 
@@ -3192,7 +3194,7 @@ public readonly key: string;
 
 The label key that the selector applies to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#key Job#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#key | Job#key}
 
 ---
 
@@ -3206,7 +3208,7 @@ public readonly operator: string;
 
 A key's relationship to a set of values. Valid operators ard `In`, `NotIn`, `Exists` and `DoesNotExist`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#operator Job#operator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#operator | Job#operator}
 
 ---
 
@@ -3222,7 +3224,7 @@ An array of string values.
 
 If the operator is `In` or `NotIn`, the values array must be non-empty. If the operator is `Exists` or `DoesNotExist`, the values array must be empty. This array is replaced during a strategic merge patch.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#values Job#values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#values | Job#values}
 
 ---
 
@@ -3257,7 +3259,7 @@ public readonly topologyKey: string;
 
 empty topology key is interpreted by the scheduler as 'all topologies'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#topology_key Job#topology_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#topology_key | Job#topology_key}
 
 ---
 
@@ -3271,7 +3273,7 @@ public readonly labelSelector: IResolvable | JobSpecTemplateSpecAffinityPodAffin
 
 label_selector block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#label_selector Job#label_selector}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#label_selector | Job#label_selector}
 
 ---
 
@@ -3285,7 +3287,7 @@ public readonly namespaces: string[];
 
 namespaces specifies which namespaces the labelSelector applies to (matches against); null or empty list means 'this pod's namespace'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#namespaces Job#namespaces}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#namespaces | Job#namespaces}
 
 ---
 
@@ -3299,7 +3301,7 @@ public readonly namespaceSelector: IResolvable | JobSpecTemplateSpecAffinityPodA
 
 namespace_selector block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#namespace_selector Job#namespace_selector}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#namespace_selector | Job#namespace_selector}
 
 ---
 
@@ -3332,7 +3334,7 @@ public readonly matchExpressions: IResolvable | JobSpecTemplateSpecAffinityPodAf
 
 match_expressions block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#match_expressions Job#match_expressions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#match_expressions | Job#match_expressions}
 
 ---
 
@@ -3348,7 +3350,7 @@ A map of {key,value} pairs.
 
 A single {key,value} in the matchLabels map is equivalent to an element of `match_expressions`, whose key field is "key", the operator is "In", and the values array contains only "value". The requirements are ANDed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#match_labels Job#match_labels}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#match_labels | Job#match_labels}
 
 ---
 
@@ -3382,7 +3384,7 @@ public readonly key: string;
 
 The label key that the selector applies to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#key Job#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#key | Job#key}
 
 ---
 
@@ -3396,7 +3398,7 @@ public readonly operator: string;
 
 A key's relationship to a set of values. Valid operators ard `In`, `NotIn`, `Exists` and `DoesNotExist`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#operator Job#operator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#operator | Job#operator}
 
 ---
 
@@ -3412,7 +3414,7 @@ An array of string values.
 
 If the operator is `In` or `NotIn`, the values array must be non-empty. If the operator is `Exists` or `DoesNotExist`, the values array must be empty. This array is replaced during a strategic merge patch.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#values Job#values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#values | Job#values}
 
 ---
 
@@ -3445,7 +3447,7 @@ public readonly matchExpressions: IResolvable | JobSpecTemplateSpecAffinityPodAf
 
 match_expressions block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#match_expressions Job#match_expressions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#match_expressions | Job#match_expressions}
 
 ---
 
@@ -3461,7 +3463,7 @@ A map of {key,value} pairs.
 
 A single {key,value} in the matchLabels map is equivalent to an element of `match_expressions`, whose key field is "key", the operator is "In", and the values array contains only "value". The requirements are ANDed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#match_labels Job#match_labels}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#match_labels | Job#match_labels}
 
 ---
 
@@ -3495,7 +3497,7 @@ public readonly key: string;
 
 The label key that the selector applies to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#key Job#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#key | Job#key}
 
 ---
 
@@ -3509,7 +3511,7 @@ public readonly operator: string;
 
 A key's relationship to a set of values. Valid operators ard `In`, `NotIn`, `Exists` and `DoesNotExist`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#operator Job#operator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#operator | Job#operator}
 
 ---
 
@@ -3525,7 +3527,7 @@ An array of string values.
 
 If the operator is `In` or `NotIn`, the values array must be non-empty. If the operator is `Exists` or `DoesNotExist`, the values array must be empty. This array is replaced during a strategic merge patch.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#values Job#values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#values | Job#values}
 
 ---
 
@@ -3558,7 +3560,7 @@ public readonly preferredDuringSchedulingIgnoredDuringExecution: IResolvable | J
 
 preferred_during_scheduling_ignored_during_execution block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#preferred_during_scheduling_ignored_during_execution Job#preferred_during_scheduling_ignored_during_execution}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#preferred_during_scheduling_ignored_during_execution | Job#preferred_during_scheduling_ignored_during_execution}
 
 ---
 
@@ -3572,7 +3574,7 @@ public readonly requiredDuringSchedulingIgnoredDuringExecution: IResolvable | Jo
 
 required_during_scheduling_ignored_during_execution block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#required_during_scheduling_ignored_during_execution Job#required_during_scheduling_ignored_during_execution}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#required_during_scheduling_ignored_during_execution | Job#required_during_scheduling_ignored_during_execution}
 
 ---
 
@@ -3605,7 +3607,7 @@ public readonly podAffinityTerm: JobSpecTemplateSpecAffinityPodAntiAffinityPrefe
 
 pod_affinity_term block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#pod_affinity_term Job#pod_affinity_term}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#pod_affinity_term | Job#pod_affinity_term}
 
 ---
 
@@ -3619,7 +3621,7 @@ public readonly weight: number;
 
 weight associated with matching the corresponding podAffinityTerm, in the range 1-100.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#weight Job#weight}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#weight | Job#weight}
 
 ---
 
@@ -3654,7 +3656,7 @@ public readonly topologyKey: string;
 
 empty topology key is interpreted by the scheduler as 'all topologies'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#topology_key Job#topology_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#topology_key | Job#topology_key}
 
 ---
 
@@ -3668,7 +3670,7 @@ public readonly labelSelector: IResolvable | JobSpecTemplateSpecAffinityPodAntiA
 
 label_selector block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#label_selector Job#label_selector}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#label_selector | Job#label_selector}
 
 ---
 
@@ -3682,7 +3684,7 @@ public readonly namespaces: string[];
 
 namespaces specifies which namespaces the labelSelector applies to (matches against); null or empty list means 'this pod's namespace'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#namespaces Job#namespaces}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#namespaces | Job#namespaces}
 
 ---
 
@@ -3696,7 +3698,7 @@ public readonly namespaceSelector: IResolvable | JobSpecTemplateSpecAffinityPodA
 
 namespace_selector block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#namespace_selector Job#namespace_selector}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#namespace_selector | Job#namespace_selector}
 
 ---
 
@@ -3729,7 +3731,7 @@ public readonly matchExpressions: IResolvable | JobSpecTemplateSpecAffinityPodAn
 
 match_expressions block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#match_expressions Job#match_expressions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#match_expressions | Job#match_expressions}
 
 ---
 
@@ -3745,7 +3747,7 @@ A map of {key,value} pairs.
 
 A single {key,value} in the matchLabels map is equivalent to an element of `match_expressions`, whose key field is "key", the operator is "In", and the values array contains only "value". The requirements are ANDed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#match_labels Job#match_labels}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#match_labels | Job#match_labels}
 
 ---
 
@@ -3779,7 +3781,7 @@ public readonly key: string;
 
 The label key that the selector applies to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#key Job#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#key | Job#key}
 
 ---
 
@@ -3793,7 +3795,7 @@ public readonly operator: string;
 
 A key's relationship to a set of values. Valid operators ard `In`, `NotIn`, `Exists` and `DoesNotExist`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#operator Job#operator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#operator | Job#operator}
 
 ---
 
@@ -3809,7 +3811,7 @@ An array of string values.
 
 If the operator is `In` or `NotIn`, the values array must be non-empty. If the operator is `Exists` or `DoesNotExist`, the values array must be empty. This array is replaced during a strategic merge patch.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#values Job#values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#values | Job#values}
 
 ---
 
@@ -3842,7 +3844,7 @@ public readonly matchExpressions: IResolvable | JobSpecTemplateSpecAffinityPodAn
 
 match_expressions block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#match_expressions Job#match_expressions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#match_expressions | Job#match_expressions}
 
 ---
 
@@ -3858,7 +3860,7 @@ A map of {key,value} pairs.
 
 A single {key,value} in the matchLabels map is equivalent to an element of `match_expressions`, whose key field is "key", the operator is "In", and the values array contains only "value". The requirements are ANDed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#match_labels Job#match_labels}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#match_labels | Job#match_labels}
 
 ---
 
@@ -3892,7 +3894,7 @@ public readonly key: string;
 
 The label key that the selector applies to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#key Job#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#key | Job#key}
 
 ---
 
@@ -3906,7 +3908,7 @@ public readonly operator: string;
 
 A key's relationship to a set of values. Valid operators ard `In`, `NotIn`, `Exists` and `DoesNotExist`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#operator Job#operator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#operator | Job#operator}
 
 ---
 
@@ -3922,7 +3924,7 @@ An array of string values.
 
 If the operator is `In` or `NotIn`, the values array must be non-empty. If the operator is `Exists` or `DoesNotExist`, the values array must be empty. This array is replaced during a strategic merge patch.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#values Job#values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#values | Job#values}
 
 ---
 
@@ -3957,7 +3959,7 @@ public readonly topologyKey: string;
 
 empty topology key is interpreted by the scheduler as 'all topologies'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#topology_key Job#topology_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#topology_key | Job#topology_key}
 
 ---
 
@@ -3971,7 +3973,7 @@ public readonly labelSelector: IResolvable | JobSpecTemplateSpecAffinityPodAntiA
 
 label_selector block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#label_selector Job#label_selector}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#label_selector | Job#label_selector}
 
 ---
 
@@ -3985,7 +3987,7 @@ public readonly namespaces: string[];
 
 namespaces specifies which namespaces the labelSelector applies to (matches against); null or empty list means 'this pod's namespace'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#namespaces Job#namespaces}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#namespaces | Job#namespaces}
 
 ---
 
@@ -3999,7 +4001,7 @@ public readonly namespaceSelector: IResolvable | JobSpecTemplateSpecAffinityPodA
 
 namespace_selector block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#namespace_selector Job#namespace_selector}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#namespace_selector | Job#namespace_selector}
 
 ---
 
@@ -4032,7 +4034,7 @@ public readonly matchExpressions: IResolvable | JobSpecTemplateSpecAffinityPodAn
 
 match_expressions block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#match_expressions Job#match_expressions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#match_expressions | Job#match_expressions}
 
 ---
 
@@ -4048,7 +4050,7 @@ A map of {key,value} pairs.
 
 A single {key,value} in the matchLabels map is equivalent to an element of `match_expressions`, whose key field is "key", the operator is "In", and the values array contains only "value". The requirements are ANDed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#match_labels Job#match_labels}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#match_labels | Job#match_labels}
 
 ---
 
@@ -4082,7 +4084,7 @@ public readonly key: string;
 
 The label key that the selector applies to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#key Job#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#key | Job#key}
 
 ---
 
@@ -4096,7 +4098,7 @@ public readonly operator: string;
 
 A key's relationship to a set of values. Valid operators ard `In`, `NotIn`, `Exists` and `DoesNotExist`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#operator Job#operator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#operator | Job#operator}
 
 ---
 
@@ -4112,7 +4114,7 @@ An array of string values.
 
 If the operator is `In` or `NotIn`, the values array must be non-empty. If the operator is `Exists` or `DoesNotExist`, the values array must be empty. This array is replaced during a strategic merge patch.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#values Job#values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#values | Job#values}
 
 ---
 
@@ -4145,7 +4147,7 @@ public readonly matchExpressions: IResolvable | JobSpecTemplateSpecAffinityPodAn
 
 match_expressions block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#match_expressions Job#match_expressions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#match_expressions | Job#match_expressions}
 
 ---
 
@@ -4161,7 +4163,7 @@ A map of {key,value} pairs.
 
 A single {key,value} in the matchLabels map is equivalent to an element of `match_expressions`, whose key field is "key", the operator is "In", and the values array contains only "value". The requirements are ANDed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#match_labels Job#match_labels}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#match_labels | Job#match_labels}
 
 ---
 
@@ -4195,7 +4197,7 @@ public readonly key: string;
 
 The label key that the selector applies to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#key Job#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#key | Job#key}
 
 ---
 
@@ -4209,7 +4211,7 @@ public readonly operator: string;
 
 A key's relationship to a set of values. Valid operators ard `In`, `NotIn`, `Exists` and `DoesNotExist`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#operator Job#operator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#operator | Job#operator}
 
 ---
 
@@ -4225,7 +4227,7 @@ An array of string values.
 
 If the operator is `In` or `NotIn`, the values array must be non-empty. If the operator is `Exists` or `DoesNotExist`, the values array must be empty. This array is replaced during a strategic merge patch.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#values Job#values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#values | Job#values}
 
 ---
 
@@ -4281,7 +4283,7 @@ Name of the container specified as a DNS_LABEL.
 
 Each container in a pod must have a unique name (DNS_LABEL). Cannot be updated.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#name Job#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#name | Job#name}
 
 ---
 
@@ -4297,7 +4299,7 @@ Arguments to the entrypoint.
 
 The docker image's CMD is used if this is not provided. Variable references $(VAR_NAME) are expanded using the container's environment. If a variable cannot be resolved, the reference in the input string will be unchanged. The $(VAR_NAME) syntax can be escaped with a double $$, ie: $$(VAR_NAME). Escaped references will never be expanded, regardless of whether the variable exists or not. Cannot be updated. More info: https://kubernetes.io/docs/tasks/inject-data-application/define-command-argument-container/#running-a-command-in-a-shell
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#args Job#args}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#args | Job#args}
 
 ---
 
@@ -4313,7 +4315,7 @@ Entrypoint array.
 
 Not executed within a shell. The docker image's ENTRYPOINT is used if this is not provided. Variable references $(VAR_NAME) are expanded using the container's environment. If a variable cannot be resolved, the reference in the input string will be unchanged. The $(VAR_NAME) syntax can be escaped with a double $$, ie: $$(VAR_NAME). Escaped references will never be expanded, regardless of whether the variable exists or not. Cannot be updated. More info: https://kubernetes.io/docs/tasks/inject-data-application/define-command-argument-container/#running-a-command-in-a-shell
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#command Job#command}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#command | Job#command}
 
 ---
 
@@ -4327,7 +4329,7 @@ public readonly env: IResolvable | JobSpecTemplateSpecContainerEnv[];
 
 env block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#env Job#env}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#env | Job#env}
 
 ---
 
@@ -4341,7 +4343,7 @@ public readonly envFrom: IResolvable | JobSpecTemplateSpecContainerEnvFrom[];
 
 env_from block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#env_from Job#env_from}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#env_from | Job#env_from}
 
 ---
 
@@ -4355,7 +4357,7 @@ public readonly image: string;
 
 Docker image name. More info: https://kubernetes.io/docs/concepts/containers/images/.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#image Job#image}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#image | Job#image}
 
 ---
 
@@ -4371,7 +4373,7 @@ Image pull policy.
 
 One of Always, Never, IfNotPresent. Defaults to Always if :latest tag is specified, or IfNotPresent otherwise. Cannot be updated. More info: https://kubernetes.io/docs/concepts/containers/images/#updating-images
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#image_pull_policy Job#image_pull_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#image_pull_policy | Job#image_pull_policy}
 
 ---
 
@@ -4385,7 +4387,7 @@ public readonly lifecycle: JobSpecTemplateSpecContainerLifecycle;
 
 lifecycle block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#lifecycle Job#lifecycle}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#lifecycle | Job#lifecycle}
 
 ---
 
@@ -4399,7 +4401,7 @@ public readonly livenessProbe: JobSpecTemplateSpecContainerLivenessProbe;
 
 liveness_probe block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#liveness_probe Job#liveness_probe}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#liveness_probe | Job#liveness_probe}
 
 ---
 
@@ -4413,7 +4415,7 @@ public readonly port: IResolvable | JobSpecTemplateSpecContainerPort[];
 
 port block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#port Job#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#port | Job#port}
 
 ---
 
@@ -4427,7 +4429,7 @@ public readonly readinessProbe: JobSpecTemplateSpecContainerReadinessProbe;
 
 readiness_probe block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#readiness_probe Job#readiness_probe}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#readiness_probe | Job#readiness_probe}
 
 ---
 
@@ -4441,7 +4443,7 @@ public readonly resources: JobSpecTemplateSpecContainerResources;
 
 resources block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#resources Job#resources}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#resources | Job#resources}
 
 ---
 
@@ -4455,7 +4457,7 @@ public readonly restartPolicy: string;
 
 Restart policy for designating init container as a sidecar. Can only be `Always`. More info: https://kubernetes.io/docs/concepts/workloads/pods/sidecar-containers/#pod-sidecar-containers.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#restart_policy Job#restart_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#restart_policy | Job#restart_policy}
 
 ---
 
@@ -4469,7 +4471,7 @@ public readonly securityContext: JobSpecTemplateSpecContainerSecurityContext;
 
 security_context block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#security_context Job#security_context}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#security_context | Job#security_context}
 
 ---
 
@@ -4483,7 +4485,7 @@ public readonly startupProbe: JobSpecTemplateSpecContainerStartupProbe;
 
 startup_probe block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#startup_probe Job#startup_probe}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#startup_probe | Job#startup_probe}
 
 ---
 
@@ -4499,7 +4501,7 @@ Whether this container should allocate a buffer for stdin in the container runti
 
 If this is not set, reads from stdin in the container will always result in EOF. 
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#stdin Job#stdin}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#stdin | Job#stdin}
 
 ---
 
@@ -4515,7 +4517,7 @@ Whether the container runtime should close the stdin channel after it has been o
 
 When stdin is true the stdin stream will remain open across multiple attach sessions. If stdinOnce is set to true, stdin is opened on container start, is empty until the first client attaches to stdin, and then remains open and accepts data until the client disconnects, at which time stdin is closed and remains closed until the container is restarted. If this flag is false, a container processes that reads from stdin will never receive an EOF.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#stdin_once Job#stdin_once}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#stdin_once | Job#stdin_once}
 
 ---
 
@@ -4531,7 +4533,7 @@ Optional: Path at which the file to which the container's termination message wi
 
 Message written is intended to be brief final status, such as an assertion failure message. Defaults to /dev/termination-log. Cannot be updated.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#termination_message_path Job#termination_message_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#termination_message_path | Job#termination_message_path}
 
 ---
 
@@ -4547,7 +4549,7 @@ Optional: Indicate how the termination message should be populated.
 
 File will use the contents of terminationMessagePath to populate the container status message on both success and failure. FallbackToLogsOnError will use the last chunk of container log output if the termination message file is empty and the container exited with an error. The log output is limited to 2048 bytes or 80 lines, whichever is smaller. Defaults to File. Cannot be updated.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#termination_message_policy Job#termination_message_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#termination_message_policy | Job#termination_message_policy}
 
 ---
 
@@ -4561,7 +4563,7 @@ public readonly tty: boolean | IResolvable;
 
 Whether this container should allocate a TTY for itself.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#tty Job#tty}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#tty | Job#tty}
 
 ---
 
@@ -4575,7 +4577,7 @@ public readonly volumeDevice: IResolvable | JobSpecTemplateSpecContainerVolumeDe
 
 volume_device block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#volume_device Job#volume_device}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#volume_device | Job#volume_device}
 
 ---
 
@@ -4589,7 +4591,7 @@ public readonly volumeMount: IResolvable | JobSpecTemplateSpecContainerVolumeMou
 
 volume_mount block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#volume_mount Job#volume_mount}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#volume_mount | Job#volume_mount}
 
 ---
 
@@ -4605,7 +4607,7 @@ Container's working directory.
 
 If not specified, the container runtime's default will be used, which might be configured in the container image. Cannot be updated.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#working_dir Job#working_dir}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#working_dir | Job#working_dir}
 
 ---
 
@@ -4639,7 +4641,7 @@ public readonly name: string;
 
 Name of the environment variable. Must be a C_IDENTIFIER.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#name Job#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#name | Job#name}
 
 ---
 
@@ -4655,7 +4657,7 @@ Variable references $(VAR_NAME) are expanded using the previous defined environm
 
 If a variable cannot be resolved, the reference in the input string will be unchanged. The $(VAR_NAME) syntax can be escaped with a double $$, ie: $$(VAR_NAME). Escaped references will never be expanded, regardless of whether the variable exists or not. Defaults to "".
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#value Job#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#value | Job#value}
 
 ---
 
@@ -4669,7 +4671,7 @@ public readonly valueFrom: JobSpecTemplateSpecContainerEnvValueFrom;
 
 value_from block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#value_from Job#value_from}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#value_from | Job#value_from}
 
 ---
 
@@ -4703,7 +4705,7 @@ public readonly configMapRef: JobSpecTemplateSpecContainerEnvFromConfigMapRef;
 
 config_map_ref block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#config_map_ref Job#config_map_ref}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#config_map_ref | Job#config_map_ref}
 
 ---
 
@@ -4717,7 +4719,7 @@ public readonly prefix: string;
 
 An optional identifer to prepend to each key in the ConfigMap. Must be a C_IDENTIFIER.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#prefix Job#prefix}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#prefix | Job#prefix}
 
 ---
 
@@ -4731,7 +4733,7 @@ public readonly secretRef: JobSpecTemplateSpecContainerEnvFromSecretRef;
 
 secret_ref block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#secret_ref Job#secret_ref}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#secret_ref | Job#secret_ref}
 
 ---
 
@@ -4764,7 +4766,7 @@ public readonly name: string;
 
 Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#name Job#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#name | Job#name}
 
 ---
 
@@ -4778,7 +4780,7 @@ public readonly optional: boolean | IResolvable;
 
 Specify whether the ConfigMap must be defined.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#optional Job#optional}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#optional | Job#optional}
 
 ---
 
@@ -4811,7 +4813,7 @@ public readonly name: string;
 
 Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#name Job#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#name | Job#name}
 
 ---
 
@@ -4825,7 +4827,7 @@ public readonly optional: boolean | IResolvable;
 
 Specify whether the Secret must be defined.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#optional Job#optional}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#optional | Job#optional}
 
 ---
 
@@ -4860,7 +4862,7 @@ public readonly configMapKeyRef: JobSpecTemplateSpecContainerEnvValueFromConfigM
 
 config_map_key_ref block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#config_map_key_ref Job#config_map_key_ref}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#config_map_key_ref | Job#config_map_key_ref}
 
 ---
 
@@ -4874,7 +4876,7 @@ public readonly fieldRef: JobSpecTemplateSpecContainerEnvValueFromFieldRef;
 
 field_ref block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#field_ref Job#field_ref}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#field_ref | Job#field_ref}
 
 ---
 
@@ -4888,7 +4890,7 @@ public readonly resourceFieldRef: JobSpecTemplateSpecContainerEnvValueFromResour
 
 resource_field_ref block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#resource_field_ref Job#resource_field_ref}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#resource_field_ref | Job#resource_field_ref}
 
 ---
 
@@ -4902,7 +4904,7 @@ public readonly secretKeyRef: JobSpecTemplateSpecContainerEnvValueFromSecretKeyR
 
 secret_key_ref block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#secret_key_ref Job#secret_key_ref}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#secret_key_ref | Job#secret_key_ref}
 
 ---
 
@@ -4936,7 +4938,7 @@ public readonly key: string;
 
 The key to select.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#key Job#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#key | Job#key}
 
 ---
 
@@ -4950,7 +4952,7 @@ public readonly name: string;
 
 Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#name Job#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#name | Job#name}
 
 ---
 
@@ -4964,7 +4966,7 @@ public readonly optional: boolean | IResolvable;
 
 Specify whether the ConfigMap or its key must be defined.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#optional Job#optional}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#optional | Job#optional}
 
 ---
 
@@ -4997,7 +4999,7 @@ public readonly apiVersion: string;
 
 Version of the schema the FieldPath is written in terms of, defaults to "v1".
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#api_version Job#api_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#api_version | Job#api_version}
 
 ---
 
@@ -5011,7 +5013,7 @@ public readonly fieldPath: string;
 
 Path of the field to select in the specified API version.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#field_path Job#field_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#field_path | Job#field_path}
 
 ---
 
@@ -5030,8 +5032,8 @@ const jobSpecTemplateSpecContainerEnvValueFromResourceFieldRef: job.JobSpecTempl
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
 | <code><a href="#@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerEnvValueFromResourceFieldRef.property.resource">resource</a></code> | <code>string</code> | Resource to select. |
-| <code><a href="#@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerEnvValueFromResourceFieldRef.property.containerName">containerName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#container_name Job#container_name}. |
-| <code><a href="#@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerEnvValueFromResourceFieldRef.property.divisor">divisor</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#divisor Job#divisor}. |
+| <code><a href="#@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerEnvValueFromResourceFieldRef.property.containerName">containerName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#container_name \| Job#container_name}. |
+| <code><a href="#@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerEnvValueFromResourceFieldRef.property.divisor">divisor</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#divisor \| Job#divisor}. |
 
 ---
 
@@ -5045,7 +5047,7 @@ public readonly resource: string;
 
 Resource to select.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#resource Job#resource}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#resource | Job#resource}
 
 ---
 
@@ -5057,7 +5059,7 @@ public readonly containerName: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#container_name Job#container_name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#container_name | Job#container_name}.
 
 ---
 
@@ -5069,7 +5071,7 @@ public readonly divisor: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#divisor Job#divisor}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#divisor | Job#divisor}.
 
 ---
 
@@ -5103,7 +5105,7 @@ public readonly key: string;
 
 The key of the secret to select from. Must be a valid secret key.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#key Job#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#key | Job#key}
 
 ---
 
@@ -5117,7 +5119,7 @@ public readonly name: string;
 
 Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#name Job#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#name | Job#name}
 
 ---
 
@@ -5131,7 +5133,7 @@ public readonly optional: boolean | IResolvable;
 
 Specify whether the Secret or its key must be defined.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#optional Job#optional}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#optional | Job#optional}
 
 ---
 
@@ -5164,7 +5166,7 @@ public readonly postStart: IResolvable | JobSpecTemplateSpecContainerLifecyclePo
 
 post_start block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#post_start Job#post_start}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#post_start | Job#post_start}
 
 ---
 
@@ -5178,7 +5180,7 @@ public readonly preStop: IResolvable | JobSpecTemplateSpecContainerLifecyclePreS
 
 pre_stop block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#pre_stop Job#pre_stop}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#pre_stop | Job#pre_stop}
 
 ---
 
@@ -5212,7 +5214,7 @@ public readonly exec: JobSpecTemplateSpecContainerLifecyclePostStartExec;
 
 exec block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#exec Job#exec}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#exec | Job#exec}
 
 ---
 
@@ -5226,7 +5228,7 @@ public readonly httpGet: JobSpecTemplateSpecContainerLifecyclePostStartHttpGet;
 
 http_get block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#http_get Job#http_get}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#http_get | Job#http_get}
 
 ---
 
@@ -5240,7 +5242,7 @@ public readonly tcpSocket: IResolvable | JobSpecTemplateSpecContainerLifecyclePo
 
 tcp_socket block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#tcp_socket Job#tcp_socket}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#tcp_socket | Job#tcp_socket}
 
 ---
 
@@ -5274,7 +5276,7 @@ Command is the command line to execute inside the container, the working directo
 
 The command is simply exec'd, it is not run inside a shell, so traditional shell instructions. To use a shell, you need to explicitly call out to that shell. Exit status of 0 is treated as live/healthy and non-zero is unhealthy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#command Job#command}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#command | Job#command}
 
 ---
 
@@ -5310,7 +5312,7 @@ public readonly host: string;
 
 Host name to connect to, defaults to the pod IP. You probably want to set "Host" in httpHeaders instead.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#host Job#host}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#host | Job#host}
 
 ---
 
@@ -5324,7 +5326,7 @@ public readonly httpHeader: IResolvable | JobSpecTemplateSpecContainerLifecycleP
 
 http_header block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#http_header Job#http_header}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#http_header | Job#http_header}
 
 ---
 
@@ -5338,7 +5340,7 @@ public readonly path: string;
 
 Path to access on the HTTP server.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#path Job#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#path | Job#path}
 
 ---
 
@@ -5354,7 +5356,7 @@ Name or number of the port to access on the container.
 
 Number must be in the range 1 to 65535. Name must be an IANA_SVC_NAME.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#port Job#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#port | Job#port}
 
 ---
 
@@ -5368,7 +5370,7 @@ public readonly scheme: string;
 
 Scheme to use for connecting to the host.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#scheme Job#scheme}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#scheme | Job#scheme}
 
 ---
 
@@ -5401,7 +5403,7 @@ public readonly name: string;
 
 The header field name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#name Job#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#name | Job#name}
 
 ---
 
@@ -5415,7 +5417,7 @@ public readonly value: string;
 
 The header field value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#value Job#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#value | Job#value}
 
 ---
 
@@ -5449,7 +5451,7 @@ Number or name of the port to access on the container.
 
 Number must be in the range 1 to 65535. Name must be an IANA_SVC_NAME.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#port Job#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#port | Job#port}
 
 ---
 
@@ -5483,7 +5485,7 @@ public readonly exec: JobSpecTemplateSpecContainerLifecyclePreStopExec;
 
 exec block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#exec Job#exec}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#exec | Job#exec}
 
 ---
 
@@ -5497,7 +5499,7 @@ public readonly httpGet: JobSpecTemplateSpecContainerLifecyclePreStopHttpGet;
 
 http_get block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#http_get Job#http_get}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#http_get | Job#http_get}
 
 ---
 
@@ -5511,7 +5513,7 @@ public readonly tcpSocket: IResolvable | JobSpecTemplateSpecContainerLifecyclePr
 
 tcp_socket block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#tcp_socket Job#tcp_socket}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#tcp_socket | Job#tcp_socket}
 
 ---
 
@@ -5545,7 +5547,7 @@ Command is the command line to execute inside the container, the working directo
 
 The command is simply exec'd, it is not run inside a shell, so traditional shell instructions. To use a shell, you need to explicitly call out to that shell. Exit status of 0 is treated as live/healthy and non-zero is unhealthy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#command Job#command}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#command | Job#command}
 
 ---
 
@@ -5581,7 +5583,7 @@ public readonly host: string;
 
 Host name to connect to, defaults to the pod IP. You probably want to set "Host" in httpHeaders instead.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#host Job#host}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#host | Job#host}
 
 ---
 
@@ -5595,7 +5597,7 @@ public readonly httpHeader: IResolvable | JobSpecTemplateSpecContainerLifecycleP
 
 http_header block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#http_header Job#http_header}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#http_header | Job#http_header}
 
 ---
 
@@ -5609,7 +5611,7 @@ public readonly path: string;
 
 Path to access on the HTTP server.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#path Job#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#path | Job#path}
 
 ---
 
@@ -5625,7 +5627,7 @@ Name or number of the port to access on the container.
 
 Number must be in the range 1 to 65535. Name must be an IANA_SVC_NAME.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#port Job#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#port | Job#port}
 
 ---
 
@@ -5639,7 +5641,7 @@ public readonly scheme: string;
 
 Scheme to use for connecting to the host.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#scheme Job#scheme}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#scheme | Job#scheme}
 
 ---
 
@@ -5672,7 +5674,7 @@ public readonly name: string;
 
 The header field name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#name Job#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#name | Job#name}
 
 ---
 
@@ -5686,7 +5688,7 @@ public readonly value: string;
 
 The header field value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#value Job#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#value | Job#value}
 
 ---
 
@@ -5720,7 +5722,7 @@ Number or name of the port to access on the container.
 
 Number must be in the range 1 to 65535. Name must be an IANA_SVC_NAME.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#port Job#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#port | Job#port}
 
 ---
 
@@ -5760,7 +5762,7 @@ public readonly exec: JobSpecTemplateSpecContainerLivenessProbeExec;
 
 exec block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#exec Job#exec}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#exec | Job#exec}
 
 ---
 
@@ -5774,7 +5776,7 @@ public readonly failureThreshold: number;
 
 Minimum consecutive failures for the probe to be considered failed after having succeeded.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#failure_threshold Job#failure_threshold}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#failure_threshold | Job#failure_threshold}
 
 ---
 
@@ -5788,7 +5790,7 @@ public readonly grpc: IResolvable | JobSpecTemplateSpecContainerLivenessProbeGrp
 
 grpc block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#grpc Job#grpc}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#grpc | Job#grpc}
 
 ---
 
@@ -5802,7 +5804,7 @@ public readonly httpGet: JobSpecTemplateSpecContainerLivenessProbeHttpGet;
 
 http_get block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#http_get Job#http_get}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#http_get | Job#http_get}
 
 ---
 
@@ -5816,7 +5818,7 @@ public readonly initialDelaySeconds: number;
 
 Number of seconds after the container has started before liveness probes are initiated. More info: https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/#container-probes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#initial_delay_seconds Job#initial_delay_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#initial_delay_seconds | Job#initial_delay_seconds}
 
 ---
 
@@ -5830,7 +5832,7 @@ public readonly periodSeconds: number;
 
 How often (in seconds) to perform the probe.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#period_seconds Job#period_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#period_seconds | Job#period_seconds}
 
 ---
 
@@ -5844,7 +5846,7 @@ public readonly successThreshold: number;
 
 Minimum consecutive successes for the probe to be considered successful after having failed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#success_threshold Job#success_threshold}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#success_threshold | Job#success_threshold}
 
 ---
 
@@ -5858,7 +5860,7 @@ public readonly tcpSocket: IResolvable | JobSpecTemplateSpecContainerLivenessPro
 
 tcp_socket block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#tcp_socket Job#tcp_socket}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#tcp_socket | Job#tcp_socket}
 
 ---
 
@@ -5872,7 +5874,7 @@ public readonly timeoutSeconds: number;
 
 Number of seconds after which the probe times out. More info: https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/#container-probes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#timeout_seconds Job#timeout_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#timeout_seconds | Job#timeout_seconds}
 
 ---
 
@@ -5906,7 +5908,7 @@ Command is the command line to execute inside the container, the working directo
 
 The command is simply exec'd, it is not run inside a shell, so traditional shell instructions. To use a shell, you need to explicitly call out to that shell. Exit status of 0 is treated as live/healthy and non-zero is unhealthy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#command Job#command}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#command | Job#command}
 
 ---
 
@@ -5939,7 +5941,7 @@ public readonly port: number;
 
 Number of the port to access on the container. Number must be in the range 1 to 65535.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#port Job#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#port | Job#port}
 
 ---
 
@@ -5953,7 +5955,7 @@ public readonly service: string;
 
 Name of the service to place in the gRPC HealthCheckRequest (see https://github.com/grpc/grpc/blob/master/doc/health-checking.md). If this is not specified, the default behavior is defined by gRPC.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#service Job#service}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#service | Job#service}
 
 ---
 
@@ -5989,7 +5991,7 @@ public readonly host: string;
 
 Host name to connect to, defaults to the pod IP. You probably want to set "Host" in httpHeaders instead.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#host Job#host}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#host | Job#host}
 
 ---
 
@@ -6003,7 +6005,7 @@ public readonly httpHeader: IResolvable | JobSpecTemplateSpecContainerLivenessPr
 
 http_header block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#http_header Job#http_header}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#http_header | Job#http_header}
 
 ---
 
@@ -6017,7 +6019,7 @@ public readonly path: string;
 
 Path to access on the HTTP server.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#path Job#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#path | Job#path}
 
 ---
 
@@ -6033,7 +6035,7 @@ Name or number of the port to access on the container.
 
 Number must be in the range 1 to 65535. Name must be an IANA_SVC_NAME.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#port Job#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#port | Job#port}
 
 ---
 
@@ -6047,7 +6049,7 @@ public readonly scheme: string;
 
 Scheme to use for connecting to the host.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#scheme Job#scheme}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#scheme | Job#scheme}
 
 ---
 
@@ -6080,7 +6082,7 @@ public readonly name: string;
 
 The header field name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#name Job#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#name | Job#name}
 
 ---
 
@@ -6094,7 +6096,7 @@ public readonly value: string;
 
 The header field value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#value Job#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#value | Job#value}
 
 ---
 
@@ -6128,7 +6130,7 @@ Number or name of the port to access on the container.
 
 Number must be in the range 1 to 65535. Name must be an IANA_SVC_NAME.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#port Job#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#port | Job#port}
 
 ---
 
@@ -6166,7 +6168,7 @@ Number of port to expose on the pod's IP address.
 
 This must be a valid port number, 0 < x < 65536.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#container_port Job#container_port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#container_port | Job#container_port}
 
 ---
 
@@ -6180,7 +6182,7 @@ public readonly hostIp: string;
 
 What host IP to bind the external port to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#host_ip Job#host_ip}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#host_ip | Job#host_ip}
 
 ---
 
@@ -6196,7 +6198,7 @@ Number of port to expose on the host.
 
 If specified, this must be a valid port number, 0 < x < 65536. If HostNetwork is specified, this must match ContainerPort. Most containers do not need this.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#host_port Job#host_port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#host_port | Job#host_port}
 
 ---
 
@@ -6212,7 +6214,7 @@ If specified, this must be an IANA_SVC_NAME and unique within the pod.
 
 Each named port in a pod must have a unique name. Name for the port that can be referred to by services
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#name Job#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#name | Job#name}
 
 ---
 
@@ -6226,7 +6228,7 @@ public readonly protocol: string;
 
 Protocol for port. Must be UDP or TCP. Defaults to "TCP".
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#protocol Job#protocol}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#protocol | Job#protocol}
 
 ---
 
@@ -6266,7 +6268,7 @@ public readonly exec: JobSpecTemplateSpecContainerReadinessProbeExec;
 
 exec block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#exec Job#exec}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#exec | Job#exec}
 
 ---
 
@@ -6280,7 +6282,7 @@ public readonly failureThreshold: number;
 
 Minimum consecutive failures for the probe to be considered failed after having succeeded.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#failure_threshold Job#failure_threshold}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#failure_threshold | Job#failure_threshold}
 
 ---
 
@@ -6294,7 +6296,7 @@ public readonly grpc: IResolvable | JobSpecTemplateSpecContainerReadinessProbeGr
 
 grpc block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#grpc Job#grpc}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#grpc | Job#grpc}
 
 ---
 
@@ -6308,7 +6310,7 @@ public readonly httpGet: JobSpecTemplateSpecContainerReadinessProbeHttpGet;
 
 http_get block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#http_get Job#http_get}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#http_get | Job#http_get}
 
 ---
 
@@ -6322,7 +6324,7 @@ public readonly initialDelaySeconds: number;
 
 Number of seconds after the container has started before liveness probes are initiated. More info: https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/#container-probes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#initial_delay_seconds Job#initial_delay_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#initial_delay_seconds | Job#initial_delay_seconds}
 
 ---
 
@@ -6336,7 +6338,7 @@ public readonly periodSeconds: number;
 
 How often (in seconds) to perform the probe.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#period_seconds Job#period_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#period_seconds | Job#period_seconds}
 
 ---
 
@@ -6350,7 +6352,7 @@ public readonly successThreshold: number;
 
 Minimum consecutive successes for the probe to be considered successful after having failed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#success_threshold Job#success_threshold}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#success_threshold | Job#success_threshold}
 
 ---
 
@@ -6364,7 +6366,7 @@ public readonly tcpSocket: IResolvable | JobSpecTemplateSpecContainerReadinessPr
 
 tcp_socket block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#tcp_socket Job#tcp_socket}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#tcp_socket | Job#tcp_socket}
 
 ---
 
@@ -6378,7 +6380,7 @@ public readonly timeoutSeconds: number;
 
 Number of seconds after which the probe times out. More info: https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/#container-probes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#timeout_seconds Job#timeout_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#timeout_seconds | Job#timeout_seconds}
 
 ---
 
@@ -6412,7 +6414,7 @@ Command is the command line to execute inside the container, the working directo
 
 The command is simply exec'd, it is not run inside a shell, so traditional shell instructions. To use a shell, you need to explicitly call out to that shell. Exit status of 0 is treated as live/healthy and non-zero is unhealthy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#command Job#command}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#command | Job#command}
 
 ---
 
@@ -6445,7 +6447,7 @@ public readonly port: number;
 
 Number of the port to access on the container. Number must be in the range 1 to 65535.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#port Job#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#port | Job#port}
 
 ---
 
@@ -6459,7 +6461,7 @@ public readonly service: string;
 
 Name of the service to place in the gRPC HealthCheckRequest (see https://github.com/grpc/grpc/blob/master/doc/health-checking.md). If this is not specified, the default behavior is defined by gRPC.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#service Job#service}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#service | Job#service}
 
 ---
 
@@ -6495,7 +6497,7 @@ public readonly host: string;
 
 Host name to connect to, defaults to the pod IP. You probably want to set "Host" in httpHeaders instead.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#host Job#host}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#host | Job#host}
 
 ---
 
@@ -6509,7 +6511,7 @@ public readonly httpHeader: IResolvable | JobSpecTemplateSpecContainerReadinessP
 
 http_header block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#http_header Job#http_header}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#http_header | Job#http_header}
 
 ---
 
@@ -6523,7 +6525,7 @@ public readonly path: string;
 
 Path to access on the HTTP server.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#path Job#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#path | Job#path}
 
 ---
 
@@ -6539,7 +6541,7 @@ Name or number of the port to access on the container.
 
 Number must be in the range 1 to 65535. Name must be an IANA_SVC_NAME.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#port Job#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#port | Job#port}
 
 ---
 
@@ -6553,7 +6555,7 @@ public readonly scheme: string;
 
 Scheme to use for connecting to the host.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#scheme Job#scheme}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#scheme | Job#scheme}
 
 ---
 
@@ -6586,7 +6588,7 @@ public readonly name: string;
 
 The header field name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#name Job#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#name | Job#name}
 
 ---
 
@@ -6600,7 +6602,7 @@ public readonly value: string;
 
 The header field value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#value Job#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#value | Job#value}
 
 ---
 
@@ -6634,7 +6636,7 @@ Number or name of the port to access on the container.
 
 Number must be in the range 1 to 65535. Name must be an IANA_SVC_NAME.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#port Job#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#port | Job#port}
 
 ---
 
@@ -6667,7 +6669,7 @@ public readonly limits: {[ key: string ]: string};
 
 Describes the maximum amount of compute resources allowed. More info: https://kubernetes.io/docs/concepts/configuration/manage-resources-containers/.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#limits Job#limits}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#limits | Job#limits}
 
 ---
 
@@ -6683,7 +6685,7 @@ Requests describes the minimum amount of compute resources required.
 
 If Requests is omitted for a container, it defaults to Limits if that is explicitly specified, otherwise to an implementation-defined value. More info: https://kubernetes.io/docs/concepts/configuration/manage-compute-resources-container/
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#requests Job#requests}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#requests | Job#requests}
 
 ---
 
@@ -6725,7 +6727,7 @@ AllowPrivilegeEscalation controls whether a process can gain more privileges tha
 
 This bool directly controls if the no_new_privs flag will be set on the container process. AllowPrivilegeEscalation is true always when the container is: 1) run as Privileged 2) has CAP_SYS_ADMIN
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#allow_privilege_escalation Job#allow_privilege_escalation}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#allow_privilege_escalation | Job#allow_privilege_escalation}
 
 ---
 
@@ -6739,7 +6741,7 @@ public readonly capabilities: JobSpecTemplateSpecContainerSecurityContextCapabil
 
 capabilities block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#capabilities Job#capabilities}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#capabilities | Job#capabilities}
 
 ---
 
@@ -6755,7 +6757,7 @@ Run container in privileged mode.
 
 Processes in privileged containers are essentially equivalent to root on the host. Defaults to false.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#privileged Job#privileged}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#privileged | Job#privileged}
 
 ---
 
@@ -6769,7 +6771,7 @@ public readonly readOnlyRootFilesystem: boolean | IResolvable;
 
 Whether this container has a read-only root filesystem. Default is false.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#read_only_root_filesystem Job#read_only_root_filesystem}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#read_only_root_filesystem | Job#read_only_root_filesystem}
 
 ---
 
@@ -6785,7 +6787,7 @@ The GID to run the entrypoint of the container process.
 
 Uses runtime default if unset. May also be set in PodSecurityContext. If set in both SecurityContext and PodSecurityContext, the value specified in SecurityContext takes precedence.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#run_as_group Job#run_as_group}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#run_as_group | Job#run_as_group}
 
 ---
 
@@ -6801,7 +6803,7 @@ Indicates that the container must run as a non-root user.
 
 If true, the Kubelet will validate the image at runtime to ensure that it does not run as UID 0 (root) and fail to start the container if it does. If unset or false, no such validation will be performed. May also be set in PodSecurityContext. If set in both SecurityContext and PodSecurityContext, the value specified in SecurityContext takes precedence.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#run_as_non_root Job#run_as_non_root}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#run_as_non_root | Job#run_as_non_root}
 
 ---
 
@@ -6817,7 +6819,7 @@ The UID to run the entrypoint of the container process.
 
 Defaults to user specified in image metadata if unspecified. May also be set in PodSecurityContext. If set in both SecurityContext and PodSecurityContext, the value specified in SecurityContext takes precedence.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#run_as_user Job#run_as_user}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#run_as_user | Job#run_as_user}
 
 ---
 
@@ -6831,7 +6833,7 @@ public readonly seccompProfile: JobSpecTemplateSpecContainerSecurityContextSecco
 
 seccomp_profile block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#seccomp_profile Job#seccomp_profile}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#seccomp_profile | Job#seccomp_profile}
 
 ---
 
@@ -6845,7 +6847,7 @@ public readonly seLinuxOptions: JobSpecTemplateSpecContainerSecurityContextSeLin
 
 se_linux_options block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#se_linux_options Job#se_linux_options}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#se_linux_options | Job#se_linux_options}
 
 ---
 
@@ -6878,7 +6880,7 @@ public readonly add: string[];
 
 Added capabilities.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#add Job#add}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#add | Job#add}
 
 ---
 
@@ -6892,7 +6894,7 @@ public readonly drop: string[];
 
 Removed capabilities.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#drop Job#drop}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#drop | Job#drop}
 
 ---
 
@@ -6927,7 +6929,7 @@ Localhost Profile indicates a profile defined in a file on the node should be us
 
 The profile must be preconfigured on the node to work.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#localhost_profile Job#localhost_profile}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#localhost_profile | Job#localhost_profile}
 
 ---
 
@@ -6941,7 +6943,7 @@ public readonly type: string;
 
 Type indicates which kind of seccomp profile will be applied. Valid options are: Localhost, RuntimeDefault, Unconfined.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#type Job#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#type | Job#type}
 
 ---
 
@@ -6976,7 +6978,7 @@ public readonly level: string;
 
 Level is SELinux level label that applies to the container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#level Job#level}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#level | Job#level}
 
 ---
 
@@ -6990,7 +6992,7 @@ public readonly role: string;
 
 Role is a SELinux role label that applies to the container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#role Job#role}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#role | Job#role}
 
 ---
 
@@ -7004,7 +7006,7 @@ public readonly type: string;
 
 Type is a SELinux type label that applies to the container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#type Job#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#type | Job#type}
 
 ---
 
@@ -7018,7 +7020,7 @@ public readonly user: string;
 
 User is a SELinux user label that applies to the container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#user Job#user}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#user | Job#user}
 
 ---
 
@@ -7058,7 +7060,7 @@ public readonly exec: JobSpecTemplateSpecContainerStartupProbeExec;
 
 exec block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#exec Job#exec}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#exec | Job#exec}
 
 ---
 
@@ -7072,7 +7074,7 @@ public readonly failureThreshold: number;
 
 Minimum consecutive failures for the probe to be considered failed after having succeeded.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#failure_threshold Job#failure_threshold}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#failure_threshold | Job#failure_threshold}
 
 ---
 
@@ -7086,7 +7088,7 @@ public readonly grpc: IResolvable | JobSpecTemplateSpecContainerStartupProbeGrpc
 
 grpc block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#grpc Job#grpc}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#grpc | Job#grpc}
 
 ---
 
@@ -7100,7 +7102,7 @@ public readonly httpGet: JobSpecTemplateSpecContainerStartupProbeHttpGet;
 
 http_get block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#http_get Job#http_get}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#http_get | Job#http_get}
 
 ---
 
@@ -7114,7 +7116,7 @@ public readonly initialDelaySeconds: number;
 
 Number of seconds after the container has started before liveness probes are initiated. More info: https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/#container-probes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#initial_delay_seconds Job#initial_delay_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#initial_delay_seconds | Job#initial_delay_seconds}
 
 ---
 
@@ -7128,7 +7130,7 @@ public readonly periodSeconds: number;
 
 How often (in seconds) to perform the probe.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#period_seconds Job#period_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#period_seconds | Job#period_seconds}
 
 ---
 
@@ -7142,7 +7144,7 @@ public readonly successThreshold: number;
 
 Minimum consecutive successes for the probe to be considered successful after having failed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#success_threshold Job#success_threshold}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#success_threshold | Job#success_threshold}
 
 ---
 
@@ -7156,7 +7158,7 @@ public readonly tcpSocket: IResolvable | JobSpecTemplateSpecContainerStartupProb
 
 tcp_socket block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#tcp_socket Job#tcp_socket}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#tcp_socket | Job#tcp_socket}
 
 ---
 
@@ -7170,7 +7172,7 @@ public readonly timeoutSeconds: number;
 
 Number of seconds after which the probe times out. More info: https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/#container-probes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#timeout_seconds Job#timeout_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#timeout_seconds | Job#timeout_seconds}
 
 ---
 
@@ -7204,7 +7206,7 @@ Command is the command line to execute inside the container, the working directo
 
 The command is simply exec'd, it is not run inside a shell, so traditional shell instructions. To use a shell, you need to explicitly call out to that shell. Exit status of 0 is treated as live/healthy and non-zero is unhealthy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#command Job#command}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#command | Job#command}
 
 ---
 
@@ -7237,7 +7239,7 @@ public readonly port: number;
 
 Number of the port to access on the container. Number must be in the range 1 to 65535.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#port Job#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#port | Job#port}
 
 ---
 
@@ -7251,7 +7253,7 @@ public readonly service: string;
 
 Name of the service to place in the gRPC HealthCheckRequest (see https://github.com/grpc/grpc/blob/master/doc/health-checking.md). If this is not specified, the default behavior is defined by gRPC.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#service Job#service}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#service | Job#service}
 
 ---
 
@@ -7287,7 +7289,7 @@ public readonly host: string;
 
 Host name to connect to, defaults to the pod IP. You probably want to set "Host" in httpHeaders instead.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#host Job#host}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#host | Job#host}
 
 ---
 
@@ -7301,7 +7303,7 @@ public readonly httpHeader: IResolvable | JobSpecTemplateSpecContainerStartupPro
 
 http_header block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#http_header Job#http_header}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#http_header | Job#http_header}
 
 ---
 
@@ -7315,7 +7317,7 @@ public readonly path: string;
 
 Path to access on the HTTP server.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#path Job#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#path | Job#path}
 
 ---
 
@@ -7331,7 +7333,7 @@ Name or number of the port to access on the container.
 
 Number must be in the range 1 to 65535. Name must be an IANA_SVC_NAME.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#port Job#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#port | Job#port}
 
 ---
 
@@ -7345,7 +7347,7 @@ public readonly scheme: string;
 
 Scheme to use for connecting to the host.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#scheme Job#scheme}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#scheme | Job#scheme}
 
 ---
 
@@ -7378,7 +7380,7 @@ public readonly name: string;
 
 The header field name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#name Job#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#name | Job#name}
 
 ---
 
@@ -7392,7 +7394,7 @@ public readonly value: string;
 
 The header field value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#value Job#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#value | Job#value}
 
 ---
 
@@ -7426,7 +7428,7 @@ Number or name of the port to access on the container.
 
 Number must be in the range 1 to 65535. Name must be an IANA_SVC_NAME.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#port Job#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#port | Job#port}
 
 ---
 
@@ -7459,7 +7461,7 @@ public readonly devicePath: string;
 
 Path within the container at which the volume device should be attached. For example '/dev/xvda'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#device_path Job#device_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#device_path | Job#device_path}
 
 ---
 
@@ -7473,7 +7475,7 @@ public readonly name: string;
 
 This must match the Name of a PersistentVolumeClaim.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#name Job#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#name | Job#name}
 
 ---
 
@@ -7510,7 +7512,7 @@ public readonly mountPath: string;
 
 Path within the container at which the volume should be mounted. Must not contain ':'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#mount_path Job#mount_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#mount_path | Job#mount_path}
 
 ---
 
@@ -7524,7 +7526,7 @@ public readonly name: string;
 
 This must match the Name of a Volume.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#name Job#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#name | Job#name}
 
 ---
 
@@ -7540,7 +7542,7 @@ Mount propagation mode.
 
 mount_propagation determines how mounts are propagated from the host to container and the other way around. Valid values are None (default), HostToContainer and Bidirectional.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#mount_propagation Job#mount_propagation}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#mount_propagation | Job#mount_propagation}
 
 ---
 
@@ -7554,7 +7556,7 @@ public readonly readOnly: boolean | IResolvable;
 
 Mounted read-only if true, read-write otherwise (false or unspecified). Defaults to false.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#read_only Job#read_only}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#read_only | Job#read_only}
 
 ---
 
@@ -7568,7 +7570,7 @@ public readonly subPath: string;
 
 Path within the volume from which the container's volume should be mounted. Defaults to "" (volume's root).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#sub_path Job#sub_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#sub_path | Job#sub_path}
 
 ---
 
@@ -7582,7 +7584,7 @@ public readonly subPathExpr: string;
 
 Dynamic path within the volume from which the container's volume should be mounted. Defaults to "" (volume's root).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#sub_path_expr Job#sub_path_expr}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#sub_path_expr | Job#sub_path_expr}
 
 ---
 
@@ -7618,7 +7620,7 @@ A list of DNS name server IP addresses.
 
 This will be appended to the base nameservers generated from DNSPolicy. Duplicated nameservers will be removed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#nameservers Job#nameservers}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#nameservers | Job#nameservers}
 
 ---
 
@@ -7632,7 +7634,7 @@ public readonly option: IResolvable | JobSpecTemplateSpecDnsConfigOption[];
 
 option block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#option Job#option}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#option | Job#option}
 
 ---
 
@@ -7648,7 +7650,7 @@ A list of DNS search domains for host-name lookup.
 
 This will be appended to the base search paths generated from DNSPolicy. Duplicated search paths will be removed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#searches Job#searches}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#searches | Job#searches}
 
 ---
 
@@ -7681,7 +7683,7 @@ public readonly name: string;
 
 Name of the option.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#name Job#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#name | Job#name}
 
 ---
 
@@ -7695,7 +7697,7 @@ public readonly value: string;
 
 Value of the option. Optional: Defaults to empty.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#value Job#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#value | Job#value}
 
 ---
 
@@ -7728,7 +7730,7 @@ public readonly hostnames: string[];
 
 Hostnames for the IP address.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#hostnames Job#hostnames}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#hostnames | Job#hostnames}
 
 ---
 
@@ -7742,7 +7744,7 @@ public readonly ip: string;
 
 IP address of the host file entry.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#ip Job#ip}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#ip | Job#ip}
 
 ---
 
@@ -7774,7 +7776,7 @@ public readonly name: string;
 
 Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#name Job#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#name | Job#name}
 
 ---
 
@@ -7830,7 +7832,7 @@ Name of the container specified as a DNS_LABEL.
 
 Each container in a pod must have a unique name (DNS_LABEL). Cannot be updated.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#name Job#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#name | Job#name}
 
 ---
 
@@ -7846,7 +7848,7 @@ Arguments to the entrypoint.
 
 The docker image's CMD is used if this is not provided. Variable references $(VAR_NAME) are expanded using the container's environment. If a variable cannot be resolved, the reference in the input string will be unchanged. The $(VAR_NAME) syntax can be escaped with a double $$, ie: $$(VAR_NAME). Escaped references will never be expanded, regardless of whether the variable exists or not. Cannot be updated. More info: https://kubernetes.io/docs/tasks/inject-data-application/define-command-argument-container/#running-a-command-in-a-shell
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#args Job#args}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#args | Job#args}
 
 ---
 
@@ -7862,7 +7864,7 @@ Entrypoint array.
 
 Not executed within a shell. The docker image's ENTRYPOINT is used if this is not provided. Variable references $(VAR_NAME) are expanded using the container's environment. If a variable cannot be resolved, the reference in the input string will be unchanged. The $(VAR_NAME) syntax can be escaped with a double $$, ie: $$(VAR_NAME). Escaped references will never be expanded, regardless of whether the variable exists or not. Cannot be updated. More info: https://kubernetes.io/docs/tasks/inject-data-application/define-command-argument-container/#running-a-command-in-a-shell
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#command Job#command}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#command | Job#command}
 
 ---
 
@@ -7876,7 +7878,7 @@ public readonly env: IResolvable | JobSpecTemplateSpecInitContainerEnv[];
 
 env block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#env Job#env}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#env | Job#env}
 
 ---
 
@@ -7890,7 +7892,7 @@ public readonly envFrom: IResolvable | JobSpecTemplateSpecInitContainerEnvFrom[]
 
 env_from block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#env_from Job#env_from}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#env_from | Job#env_from}
 
 ---
 
@@ -7904,7 +7906,7 @@ public readonly image: string;
 
 Docker image name. More info: https://kubernetes.io/docs/concepts/containers/images/.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#image Job#image}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#image | Job#image}
 
 ---
 
@@ -7920,7 +7922,7 @@ Image pull policy.
 
 One of Always, Never, IfNotPresent. Defaults to Always if :latest tag is specified, or IfNotPresent otherwise. Cannot be updated. More info: https://kubernetes.io/docs/concepts/containers/images/#updating-images
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#image_pull_policy Job#image_pull_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#image_pull_policy | Job#image_pull_policy}
 
 ---
 
@@ -7934,7 +7936,7 @@ public readonly lifecycle: JobSpecTemplateSpecInitContainerLifecycle;
 
 lifecycle block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#lifecycle Job#lifecycle}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#lifecycle | Job#lifecycle}
 
 ---
 
@@ -7948,7 +7950,7 @@ public readonly livenessProbe: JobSpecTemplateSpecInitContainerLivenessProbe;
 
 liveness_probe block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#liveness_probe Job#liveness_probe}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#liveness_probe | Job#liveness_probe}
 
 ---
 
@@ -7962,7 +7964,7 @@ public readonly port: IResolvable | JobSpecTemplateSpecInitContainerPort[];
 
 port block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#port Job#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#port | Job#port}
 
 ---
 
@@ -7976,7 +7978,7 @@ public readonly readinessProbe: JobSpecTemplateSpecInitContainerReadinessProbe;
 
 readiness_probe block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#readiness_probe Job#readiness_probe}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#readiness_probe | Job#readiness_probe}
 
 ---
 
@@ -7990,7 +7992,7 @@ public readonly resources: JobSpecTemplateSpecInitContainerResources;
 
 resources block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#resources Job#resources}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#resources | Job#resources}
 
 ---
 
@@ -8004,7 +8006,7 @@ public readonly restartPolicy: string;
 
 Restart policy for designating init container as a sidecar. Can only be `Always`. More info: https://kubernetes.io/docs/concepts/workloads/pods/sidecar-containers/#pod-sidecar-containers.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#restart_policy Job#restart_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#restart_policy | Job#restart_policy}
 
 ---
 
@@ -8018,7 +8020,7 @@ public readonly securityContext: JobSpecTemplateSpecInitContainerSecurityContext
 
 security_context block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#security_context Job#security_context}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#security_context | Job#security_context}
 
 ---
 
@@ -8032,7 +8034,7 @@ public readonly startupProbe: JobSpecTemplateSpecInitContainerStartupProbe;
 
 startup_probe block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#startup_probe Job#startup_probe}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#startup_probe | Job#startup_probe}
 
 ---
 
@@ -8048,7 +8050,7 @@ Whether this container should allocate a buffer for stdin in the container runti
 
 If this is not set, reads from stdin in the container will always result in EOF. 
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#stdin Job#stdin}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#stdin | Job#stdin}
 
 ---
 
@@ -8064,7 +8066,7 @@ Whether the container runtime should close the stdin channel after it has been o
 
 When stdin is true the stdin stream will remain open across multiple attach sessions. If stdinOnce is set to true, stdin is opened on container start, is empty until the first client attaches to stdin, and then remains open and accepts data until the client disconnects, at which time stdin is closed and remains closed until the container is restarted. If this flag is false, a container processes that reads from stdin will never receive an EOF.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#stdin_once Job#stdin_once}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#stdin_once | Job#stdin_once}
 
 ---
 
@@ -8080,7 +8082,7 @@ Optional: Path at which the file to which the container's termination message wi
 
 Message written is intended to be brief final status, such as an assertion failure message. Defaults to /dev/termination-log. Cannot be updated.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#termination_message_path Job#termination_message_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#termination_message_path | Job#termination_message_path}
 
 ---
 
@@ -8096,7 +8098,7 @@ Optional: Indicate how the termination message should be populated.
 
 File will use the contents of terminationMessagePath to populate the container status message on both success and failure. FallbackToLogsOnError will use the last chunk of container log output if the termination message file is empty and the container exited with an error. The log output is limited to 2048 bytes or 80 lines, whichever is smaller. Defaults to File. Cannot be updated.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#termination_message_policy Job#termination_message_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#termination_message_policy | Job#termination_message_policy}
 
 ---
 
@@ -8110,7 +8112,7 @@ public readonly tty: boolean | IResolvable;
 
 Whether this container should allocate a TTY for itself.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#tty Job#tty}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#tty | Job#tty}
 
 ---
 
@@ -8124,7 +8126,7 @@ public readonly volumeDevice: IResolvable | JobSpecTemplateSpecInitContainerVolu
 
 volume_device block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#volume_device Job#volume_device}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#volume_device | Job#volume_device}
 
 ---
 
@@ -8138,7 +8140,7 @@ public readonly volumeMount: IResolvable | JobSpecTemplateSpecInitContainerVolum
 
 volume_mount block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#volume_mount Job#volume_mount}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#volume_mount | Job#volume_mount}
 
 ---
 
@@ -8154,7 +8156,7 @@ Container's working directory.
 
 If not specified, the container runtime's default will be used, which might be configured in the container image. Cannot be updated.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#working_dir Job#working_dir}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#working_dir | Job#working_dir}
 
 ---
 
@@ -8188,7 +8190,7 @@ public readonly name: string;
 
 Name of the environment variable. Must be a C_IDENTIFIER.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#name Job#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#name | Job#name}
 
 ---
 
@@ -8204,7 +8206,7 @@ Variable references $(VAR_NAME) are expanded using the previous defined environm
 
 If a variable cannot be resolved, the reference in the input string will be unchanged. The $(VAR_NAME) syntax can be escaped with a double $$, ie: $$(VAR_NAME). Escaped references will never be expanded, regardless of whether the variable exists or not. Defaults to "".
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#value Job#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#value | Job#value}
 
 ---
 
@@ -8218,7 +8220,7 @@ public readonly valueFrom: JobSpecTemplateSpecInitContainerEnvValueFrom;
 
 value_from block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#value_from Job#value_from}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#value_from | Job#value_from}
 
 ---
 
@@ -8252,7 +8254,7 @@ public readonly configMapRef: JobSpecTemplateSpecInitContainerEnvFromConfigMapRe
 
 config_map_ref block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#config_map_ref Job#config_map_ref}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#config_map_ref | Job#config_map_ref}
 
 ---
 
@@ -8266,7 +8268,7 @@ public readonly prefix: string;
 
 An optional identifer to prepend to each key in the ConfigMap. Must be a C_IDENTIFIER.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#prefix Job#prefix}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#prefix | Job#prefix}
 
 ---
 
@@ -8280,7 +8282,7 @@ public readonly secretRef: JobSpecTemplateSpecInitContainerEnvFromSecretRef;
 
 secret_ref block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#secret_ref Job#secret_ref}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#secret_ref | Job#secret_ref}
 
 ---
 
@@ -8313,7 +8315,7 @@ public readonly name: string;
 
 Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#name Job#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#name | Job#name}
 
 ---
 
@@ -8327,7 +8329,7 @@ public readonly optional: boolean | IResolvable;
 
 Specify whether the ConfigMap must be defined.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#optional Job#optional}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#optional | Job#optional}
 
 ---
 
@@ -8360,7 +8362,7 @@ public readonly name: string;
 
 Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#name Job#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#name | Job#name}
 
 ---
 
@@ -8374,7 +8376,7 @@ public readonly optional: boolean | IResolvable;
 
 Specify whether the Secret must be defined.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#optional Job#optional}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#optional | Job#optional}
 
 ---
 
@@ -8409,7 +8411,7 @@ public readonly configMapKeyRef: JobSpecTemplateSpecInitContainerEnvValueFromCon
 
 config_map_key_ref block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#config_map_key_ref Job#config_map_key_ref}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#config_map_key_ref | Job#config_map_key_ref}
 
 ---
 
@@ -8423,7 +8425,7 @@ public readonly fieldRef: JobSpecTemplateSpecInitContainerEnvValueFromFieldRef;
 
 field_ref block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#field_ref Job#field_ref}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#field_ref | Job#field_ref}
 
 ---
 
@@ -8437,7 +8439,7 @@ public readonly resourceFieldRef: JobSpecTemplateSpecInitContainerEnvValueFromRe
 
 resource_field_ref block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#resource_field_ref Job#resource_field_ref}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#resource_field_ref | Job#resource_field_ref}
 
 ---
 
@@ -8451,7 +8453,7 @@ public readonly secretKeyRef: JobSpecTemplateSpecInitContainerEnvValueFromSecret
 
 secret_key_ref block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#secret_key_ref Job#secret_key_ref}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#secret_key_ref | Job#secret_key_ref}
 
 ---
 
@@ -8485,7 +8487,7 @@ public readonly key: string;
 
 The key to select.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#key Job#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#key | Job#key}
 
 ---
 
@@ -8499,7 +8501,7 @@ public readonly name: string;
 
 Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#name Job#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#name | Job#name}
 
 ---
 
@@ -8513,7 +8515,7 @@ public readonly optional: boolean | IResolvable;
 
 Specify whether the ConfigMap or its key must be defined.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#optional Job#optional}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#optional | Job#optional}
 
 ---
 
@@ -8546,7 +8548,7 @@ public readonly apiVersion: string;
 
 Version of the schema the FieldPath is written in terms of, defaults to "v1".
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#api_version Job#api_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#api_version | Job#api_version}
 
 ---
 
@@ -8560,7 +8562,7 @@ public readonly fieldPath: string;
 
 Path of the field to select in the specified API version.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#field_path Job#field_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#field_path | Job#field_path}
 
 ---
 
@@ -8579,8 +8581,8 @@ const jobSpecTemplateSpecInitContainerEnvValueFromResourceFieldRef: job.JobSpecT
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
 | <code><a href="#@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerEnvValueFromResourceFieldRef.property.resource">resource</a></code> | <code>string</code> | Resource to select. |
-| <code><a href="#@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerEnvValueFromResourceFieldRef.property.containerName">containerName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#container_name Job#container_name}. |
-| <code><a href="#@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerEnvValueFromResourceFieldRef.property.divisor">divisor</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#divisor Job#divisor}. |
+| <code><a href="#@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerEnvValueFromResourceFieldRef.property.containerName">containerName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#container_name \| Job#container_name}. |
+| <code><a href="#@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerEnvValueFromResourceFieldRef.property.divisor">divisor</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#divisor \| Job#divisor}. |
 
 ---
 
@@ -8594,7 +8596,7 @@ public readonly resource: string;
 
 Resource to select.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#resource Job#resource}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#resource | Job#resource}
 
 ---
 
@@ -8606,7 +8608,7 @@ public readonly containerName: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#container_name Job#container_name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#container_name | Job#container_name}.
 
 ---
 
@@ -8618,7 +8620,7 @@ public readonly divisor: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#divisor Job#divisor}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#divisor | Job#divisor}.
 
 ---
 
@@ -8652,7 +8654,7 @@ public readonly key: string;
 
 The key of the secret to select from. Must be a valid secret key.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#key Job#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#key | Job#key}
 
 ---
 
@@ -8666,7 +8668,7 @@ public readonly name: string;
 
 Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#name Job#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#name | Job#name}
 
 ---
 
@@ -8680,7 +8682,7 @@ public readonly optional: boolean | IResolvable;
 
 Specify whether the Secret or its key must be defined.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#optional Job#optional}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#optional | Job#optional}
 
 ---
 
@@ -8713,7 +8715,7 @@ public readonly postStart: IResolvable | JobSpecTemplateSpecInitContainerLifecyc
 
 post_start block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#post_start Job#post_start}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#post_start | Job#post_start}
 
 ---
 
@@ -8727,7 +8729,7 @@ public readonly preStop: IResolvable | JobSpecTemplateSpecInitContainerLifecycle
 
 pre_stop block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#pre_stop Job#pre_stop}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#pre_stop | Job#pre_stop}
 
 ---
 
@@ -8761,7 +8763,7 @@ public readonly exec: JobSpecTemplateSpecInitContainerLifecyclePostStartExec;
 
 exec block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#exec Job#exec}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#exec | Job#exec}
 
 ---
 
@@ -8775,7 +8777,7 @@ public readonly httpGet: JobSpecTemplateSpecInitContainerLifecyclePostStartHttpG
 
 http_get block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#http_get Job#http_get}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#http_get | Job#http_get}
 
 ---
 
@@ -8789,7 +8791,7 @@ public readonly tcpSocket: IResolvable | JobSpecTemplateSpecInitContainerLifecyc
 
 tcp_socket block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#tcp_socket Job#tcp_socket}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#tcp_socket | Job#tcp_socket}
 
 ---
 
@@ -8823,7 +8825,7 @@ Command is the command line to execute inside the container, the working directo
 
 The command is simply exec'd, it is not run inside a shell, so traditional shell instructions. To use a shell, you need to explicitly call out to that shell. Exit status of 0 is treated as live/healthy and non-zero is unhealthy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#command Job#command}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#command | Job#command}
 
 ---
 
@@ -8859,7 +8861,7 @@ public readonly host: string;
 
 Host name to connect to, defaults to the pod IP. You probably want to set "Host" in httpHeaders instead.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#host Job#host}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#host | Job#host}
 
 ---
 
@@ -8873,7 +8875,7 @@ public readonly httpHeader: IResolvable | JobSpecTemplateSpecInitContainerLifecy
 
 http_header block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#http_header Job#http_header}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#http_header | Job#http_header}
 
 ---
 
@@ -8887,7 +8889,7 @@ public readonly path: string;
 
 Path to access on the HTTP server.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#path Job#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#path | Job#path}
 
 ---
 
@@ -8903,7 +8905,7 @@ Name or number of the port to access on the container.
 
 Number must be in the range 1 to 65535. Name must be an IANA_SVC_NAME.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#port Job#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#port | Job#port}
 
 ---
 
@@ -8917,7 +8919,7 @@ public readonly scheme: string;
 
 Scheme to use for connecting to the host.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#scheme Job#scheme}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#scheme | Job#scheme}
 
 ---
 
@@ -8950,7 +8952,7 @@ public readonly name: string;
 
 The header field name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#name Job#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#name | Job#name}
 
 ---
 
@@ -8964,7 +8966,7 @@ public readonly value: string;
 
 The header field value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#value Job#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#value | Job#value}
 
 ---
 
@@ -8998,7 +9000,7 @@ Number or name of the port to access on the container.
 
 Number must be in the range 1 to 65535. Name must be an IANA_SVC_NAME.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#port Job#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#port | Job#port}
 
 ---
 
@@ -9032,7 +9034,7 @@ public readonly exec: JobSpecTemplateSpecInitContainerLifecyclePreStopExec;
 
 exec block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#exec Job#exec}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#exec | Job#exec}
 
 ---
 
@@ -9046,7 +9048,7 @@ public readonly httpGet: JobSpecTemplateSpecInitContainerLifecyclePreStopHttpGet
 
 http_get block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#http_get Job#http_get}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#http_get | Job#http_get}
 
 ---
 
@@ -9060,7 +9062,7 @@ public readonly tcpSocket: IResolvable | JobSpecTemplateSpecInitContainerLifecyc
 
 tcp_socket block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#tcp_socket Job#tcp_socket}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#tcp_socket | Job#tcp_socket}
 
 ---
 
@@ -9094,7 +9096,7 @@ Command is the command line to execute inside the container, the working directo
 
 The command is simply exec'd, it is not run inside a shell, so traditional shell instructions. To use a shell, you need to explicitly call out to that shell. Exit status of 0 is treated as live/healthy and non-zero is unhealthy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#command Job#command}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#command | Job#command}
 
 ---
 
@@ -9130,7 +9132,7 @@ public readonly host: string;
 
 Host name to connect to, defaults to the pod IP. You probably want to set "Host" in httpHeaders instead.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#host Job#host}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#host | Job#host}
 
 ---
 
@@ -9144,7 +9146,7 @@ public readonly httpHeader: IResolvable | JobSpecTemplateSpecInitContainerLifecy
 
 http_header block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#http_header Job#http_header}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#http_header | Job#http_header}
 
 ---
 
@@ -9158,7 +9160,7 @@ public readonly path: string;
 
 Path to access on the HTTP server.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#path Job#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#path | Job#path}
 
 ---
 
@@ -9174,7 +9176,7 @@ Name or number of the port to access on the container.
 
 Number must be in the range 1 to 65535. Name must be an IANA_SVC_NAME.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#port Job#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#port | Job#port}
 
 ---
 
@@ -9188,7 +9190,7 @@ public readonly scheme: string;
 
 Scheme to use for connecting to the host.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#scheme Job#scheme}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#scheme | Job#scheme}
 
 ---
 
@@ -9221,7 +9223,7 @@ public readonly name: string;
 
 The header field name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#name Job#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#name | Job#name}
 
 ---
 
@@ -9235,7 +9237,7 @@ public readonly value: string;
 
 The header field value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#value Job#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#value | Job#value}
 
 ---
 
@@ -9269,7 +9271,7 @@ Number or name of the port to access on the container.
 
 Number must be in the range 1 to 65535. Name must be an IANA_SVC_NAME.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#port Job#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#port | Job#port}
 
 ---
 
@@ -9309,7 +9311,7 @@ public readonly exec: JobSpecTemplateSpecInitContainerLivenessProbeExec;
 
 exec block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#exec Job#exec}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#exec | Job#exec}
 
 ---
 
@@ -9323,7 +9325,7 @@ public readonly failureThreshold: number;
 
 Minimum consecutive failures for the probe to be considered failed after having succeeded.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#failure_threshold Job#failure_threshold}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#failure_threshold | Job#failure_threshold}
 
 ---
 
@@ -9337,7 +9339,7 @@ public readonly grpc: IResolvable | JobSpecTemplateSpecInitContainerLivenessProb
 
 grpc block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#grpc Job#grpc}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#grpc | Job#grpc}
 
 ---
 
@@ -9351,7 +9353,7 @@ public readonly httpGet: JobSpecTemplateSpecInitContainerLivenessProbeHttpGet;
 
 http_get block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#http_get Job#http_get}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#http_get | Job#http_get}
 
 ---
 
@@ -9365,7 +9367,7 @@ public readonly initialDelaySeconds: number;
 
 Number of seconds after the container has started before liveness probes are initiated. More info: https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/#container-probes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#initial_delay_seconds Job#initial_delay_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#initial_delay_seconds | Job#initial_delay_seconds}
 
 ---
 
@@ -9379,7 +9381,7 @@ public readonly periodSeconds: number;
 
 How often (in seconds) to perform the probe.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#period_seconds Job#period_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#period_seconds | Job#period_seconds}
 
 ---
 
@@ -9393,7 +9395,7 @@ public readonly successThreshold: number;
 
 Minimum consecutive successes for the probe to be considered successful after having failed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#success_threshold Job#success_threshold}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#success_threshold | Job#success_threshold}
 
 ---
 
@@ -9407,7 +9409,7 @@ public readonly tcpSocket: IResolvable | JobSpecTemplateSpecInitContainerLivenes
 
 tcp_socket block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#tcp_socket Job#tcp_socket}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#tcp_socket | Job#tcp_socket}
 
 ---
 
@@ -9421,7 +9423,7 @@ public readonly timeoutSeconds: number;
 
 Number of seconds after which the probe times out. More info: https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/#container-probes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#timeout_seconds Job#timeout_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#timeout_seconds | Job#timeout_seconds}
 
 ---
 
@@ -9455,7 +9457,7 @@ Command is the command line to execute inside the container, the working directo
 
 The command is simply exec'd, it is not run inside a shell, so traditional shell instructions. To use a shell, you need to explicitly call out to that shell. Exit status of 0 is treated as live/healthy and non-zero is unhealthy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#command Job#command}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#command | Job#command}
 
 ---
 
@@ -9488,7 +9490,7 @@ public readonly port: number;
 
 Number of the port to access on the container. Number must be in the range 1 to 65535.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#port Job#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#port | Job#port}
 
 ---
 
@@ -9502,7 +9504,7 @@ public readonly service: string;
 
 Name of the service to place in the gRPC HealthCheckRequest (see https://github.com/grpc/grpc/blob/master/doc/health-checking.md). If this is not specified, the default behavior is defined by gRPC.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#service Job#service}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#service | Job#service}
 
 ---
 
@@ -9538,7 +9540,7 @@ public readonly host: string;
 
 Host name to connect to, defaults to the pod IP. You probably want to set "Host" in httpHeaders instead.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#host Job#host}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#host | Job#host}
 
 ---
 
@@ -9552,7 +9554,7 @@ public readonly httpHeader: IResolvable | JobSpecTemplateSpecInitContainerLivene
 
 http_header block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#http_header Job#http_header}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#http_header | Job#http_header}
 
 ---
 
@@ -9566,7 +9568,7 @@ public readonly path: string;
 
 Path to access on the HTTP server.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#path Job#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#path | Job#path}
 
 ---
 
@@ -9582,7 +9584,7 @@ Name or number of the port to access on the container.
 
 Number must be in the range 1 to 65535. Name must be an IANA_SVC_NAME.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#port Job#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#port | Job#port}
 
 ---
 
@@ -9596,7 +9598,7 @@ public readonly scheme: string;
 
 Scheme to use for connecting to the host.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#scheme Job#scheme}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#scheme | Job#scheme}
 
 ---
 
@@ -9629,7 +9631,7 @@ public readonly name: string;
 
 The header field name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#name Job#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#name | Job#name}
 
 ---
 
@@ -9643,7 +9645,7 @@ public readonly value: string;
 
 The header field value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#value Job#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#value | Job#value}
 
 ---
 
@@ -9677,7 +9679,7 @@ Number or name of the port to access on the container.
 
 Number must be in the range 1 to 65535. Name must be an IANA_SVC_NAME.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#port Job#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#port | Job#port}
 
 ---
 
@@ -9715,7 +9717,7 @@ Number of port to expose on the pod's IP address.
 
 This must be a valid port number, 0 < x < 65536.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#container_port Job#container_port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#container_port | Job#container_port}
 
 ---
 
@@ -9729,7 +9731,7 @@ public readonly hostIp: string;
 
 What host IP to bind the external port to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#host_ip Job#host_ip}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#host_ip | Job#host_ip}
 
 ---
 
@@ -9745,7 +9747,7 @@ Number of port to expose on the host.
 
 If specified, this must be a valid port number, 0 < x < 65536. If HostNetwork is specified, this must match ContainerPort. Most containers do not need this.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#host_port Job#host_port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#host_port | Job#host_port}
 
 ---
 
@@ -9761,7 +9763,7 @@ If specified, this must be an IANA_SVC_NAME and unique within the pod.
 
 Each named port in a pod must have a unique name. Name for the port that can be referred to by services
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#name Job#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#name | Job#name}
 
 ---
 
@@ -9775,7 +9777,7 @@ public readonly protocol: string;
 
 Protocol for port. Must be UDP or TCP. Defaults to "TCP".
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#protocol Job#protocol}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#protocol | Job#protocol}
 
 ---
 
@@ -9815,7 +9817,7 @@ public readonly exec: JobSpecTemplateSpecInitContainerReadinessProbeExec;
 
 exec block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#exec Job#exec}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#exec | Job#exec}
 
 ---
 
@@ -9829,7 +9831,7 @@ public readonly failureThreshold: number;
 
 Minimum consecutive failures for the probe to be considered failed after having succeeded.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#failure_threshold Job#failure_threshold}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#failure_threshold | Job#failure_threshold}
 
 ---
 
@@ -9843,7 +9845,7 @@ public readonly grpc: IResolvable | JobSpecTemplateSpecInitContainerReadinessPro
 
 grpc block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#grpc Job#grpc}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#grpc | Job#grpc}
 
 ---
 
@@ -9857,7 +9859,7 @@ public readonly httpGet: JobSpecTemplateSpecInitContainerReadinessProbeHttpGet;
 
 http_get block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#http_get Job#http_get}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#http_get | Job#http_get}
 
 ---
 
@@ -9871,7 +9873,7 @@ public readonly initialDelaySeconds: number;
 
 Number of seconds after the container has started before liveness probes are initiated. More info: https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/#container-probes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#initial_delay_seconds Job#initial_delay_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#initial_delay_seconds | Job#initial_delay_seconds}
 
 ---
 
@@ -9885,7 +9887,7 @@ public readonly periodSeconds: number;
 
 How often (in seconds) to perform the probe.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#period_seconds Job#period_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#period_seconds | Job#period_seconds}
 
 ---
 
@@ -9899,7 +9901,7 @@ public readonly successThreshold: number;
 
 Minimum consecutive successes for the probe to be considered successful after having failed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#success_threshold Job#success_threshold}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#success_threshold | Job#success_threshold}
 
 ---
 
@@ -9913,7 +9915,7 @@ public readonly tcpSocket: IResolvable | JobSpecTemplateSpecInitContainerReadine
 
 tcp_socket block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#tcp_socket Job#tcp_socket}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#tcp_socket | Job#tcp_socket}
 
 ---
 
@@ -9927,7 +9929,7 @@ public readonly timeoutSeconds: number;
 
 Number of seconds after which the probe times out. More info: https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/#container-probes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#timeout_seconds Job#timeout_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#timeout_seconds | Job#timeout_seconds}
 
 ---
 
@@ -9961,7 +9963,7 @@ Command is the command line to execute inside the container, the working directo
 
 The command is simply exec'd, it is not run inside a shell, so traditional shell instructions. To use a shell, you need to explicitly call out to that shell. Exit status of 0 is treated as live/healthy and non-zero is unhealthy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#command Job#command}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#command | Job#command}
 
 ---
 
@@ -9994,7 +9996,7 @@ public readonly port: number;
 
 Number of the port to access on the container. Number must be in the range 1 to 65535.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#port Job#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#port | Job#port}
 
 ---
 
@@ -10008,7 +10010,7 @@ public readonly service: string;
 
 Name of the service to place in the gRPC HealthCheckRequest (see https://github.com/grpc/grpc/blob/master/doc/health-checking.md). If this is not specified, the default behavior is defined by gRPC.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#service Job#service}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#service | Job#service}
 
 ---
 
@@ -10044,7 +10046,7 @@ public readonly host: string;
 
 Host name to connect to, defaults to the pod IP. You probably want to set "Host" in httpHeaders instead.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#host Job#host}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#host | Job#host}
 
 ---
 
@@ -10058,7 +10060,7 @@ public readonly httpHeader: IResolvable | JobSpecTemplateSpecInitContainerReadin
 
 http_header block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#http_header Job#http_header}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#http_header | Job#http_header}
 
 ---
 
@@ -10072,7 +10074,7 @@ public readonly path: string;
 
 Path to access on the HTTP server.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#path Job#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#path | Job#path}
 
 ---
 
@@ -10088,7 +10090,7 @@ Name or number of the port to access on the container.
 
 Number must be in the range 1 to 65535. Name must be an IANA_SVC_NAME.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#port Job#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#port | Job#port}
 
 ---
 
@@ -10102,7 +10104,7 @@ public readonly scheme: string;
 
 Scheme to use for connecting to the host.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#scheme Job#scheme}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#scheme | Job#scheme}
 
 ---
 
@@ -10135,7 +10137,7 @@ public readonly name: string;
 
 The header field name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#name Job#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#name | Job#name}
 
 ---
 
@@ -10149,7 +10151,7 @@ public readonly value: string;
 
 The header field value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#value Job#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#value | Job#value}
 
 ---
 
@@ -10183,7 +10185,7 @@ Number or name of the port to access on the container.
 
 Number must be in the range 1 to 65535. Name must be an IANA_SVC_NAME.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#port Job#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#port | Job#port}
 
 ---
 
@@ -10216,7 +10218,7 @@ public readonly limits: {[ key: string ]: string};
 
 Describes the maximum amount of compute resources allowed. More info: https://kubernetes.io/docs/concepts/configuration/manage-resources-containers/.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#limits Job#limits}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#limits | Job#limits}
 
 ---
 
@@ -10232,7 +10234,7 @@ Requests describes the minimum amount of compute resources required.
 
 If Requests is omitted for a container, it defaults to Limits if that is explicitly specified, otherwise to an implementation-defined value. More info: https://kubernetes.io/docs/concepts/configuration/manage-compute-resources-container/
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#requests Job#requests}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#requests | Job#requests}
 
 ---
 
@@ -10274,7 +10276,7 @@ AllowPrivilegeEscalation controls whether a process can gain more privileges tha
 
 This bool directly controls if the no_new_privs flag will be set on the container process. AllowPrivilegeEscalation is true always when the container is: 1) run as Privileged 2) has CAP_SYS_ADMIN
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#allow_privilege_escalation Job#allow_privilege_escalation}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#allow_privilege_escalation | Job#allow_privilege_escalation}
 
 ---
 
@@ -10288,7 +10290,7 @@ public readonly capabilities: JobSpecTemplateSpecInitContainerSecurityContextCap
 
 capabilities block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#capabilities Job#capabilities}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#capabilities | Job#capabilities}
 
 ---
 
@@ -10304,7 +10306,7 @@ Run container in privileged mode.
 
 Processes in privileged containers are essentially equivalent to root on the host. Defaults to false.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#privileged Job#privileged}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#privileged | Job#privileged}
 
 ---
 
@@ -10318,7 +10320,7 @@ public readonly readOnlyRootFilesystem: boolean | IResolvable;
 
 Whether this container has a read-only root filesystem. Default is false.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#read_only_root_filesystem Job#read_only_root_filesystem}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#read_only_root_filesystem | Job#read_only_root_filesystem}
 
 ---
 
@@ -10334,7 +10336,7 @@ The GID to run the entrypoint of the container process.
 
 Uses runtime default if unset. May also be set in PodSecurityContext. If set in both SecurityContext and PodSecurityContext, the value specified in SecurityContext takes precedence.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#run_as_group Job#run_as_group}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#run_as_group | Job#run_as_group}
 
 ---
 
@@ -10350,7 +10352,7 @@ Indicates that the container must run as a non-root user.
 
 If true, the Kubelet will validate the image at runtime to ensure that it does not run as UID 0 (root) and fail to start the container if it does. If unset or false, no such validation will be performed. May also be set in PodSecurityContext. If set in both SecurityContext and PodSecurityContext, the value specified in SecurityContext takes precedence.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#run_as_non_root Job#run_as_non_root}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#run_as_non_root | Job#run_as_non_root}
 
 ---
 
@@ -10366,7 +10368,7 @@ The UID to run the entrypoint of the container process.
 
 Defaults to user specified in image metadata if unspecified. May also be set in PodSecurityContext. If set in both SecurityContext and PodSecurityContext, the value specified in SecurityContext takes precedence.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#run_as_user Job#run_as_user}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#run_as_user | Job#run_as_user}
 
 ---
 
@@ -10380,7 +10382,7 @@ public readonly seccompProfile: JobSpecTemplateSpecInitContainerSecurityContextS
 
 seccomp_profile block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#seccomp_profile Job#seccomp_profile}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#seccomp_profile | Job#seccomp_profile}
 
 ---
 
@@ -10394,7 +10396,7 @@ public readonly seLinuxOptions: JobSpecTemplateSpecInitContainerSecurityContextS
 
 se_linux_options block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#se_linux_options Job#se_linux_options}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#se_linux_options | Job#se_linux_options}
 
 ---
 
@@ -10427,7 +10429,7 @@ public readonly add: string[];
 
 Added capabilities.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#add Job#add}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#add | Job#add}
 
 ---
 
@@ -10441,7 +10443,7 @@ public readonly drop: string[];
 
 Removed capabilities.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#drop Job#drop}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#drop | Job#drop}
 
 ---
 
@@ -10476,7 +10478,7 @@ Localhost Profile indicates a profile defined in a file on the node should be us
 
 The profile must be preconfigured on the node to work.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#localhost_profile Job#localhost_profile}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#localhost_profile | Job#localhost_profile}
 
 ---
 
@@ -10490,7 +10492,7 @@ public readonly type: string;
 
 Type indicates which kind of seccomp profile will be applied. Valid options are: Localhost, RuntimeDefault, Unconfined.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#type Job#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#type | Job#type}
 
 ---
 
@@ -10525,7 +10527,7 @@ public readonly level: string;
 
 Level is SELinux level label that applies to the container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#level Job#level}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#level | Job#level}
 
 ---
 
@@ -10539,7 +10541,7 @@ public readonly role: string;
 
 Role is a SELinux role label that applies to the container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#role Job#role}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#role | Job#role}
 
 ---
 
@@ -10553,7 +10555,7 @@ public readonly type: string;
 
 Type is a SELinux type label that applies to the container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#type Job#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#type | Job#type}
 
 ---
 
@@ -10567,7 +10569,7 @@ public readonly user: string;
 
 User is a SELinux user label that applies to the container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#user Job#user}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#user | Job#user}
 
 ---
 
@@ -10607,7 +10609,7 @@ public readonly exec: JobSpecTemplateSpecInitContainerStartupProbeExec;
 
 exec block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#exec Job#exec}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#exec | Job#exec}
 
 ---
 
@@ -10621,7 +10623,7 @@ public readonly failureThreshold: number;
 
 Minimum consecutive failures for the probe to be considered failed after having succeeded.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#failure_threshold Job#failure_threshold}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#failure_threshold | Job#failure_threshold}
 
 ---
 
@@ -10635,7 +10637,7 @@ public readonly grpc: IResolvable | JobSpecTemplateSpecInitContainerStartupProbe
 
 grpc block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#grpc Job#grpc}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#grpc | Job#grpc}
 
 ---
 
@@ -10649,7 +10651,7 @@ public readonly httpGet: JobSpecTemplateSpecInitContainerStartupProbeHttpGet;
 
 http_get block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#http_get Job#http_get}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#http_get | Job#http_get}
 
 ---
 
@@ -10663,7 +10665,7 @@ public readonly initialDelaySeconds: number;
 
 Number of seconds after the container has started before liveness probes are initiated. More info: https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/#container-probes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#initial_delay_seconds Job#initial_delay_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#initial_delay_seconds | Job#initial_delay_seconds}
 
 ---
 
@@ -10677,7 +10679,7 @@ public readonly periodSeconds: number;
 
 How often (in seconds) to perform the probe.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#period_seconds Job#period_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#period_seconds | Job#period_seconds}
 
 ---
 
@@ -10691,7 +10693,7 @@ public readonly successThreshold: number;
 
 Minimum consecutive successes for the probe to be considered successful after having failed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#success_threshold Job#success_threshold}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#success_threshold | Job#success_threshold}
 
 ---
 
@@ -10705,7 +10707,7 @@ public readonly tcpSocket: IResolvable | JobSpecTemplateSpecInitContainerStartup
 
 tcp_socket block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#tcp_socket Job#tcp_socket}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#tcp_socket | Job#tcp_socket}
 
 ---
 
@@ -10719,7 +10721,7 @@ public readonly timeoutSeconds: number;
 
 Number of seconds after which the probe times out. More info: https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/#container-probes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#timeout_seconds Job#timeout_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#timeout_seconds | Job#timeout_seconds}
 
 ---
 
@@ -10753,7 +10755,7 @@ Command is the command line to execute inside the container, the working directo
 
 The command is simply exec'd, it is not run inside a shell, so traditional shell instructions. To use a shell, you need to explicitly call out to that shell. Exit status of 0 is treated as live/healthy and non-zero is unhealthy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#command Job#command}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#command | Job#command}
 
 ---
 
@@ -10786,7 +10788,7 @@ public readonly port: number;
 
 Number of the port to access on the container. Number must be in the range 1 to 65535.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#port Job#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#port | Job#port}
 
 ---
 
@@ -10800,7 +10802,7 @@ public readonly service: string;
 
 Name of the service to place in the gRPC HealthCheckRequest (see https://github.com/grpc/grpc/blob/master/doc/health-checking.md). If this is not specified, the default behavior is defined by gRPC.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#service Job#service}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#service | Job#service}
 
 ---
 
@@ -10836,7 +10838,7 @@ public readonly host: string;
 
 Host name to connect to, defaults to the pod IP. You probably want to set "Host" in httpHeaders instead.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#host Job#host}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#host | Job#host}
 
 ---
 
@@ -10850,7 +10852,7 @@ public readonly httpHeader: IResolvable | JobSpecTemplateSpecInitContainerStartu
 
 http_header block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#http_header Job#http_header}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#http_header | Job#http_header}
 
 ---
 
@@ -10864,7 +10866,7 @@ public readonly path: string;
 
 Path to access on the HTTP server.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#path Job#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#path | Job#path}
 
 ---
 
@@ -10880,7 +10882,7 @@ Name or number of the port to access on the container.
 
 Number must be in the range 1 to 65535. Name must be an IANA_SVC_NAME.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#port Job#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#port | Job#port}
 
 ---
 
@@ -10894,7 +10896,7 @@ public readonly scheme: string;
 
 Scheme to use for connecting to the host.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#scheme Job#scheme}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#scheme | Job#scheme}
 
 ---
 
@@ -10927,7 +10929,7 @@ public readonly name: string;
 
 The header field name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#name Job#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#name | Job#name}
 
 ---
 
@@ -10941,7 +10943,7 @@ public readonly value: string;
 
 The header field value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#value Job#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#value | Job#value}
 
 ---
 
@@ -10975,7 +10977,7 @@ Number or name of the port to access on the container.
 
 Number must be in the range 1 to 65535. Name must be an IANA_SVC_NAME.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#port Job#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#port | Job#port}
 
 ---
 
@@ -11008,7 +11010,7 @@ public readonly devicePath: string;
 
 Path within the container at which the volume device should be attached. For example '/dev/xvda'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#device_path Job#device_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#device_path | Job#device_path}
 
 ---
 
@@ -11022,7 +11024,7 @@ public readonly name: string;
 
 This must match the Name of a PersistentVolumeClaim.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#name Job#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#name | Job#name}
 
 ---
 
@@ -11059,7 +11061,7 @@ public readonly mountPath: string;
 
 Path within the container at which the volume should be mounted. Must not contain ':'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#mount_path Job#mount_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#mount_path | Job#mount_path}
 
 ---
 
@@ -11073,7 +11075,7 @@ public readonly name: string;
 
 This must match the Name of a Volume.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#name Job#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#name | Job#name}
 
 ---
 
@@ -11089,7 +11091,7 @@ Mount propagation mode.
 
 mount_propagation determines how mounts are propagated from the host to container and the other way around. Valid values are None (default), HostToContainer and Bidirectional.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#mount_propagation Job#mount_propagation}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#mount_propagation | Job#mount_propagation}
 
 ---
 
@@ -11103,7 +11105,7 @@ public readonly readOnly: boolean | IResolvable;
 
 Mounted read-only if true, read-write otherwise (false or unspecified). Defaults to false.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#read_only Job#read_only}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#read_only | Job#read_only}
 
 ---
 
@@ -11117,7 +11119,7 @@ public readonly subPath: string;
 
 Path within the volume from which the container's volume should be mounted. Defaults to "" (volume's root).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#sub_path Job#sub_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#sub_path | Job#sub_path}
 
 ---
 
@@ -11131,7 +11133,7 @@ public readonly subPathExpr: string;
 
 Dynamic path within the volume from which the container's volume should be mounted. Defaults to "" (volume's root).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#sub_path_expr Job#sub_path_expr}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#sub_path_expr | Job#sub_path_expr}
 
 ---
 
@@ -11163,7 +11165,7 @@ public readonly name: string;
 
 Name is the name of the operating system. The currently supported values are linux and windows.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#name Job#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#name | Job#name}
 
 ---
 
@@ -11195,7 +11197,7 @@ public readonly conditionType: string;
 
 refers to a condition in the pod's condition list with matching type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#condition_type Job#condition_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#condition_type | Job#condition_type}
 
 ---
 
@@ -11238,7 +11240,7 @@ A special supplemental group that applies to all containers in a pod.
 
 Some volume types allow the Kubelet to change the ownership of that volume to be owned by the pod: 1. The owning GID will be the FSGroup 2. The setgid bit is set (new files created in the volume will be owned by FSGroup) 3. The permission bits are OR'd with rw-rw---- If unset, the Kubelet will not modify the ownership and permissions of any volume.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#fs_group Job#fs_group}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#fs_group | Job#fs_group}
 
 ---
 
@@ -11254,7 +11256,7 @@ fsGroupChangePolicy defines behavior of changing ownership and permission of the
 
 This field will only apply to volume types which support fsGroup based ownership(and permissions). It will have no effect on ephemeral volume types such as: secret, configmaps and emptydir.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#fs_group_change_policy Job#fs_group_change_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#fs_group_change_policy | Job#fs_group_change_policy}
 
 ---
 
@@ -11270,7 +11272,7 @@ The GID to run the entrypoint of the container process.
 
 Uses runtime default if unset. May also be set in SecurityContext. If set in both SecurityContext and PodSecurityContext, the value specified in SecurityContext takes precedence for that container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#run_as_group Job#run_as_group}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#run_as_group | Job#run_as_group}
 
 ---
 
@@ -11286,7 +11288,7 @@ Indicates that the container must run as a non-root user.
 
 If true, the Kubelet will validate the image at runtime to ensure that it does not run as UID 0 (root) and fail to start the container if it does. If unset or false, no such validation will be performed. May also be set in SecurityContext. If set in both SecurityContext and PodSecurityContext, the value specified in SecurityContext takes precedence.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#run_as_non_root Job#run_as_non_root}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#run_as_non_root | Job#run_as_non_root}
 
 ---
 
@@ -11302,7 +11304,7 @@ The UID to run the entrypoint of the container process.
 
 Defaults to user specified in image metadata if unspecified. May also be set in SecurityContext. If set in both SecurityContext and PodSecurityContext, the value specified in SecurityContext takes precedence for that container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#run_as_user Job#run_as_user}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#run_as_user | Job#run_as_user}
 
 ---
 
@@ -11316,7 +11318,7 @@ public readonly seccompProfile: JobSpecTemplateSpecSecurityContextSeccompProfile
 
 seccomp_profile block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#seccomp_profile Job#seccomp_profile}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#seccomp_profile | Job#seccomp_profile}
 
 ---
 
@@ -11330,7 +11332,7 @@ public readonly seLinuxOptions: JobSpecTemplateSpecSecurityContextSeLinuxOptions
 
 se_linux_options block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#se_linux_options Job#se_linux_options}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#se_linux_options | Job#se_linux_options}
 
 ---
 
@@ -11346,7 +11348,7 @@ A list of groups applied to the first process run in each container, in addition
 
 If unspecified, no groups will be added to any container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#supplemental_groups Job#supplemental_groups}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#supplemental_groups | Job#supplemental_groups}
 
 ---
 
@@ -11360,7 +11362,7 @@ public readonly sysctl: IResolvable | JobSpecTemplateSpecSecurityContextSysctl[]
 
 sysctl block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#sysctl Job#sysctl}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#sysctl | Job#sysctl}
 
 ---
 
@@ -11374,7 +11376,7 @@ public readonly windowsOptions: JobSpecTemplateSpecSecurityContextWindowsOptions
 
 windows_options block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#windows_options Job#windows_options}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#windows_options | Job#windows_options}
 
 ---
 
@@ -11409,7 +11411,7 @@ Localhost Profile indicates a profile defined in a file on the node should be us
 
 The profile must be preconfigured on the node to work.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#localhost_profile Job#localhost_profile}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#localhost_profile | Job#localhost_profile}
 
 ---
 
@@ -11423,7 +11425,7 @@ public readonly type: string;
 
 Type indicates which kind of seccomp profile will be applied. Valid options are: Localhost, RuntimeDefault, Unconfined.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#type Job#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#type | Job#type}
 
 ---
 
@@ -11458,7 +11460,7 @@ public readonly level: string;
 
 Level is SELinux level label that applies to the container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#level Job#level}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#level | Job#level}
 
 ---
 
@@ -11472,7 +11474,7 @@ public readonly role: string;
 
 Role is a SELinux role label that applies to the container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#role Job#role}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#role | Job#role}
 
 ---
 
@@ -11486,7 +11488,7 @@ public readonly type: string;
 
 Type is a SELinux type label that applies to the container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#type Job#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#type | Job#type}
 
 ---
 
@@ -11500,7 +11502,7 @@ public readonly user: string;
 
 User is a SELinux user label that applies to the container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#user Job#user}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#user | Job#user}
 
 ---
 
@@ -11533,7 +11535,7 @@ public readonly name: string;
 
 Name of a property to set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#name Job#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#name | Job#name}
 
 ---
 
@@ -11547,7 +11549,7 @@ public readonly value: string;
 
 Value of a property to set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#value Job#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#value | Job#value}
 
 ---
 
@@ -11582,7 +11584,7 @@ public readonly gmsaCredentialSpec: string;
 
 GMSACredentialSpec is where the GMSA admission webhook inlines the contents of the GMSA credential spec named by the GMSACredentialSpecName field.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#gmsa_credential_spec Job#gmsa_credential_spec}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#gmsa_credential_spec | Job#gmsa_credential_spec}
 
 ---
 
@@ -11596,7 +11598,7 @@ public readonly gmsaCredentialSpecName: string;
 
 GMSACredentialSpecName is the name of the GMSA credential spec to use.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#gmsa_credential_spec_name Job#gmsa_credential_spec_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#gmsa_credential_spec_name | Job#gmsa_credential_spec_name}
 
 ---
 
@@ -11610,7 +11612,7 @@ public readonly hostProcess: boolean | IResolvable;
 
 HostProcess determines if a container should be run as a 'Host Process' container. Default value is false.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#host_process Job#host_process}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#host_process | Job#host_process}
 
 ---
 
@@ -11626,7 +11628,7 @@ The UserName in Windows to run the entrypoint of the container process.
 
 Defaults to the user specified in image metadata if unspecified. May also be set in PodSecurityContext. If set in both SecurityContext and PodSecurityContext, the value specified in SecurityContext takes precedence.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#run_as_username Job#run_as_username}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#run_as_username | Job#run_as_username}
 
 ---
 
@@ -11664,7 +11666,7 @@ Effect indicates the taint effect to match.
 
 Empty means match all taint effects. When specified, allowed values are NoSchedule, PreferNoSchedule and NoExecute.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#effect Job#effect}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#effect | Job#effect}
 
 ---
 
@@ -11680,7 +11682,7 @@ Key is the taint key that the toleration applies to.
 
 Empty means match all taint keys. If the key is empty, operator must be Exists; this combination means to match all values and all keys.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#key Job#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#key | Job#key}
 
 ---
 
@@ -11696,7 +11698,7 @@ Operator represents a key's relationship to the value.
 
 Valid operators are Exists and Equal. Defaults to Equal. Exists is equivalent to wildcard for value, so that a pod can tolerate all taints of a particular category.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#operator Job#operator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#operator | Job#operator}
 
 ---
 
@@ -11712,7 +11714,7 @@ TolerationSeconds represents the period of time the toleration (which must be of
 
 By default, it is not set, which means tolerate the taint forever (do not evict). Zero and negative values will be treated as 0 (evict immediately) by the system.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#toleration_seconds Job#toleration_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#toleration_seconds | Job#toleration_seconds}
 
 ---
 
@@ -11728,7 +11730,7 @@ Value is the taint value the toleration matches to.
 
 If the operator is Exists, the value should be empty, otherwise just a regular string.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#value Job#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#value | Job#value}
 
 ---
 
@@ -11767,7 +11769,7 @@ public readonly labelSelector: IResolvable | JobSpecTemplateSpecTopologySpreadCo
 
 label_selector block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#label_selector Job#label_selector}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#label_selector | Job#label_selector}
 
 ---
 
@@ -11781,7 +11783,7 @@ public readonly matchLabelKeys: string[];
 
 is a set of pod label keys to select the pods over which spreading will be calculated.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#match_label_keys Job#match_label_keys}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#match_label_keys | Job#match_label_keys}
 
 ---
 
@@ -11795,7 +11797,7 @@ public readonly maxSkew: number;
 
 describes the degree to which pods may be unevenly distributed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#max_skew Job#max_skew}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#max_skew | Job#max_skew}
 
 ---
 
@@ -11809,7 +11811,7 @@ public readonly minDomains: number;
 
 indicates a minimum number of eligible domains.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#min_domains Job#min_domains}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#min_domains | Job#min_domains}
 
 ---
 
@@ -11823,7 +11825,7 @@ public readonly nodeAffinityPolicy: string;
 
 indicates how we will treat Pod's nodeAffinity/nodeSelector when calculating pod topology spread skew.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#node_affinity_policy Job#node_affinity_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#node_affinity_policy | Job#node_affinity_policy}
 
 ---
 
@@ -11837,7 +11839,7 @@ public readonly nodeTaintsPolicy: string;
 
 indicates how we will treat node taints when calculating pod topology spread skew.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#node_taints_policy Job#node_taints_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#node_taints_policy | Job#node_taints_policy}
 
 ---
 
@@ -11853,7 +11855,7 @@ the key of node labels.
 
 Nodes that have a label with this key and identical values are considered to be in the same topology.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#topology_key Job#topology_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#topology_key | Job#topology_key}
 
 ---
 
@@ -11867,7 +11869,7 @@ public readonly whenUnsatisfiable: string;
 
 indicates how to deal with a pod if it doesn't satisfy the spread constraint.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#when_unsatisfiable Job#when_unsatisfiable}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#when_unsatisfiable | Job#when_unsatisfiable}
 
 ---
 
@@ -11900,7 +11902,7 @@ public readonly matchExpressions: IResolvable | JobSpecTemplateSpecTopologySprea
 
 match_expressions block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#match_expressions Job#match_expressions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#match_expressions | Job#match_expressions}
 
 ---
 
@@ -11916,7 +11918,7 @@ A map of {key,value} pairs.
 
 A single {key,value} in the matchLabels map is equivalent to an element of `match_expressions`, whose key field is "key", the operator is "In", and the values array contains only "value". The requirements are ANDed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#match_labels Job#match_labels}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#match_labels | Job#match_labels}
 
 ---
 
@@ -11950,7 +11952,7 @@ public readonly key: string;
 
 The label key that the selector applies to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#key Job#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#key | Job#key}
 
 ---
 
@@ -11964,7 +11966,7 @@ public readonly operator: string;
 
 A key's relationship to a set of values. Valid operators ard `In`, `NotIn`, `Exists` and `DoesNotExist`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#operator Job#operator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#operator | Job#operator}
 
 ---
 
@@ -11980,7 +11982,7 @@ An array of string values.
 
 If the operator is `In` or `NotIn`, the values array must be non-empty. If the operator is `Exists` or `DoesNotExist`, the values array must be empty. This array is replaced during a strategic merge patch.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#values Job#values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#values | Job#values}
 
 ---
 
@@ -12039,7 +12041,7 @@ public readonly awsElasticBlockStore: JobSpecTemplateSpecVolumeAwsElasticBlockSt
 
 aws_elastic_block_store block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#aws_elastic_block_store Job#aws_elastic_block_store}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#aws_elastic_block_store | Job#aws_elastic_block_store}
 
 ---
 
@@ -12053,7 +12055,7 @@ public readonly azureDisk: JobSpecTemplateSpecVolumeAzureDisk;
 
 azure_disk block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#azure_disk Job#azure_disk}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#azure_disk | Job#azure_disk}
 
 ---
 
@@ -12067,7 +12069,7 @@ public readonly azureFile: JobSpecTemplateSpecVolumeAzureFile;
 
 azure_file block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#azure_file Job#azure_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#azure_file | Job#azure_file}
 
 ---
 
@@ -12081,7 +12083,7 @@ public readonly cephFs: JobSpecTemplateSpecVolumeCephFs;
 
 ceph_fs block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#ceph_fs Job#ceph_fs}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#ceph_fs | Job#ceph_fs}
 
 ---
 
@@ -12095,7 +12097,7 @@ public readonly cinder: JobSpecTemplateSpecVolumeCinder;
 
 cinder block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#cinder Job#cinder}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#cinder | Job#cinder}
 
 ---
 
@@ -12109,7 +12111,7 @@ public readonly configMap: JobSpecTemplateSpecVolumeConfigMap;
 
 config_map block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#config_map Job#config_map}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#config_map | Job#config_map}
 
 ---
 
@@ -12123,7 +12125,7 @@ public readonly csi: JobSpecTemplateSpecVolumeCsi;
 
 csi block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#csi Job#csi}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#csi | Job#csi}
 
 ---
 
@@ -12137,7 +12139,7 @@ public readonly downwardApi: JobSpecTemplateSpecVolumeDownwardApi;
 
 downward_api block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#downward_api Job#downward_api}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#downward_api | Job#downward_api}
 
 ---
 
@@ -12151,7 +12153,7 @@ public readonly emptyDir: JobSpecTemplateSpecVolumeEmptyDir;
 
 empty_dir block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#empty_dir Job#empty_dir}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#empty_dir | Job#empty_dir}
 
 ---
 
@@ -12165,7 +12167,7 @@ public readonly ephemeral: JobSpecTemplateSpecVolumeEphemeral;
 
 ephemeral block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#ephemeral Job#ephemeral}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#ephemeral | Job#ephemeral}
 
 ---
 
@@ -12179,7 +12181,7 @@ public readonly fc: JobSpecTemplateSpecVolumeFc;
 
 fc block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#fc Job#fc}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#fc | Job#fc}
 
 ---
 
@@ -12193,7 +12195,7 @@ public readonly flexVolume: JobSpecTemplateSpecVolumeFlexVolume;
 
 flex_volume block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#flex_volume Job#flex_volume}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#flex_volume | Job#flex_volume}
 
 ---
 
@@ -12207,7 +12209,7 @@ public readonly flocker: JobSpecTemplateSpecVolumeFlocker;
 
 flocker block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#flocker Job#flocker}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#flocker | Job#flocker}
 
 ---
 
@@ -12221,7 +12223,7 @@ public readonly gcePersistentDisk: JobSpecTemplateSpecVolumeGcePersistentDisk;
 
 gce_persistent_disk block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#gce_persistent_disk Job#gce_persistent_disk}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#gce_persistent_disk | Job#gce_persistent_disk}
 
 ---
 
@@ -12235,7 +12237,7 @@ public readonly gitRepo: JobSpecTemplateSpecVolumeGitRepo;
 
 git_repo block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#git_repo Job#git_repo}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#git_repo | Job#git_repo}
 
 ---
 
@@ -12249,7 +12251,7 @@ public readonly glusterfs: JobSpecTemplateSpecVolumeGlusterfs;
 
 glusterfs block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#glusterfs Job#glusterfs}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#glusterfs | Job#glusterfs}
 
 ---
 
@@ -12263,7 +12265,7 @@ public readonly hostPath: JobSpecTemplateSpecVolumeHostPath;
 
 host_path block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#host_path Job#host_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#host_path | Job#host_path}
 
 ---
 
@@ -12277,7 +12279,7 @@ public readonly iscsi: JobSpecTemplateSpecVolumeIscsi;
 
 iscsi block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#iscsi Job#iscsi}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#iscsi | Job#iscsi}
 
 ---
 
@@ -12291,7 +12293,7 @@ public readonly local: JobSpecTemplateSpecVolumeLocal;
 
 local block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#local Job#local}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#local | Job#local}
 
 ---
 
@@ -12305,7 +12307,7 @@ public readonly name: string;
 
 Volume's name. Must be a DNS_LABEL and unique within the pod. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#name Job#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#name | Job#name}
 
 ---
 
@@ -12319,7 +12321,7 @@ public readonly nfs: JobSpecTemplateSpecVolumeNfs;
 
 nfs block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#nfs Job#nfs}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#nfs | Job#nfs}
 
 ---
 
@@ -12333,7 +12335,7 @@ public readonly persistentVolumeClaim: JobSpecTemplateSpecVolumePersistentVolume
 
 persistent_volume_claim block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#persistent_volume_claim Job#persistent_volume_claim}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#persistent_volume_claim | Job#persistent_volume_claim}
 
 ---
 
@@ -12347,7 +12349,7 @@ public readonly photonPersistentDisk: JobSpecTemplateSpecVolumePhotonPersistentD
 
 photon_persistent_disk block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#photon_persistent_disk Job#photon_persistent_disk}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#photon_persistent_disk | Job#photon_persistent_disk}
 
 ---
 
@@ -12361,7 +12363,7 @@ public readonly projected: IResolvable | JobSpecTemplateSpecVolumeProjected[];
 
 projected block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#projected Job#projected}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#projected | Job#projected}
 
 ---
 
@@ -12375,7 +12377,7 @@ public readonly quobyte: JobSpecTemplateSpecVolumeQuobyte;
 
 quobyte block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#quobyte Job#quobyte}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#quobyte | Job#quobyte}
 
 ---
 
@@ -12389,7 +12391,7 @@ public readonly rbd: JobSpecTemplateSpecVolumeRbd;
 
 rbd block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#rbd Job#rbd}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#rbd | Job#rbd}
 
 ---
 
@@ -12403,7 +12405,7 @@ public readonly secret: JobSpecTemplateSpecVolumeSecret;
 
 secret block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#secret Job#secret}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#secret | Job#secret}
 
 ---
 
@@ -12417,7 +12419,7 @@ public readonly vsphereVolume: JobSpecTemplateSpecVolumeVsphereVolume;
 
 vsphere_volume block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#vsphere_volume Job#vsphere_volume}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#vsphere_volume | Job#vsphere_volume}
 
 ---
 
@@ -12452,7 +12454,7 @@ public readonly volumeId: string;
 
 Unique ID of the persistent disk resource in AWS (Amazon EBS volume). More info: https://kubernetes.io/docs/concepts/storage/volumes#awselasticblockstore.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#volume_id Job#volume_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#volume_id | Job#volume_id}
 
 ---
 
@@ -12468,7 +12470,7 @@ Filesystem type of the volume that you want to mount.
 
 Tip: Ensure that the filesystem type is supported by the host operating system. Examples: "ext4", "xfs", "ntfs". Implicitly inferred to be "ext4" if unspecified. More info: https://kubernetes.io/docs/concepts/storage/volumes#awselasticblockstore
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#fs_type Job#fs_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#fs_type | Job#fs_type}
 
 ---
 
@@ -12484,7 +12486,7 @@ The partition in the volume that you want to mount.
 
 If omitted, the default is to mount by volume name. Examples: For volume /dev/sda1, you specify the partition as "1". Similarly, the volume partition for /dev/sda is "0" (or you can leave the property empty).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#partition Job#partition}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#partition | Job#partition}
 
 ---
 
@@ -12498,7 +12500,7 @@ public readonly readOnly: boolean | IResolvable;
 
 Whether to set the read-only property in VolumeMounts to "true". If omitted, the default is "false". More info: https://kubernetes.io/docs/concepts/storage/volumes#awselasticblockstore.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#read_only Job#read_only}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#read_only | Job#read_only}
 
 ---
 
@@ -12535,7 +12537,7 @@ public readonly cachingMode: string;
 
 Host Caching mode: None, Read Only, Read Write.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#caching_mode Job#caching_mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#caching_mode | Job#caching_mode}
 
 ---
 
@@ -12549,7 +12551,7 @@ public readonly dataDiskUri: string;
 
 The URI the data disk in the blob storage.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#data_disk_uri Job#data_disk_uri}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#data_disk_uri | Job#data_disk_uri}
 
 ---
 
@@ -12563,7 +12565,7 @@ public readonly diskName: string;
 
 The Name of the data disk in the blob storage.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#disk_name Job#disk_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#disk_name | Job#disk_name}
 
 ---
 
@@ -12579,7 +12581,7 @@ Filesystem type to mount.
 
 Must be a filesystem type supported by the host operating system. Ex. "ext4", "xfs", "ntfs". Implicitly inferred to be "ext4" if unspecified.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#fs_type Job#fs_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#fs_type | Job#fs_type}
 
 ---
 
@@ -12593,7 +12595,7 @@ public readonly kind: string;
 
 The type for the data disk. Expected values: Shared, Dedicated, Managed. Defaults to Shared.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#kind Job#kind}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#kind | Job#kind}
 
 ---
 
@@ -12607,7 +12609,7 @@ public readonly readOnly: boolean | IResolvable;
 
 Whether to force the read-only setting in VolumeMounts. Defaults to false (read/write).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#read_only Job#read_only}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#read_only | Job#read_only}
 
 ---
 
@@ -12642,7 +12644,7 @@ public readonly secretName: string;
 
 The name of secret that contains Azure Storage Account Name and Key.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#secret_name Job#secret_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#secret_name | Job#secret_name}
 
 ---
 
@@ -12656,7 +12658,7 @@ public readonly shareName: string;
 
 Share Name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#share_name Job#share_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#share_name | Job#share_name}
 
 ---
 
@@ -12670,7 +12672,7 @@ public readonly readOnly: boolean | IResolvable;
 
 Whether to force the read-only setting in VolumeMounts. Defaults to false (read/write).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#read_only Job#read_only}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#read_only | Job#read_only}
 
 ---
 
@@ -12686,7 +12688,7 @@ The namespace of the secret that contains Azure Storage Account Name and Key.
 
 For Kubernetes up to 1.18.x the default is the same as the Pod. For Kubernetes 1.19.x and later the default is "default" namespace.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#secret_namespace Job#secret_namespace}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#secret_namespace | Job#secret_namespace}
 
 ---
 
@@ -12723,7 +12725,7 @@ public readonly monitors: string[];
 
 Monitors is a collection of Ceph monitors. More info: https://examples.k8s.io/volumes/cephfs/README.md#how-to-use-it.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#monitors Job#monitors}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#monitors | Job#monitors}
 
 ---
 
@@ -12737,7 +12739,7 @@ public readonly path: string;
 
 Used as the mounted root, rather than the full Ceph tree, default is /.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#path Job#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#path | Job#path}
 
 ---
 
@@ -12751,7 +12753,7 @@ public readonly readOnly: boolean | IResolvable;
 
 Whether to force the read-only setting in VolumeMounts. Defaults to `false` (read/write). More info: https://examples.k8s.io/volumes/cephfs/README.md#how-to-use-it.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#read_only Job#read_only}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#read_only | Job#read_only}
 
 ---
 
@@ -12765,7 +12767,7 @@ public readonly secretFile: string;
 
 The path to key ring for User, default is `/etc/ceph/user.secret`. More info: https://examples.k8s.io/volumes/cephfs/README.md#how-to-use-it.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#secret_file Job#secret_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#secret_file | Job#secret_file}
 
 ---
 
@@ -12779,7 +12781,7 @@ public readonly secretRef: JobSpecTemplateSpecVolumeCephFsSecretRef;
 
 secret_ref block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#secret_ref Job#secret_ref}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#secret_ref | Job#secret_ref}
 
 ---
 
@@ -12793,7 +12795,7 @@ public readonly user: string;
 
 User is the rados user name, default is admin. More info: https://examples.k8s.io/volumes/cephfs/README.md#how-to-use-it.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#user Job#user}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#user | Job#user}
 
 ---
 
@@ -12826,7 +12828,7 @@ public readonly name: string;
 
 Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#name Job#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#name | Job#name}
 
 ---
 
@@ -12840,7 +12842,7 @@ public readonly namespace: string;
 
 Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#namespace Job#namespace}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#namespace | Job#namespace}
 
 ---
 
@@ -12874,7 +12876,7 @@ public readonly volumeId: string;
 
 Volume ID used to identify the volume in Cinder. More info: https://examples.k8s.io/mysql-cinder-pd/README.md.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#volume_id Job#volume_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#volume_id | Job#volume_id}
 
 ---
 
@@ -12890,7 +12892,7 @@ Filesystem type to mount.
 
 Must be a filesystem type supported by the host operating system. Examples: "ext4", "xfs", "ntfs". Implicitly inferred to be "ext4" if unspecified. More info: https://examples.k8s.io/mysql-cinder-pd/README.md
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#fs_type Job#fs_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#fs_type | Job#fs_type}
 
 ---
 
@@ -12904,7 +12906,7 @@ public readonly readOnly: boolean | IResolvable;
 
 Whether to force the read-only setting in VolumeMounts. Defaults to false (read/write). More info: https://examples.k8s.io/mysql-cinder-pd/README.md.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#read_only Job#read_only}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#read_only | Job#read_only}
 
 ---
 
@@ -12941,7 +12943,7 @@ Optional: mode bits to use on created files by default.
 
 Must be a value between 0 and 0777. Defaults to 0644. Directories within the path are not affected by this setting. This might be in conflict with other options that affect the file mode, like fsGroup, and the result can be other mode bits set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#default_mode Job#default_mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#default_mode | Job#default_mode}
 
 ---
 
@@ -12955,7 +12957,7 @@ public readonly items: IResolvable | JobSpecTemplateSpecVolumeConfigMapItems[];
 
 items block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#items Job#items}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#items | Job#items}
 
 ---
 
@@ -12969,7 +12971,7 @@ public readonly name: string;
 
 Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#name Job#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#name | Job#name}
 
 ---
 
@@ -12983,7 +12985,7 @@ public readonly optional: boolean | IResolvable;
 
 Optional: Specify whether the ConfigMap or its keys must be defined.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#optional Job#optional}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#optional | Job#optional}
 
 ---
 
@@ -13017,7 +13019,7 @@ public readonly key: string;
 
 The key to project.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#key Job#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#key | Job#key}
 
 ---
 
@@ -13033,7 +13035,7 @@ Optional: mode bits to use on this file, must be a value between 0 and 0777.
 
 If not specified, the volume defaultMode will be used. This might be in conflict with other options that affect the file mode, like fsGroup, and the result can be other mode bits set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#mode Job#mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#mode | Job#mode}
 
 ---
 
@@ -13049,7 +13051,7 @@ The relative path of the file to map the key to.
 
 May not be an absolute path. May not contain the path element '..'. May not start with the string '..'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#path Job#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#path | Job#path}
 
 ---
 
@@ -13085,7 +13087,7 @@ public readonly driver: string;
 
 the name of the volume driver to use. More info: https://kubernetes.io/docs/concepts/storage/volumes/#csi.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#driver Job#driver}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#driver | Job#driver}
 
 ---
 
@@ -13101,7 +13103,7 @@ Filesystem type to mount.
 
 Must be a filesystem type supported by the host operating system. Ex. "ext4", "xfs", "ntfs". Implicitly inferred to be "ext4" if unspecified.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#fs_type Job#fs_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#fs_type | Job#fs_type}
 
 ---
 
@@ -13115,7 +13117,7 @@ public readonly nodePublishSecretRef: JobSpecTemplateSpecVolumeCsiNodePublishSec
 
 node_publish_secret_ref block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#node_publish_secret_ref Job#node_publish_secret_ref}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#node_publish_secret_ref | Job#node_publish_secret_ref}
 
 ---
 
@@ -13129,7 +13131,7 @@ public readonly readOnly: boolean | IResolvable;
 
 Whether to set the read-only property in VolumeMounts to "true". If omitted, the default is "false". More info: https://kubernetes.io/docs/concepts/storage/volumes#csi.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#read_only Job#read_only}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#read_only | Job#read_only}
 
 ---
 
@@ -13143,7 +13145,7 @@ public readonly volumeAttributes: {[ key: string ]: string};
 
 Attributes of the volume to publish.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#volume_attributes Job#volume_attributes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#volume_attributes | Job#volume_attributes}
 
 ---
 
@@ -13175,7 +13177,7 @@ public readonly name: string;
 
 Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#name Job#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#name | Job#name}
 
 ---
 
@@ -13210,7 +13212,7 @@ Optional: mode bits to use on created files by default.
 
 Must be a value between 0 and 0777. Defaults to 0644. Directories within the path are not affected by this setting. This might be in conflict with other options that affect the file mode, like fsGroup, and the result can be other mode bits set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#default_mode Job#default_mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#default_mode | Job#default_mode}
 
 ---
 
@@ -13224,7 +13226,7 @@ public readonly items: IResolvable | JobSpecTemplateSpecVolumeDownwardApiItems[]
 
 items block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#items Job#items}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#items | Job#items}
 
 ---
 
@@ -13259,7 +13261,7 @@ public readonly fieldRef: JobSpecTemplateSpecVolumeDownwardApiItemsFieldRef;
 
 field_ref block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#field_ref Job#field_ref}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#field_ref | Job#field_ref}
 
 ---
 
@@ -13275,7 +13277,7 @@ Path is the relative path name of the file to be created.
 
 Must not be absolute or contain the '..' path. Must be utf-8 encoded. The first item of the relative path must not start with '..'
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#path Job#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#path | Job#path}
 
 ---
 
@@ -13291,7 +13293,7 @@ Optional: mode bits to use on this file, must be a value between 0 and 0777.
 
 If not specified, the volume defaultMode will be used. This might be in conflict with other options that affect the file mode, like fsGroup, and the result can be other mode bits set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#mode Job#mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#mode | Job#mode}
 
 ---
 
@@ -13305,7 +13307,7 @@ public readonly resourceFieldRef: JobSpecTemplateSpecVolumeDownwardApiItemsResou
 
 resource_field_ref block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#resource_field_ref Job#resource_field_ref}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#resource_field_ref | Job#resource_field_ref}
 
 ---
 
@@ -13338,7 +13340,7 @@ public readonly apiVersion: string;
 
 Version of the schema the FieldPath is written in terms of, defaults to "v1".
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#api_version Job#api_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#api_version | Job#api_version}
 
 ---
 
@@ -13352,7 +13354,7 @@ public readonly fieldPath: string;
 
 Path of the field to select in the specified API version.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#field_path Job#field_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#field_path | Job#field_path}
 
 ---
 
@@ -13370,9 +13372,9 @@ const jobSpecTemplateSpecVolumeDownwardApiItemsResourceFieldRef: job.JobSpecTemp
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-kubernetes.job.JobSpecTemplateSpecVolumeDownwardApiItemsResourceFieldRef.property.containerName">containerName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#container_name Job#container_name}. |
+| <code><a href="#@cdktn/provider-kubernetes.job.JobSpecTemplateSpecVolumeDownwardApiItemsResourceFieldRef.property.containerName">containerName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#container_name \| Job#container_name}. |
 | <code><a href="#@cdktn/provider-kubernetes.job.JobSpecTemplateSpecVolumeDownwardApiItemsResourceFieldRef.property.resource">resource</a></code> | <code>string</code> | Resource to select. |
-| <code><a href="#@cdktn/provider-kubernetes.job.JobSpecTemplateSpecVolumeDownwardApiItemsResourceFieldRef.property.divisor">divisor</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#divisor Job#divisor}. |
+| <code><a href="#@cdktn/provider-kubernetes.job.JobSpecTemplateSpecVolumeDownwardApiItemsResourceFieldRef.property.divisor">divisor</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#divisor \| Job#divisor}. |
 
 ---
 
@@ -13384,7 +13386,7 @@ public readonly containerName: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#container_name Job#container_name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#container_name | Job#container_name}.
 
 ---
 
@@ -13398,7 +13400,7 @@ public readonly resource: string;
 
 Resource to select.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#resource Job#resource}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#resource | Job#resource}
 
 ---
 
@@ -13410,7 +13412,7 @@ public readonly divisor: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#divisor Job#divisor}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#divisor | Job#divisor}.
 
 ---
 
@@ -13445,7 +13447,7 @@ What type of storage medium should back this directory.
 
 The default is "" which means to use the node's default medium. Must be one of ["" "Memory" "HugePages" "HugePages-2Mi" "HugePages-1Gi"]. More info: https://kubernetes.io/docs/concepts/storage/volumes#emptydir
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#medium Job#medium}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#medium | Job#medium}
 
 ---
 
@@ -13459,7 +13461,7 @@ public readonly sizeLimit: string;
 
 Total amount of local storage required for this EmptyDir volume.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#size_limit Job#size_limit}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#size_limit | Job#size_limit}
 
 ---
 
@@ -13491,7 +13493,7 @@ public readonly volumeClaimTemplate: JobSpecTemplateSpecVolumeEphemeralVolumeCla
 
 volume_claim_template block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#volume_claim_template Job#volume_claim_template}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#volume_claim_template | Job#volume_claim_template}
 
 ---
 
@@ -13524,7 +13526,7 @@ public readonly spec: JobSpecTemplateSpecVolumeEphemeralVolumeClaimTemplateSpec;
 
 spec block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#spec Job#spec}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#spec | Job#spec}
 
 ---
 
@@ -13538,7 +13540,7 @@ public readonly metadata: JobSpecTemplateSpecVolumeEphemeralVolumeClaimTemplateM
 
 metadata block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#metadata Job#metadata}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#metadata | Job#metadata}
 
 ---
 
@@ -13573,7 +13575,7 @@ An unstructured key value map stored with the persistent volume claim that may b
 
 More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/annotations/
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#annotations Job#annotations}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#annotations | Job#annotations}
 
 ---
 
@@ -13589,7 +13591,7 @@ Map of string keys and values that can be used to organize and categorize (scope
 
 May match selectors of replication controllers and services. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/labels/
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#labels Job#labels}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#labels | Job#labels}
 
 ---
 
@@ -13626,7 +13628,7 @@ public readonly accessModes: string[];
 
 A set of the desired access modes the volume should have. More info: https://kubernetes.io/docs/concepts/storage/persistent-volumes#access-modes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#access_modes Job#access_modes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#access_modes | Job#access_modes}
 
 ---
 
@@ -13640,7 +13642,7 @@ public readonly resources: JobSpecTemplateSpecVolumeEphemeralVolumeClaimTemplate
 
 resources block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#resources Job#resources}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#resources | Job#resources}
 
 ---
 
@@ -13654,7 +13656,7 @@ public readonly selector: JobSpecTemplateSpecVolumeEphemeralVolumeClaimTemplateS
 
 selector block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#selector Job#selector}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#selector | Job#selector}
 
 ---
 
@@ -13668,7 +13670,7 @@ public readonly storageClassName: string;
 
 Name of the storage class requested by the claim.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#storage_class_name Job#storage_class_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#storage_class_name | Job#storage_class_name}
 
 ---
 
@@ -13682,7 +13684,7 @@ public readonly volumeMode: string;
 
 Defines what type of volume is required by the claim.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#volume_mode Job#volume_mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#volume_mode | Job#volume_mode}
 
 ---
 
@@ -13696,7 +13698,7 @@ public readonly volumeName: string;
 
 The binding reference to the PersistentVolume backing this claim.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#volume_name Job#volume_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#volume_name | Job#volume_name}
 
 ---
 
@@ -13729,7 +13731,7 @@ public readonly limits: {[ key: string ]: string};
 
 Map describing the maximum amount of compute resources allowed. More info: https://kubernetes.io/docs/concepts/configuration/manage-resources-containers/.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#limits Job#limits}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#limits | Job#limits}
 
 ---
 
@@ -13745,7 +13747,7 @@ Map describing the minimum amount of compute resources required.
 
 If this is omitted for a container, it defaults to `limits` if that is explicitly specified, otherwise to an implementation-defined value. More info: https://kubernetes.io/docs/concepts/configuration/manage-resources-containers/
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#requests Job#requests}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#requests | Job#requests}
 
 ---
 
@@ -13778,7 +13780,7 @@ public readonly matchExpressions: IResolvable | JobSpecTemplateSpecVolumeEphemer
 
 match_expressions block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#match_expressions Job#match_expressions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#match_expressions | Job#match_expressions}
 
 ---
 
@@ -13794,7 +13796,7 @@ A map of {key,value} pairs.
 
 A single {key,value} in the matchLabels map is equivalent to an element of `match_expressions`, whose key field is "key", the operator is "In", and the values array contains only "value". The requirements are ANDed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#match_labels Job#match_labels}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#match_labels | Job#match_labels}
 
 ---
 
@@ -13828,7 +13830,7 @@ public readonly key: string;
 
 The label key that the selector applies to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#key Job#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#key | Job#key}
 
 ---
 
@@ -13842,7 +13844,7 @@ public readonly operator: string;
 
 A key's relationship to a set of values. Valid operators ard `In`, `NotIn`, `Exists` and `DoesNotExist`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#operator Job#operator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#operator | Job#operator}
 
 ---
 
@@ -13858,7 +13860,7 @@ An array of string values.
 
 If the operator is `In` or `NotIn`, the values array must be non-empty. If the operator is `Exists` or `DoesNotExist`, the values array must be empty. This array is replaced during a strategic merge patch.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#values Job#values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#values | Job#values}
 
 ---
 
@@ -13893,7 +13895,7 @@ public readonly lun: number;
 
 FC target lun number.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#lun Job#lun}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#lun | Job#lun}
 
 ---
 
@@ -13907,7 +13909,7 @@ public readonly targetWwNs: string[];
 
 FC target worldwide names (WWNs).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#target_ww_ns Job#target_ww_ns}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#target_ww_ns | Job#target_ww_ns}
 
 ---
 
@@ -13923,7 +13925,7 @@ Filesystem type to mount.
 
 Must be a filesystem type supported by the host operating system. Ex. "ext4", "xfs", "ntfs". Implicitly inferred to be "ext4" if unspecified.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#fs_type Job#fs_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#fs_type | Job#fs_type}
 
 ---
 
@@ -13937,7 +13939,7 @@ public readonly readOnly: boolean | IResolvable;
 
 Whether to force the read-only setting in VolumeMounts. Defaults to false (read/write).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#read_only Job#read_only}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#read_only | Job#read_only}
 
 ---
 
@@ -13973,7 +13975,7 @@ public readonly driver: string;
 
 Driver is the name of the driver to use for this volume.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#driver Job#driver}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#driver | Job#driver}
 
 ---
 
@@ -13989,7 +13991,7 @@ Filesystem type to mount.
 
 Must be a filesystem type supported by the host operating system. Ex. "ext4", "xfs", "ntfs". The default filesystem depends on FlexVolume script.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#fs_type Job#fs_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#fs_type | Job#fs_type}
 
 ---
 
@@ -14003,7 +14005,7 @@ public readonly options: {[ key: string ]: string};
 
 Extra command options if any.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#options Job#options}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#options | Job#options}
 
 ---
 
@@ -14017,7 +14019,7 @@ public readonly readOnly: boolean | IResolvable;
 
 Whether to force the ReadOnly setting in VolumeMounts. Defaults to false (read/write).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#read_only Job#read_only}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#read_only | Job#read_only}
 
 ---
 
@@ -14031,7 +14033,7 @@ public readonly secretRef: JobSpecTemplateSpecVolumeFlexVolumeSecretRef;
 
 secret_ref block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#secret_ref Job#secret_ref}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#secret_ref | Job#secret_ref}
 
 ---
 
@@ -14064,7 +14066,7 @@ public readonly name: string;
 
 Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#name Job#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#name | Job#name}
 
 ---
 
@@ -14078,7 +14080,7 @@ public readonly namespace: string;
 
 Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#namespace Job#namespace}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#namespace | Job#namespace}
 
 ---
 
@@ -14111,7 +14113,7 @@ public readonly datasetName: string;
 
 Name of the dataset stored as metadata -> name on the dataset for Flocker should be considered as deprecated.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#dataset_name Job#dataset_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#dataset_name | Job#dataset_name}
 
 ---
 
@@ -14125,7 +14127,7 @@ public readonly datasetUuid: string;
 
 UUID of the dataset. This is unique identifier of a Flocker dataset.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#dataset_uuid Job#dataset_uuid}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#dataset_uuid | Job#dataset_uuid}
 
 ---
 
@@ -14160,7 +14162,7 @@ public readonly pdName: string;
 
 Unique name of the PD resource in GCE. Used to identify the disk in GCE. More info: https://kubernetes.io/docs/concepts/storage/volumes#gcepersistentdisk.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#pd_name Job#pd_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#pd_name | Job#pd_name}
 
 ---
 
@@ -14176,7 +14178,7 @@ Filesystem type of the volume that you want to mount.
 
 Tip: Ensure that the filesystem type is supported by the host operating system. Examples: "ext4", "xfs", "ntfs". Implicitly inferred to be "ext4" if unspecified. More info: https://kubernetes.io/docs/concepts/storage/volumes#gcepersistentdisk
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#fs_type Job#fs_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#fs_type | Job#fs_type}
 
 ---
 
@@ -14192,7 +14194,7 @@ The partition in the volume that you want to mount.
 
 If omitted, the default is to mount by volume name. Examples: For volume /dev/sda1, you specify the partition as "1". Similarly, the volume partition for /dev/sda is "0" (or you can leave the property empty). More info: https://kubernetes.io/docs/concepts/storage/volumes#gcepersistentdisk
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#partition Job#partition}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#partition | Job#partition}
 
 ---
 
@@ -14206,7 +14208,7 @@ public readonly readOnly: boolean | IResolvable;
 
 Whether to force the ReadOnly setting in VolumeMounts. Defaults to false. More info: https://kubernetes.io/docs/concepts/storage/volumes#gcepersistentdisk.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#read_only Job#read_only}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#read_only | Job#read_only}
 
 ---
 
@@ -14242,7 +14244,7 @@ Target directory name.
 
 Must not contain or start with '..'. If '.' is supplied, the volume directory will be the git repository. Otherwise, if specified, the volume will contain the git repository in the subdirectory with the given name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#directory Job#directory}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#directory | Job#directory}
 
 ---
 
@@ -14256,7 +14258,7 @@ public readonly repository: string;
 
 Repository URL.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#repository Job#repository}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#repository | Job#repository}
 
 ---
 
@@ -14270,7 +14272,7 @@ public readonly revision: string;
 
 Commit hash for the specified revision.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#revision Job#revision}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#revision | Job#revision}
 
 ---
 
@@ -14304,7 +14306,7 @@ public readonly endpointsName: string;
 
 The endpoint name that details Glusterfs topology. More info: https://examples.k8s.io/volumes/glusterfs/README.md#create-a-pod.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#endpoints_name Job#endpoints_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#endpoints_name | Job#endpoints_name}
 
 ---
 
@@ -14318,7 +14320,7 @@ public readonly path: string;
 
 The Glusterfs volume path. More info: https://examples.k8s.io/volumes/glusterfs/README.md#create-a-pod.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#path Job#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#path | Job#path}
 
 ---
 
@@ -14332,7 +14334,7 @@ public readonly readOnly: boolean | IResolvable;
 
 Whether to force the Glusterfs volume to be mounted with read-only permissions. Defaults to false. More info: https://examples.k8s.io/volumes/glusterfs/README.md#create-a-pod.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#read_only Job#read_only}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#read_only | Job#read_only}
 
 ---
 
@@ -14365,7 +14367,7 @@ public readonly path: string;
 
 Path of the directory on the host. More info: https://kubernetes.io/docs/concepts/storage/volumes#hostpath.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#path Job#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#path | Job#path}
 
 ---
 
@@ -14379,7 +14381,7 @@ public readonly type: string;
 
 Type for HostPath volume. Allowed values are "" (default), DirectoryOrCreate, Directory, FileOrCreate, File, Socket, CharDevice and BlockDevice.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#type Job#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#type | Job#type}
 
 ---
 
@@ -14416,7 +14418,7 @@ public readonly iqn: string;
 
 Target iSCSI Qualified Name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#iqn Job#iqn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#iqn | Job#iqn}
 
 ---
 
@@ -14432,7 +14434,7 @@ iSCSI target portal.
 
 The portal is either an IP or ip_addr:port if the port is other than default (typically TCP ports 860 and 3260).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#target_portal Job#target_portal}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#target_portal | Job#target_portal}
 
 ---
 
@@ -14448,7 +14450,7 @@ Filesystem type of the volume that you want to mount.
 
 Tip: Ensure that the filesystem type is supported by the host operating system. Examples: "ext4", "xfs", "ntfs". Implicitly inferred to be "ext4" if unspecified. More info: https://kubernetes.io/docs/concepts/storage/volumes#iscsi
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#fs_type Job#fs_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#fs_type | Job#fs_type}
 
 ---
 
@@ -14462,7 +14464,7 @@ public readonly iscsiInterface: string;
 
 iSCSI interface name that uses an iSCSI transport. Defaults to 'default' (tcp).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#iscsi_interface Job#iscsi_interface}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#iscsi_interface | Job#iscsi_interface}
 
 ---
 
@@ -14476,7 +14478,7 @@ public readonly lun: number;
 
 iSCSI target lun number.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#lun Job#lun}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#lun | Job#lun}
 
 ---
 
@@ -14490,7 +14492,7 @@ public readonly readOnly: boolean | IResolvable;
 
 Whether to force the read-only setting in VolumeMounts. Defaults to false.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#read_only Job#read_only}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#read_only | Job#read_only}
 
 ---
 
@@ -14522,7 +14524,7 @@ public readonly path: string;
 
 Path of the directory on the host. More info: https://kubernetes.io/docs/concepts/storage/volumes#local.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#path Job#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#path | Job#path}
 
 ---
 
@@ -14556,7 +14558,7 @@ public readonly path: string;
 
 Path that is exported by the NFS server. More info: https://kubernetes.io/docs/concepts/storage/volumes#nfs.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#path Job#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#path | Job#path}
 
 ---
 
@@ -14570,7 +14572,7 @@ public readonly server: string;
 
 Server is the hostname or IP address of the NFS server. More info: https://kubernetes.io/docs/concepts/storage/volumes#nfs.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#server Job#server}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#server | Job#server}
 
 ---
 
@@ -14584,7 +14586,7 @@ public readonly readOnly: boolean | IResolvable;
 
 Whether to force the NFS export to be mounted with read-only permissions. Defaults to false. More info: https://kubernetes.io/docs/concepts/storage/volumes#nfs.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#read_only Job#read_only}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#read_only | Job#read_only}
 
 ---
 
@@ -14617,7 +14619,7 @@ public readonly claimName: string;
 
 ClaimName is the name of a PersistentVolumeClaim in the same.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#claim_name Job#claim_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#claim_name | Job#claim_name}
 
 ---
 
@@ -14631,7 +14633,7 @@ public readonly readOnly: boolean | IResolvable;
 
 Will force the ReadOnly setting in VolumeMounts.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#read_only Job#read_only}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#read_only | Job#read_only}
 
 ---
 
@@ -14664,7 +14666,7 @@ public readonly pdId: string;
 
 ID that identifies Photon Controller persistent disk.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#pd_id Job#pd_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#pd_id | Job#pd_id}
 
 ---
 
@@ -14680,7 +14682,7 @@ Filesystem type to mount.
 
 Must be a filesystem type supported by the host operating system. Ex. "ext4", "xfs", "ntfs". Implicitly inferred to be "ext4" if unspecified.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#fs_type Job#fs_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#fs_type | Job#fs_type}
 
 ---
 
@@ -14713,7 +14715,7 @@ public readonly sources: IResolvable | JobSpecTemplateSpecVolumeProjectedSources
 
 sources block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#sources Job#sources}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#sources | Job#sources}
 
 ---
 
@@ -14729,7 +14731,7 @@ Optional: mode bits to use on created files by default.
 
 Must be a value between 0 and 0777. Defaults to 0644. Directories within the path are not affected by this setting. This might be in conflict with other options that affect the file mode, like fsGroup, and the result can be other mode bits set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#default_mode Job#default_mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#default_mode | Job#default_mode}
 
 ---
 
@@ -14764,7 +14766,7 @@ public readonly configMap: IResolvable | JobSpecTemplateSpecVolumeProjectedSourc
 
 config_map block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#config_map Job#config_map}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#config_map | Job#config_map}
 
 ---
 
@@ -14778,7 +14780,7 @@ public readonly downwardApi: JobSpecTemplateSpecVolumeProjectedSourcesDownwardAp
 
 downward_api block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#downward_api Job#downward_api}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#downward_api | Job#downward_api}
 
 ---
 
@@ -14792,7 +14794,7 @@ public readonly secret: IResolvable | JobSpecTemplateSpecVolumeProjectedSourcesS
 
 secret block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#secret Job#secret}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#secret | Job#secret}
 
 ---
 
@@ -14806,7 +14808,7 @@ public readonly serviceAccountToken: JobSpecTemplateSpecVolumeProjectedSourcesSe
 
 service_account_token block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#service_account_token Job#service_account_token}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#service_account_token | Job#service_account_token}
 
 ---
 
@@ -14840,7 +14842,7 @@ public readonly items: IResolvable | JobSpecTemplateSpecVolumeProjectedSourcesCo
 
 items block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#items Job#items}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#items | Job#items}
 
 ---
 
@@ -14854,7 +14856,7 @@ public readonly name: string;
 
 Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#name Job#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#name | Job#name}
 
 ---
 
@@ -14868,7 +14870,7 @@ public readonly optional: boolean | IResolvable;
 
 Optional: Specify whether the ConfigMap or it's keys must be defined.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#optional Job#optional}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#optional | Job#optional}
 
 ---
 
@@ -14902,7 +14904,7 @@ public readonly key: string;
 
 The key to project.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#key Job#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#key | Job#key}
 
 ---
 
@@ -14918,7 +14920,7 @@ Optional: mode bits to use on this file, must be a value between 0 and 0777.
 
 If not specified, the volume defaultMode will be used. This might be in conflict with other options that affect the file mode, like fsGroup, and the result can be other mode bits set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#mode Job#mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#mode | Job#mode}
 
 ---
 
@@ -14934,7 +14936,7 @@ The relative path of the file to map the key to.
 
 May not be an absolute path. May not contain the path element '..'. May not start with the string '..'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#path Job#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#path | Job#path}
 
 ---
 
@@ -14966,7 +14968,7 @@ public readonly items: IResolvable | JobSpecTemplateSpecVolumeProjectedSourcesDo
 
 items block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#items Job#items}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#items | Job#items}
 
 ---
 
@@ -15003,7 +15005,7 @@ Path is the relative path name of the file to be created.
 
 Must not be absolute or contain the '..' path. Must be utf-8 encoded. The first item of the relative path must not start with '..'
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#path Job#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#path | Job#path}
 
 ---
 
@@ -15017,7 +15019,7 @@ public readonly fieldRef: JobSpecTemplateSpecVolumeProjectedSourcesDownwardApiIt
 
 field_ref block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#field_ref Job#field_ref}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#field_ref | Job#field_ref}
 
 ---
 
@@ -15033,7 +15035,7 @@ Mode bits to use on this file, must be a value between 0 and 0777.
 
 If not specified, the volume defaultMode will be used. This might be in conflict with other options that affect the file mode, like fsGroup, and the result can be other mode bits set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#mode Job#mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#mode | Job#mode}
 
 ---
 
@@ -15047,7 +15049,7 @@ public readonly resourceFieldRef: JobSpecTemplateSpecVolumeProjectedSourcesDownw
 
 resource_field_ref block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#resource_field_ref Job#resource_field_ref}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#resource_field_ref | Job#resource_field_ref}
 
 ---
 
@@ -15080,7 +15082,7 @@ public readonly apiVersion: string;
 
 Version of the schema the FieldPath is written in terms of, defaults to 'v1'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#api_version Job#api_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#api_version | Job#api_version}
 
 ---
 
@@ -15094,7 +15096,7 @@ public readonly fieldPath: string;
 
 Path of the field to select in the specified API version.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#field_path Job#field_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#field_path | Job#field_path}
 
 ---
 
@@ -15112,9 +15114,9 @@ const jobSpecTemplateSpecVolumeProjectedSourcesDownwardApiItemsResourceFieldRef:
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-kubernetes.job.JobSpecTemplateSpecVolumeProjectedSourcesDownwardApiItemsResourceFieldRef.property.containerName">containerName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#container_name Job#container_name}. |
+| <code><a href="#@cdktn/provider-kubernetes.job.JobSpecTemplateSpecVolumeProjectedSourcesDownwardApiItemsResourceFieldRef.property.containerName">containerName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#container_name \| Job#container_name}. |
 | <code><a href="#@cdktn/provider-kubernetes.job.JobSpecTemplateSpecVolumeProjectedSourcesDownwardApiItemsResourceFieldRef.property.resource">resource</a></code> | <code>string</code> | Resource to select. |
-| <code><a href="#@cdktn/provider-kubernetes.job.JobSpecTemplateSpecVolumeProjectedSourcesDownwardApiItemsResourceFieldRef.property.divisor">divisor</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#divisor Job#divisor}. |
+| <code><a href="#@cdktn/provider-kubernetes.job.JobSpecTemplateSpecVolumeProjectedSourcesDownwardApiItemsResourceFieldRef.property.divisor">divisor</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#divisor \| Job#divisor}. |
 
 ---
 
@@ -15126,7 +15128,7 @@ public readonly containerName: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#container_name Job#container_name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#container_name | Job#container_name}.
 
 ---
 
@@ -15140,7 +15142,7 @@ public readonly resource: string;
 
 Resource to select.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#resource Job#resource}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#resource | Job#resource}
 
 ---
 
@@ -15152,7 +15154,7 @@ public readonly divisor: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#divisor Job#divisor}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#divisor | Job#divisor}.
 
 ---
 
@@ -15186,7 +15188,7 @@ public readonly items: IResolvable | JobSpecTemplateSpecVolumeProjectedSourcesSe
 
 items block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#items Job#items}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#items | Job#items}
 
 ---
 
@@ -15200,7 +15202,7 @@ public readonly name: string;
 
 Name of the secret in the pod's namespace to use. More info: https://kubernetes.io/docs/concepts/storage/volumes#secrets.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#name Job#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#name | Job#name}
 
 ---
 
@@ -15214,7 +15216,7 @@ public readonly optional: boolean | IResolvable;
 
 Optional: Specify whether the Secret or it's keys must be defined.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#optional Job#optional}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#optional | Job#optional}
 
 ---
 
@@ -15248,7 +15250,7 @@ public readonly key: string;
 
 The key to project.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#key Job#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#key | Job#key}
 
 ---
 
@@ -15264,7 +15266,7 @@ Optional: mode bits to use on this file, must be a value between 0 and 0777.
 
 If not specified, the volume defaultMode will be used. This might be in conflict with other options that affect the file mode, like fsGroup, and the result can be other mode bits set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#mode Job#mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#mode | Job#mode}
 
 ---
 
@@ -15280,7 +15282,7 @@ The relative path of the file to map the key to.
 
 May not be an absolute path. May not contain the path element '..'. May not start with the string '..'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#path Job#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#path | Job#path}
 
 ---
 
@@ -15314,7 +15316,7 @@ public readonly path: string;
 
 Path specifies a relative path to the mount point of the projected volume.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#path Job#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#path | Job#path}
 
 ---
 
@@ -15328,7 +15330,7 @@ public readonly audience: string;
 
 Audience is the intended audience of the token.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#audience Job#audience}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#audience | Job#audience}
 
 ---
 
@@ -15344,7 +15346,7 @@ ExpirationSeconds is the expected duration of validity of the service account to
 
 It defaults to 1 hour and must be at least 10 minutes (600 seconds).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#expiration_seconds Job#expiration_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#expiration_seconds | Job#expiration_seconds}
 
 ---
 
@@ -15380,7 +15382,7 @@ public readonly registry: string;
 
 Registry represents a single or multiple Quobyte Registry services specified as a string as host:port pair (multiple entries are separated with commas) which acts as the central registry for volumes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#registry Job#registry}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#registry | Job#registry}
 
 ---
 
@@ -15394,7 +15396,7 @@ public readonly volume: string;
 
 Volume is a string that references an already created Quobyte volume by name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#volume Job#volume}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#volume | Job#volume}
 
 ---
 
@@ -15408,7 +15410,7 @@ public readonly group: string;
 
 Group to map volume access to Default is no group.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#group Job#group}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#group | Job#group}
 
 ---
 
@@ -15422,7 +15424,7 @@ public readonly readOnly: boolean | IResolvable;
 
 Whether to force the Quobyte volume to be mounted with read-only permissions. Defaults to false.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#read_only Job#read_only}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#read_only | Job#read_only}
 
 ---
 
@@ -15436,7 +15438,7 @@ public readonly user: string;
 
 User to map volume access to Defaults to serivceaccount user.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#user Job#user}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#user | Job#user}
 
 ---
 
@@ -15475,7 +15477,7 @@ public readonly cephMonitors: string[];
 
 A collection of Ceph monitors. More info: https://examples.k8s.io/volumes/rbd/README.md#how-to-use-it.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#ceph_monitors Job#ceph_monitors}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#ceph_monitors | Job#ceph_monitors}
 
 ---
 
@@ -15489,7 +15491,7 @@ public readonly rbdImage: string;
 
 The rados image name. More info: https://examples.k8s.io/volumes/rbd/README.md#how-to-use-it.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#rbd_image Job#rbd_image}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#rbd_image | Job#rbd_image}
 
 ---
 
@@ -15505,7 +15507,7 @@ Filesystem type of the volume that you want to mount.
 
 Tip: Ensure that the filesystem type is supported by the host operating system. Examples: "ext4", "xfs", "ntfs". Implicitly inferred to be "ext4" if unspecified. More info: https://kubernetes.io/docs/concepts/storage/volumes#rbd
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#fs_type Job#fs_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#fs_type | Job#fs_type}
 
 ---
 
@@ -15519,7 +15521,7 @@ public readonly keyring: string;
 
 Keyring is the path to key ring for RBDUser. Default is /etc/ceph/keyring. More info: https://examples.k8s.io/volumes/rbd/README.md#how-to-use-it.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#keyring Job#keyring}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#keyring | Job#keyring}
 
 ---
 
@@ -15533,7 +15535,7 @@ public readonly radosUser: string;
 
 The rados user name. Default is admin. More info: https://examples.k8s.io/volumes/rbd/README.md#how-to-use-it.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#rados_user Job#rados_user}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#rados_user | Job#rados_user}
 
 ---
 
@@ -15547,7 +15549,7 @@ public readonly rbdPool: string;
 
 The rados pool name. Default is rbd. More info: https://examples.k8s.io/volumes/rbd/README.md#how-to-use-it.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#rbd_pool Job#rbd_pool}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#rbd_pool | Job#rbd_pool}
 
 ---
 
@@ -15561,7 +15563,7 @@ public readonly readOnly: boolean | IResolvable;
 
 Whether to force the read-only setting in VolumeMounts. Defaults to false. More info: https://examples.k8s.io/volumes/rbd/README.md#how-to-use-it.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#read_only Job#read_only}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#read_only | Job#read_only}
 
 ---
 
@@ -15575,7 +15577,7 @@ public readonly secretRef: JobSpecTemplateSpecVolumeRbdSecretRef;
 
 secret_ref block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#secret_ref Job#secret_ref}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#secret_ref | Job#secret_ref}
 
 ---
 
@@ -15608,7 +15610,7 @@ public readonly name: string;
 
 Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#name Job#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#name | Job#name}
 
 ---
 
@@ -15622,7 +15624,7 @@ public readonly namespace: string;
 
 Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#namespace Job#namespace}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#namespace | Job#namespace}
 
 ---
 
@@ -15659,7 +15661,7 @@ Optional: mode bits to use on created files by default.
 
 Must be a value between 0 and 0777. Defaults to 0644. Directories within the path are not affected by this setting. This might be in conflict with other options that affect the file mode, like fsGroup, and the result can be other mode bits set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#default_mode Job#default_mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#default_mode | Job#default_mode}
 
 ---
 
@@ -15673,7 +15675,7 @@ public readonly items: IResolvable | JobSpecTemplateSpecVolumeSecretItems[];
 
 items block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#items Job#items}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#items | Job#items}
 
 ---
 
@@ -15687,7 +15689,7 @@ public readonly optional: boolean | IResolvable;
 
 Optional: Specify whether the Secret or its keys must be defined.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#optional Job#optional}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#optional | Job#optional}
 
 ---
 
@@ -15701,7 +15703,7 @@ public readonly secretName: string;
 
 Name of the secret in the pod's namespace to use. More info: https://kubernetes.io/docs/concepts/storage/volumes#secrets.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#secret_name Job#secret_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#secret_name | Job#secret_name}
 
 ---
 
@@ -15735,7 +15737,7 @@ public readonly key: string;
 
 The key to project.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#key Job#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#key | Job#key}
 
 ---
 
@@ -15751,7 +15753,7 @@ Optional: mode bits to use on this file, must be a value between 0 and 0777.
 
 If not specified, the volume defaultMode will be used. This might be in conflict with other options that affect the file mode, like fsGroup, and the result can be other mode bits set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#mode Job#mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#mode | Job#mode}
 
 ---
 
@@ -15767,7 +15769,7 @@ The relative path of the file to map the key to.
 
 May not be an absolute path. May not contain the path element '..'. May not start with the string '..'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#path Job#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#path | Job#path}
 
 ---
 
@@ -15800,7 +15802,7 @@ public readonly volumePath: string;
 
 Path that identifies vSphere volume vmdk.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#volume_path Job#volume_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#volume_path | Job#volume_path}
 
 ---
 
@@ -15816,7 +15818,7 @@ Filesystem type to mount.
 
 Must be a filesystem type supported by the host operating system. Ex. "ext4", "xfs", "ntfs". Implicitly inferred to be "ext4" if unspecified.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#fs_type Job#fs_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#fs_type | Job#fs_type}
 
 ---
 
@@ -15834,9 +15836,9 @@ const jobTimeouts: job.JobTimeouts = { ... }
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-kubernetes.job.JobTimeouts.property.create">create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#create Job#create}. |
-| <code><a href="#@cdktn/provider-kubernetes.job.JobTimeouts.property.delete">delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#delete Job#delete}. |
-| <code><a href="#@cdktn/provider-kubernetes.job.JobTimeouts.property.update">update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#update Job#update}. |
+| <code><a href="#@cdktn/provider-kubernetes.job.JobTimeouts.property.create">create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#create \| Job#create}. |
+| <code><a href="#@cdktn/provider-kubernetes.job.JobTimeouts.property.delete">delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#delete \| Job#delete}. |
+| <code><a href="#@cdktn/provider-kubernetes.job.JobTimeouts.property.update">update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#update \| Job#update}. |
 
 ---
 
@@ -15848,7 +15850,7 @@ public readonly create: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#create Job#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#create | Job#create}.
 
 ---
 
@@ -15860,7 +15862,7 @@ public readonly delete: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#delete Job#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#delete | Job#delete}.
 
 ---
 
@@ -15872,13 +15874,15 @@ public readonly update: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#update Job#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/job#update | Job#update}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### JobMetadataOutputReference <a name="JobMetadataOutputReference" id="@cdktn/provider-kubernetes.job.JobMetadataOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobMetadataOutputReference.Initializer"></a>
 
@@ -16306,6 +16310,8 @@ public readonly internalValue: JobMetadata;
 
 
 ### JobSpecOutputReference <a name="JobSpecOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecOutputReference.Initializer"></a>
 
@@ -16936,6 +16942,8 @@ public readonly internalValue: JobSpec;
 
 ### JobSpecPodFailurePolicyOutputReference <a name="JobSpecPodFailurePolicyOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecPodFailurePolicyOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecPodFailurePolicyOutputReference.Initializer"></a>
 
 ```typescript
@@ -17220,6 +17228,8 @@ public readonly internalValue: JobSpecPodFailurePolicy;
 
 ### JobSpecPodFailurePolicyRuleList <a name="JobSpecPodFailurePolicyRuleList" id="@cdktn/provider-kubernetes.job.JobSpecPodFailurePolicyRuleList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecPodFailurePolicyRuleList.Initializer"></a>
 
 ```typescript
@@ -17379,6 +17389,8 @@ public readonly internalValue: IResolvable | JobSpecPodFailurePolicyRule[];
 
 
 ### JobSpecPodFailurePolicyRuleOnExitCodesOutputReference <a name="JobSpecPodFailurePolicyRuleOnExitCodesOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecPodFailurePolicyRuleOnExitCodesOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecPodFailurePolicyRuleOnExitCodesOutputReference.Initializer"></a>
 
@@ -17709,6 +17721,8 @@ public readonly internalValue: JobSpecPodFailurePolicyRuleOnExitCodes;
 
 ### JobSpecPodFailurePolicyRuleOnPodConditionList <a name="JobSpecPodFailurePolicyRuleOnPodConditionList" id="@cdktn/provider-kubernetes.job.JobSpecPodFailurePolicyRuleOnPodConditionList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecPodFailurePolicyRuleOnPodConditionList.Initializer"></a>
 
 ```typescript
@@ -17868,6 +17882,8 @@ public readonly internalValue: IResolvable | JobSpecPodFailurePolicyRuleOnPodCon
 
 
 ### JobSpecPodFailurePolicyRuleOnPodConditionOutputReference <a name="JobSpecPodFailurePolicyRuleOnPodConditionOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecPodFailurePolicyRuleOnPodConditionOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecPodFailurePolicyRuleOnPodConditionOutputReference.Initializer"></a>
 
@@ -18193,6 +18209,8 @@ public readonly internalValue: IResolvable | JobSpecPodFailurePolicyRuleOnPodCon
 
 
 ### JobSpecPodFailurePolicyRuleOutputReference <a name="JobSpecPodFailurePolicyRuleOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecPodFailurePolicyRuleOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecPodFailurePolicyRuleOutputReference.Initializer"></a>
 
@@ -18574,6 +18592,8 @@ public readonly internalValue: IResolvable | JobSpecPodFailurePolicyRule;
 
 ### JobSpecSelectorMatchExpressionsList <a name="JobSpecSelectorMatchExpressionsList" id="@cdktn/provider-kubernetes.job.JobSpecSelectorMatchExpressionsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecSelectorMatchExpressionsList.Initializer"></a>
 
 ```typescript
@@ -18733,6 +18753,8 @@ public readonly internalValue: IResolvable | JobSpecSelectorMatchExpressions[];
 
 
 ### JobSpecSelectorMatchExpressionsOutputReference <a name="JobSpecSelectorMatchExpressionsOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecSelectorMatchExpressionsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecSelectorMatchExpressionsOutputReference.Initializer"></a>
 
@@ -19088,6 +19110,8 @@ public readonly internalValue: IResolvable | JobSpecSelectorMatchExpressions;
 
 ### JobSpecSelectorOutputReference <a name="JobSpecSelectorOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecSelectorOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecSelectorOutputReference.Initializer"></a>
 
 ```typescript
@@ -19407,6 +19431,8 @@ public readonly internalValue: JobSpecSelector;
 
 
 ### JobSpecTemplateMetadataOutputReference <a name="JobSpecTemplateMetadataOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateMetadataOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateMetadataOutputReference.Initializer"></a>
 
@@ -19806,6 +19832,8 @@ public readonly internalValue: JobSpecTemplateMetadata;
 
 ### JobSpecTemplateOutputReference <a name="JobSpecTemplateOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateOutputReference.Initializer"></a>
 
 ```typescript
@@ -20131,6 +20159,8 @@ public readonly internalValue: JobSpecTemplate;
 
 
 ### JobSpecTemplateSpecAffinityNodeAffinityOutputReference <a name="JobSpecTemplateSpecAffinityNodeAffinityOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecAffinityNodeAffinityOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecAffinityNodeAffinityOutputReference.Initializer"></a>
 
@@ -20465,6 +20495,8 @@ public readonly internalValue: JobSpecTemplateSpecAffinityNodeAffinity;
 
 ### JobSpecTemplateSpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionList <a name="JobSpecTemplateSpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionList" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionList.Initializer"></a>
 
 ```typescript
@@ -20624,6 +20656,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecAffinityNodeAffi
 
 
 ### JobSpecTemplateSpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionOutputReference <a name="JobSpecTemplateSpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionOutputReference.Initializer"></a>
 
@@ -20949,6 +20983,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecAffinityNodeAffi
 
 ### JobSpecTemplateSpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceMatchExpressionsList <a name="JobSpecTemplateSpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceMatchExpressionsList" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceMatchExpressionsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceMatchExpressionsList.Initializer"></a>
 
 ```typescript
@@ -21108,6 +21144,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecAffinityNodeAffi
 
 
 ### JobSpecTemplateSpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceMatchExpressionsOutputReference <a name="JobSpecTemplateSpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceMatchExpressionsOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceMatchExpressionsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceMatchExpressionsOutputReference.Initializer"></a>
 
@@ -21463,6 +21501,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecAffinityNodeAffi
 
 ### JobSpecTemplateSpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceMatchFieldsList <a name="JobSpecTemplateSpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceMatchFieldsList" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceMatchFieldsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceMatchFieldsList.Initializer"></a>
 
 ```typescript
@@ -21622,6 +21662,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecAffinityNodeAffi
 
 
 ### JobSpecTemplateSpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceMatchFieldsOutputReference <a name="JobSpecTemplateSpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceMatchFieldsOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceMatchFieldsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceMatchFieldsOutputReference.Initializer"></a>
 
@@ -21963,6 +22005,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecAffinityNodeAffi
 
 ### JobSpecTemplateSpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceOutputReference <a name="JobSpecTemplateSpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceOutputReference.Initializer"></a>
 
 ```typescript
@@ -22296,6 +22340,8 @@ public readonly internalValue: JobSpecTemplateSpecAffinityNodeAffinityPreferredD
 
 ### JobSpecTemplateSpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermList <a name="JobSpecTemplateSpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermList" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermList.Initializer"></a>
 
 ```typescript
@@ -22456,6 +22502,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecAffinityNodeAffi
 
 ### JobSpecTemplateSpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermMatchExpressionsList <a name="JobSpecTemplateSpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermMatchExpressionsList" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermMatchExpressionsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermMatchExpressionsList.Initializer"></a>
 
 ```typescript
@@ -22615,6 +22663,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecAffinityNodeAffi
 
 
 ### JobSpecTemplateSpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermMatchExpressionsOutputReference <a name="JobSpecTemplateSpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermMatchExpressionsOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermMatchExpressionsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermMatchExpressionsOutputReference.Initializer"></a>
 
@@ -22970,6 +23020,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecAffinityNodeAffi
 
 ### JobSpecTemplateSpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermMatchFieldsList <a name="JobSpecTemplateSpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermMatchFieldsList" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermMatchFieldsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermMatchFieldsList.Initializer"></a>
 
 ```typescript
@@ -23129,6 +23181,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecAffinityNodeAffi
 
 
 ### JobSpecTemplateSpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermMatchFieldsOutputReference <a name="JobSpecTemplateSpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermMatchFieldsOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermMatchFieldsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermMatchFieldsOutputReference.Initializer"></a>
 
@@ -23469,6 +23523,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecAffinityNodeAffi
 
 
 ### JobSpecTemplateSpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermOutputReference <a name="JobSpecTemplateSpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermOutputReference.Initializer"></a>
 
@@ -23821,6 +23877,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecAffinityNodeAffi
 
 ### JobSpecTemplateSpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionOutputReference <a name="JobSpecTemplateSpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionOutputReference.Initializer"></a>
 
 ```typescript
@@ -24111,6 +24169,8 @@ public readonly internalValue: JobSpecTemplateSpecAffinityNodeAffinityRequiredDu
 
 
 ### JobSpecTemplateSpecAffinityOutputReference <a name="JobSpecTemplateSpecAffinityOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecAffinityOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecAffinityOutputReference.Initializer"></a>
 
@@ -24487,6 +24547,8 @@ public readonly internalValue: JobSpecTemplateSpecAffinity;
 
 ### JobSpecTemplateSpecAffinityPodAffinityOutputReference <a name="JobSpecTemplateSpecAffinityPodAffinityOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecAffinityPodAffinityOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecAffinityPodAffinityOutputReference.Initializer"></a>
 
 ```typescript
@@ -24820,6 +24882,8 @@ public readonly internalValue: JobSpecTemplateSpecAffinityPodAffinity;
 
 ### JobSpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionList <a name="JobSpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionList" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionList.Initializer"></a>
 
 ```typescript
@@ -24979,6 +25043,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecAffinityPodAffin
 
 
 ### JobSpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionOutputReference <a name="JobSpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionOutputReference.Initializer"></a>
 
@@ -25304,6 +25370,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecAffinityPodAffin
 
 ### JobSpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorList <a name="JobSpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorList" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorList.Initializer"></a>
 
 ```typescript
@@ -25464,6 +25532,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecAffinityPodAffin
 
 ### JobSpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorMatchExpressionsList <a name="JobSpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorMatchExpressionsList" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorMatchExpressionsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorMatchExpressionsList.Initializer"></a>
 
 ```typescript
@@ -25623,6 +25693,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecAffinityPodAffin
 
 
 ### JobSpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorMatchExpressionsOutputReference <a name="JobSpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorMatchExpressionsOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorMatchExpressionsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorMatchExpressionsOutputReference.Initializer"></a>
 
@@ -25978,6 +26050,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecAffinityPodAffin
 
 ### JobSpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorOutputReference <a name="JobSpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorOutputReference.Initializer"></a>
 
 ```typescript
@@ -26316,6 +26390,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecAffinityPodAffin
 
 ### JobSpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorList <a name="JobSpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorList" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorList.Initializer"></a>
 
 ```typescript
@@ -26476,6 +26552,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecAffinityPodAffin
 
 ### JobSpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorMatchExpressionsList <a name="JobSpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorMatchExpressionsList" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorMatchExpressionsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorMatchExpressionsList.Initializer"></a>
 
 ```typescript
@@ -26635,6 +26713,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecAffinityPodAffin
 
 
 ### JobSpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorMatchExpressionsOutputReference <a name="JobSpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorMatchExpressionsOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorMatchExpressionsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorMatchExpressionsOutputReference.Initializer"></a>
 
@@ -26990,6 +27070,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecAffinityPodAffin
 
 ### JobSpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorOutputReference <a name="JobSpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorOutputReference.Initializer"></a>
 
 ```typescript
@@ -27327,6 +27409,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecAffinityPodAffin
 
 
 ### JobSpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermOutputReference <a name="JobSpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermOutputReference.Initializer"></a>
 
@@ -27712,6 +27796,8 @@ public readonly internalValue: JobSpecTemplateSpecAffinityPodAffinityPreferredDu
 
 ### JobSpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorList <a name="JobSpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorList" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorList.Initializer"></a>
 
 ```typescript
@@ -27872,6 +27958,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecAffinityPodAffin
 
 ### JobSpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorMatchExpressionsList <a name="JobSpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorMatchExpressionsList" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorMatchExpressionsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorMatchExpressionsList.Initializer"></a>
 
 ```typescript
@@ -28031,6 +28119,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecAffinityPodAffin
 
 
 ### JobSpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorMatchExpressionsOutputReference <a name="JobSpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorMatchExpressionsOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorMatchExpressionsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorMatchExpressionsOutputReference.Initializer"></a>
 
@@ -28386,6 +28476,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecAffinityPodAffin
 
 ### JobSpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorOutputReference <a name="JobSpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorOutputReference.Initializer"></a>
 
 ```typescript
@@ -28724,6 +28816,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecAffinityPodAffin
 
 ### JobSpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionList <a name="JobSpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionList" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionList.Initializer"></a>
 
 ```typescript
@@ -28883,6 +28977,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecAffinityPodAffin
 
 
 ### JobSpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorList <a name="JobSpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorList" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorList.Initializer"></a>
 
@@ -29044,6 +29140,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecAffinityPodAffin
 
 ### JobSpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorMatchExpressionsList <a name="JobSpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorMatchExpressionsList" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorMatchExpressionsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorMatchExpressionsList.Initializer"></a>
 
 ```typescript
@@ -29203,6 +29301,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecAffinityPodAffin
 
 
 ### JobSpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorMatchExpressionsOutputReference <a name="JobSpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorMatchExpressionsOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorMatchExpressionsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorMatchExpressionsOutputReference.Initializer"></a>
 
@@ -29558,6 +29658,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecAffinityPodAffin
 
 ### JobSpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorOutputReference <a name="JobSpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorOutputReference.Initializer"></a>
 
 ```typescript
@@ -29895,6 +29997,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecAffinityPodAffin
 
 
 ### JobSpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionOutputReference <a name="JobSpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionOutputReference.Initializer"></a>
 
@@ -30298,6 +30402,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecAffinityPodAffin
 
 ### JobSpecTemplateSpecAffinityPodAntiAffinityOutputReference <a name="JobSpecTemplateSpecAffinityPodAntiAffinityOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecAffinityPodAntiAffinityOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecAffinityPodAntiAffinityOutputReference.Initializer"></a>
 
 ```typescript
@@ -30631,6 +30737,8 @@ public readonly internalValue: JobSpecTemplateSpecAffinityPodAntiAffinity;
 
 ### JobSpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionList <a name="JobSpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionList" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionList.Initializer"></a>
 
 ```typescript
@@ -30790,6 +30898,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecAffinityPodAntiA
 
 
 ### JobSpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionOutputReference <a name="JobSpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionOutputReference.Initializer"></a>
 
@@ -31115,6 +31225,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecAffinityPodAntiA
 
 ### JobSpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorList <a name="JobSpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorList" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorList.Initializer"></a>
 
 ```typescript
@@ -31275,6 +31387,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecAffinityPodAntiA
 
 ### JobSpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorMatchExpressionsList <a name="JobSpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorMatchExpressionsList" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorMatchExpressionsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorMatchExpressionsList.Initializer"></a>
 
 ```typescript
@@ -31434,6 +31548,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecAffinityPodAntiA
 
 
 ### JobSpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorMatchExpressionsOutputReference <a name="JobSpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorMatchExpressionsOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorMatchExpressionsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorMatchExpressionsOutputReference.Initializer"></a>
 
@@ -31789,6 +31905,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecAffinityPodAntiA
 
 ### JobSpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorOutputReference <a name="JobSpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorOutputReference.Initializer"></a>
 
 ```typescript
@@ -32127,6 +32245,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecAffinityPodAntiA
 
 ### JobSpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorList <a name="JobSpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorList" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorList.Initializer"></a>
 
 ```typescript
@@ -32287,6 +32407,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecAffinityPodAntiA
 
 ### JobSpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorMatchExpressionsList <a name="JobSpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorMatchExpressionsList" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorMatchExpressionsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorMatchExpressionsList.Initializer"></a>
 
 ```typescript
@@ -32446,6 +32568,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecAffinityPodAntiA
 
 
 ### JobSpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorMatchExpressionsOutputReference <a name="JobSpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorMatchExpressionsOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorMatchExpressionsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorMatchExpressionsOutputReference.Initializer"></a>
 
@@ -32801,6 +32925,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecAffinityPodAntiA
 
 ### JobSpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorOutputReference <a name="JobSpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorOutputReference.Initializer"></a>
 
 ```typescript
@@ -33138,6 +33264,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecAffinityPodAntiA
 
 
 ### JobSpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermOutputReference <a name="JobSpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermOutputReference.Initializer"></a>
 
@@ -33523,6 +33651,8 @@ public readonly internalValue: JobSpecTemplateSpecAffinityPodAntiAffinityPreferr
 
 ### JobSpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorList <a name="JobSpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorList" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorList.Initializer"></a>
 
 ```typescript
@@ -33683,6 +33813,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecAffinityPodAntiA
 
 ### JobSpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorMatchExpressionsList <a name="JobSpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorMatchExpressionsList" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorMatchExpressionsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorMatchExpressionsList.Initializer"></a>
 
 ```typescript
@@ -33842,6 +33974,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecAffinityPodAntiA
 
 
 ### JobSpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorMatchExpressionsOutputReference <a name="JobSpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorMatchExpressionsOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorMatchExpressionsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorMatchExpressionsOutputReference.Initializer"></a>
 
@@ -34197,6 +34331,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecAffinityPodAntiA
 
 ### JobSpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorOutputReference <a name="JobSpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorOutputReference.Initializer"></a>
 
 ```typescript
@@ -34535,6 +34671,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecAffinityPodAntiA
 
 ### JobSpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionList <a name="JobSpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionList" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionList.Initializer"></a>
 
 ```typescript
@@ -34694,6 +34832,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecAffinityPodAntiA
 
 
 ### JobSpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorList <a name="JobSpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorList" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorList.Initializer"></a>
 
@@ -34855,6 +34995,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecAffinityPodAntiA
 
 ### JobSpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorMatchExpressionsList <a name="JobSpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorMatchExpressionsList" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorMatchExpressionsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorMatchExpressionsList.Initializer"></a>
 
 ```typescript
@@ -35014,6 +35156,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecAffinityPodAntiA
 
 
 ### JobSpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorMatchExpressionsOutputReference <a name="JobSpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorMatchExpressionsOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorMatchExpressionsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorMatchExpressionsOutputReference.Initializer"></a>
 
@@ -35369,6 +35513,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecAffinityPodAntiA
 
 ### JobSpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorOutputReference <a name="JobSpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorOutputReference.Initializer"></a>
 
 ```typescript
@@ -35706,6 +35852,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecAffinityPodAntiA
 
 
 ### JobSpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionOutputReference <a name="JobSpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionOutputReference.Initializer"></a>
 
@@ -36109,6 +36257,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecAffinityPodAntiA
 
 ### JobSpecTemplateSpecContainerEnvFromConfigMapRefOutputReference <a name="JobSpecTemplateSpecContainerEnvFromConfigMapRefOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerEnvFromConfigMapRefOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerEnvFromConfigMapRefOutputReference.Initializer"></a>
 
 ```typescript
@@ -36409,6 +36559,8 @@ public readonly internalValue: JobSpecTemplateSpecContainerEnvFromConfigMapRef;
 
 ### JobSpecTemplateSpecContainerEnvFromList <a name="JobSpecTemplateSpecContainerEnvFromList" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerEnvFromList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerEnvFromList.Initializer"></a>
 
 ```typescript
@@ -36568,6 +36720,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecContainerEnvFrom
 
 
 ### JobSpecTemplateSpecContainerEnvFromOutputReference <a name="JobSpecTemplateSpecContainerEnvFromOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerEnvFromOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerEnvFromOutputReference.Initializer"></a>
 
@@ -36949,6 +37103,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecContainerEnvFrom
 
 ### JobSpecTemplateSpecContainerEnvFromSecretRefOutputReference <a name="JobSpecTemplateSpecContainerEnvFromSecretRefOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerEnvFromSecretRefOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerEnvFromSecretRefOutputReference.Initializer"></a>
 
 ```typescript
@@ -37249,6 +37405,8 @@ public readonly internalValue: JobSpecTemplateSpecContainerEnvFromSecretRef;
 
 ### JobSpecTemplateSpecContainerEnvList <a name="JobSpecTemplateSpecContainerEnvList" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerEnvList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerEnvList.Initializer"></a>
 
 ```typescript
@@ -37408,6 +37566,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecContainerEnv[];
 
 
 ### JobSpecTemplateSpecContainerEnvOutputReference <a name="JobSpecTemplateSpecContainerEnvOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerEnvOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerEnvOutputReference.Initializer"></a>
 
@@ -37769,6 +37929,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecContainerEnv;
 
 ### JobSpecTemplateSpecContainerEnvValueFromConfigMapKeyRefOutputReference <a name="JobSpecTemplateSpecContainerEnvValueFromConfigMapKeyRefOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerEnvValueFromConfigMapKeyRefOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerEnvValueFromConfigMapKeyRefOutputReference.Initializer"></a>
 
 ```typescript
@@ -38105,6 +38267,8 @@ public readonly internalValue: JobSpecTemplateSpecContainerEnvValueFromConfigMap
 
 ### JobSpecTemplateSpecContainerEnvValueFromFieldRefOutputReference <a name="JobSpecTemplateSpecContainerEnvValueFromFieldRefOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerEnvValueFromFieldRefOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerEnvValueFromFieldRefOutputReference.Initializer"></a>
 
 ```typescript
@@ -38411,6 +38575,8 @@ public readonly internalValue: JobSpecTemplateSpecContainerEnvValueFromFieldRef;
 
 
 ### JobSpecTemplateSpecContainerEnvValueFromOutputReference <a name="JobSpecTemplateSpecContainerEnvValueFromOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerEnvValueFromOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerEnvValueFromOutputReference.Initializer"></a>
 
@@ -38829,6 +38995,8 @@ public readonly internalValue: JobSpecTemplateSpecContainerEnvValueFrom;
 
 ### JobSpecTemplateSpecContainerEnvValueFromResourceFieldRefOutputReference <a name="JobSpecTemplateSpecContainerEnvValueFromResourceFieldRefOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerEnvValueFromResourceFieldRefOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerEnvValueFromResourceFieldRefOutputReference.Initializer"></a>
 
 ```typescript
@@ -39157,6 +39325,8 @@ public readonly internalValue: JobSpecTemplateSpecContainerEnvValueFromResourceF
 
 
 ### JobSpecTemplateSpecContainerEnvValueFromSecretKeyRefOutputReference <a name="JobSpecTemplateSpecContainerEnvValueFromSecretKeyRefOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerEnvValueFromSecretKeyRefOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerEnvValueFromSecretKeyRefOutputReference.Initializer"></a>
 
@@ -39494,6 +39664,8 @@ public readonly internalValue: JobSpecTemplateSpecContainerEnvValueFromSecretKey
 
 ### JobSpecTemplateSpecContainerLifecycleOutputReference <a name="JobSpecTemplateSpecContainerLifecycleOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerLifecycleOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerLifecycleOutputReference.Initializer"></a>
 
 ```typescript
@@ -39827,6 +39999,8 @@ public readonly internalValue: JobSpecTemplateSpecContainerLifecycle;
 
 ### JobSpecTemplateSpecContainerLifecyclePostStartExecOutputReference <a name="JobSpecTemplateSpecContainerLifecyclePostStartExecOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerLifecyclePostStartExecOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerLifecyclePostStartExecOutputReference.Initializer"></a>
 
 ```typescript
@@ -40105,6 +40279,8 @@ public readonly internalValue: JobSpecTemplateSpecContainerLifecyclePostStartExe
 
 ### JobSpecTemplateSpecContainerLifecyclePostStartHttpGetHttpHeaderList <a name="JobSpecTemplateSpecContainerLifecyclePostStartHttpGetHttpHeaderList" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerLifecyclePostStartHttpGetHttpHeaderList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerLifecyclePostStartHttpGetHttpHeaderList.Initializer"></a>
 
 ```typescript
@@ -40264,6 +40440,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecContainerLifecyc
 
 
 ### JobSpecTemplateSpecContainerLifecyclePostStartHttpGetHttpHeaderOutputReference <a name="JobSpecTemplateSpecContainerLifecyclePostStartHttpGetHttpHeaderOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerLifecyclePostStartHttpGetHttpHeaderOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerLifecyclePostStartHttpGetHttpHeaderOutputReference.Initializer"></a>
 
@@ -40589,6 +40767,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecContainerLifecyc
 
 
 ### JobSpecTemplateSpecContainerLifecyclePostStartHttpGetOutputReference <a name="JobSpecTemplateSpecContainerLifecyclePostStartHttpGetOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerLifecyclePostStartHttpGetOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerLifecyclePostStartHttpGetOutputReference.Initializer"></a>
 
@@ -40997,6 +41177,8 @@ public readonly internalValue: JobSpecTemplateSpecContainerLifecyclePostStartHtt
 
 ### JobSpecTemplateSpecContainerLifecyclePostStartList <a name="JobSpecTemplateSpecContainerLifecyclePostStartList" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerLifecyclePostStartList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerLifecyclePostStartList.Initializer"></a>
 
 ```typescript
@@ -41156,6 +41338,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecContainerLifecyc
 
 
 ### JobSpecTemplateSpecContainerLifecyclePostStartOutputReference <a name="JobSpecTemplateSpecContainerLifecyclePostStartOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerLifecyclePostStartOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerLifecyclePostStartOutputReference.Initializer"></a>
 
@@ -41550,6 +41734,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecContainerLifecyc
 
 ### JobSpecTemplateSpecContainerLifecyclePostStartTcpSocketList <a name="JobSpecTemplateSpecContainerLifecyclePostStartTcpSocketList" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerLifecyclePostStartTcpSocketList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerLifecyclePostStartTcpSocketList.Initializer"></a>
 
 ```typescript
@@ -41709,6 +41895,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecContainerLifecyc
 
 
 ### JobSpecTemplateSpecContainerLifecyclePostStartTcpSocketOutputReference <a name="JobSpecTemplateSpecContainerLifecyclePostStartTcpSocketOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerLifecyclePostStartTcpSocketOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerLifecyclePostStartTcpSocketOutputReference.Initializer"></a>
 
@@ -41999,6 +42187,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecContainerLifecyc
 
 ### JobSpecTemplateSpecContainerLifecyclePreStopExecOutputReference <a name="JobSpecTemplateSpecContainerLifecyclePreStopExecOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerLifecyclePreStopExecOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerLifecyclePreStopExecOutputReference.Initializer"></a>
 
 ```typescript
@@ -42277,6 +42467,8 @@ public readonly internalValue: JobSpecTemplateSpecContainerLifecyclePreStopExec;
 
 ### JobSpecTemplateSpecContainerLifecyclePreStopHttpGetHttpHeaderList <a name="JobSpecTemplateSpecContainerLifecyclePreStopHttpGetHttpHeaderList" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerLifecyclePreStopHttpGetHttpHeaderList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerLifecyclePreStopHttpGetHttpHeaderList.Initializer"></a>
 
 ```typescript
@@ -42436,6 +42628,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecContainerLifecyc
 
 
 ### JobSpecTemplateSpecContainerLifecyclePreStopHttpGetHttpHeaderOutputReference <a name="JobSpecTemplateSpecContainerLifecyclePreStopHttpGetHttpHeaderOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerLifecyclePreStopHttpGetHttpHeaderOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerLifecyclePreStopHttpGetHttpHeaderOutputReference.Initializer"></a>
 
@@ -42761,6 +42955,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecContainerLifecyc
 
 
 ### JobSpecTemplateSpecContainerLifecyclePreStopHttpGetOutputReference <a name="JobSpecTemplateSpecContainerLifecyclePreStopHttpGetOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerLifecyclePreStopHttpGetOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerLifecyclePreStopHttpGetOutputReference.Initializer"></a>
 
@@ -43169,6 +43365,8 @@ public readonly internalValue: JobSpecTemplateSpecContainerLifecyclePreStopHttpG
 
 ### JobSpecTemplateSpecContainerLifecyclePreStopList <a name="JobSpecTemplateSpecContainerLifecyclePreStopList" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerLifecyclePreStopList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerLifecyclePreStopList.Initializer"></a>
 
 ```typescript
@@ -43328,6 +43526,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecContainerLifecyc
 
 
 ### JobSpecTemplateSpecContainerLifecyclePreStopOutputReference <a name="JobSpecTemplateSpecContainerLifecyclePreStopOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerLifecyclePreStopOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerLifecyclePreStopOutputReference.Initializer"></a>
 
@@ -43722,6 +43922,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecContainerLifecyc
 
 ### JobSpecTemplateSpecContainerLifecyclePreStopTcpSocketList <a name="JobSpecTemplateSpecContainerLifecyclePreStopTcpSocketList" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerLifecyclePreStopTcpSocketList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerLifecyclePreStopTcpSocketList.Initializer"></a>
 
 ```typescript
@@ -43881,6 +44083,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecContainerLifecyc
 
 
 ### JobSpecTemplateSpecContainerLifecyclePreStopTcpSocketOutputReference <a name="JobSpecTemplateSpecContainerLifecyclePreStopTcpSocketOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerLifecyclePreStopTcpSocketOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerLifecyclePreStopTcpSocketOutputReference.Initializer"></a>
 
@@ -44171,6 +44375,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecContainerLifecyc
 
 ### JobSpecTemplateSpecContainerList <a name="JobSpecTemplateSpecContainerList" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerList.Initializer"></a>
 
 ```typescript
@@ -44330,6 +44536,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecContainer[];
 
 
 ### JobSpecTemplateSpecContainerLivenessProbeExecOutputReference <a name="JobSpecTemplateSpecContainerLivenessProbeExecOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerLivenessProbeExecOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerLivenessProbeExecOutputReference.Initializer"></a>
 
@@ -44609,6 +44817,8 @@ public readonly internalValue: JobSpecTemplateSpecContainerLivenessProbeExec;
 
 ### JobSpecTemplateSpecContainerLivenessProbeGrpcList <a name="JobSpecTemplateSpecContainerLivenessProbeGrpcList" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerLivenessProbeGrpcList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerLivenessProbeGrpcList.Initializer"></a>
 
 ```typescript
@@ -44768,6 +44978,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecContainerLivenes
 
 
 ### JobSpecTemplateSpecContainerLivenessProbeGrpcOutputReference <a name="JobSpecTemplateSpecContainerLivenessProbeGrpcOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerLivenessProbeGrpcOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerLivenessProbeGrpcOutputReference.Initializer"></a>
 
@@ -45087,6 +45299,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecContainerLivenes
 
 ### JobSpecTemplateSpecContainerLivenessProbeHttpGetHttpHeaderList <a name="JobSpecTemplateSpecContainerLivenessProbeHttpGetHttpHeaderList" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerLivenessProbeHttpGetHttpHeaderList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerLivenessProbeHttpGetHttpHeaderList.Initializer"></a>
 
 ```typescript
@@ -45246,6 +45460,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecContainerLivenes
 
 
 ### JobSpecTemplateSpecContainerLivenessProbeHttpGetHttpHeaderOutputReference <a name="JobSpecTemplateSpecContainerLivenessProbeHttpGetHttpHeaderOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerLivenessProbeHttpGetHttpHeaderOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerLivenessProbeHttpGetHttpHeaderOutputReference.Initializer"></a>
 
@@ -45571,6 +45787,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecContainerLivenes
 
 
 ### JobSpecTemplateSpecContainerLivenessProbeHttpGetOutputReference <a name="JobSpecTemplateSpecContainerLivenessProbeHttpGetOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerLivenessProbeHttpGetOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerLivenessProbeHttpGetOutputReference.Initializer"></a>
 
@@ -45978,6 +46196,8 @@ public readonly internalValue: JobSpecTemplateSpecContainerLivenessProbeHttpGet;
 
 
 ### JobSpecTemplateSpecContainerLivenessProbeOutputReference <a name="JobSpecTemplateSpecContainerLivenessProbeOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerLivenessProbeOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerLivenessProbeOutputReference.Initializer"></a>
 
@@ -46541,6 +46761,8 @@ public readonly internalValue: JobSpecTemplateSpecContainerLivenessProbe;
 
 ### JobSpecTemplateSpecContainerLivenessProbeTcpSocketList <a name="JobSpecTemplateSpecContainerLivenessProbeTcpSocketList" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerLivenessProbeTcpSocketList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerLivenessProbeTcpSocketList.Initializer"></a>
 
 ```typescript
@@ -46700,6 +46922,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecContainerLivenes
 
 
 ### JobSpecTemplateSpecContainerLivenessProbeTcpSocketOutputReference <a name="JobSpecTemplateSpecContainerLivenessProbeTcpSocketOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerLivenessProbeTcpSocketOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerLivenessProbeTcpSocketOutputReference.Initializer"></a>
 
@@ -46989,6 +47213,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecContainerLivenes
 
 
 ### JobSpecTemplateSpecContainerOutputReference <a name="JobSpecTemplateSpecContainerOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerOutputReference.Initializer"></a>
 
@@ -48060,6 +48286,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecContainer;
 
 ### JobSpecTemplateSpecContainerPortList <a name="JobSpecTemplateSpecContainerPortList" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerPortList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerPortList.Initializer"></a>
 
 ```typescript
@@ -48219,6 +48447,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecContainerPort[];
 
 
 ### JobSpecTemplateSpecContainerPortOutputReference <a name="JobSpecTemplateSpecContainerPortOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerPortOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerPortOutputReference.Initializer"></a>
 
@@ -48625,6 +48855,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecContainerPort;
 
 ### JobSpecTemplateSpecContainerReadinessProbeExecOutputReference <a name="JobSpecTemplateSpecContainerReadinessProbeExecOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerReadinessProbeExecOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerReadinessProbeExecOutputReference.Initializer"></a>
 
 ```typescript
@@ -48903,6 +49135,8 @@ public readonly internalValue: JobSpecTemplateSpecContainerReadinessProbeExec;
 
 ### JobSpecTemplateSpecContainerReadinessProbeGrpcList <a name="JobSpecTemplateSpecContainerReadinessProbeGrpcList" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerReadinessProbeGrpcList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerReadinessProbeGrpcList.Initializer"></a>
 
 ```typescript
@@ -49062,6 +49296,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecContainerReadine
 
 
 ### JobSpecTemplateSpecContainerReadinessProbeGrpcOutputReference <a name="JobSpecTemplateSpecContainerReadinessProbeGrpcOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerReadinessProbeGrpcOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerReadinessProbeGrpcOutputReference.Initializer"></a>
 
@@ -49381,6 +49617,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecContainerReadine
 
 ### JobSpecTemplateSpecContainerReadinessProbeHttpGetHttpHeaderList <a name="JobSpecTemplateSpecContainerReadinessProbeHttpGetHttpHeaderList" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerReadinessProbeHttpGetHttpHeaderList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerReadinessProbeHttpGetHttpHeaderList.Initializer"></a>
 
 ```typescript
@@ -49540,6 +49778,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecContainerReadine
 
 
 ### JobSpecTemplateSpecContainerReadinessProbeHttpGetHttpHeaderOutputReference <a name="JobSpecTemplateSpecContainerReadinessProbeHttpGetHttpHeaderOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerReadinessProbeHttpGetHttpHeaderOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerReadinessProbeHttpGetHttpHeaderOutputReference.Initializer"></a>
 
@@ -49865,6 +50105,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecContainerReadine
 
 
 ### JobSpecTemplateSpecContainerReadinessProbeHttpGetOutputReference <a name="JobSpecTemplateSpecContainerReadinessProbeHttpGetOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerReadinessProbeHttpGetOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerReadinessProbeHttpGetOutputReference.Initializer"></a>
 
@@ -50272,6 +50514,8 @@ public readonly internalValue: JobSpecTemplateSpecContainerReadinessProbeHttpGet
 
 
 ### JobSpecTemplateSpecContainerReadinessProbeOutputReference <a name="JobSpecTemplateSpecContainerReadinessProbeOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerReadinessProbeOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerReadinessProbeOutputReference.Initializer"></a>
 
@@ -50835,6 +51079,8 @@ public readonly internalValue: JobSpecTemplateSpecContainerReadinessProbe;
 
 ### JobSpecTemplateSpecContainerReadinessProbeTcpSocketList <a name="JobSpecTemplateSpecContainerReadinessProbeTcpSocketList" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerReadinessProbeTcpSocketList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerReadinessProbeTcpSocketList.Initializer"></a>
 
 ```typescript
@@ -50994,6 +51240,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecContainerReadine
 
 
 ### JobSpecTemplateSpecContainerReadinessProbeTcpSocketOutputReference <a name="JobSpecTemplateSpecContainerReadinessProbeTcpSocketOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerReadinessProbeTcpSocketOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerReadinessProbeTcpSocketOutputReference.Initializer"></a>
 
@@ -51283,6 +51531,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecContainerReadine
 
 
 ### JobSpecTemplateSpecContainerResourcesOutputReference <a name="JobSpecTemplateSpecContainerResourcesOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerResourcesOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerResourcesOutputReference.Initializer"></a>
 
@@ -51591,6 +51841,8 @@ public readonly internalValue: JobSpecTemplateSpecContainerResources;
 
 ### JobSpecTemplateSpecContainerSecurityContextCapabilitiesOutputReference <a name="JobSpecTemplateSpecContainerSecurityContextCapabilitiesOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerSecurityContextCapabilitiesOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerSecurityContextCapabilitiesOutputReference.Initializer"></a>
 
 ```typescript
@@ -51897,6 +52149,8 @@ public readonly internalValue: JobSpecTemplateSpecContainerSecurityContextCapabi
 
 
 ### JobSpecTemplateSpecContainerSecurityContextOutputReference <a name="JobSpecTemplateSpecContainerSecurityContextOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerSecurityContextOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerSecurityContextOutputReference.Initializer"></a>
 
@@ -52447,6 +52701,8 @@ public readonly internalValue: JobSpecTemplateSpecContainerSecurityContext;
 
 ### JobSpecTemplateSpecContainerSecurityContextSeccompProfileOutputReference <a name="JobSpecTemplateSpecContainerSecurityContextSeccompProfileOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerSecurityContextSeccompProfileOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerSecurityContextSeccompProfileOutputReference.Initializer"></a>
 
 ```typescript
@@ -52753,6 +53009,8 @@ public readonly internalValue: JobSpecTemplateSpecContainerSecurityContextSeccom
 
 
 ### JobSpecTemplateSpecContainerSecurityContextSeLinuxOptionsOutputReference <a name="JobSpecTemplateSpecContainerSecurityContextSeLinuxOptionsOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerSecurityContextSeLinuxOptionsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerSecurityContextSeLinuxOptionsOutputReference.Initializer"></a>
 
@@ -53119,6 +53377,8 @@ public readonly internalValue: JobSpecTemplateSpecContainerSecurityContextSeLinu
 
 ### JobSpecTemplateSpecContainerStartupProbeExecOutputReference <a name="JobSpecTemplateSpecContainerStartupProbeExecOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerStartupProbeExecOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerStartupProbeExecOutputReference.Initializer"></a>
 
 ```typescript
@@ -53397,6 +53657,8 @@ public readonly internalValue: JobSpecTemplateSpecContainerStartupProbeExec;
 
 ### JobSpecTemplateSpecContainerStartupProbeGrpcList <a name="JobSpecTemplateSpecContainerStartupProbeGrpcList" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerStartupProbeGrpcList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerStartupProbeGrpcList.Initializer"></a>
 
 ```typescript
@@ -53556,6 +53818,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecContainerStartup
 
 
 ### JobSpecTemplateSpecContainerStartupProbeGrpcOutputReference <a name="JobSpecTemplateSpecContainerStartupProbeGrpcOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerStartupProbeGrpcOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerStartupProbeGrpcOutputReference.Initializer"></a>
 
@@ -53875,6 +54139,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecContainerStartup
 
 ### JobSpecTemplateSpecContainerStartupProbeHttpGetHttpHeaderList <a name="JobSpecTemplateSpecContainerStartupProbeHttpGetHttpHeaderList" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerStartupProbeHttpGetHttpHeaderList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerStartupProbeHttpGetHttpHeaderList.Initializer"></a>
 
 ```typescript
@@ -54034,6 +54300,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecContainerStartup
 
 
 ### JobSpecTemplateSpecContainerStartupProbeHttpGetHttpHeaderOutputReference <a name="JobSpecTemplateSpecContainerStartupProbeHttpGetHttpHeaderOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerStartupProbeHttpGetHttpHeaderOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerStartupProbeHttpGetHttpHeaderOutputReference.Initializer"></a>
 
@@ -54359,6 +54627,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecContainerStartup
 
 
 ### JobSpecTemplateSpecContainerStartupProbeHttpGetOutputReference <a name="JobSpecTemplateSpecContainerStartupProbeHttpGetOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerStartupProbeHttpGetOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerStartupProbeHttpGetOutputReference.Initializer"></a>
 
@@ -54766,6 +55036,8 @@ public readonly internalValue: JobSpecTemplateSpecContainerStartupProbeHttpGet;
 
 
 ### JobSpecTemplateSpecContainerStartupProbeOutputReference <a name="JobSpecTemplateSpecContainerStartupProbeOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerStartupProbeOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerStartupProbeOutputReference.Initializer"></a>
 
@@ -55329,6 +55601,8 @@ public readonly internalValue: JobSpecTemplateSpecContainerStartupProbe;
 
 ### JobSpecTemplateSpecContainerStartupProbeTcpSocketList <a name="JobSpecTemplateSpecContainerStartupProbeTcpSocketList" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerStartupProbeTcpSocketList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerStartupProbeTcpSocketList.Initializer"></a>
 
 ```typescript
@@ -55488,6 +55762,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecContainerStartup
 
 
 ### JobSpecTemplateSpecContainerStartupProbeTcpSocketOutputReference <a name="JobSpecTemplateSpecContainerStartupProbeTcpSocketOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerStartupProbeTcpSocketOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerStartupProbeTcpSocketOutputReference.Initializer"></a>
 
@@ -55778,6 +56054,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecContainerStartup
 
 ### JobSpecTemplateSpecContainerVolumeDeviceList <a name="JobSpecTemplateSpecContainerVolumeDeviceList" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerVolumeDeviceList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerVolumeDeviceList.Initializer"></a>
 
 ```typescript
@@ -55937,6 +56215,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecContainerVolumeD
 
 
 ### JobSpecTemplateSpecContainerVolumeDeviceOutputReference <a name="JobSpecTemplateSpecContainerVolumeDeviceOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerVolumeDeviceOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerVolumeDeviceOutputReference.Initializer"></a>
 
@@ -56249,6 +56529,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecContainerVolumeD
 
 ### JobSpecTemplateSpecContainerVolumeMountList <a name="JobSpecTemplateSpecContainerVolumeMountList" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerVolumeMountList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerVolumeMountList.Initializer"></a>
 
 ```typescript
@@ -56408,6 +56690,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecContainerVolumeM
 
 
 ### JobSpecTemplateSpecContainerVolumeMountOutputReference <a name="JobSpecTemplateSpecContainerVolumeMountOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerVolumeMountOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecContainerVolumeMountOutputReference.Initializer"></a>
 
@@ -56836,6 +57120,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecContainerVolumeM
 
 ### JobSpecTemplateSpecDnsConfigOptionList <a name="JobSpecTemplateSpecDnsConfigOptionList" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecDnsConfigOptionList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecDnsConfigOptionList.Initializer"></a>
 
 ```typescript
@@ -56995,6 +57281,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecDnsConfigOption[
 
 
 ### JobSpecTemplateSpecDnsConfigOptionOutputReference <a name="JobSpecTemplateSpecDnsConfigOptionOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecDnsConfigOptionOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecDnsConfigOptionOutputReference.Initializer"></a>
 
@@ -57313,6 +57601,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecDnsConfigOption;
 
 
 ### JobSpecTemplateSpecDnsConfigOutputReference <a name="JobSpecTemplateSpecDnsConfigOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecDnsConfigOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecDnsConfigOutputReference.Initializer"></a>
 
@@ -57663,6 +57953,8 @@ public readonly internalValue: JobSpecTemplateSpecDnsConfig;
 
 ### JobSpecTemplateSpecHostAliasesList <a name="JobSpecTemplateSpecHostAliasesList" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecHostAliasesList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecHostAliasesList.Initializer"></a>
 
 ```typescript
@@ -57822,6 +58114,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecHostAliases[];
 
 
 ### JobSpecTemplateSpecHostAliasesOutputReference <a name="JobSpecTemplateSpecHostAliasesOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecHostAliasesOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecHostAliasesOutputReference.Initializer"></a>
 
@@ -58134,6 +58428,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecHostAliases;
 
 ### JobSpecTemplateSpecImagePullSecretsList <a name="JobSpecTemplateSpecImagePullSecretsList" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecImagePullSecretsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecImagePullSecretsList.Initializer"></a>
 
 ```typescript
@@ -58293,6 +58589,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecImagePullSecrets
 
 
 ### JobSpecTemplateSpecImagePullSecretsOutputReference <a name="JobSpecTemplateSpecImagePullSecretsOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecImagePullSecretsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecImagePullSecretsOutputReference.Initializer"></a>
 
@@ -58582,6 +58880,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecImagePullSecrets
 
 
 ### JobSpecTemplateSpecInitContainerEnvFromConfigMapRefOutputReference <a name="JobSpecTemplateSpecInitContainerEnvFromConfigMapRefOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerEnvFromConfigMapRefOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerEnvFromConfigMapRefOutputReference.Initializer"></a>
 
@@ -58883,6 +59183,8 @@ public readonly internalValue: JobSpecTemplateSpecInitContainerEnvFromConfigMapR
 
 ### JobSpecTemplateSpecInitContainerEnvFromList <a name="JobSpecTemplateSpecInitContainerEnvFromList" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerEnvFromList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerEnvFromList.Initializer"></a>
 
 ```typescript
@@ -59042,6 +59344,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecInitContainerEnv
 
 
 ### JobSpecTemplateSpecInitContainerEnvFromOutputReference <a name="JobSpecTemplateSpecInitContainerEnvFromOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerEnvFromOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerEnvFromOutputReference.Initializer"></a>
 
@@ -59423,6 +59727,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecInitContainerEnv
 
 ### JobSpecTemplateSpecInitContainerEnvFromSecretRefOutputReference <a name="JobSpecTemplateSpecInitContainerEnvFromSecretRefOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerEnvFromSecretRefOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerEnvFromSecretRefOutputReference.Initializer"></a>
 
 ```typescript
@@ -59723,6 +60029,8 @@ public readonly internalValue: JobSpecTemplateSpecInitContainerEnvFromSecretRef;
 
 ### JobSpecTemplateSpecInitContainerEnvList <a name="JobSpecTemplateSpecInitContainerEnvList" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerEnvList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerEnvList.Initializer"></a>
 
 ```typescript
@@ -59882,6 +60190,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecInitContainerEnv
 
 
 ### JobSpecTemplateSpecInitContainerEnvOutputReference <a name="JobSpecTemplateSpecInitContainerEnvOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerEnvOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerEnvOutputReference.Initializer"></a>
 
@@ -60243,6 +60553,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecInitContainerEnv
 
 ### JobSpecTemplateSpecInitContainerEnvValueFromConfigMapKeyRefOutputReference <a name="JobSpecTemplateSpecInitContainerEnvValueFromConfigMapKeyRefOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerEnvValueFromConfigMapKeyRefOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerEnvValueFromConfigMapKeyRefOutputReference.Initializer"></a>
 
 ```typescript
@@ -60579,6 +60891,8 @@ public readonly internalValue: JobSpecTemplateSpecInitContainerEnvValueFromConfi
 
 ### JobSpecTemplateSpecInitContainerEnvValueFromFieldRefOutputReference <a name="JobSpecTemplateSpecInitContainerEnvValueFromFieldRefOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerEnvValueFromFieldRefOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerEnvValueFromFieldRefOutputReference.Initializer"></a>
 
 ```typescript
@@ -60885,6 +61199,8 @@ public readonly internalValue: JobSpecTemplateSpecInitContainerEnvValueFromField
 
 
 ### JobSpecTemplateSpecInitContainerEnvValueFromOutputReference <a name="JobSpecTemplateSpecInitContainerEnvValueFromOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerEnvValueFromOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerEnvValueFromOutputReference.Initializer"></a>
 
@@ -61303,6 +61619,8 @@ public readonly internalValue: JobSpecTemplateSpecInitContainerEnvValueFrom;
 
 ### JobSpecTemplateSpecInitContainerEnvValueFromResourceFieldRefOutputReference <a name="JobSpecTemplateSpecInitContainerEnvValueFromResourceFieldRefOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerEnvValueFromResourceFieldRefOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerEnvValueFromResourceFieldRefOutputReference.Initializer"></a>
 
 ```typescript
@@ -61631,6 +61949,8 @@ public readonly internalValue: JobSpecTemplateSpecInitContainerEnvValueFromResou
 
 
 ### JobSpecTemplateSpecInitContainerEnvValueFromSecretKeyRefOutputReference <a name="JobSpecTemplateSpecInitContainerEnvValueFromSecretKeyRefOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerEnvValueFromSecretKeyRefOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerEnvValueFromSecretKeyRefOutputReference.Initializer"></a>
 
@@ -61968,6 +62288,8 @@ public readonly internalValue: JobSpecTemplateSpecInitContainerEnvValueFromSecre
 
 ### JobSpecTemplateSpecInitContainerLifecycleOutputReference <a name="JobSpecTemplateSpecInitContainerLifecycleOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerLifecycleOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerLifecycleOutputReference.Initializer"></a>
 
 ```typescript
@@ -62301,6 +62623,8 @@ public readonly internalValue: JobSpecTemplateSpecInitContainerLifecycle;
 
 ### JobSpecTemplateSpecInitContainerLifecyclePostStartExecOutputReference <a name="JobSpecTemplateSpecInitContainerLifecyclePostStartExecOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerLifecyclePostStartExecOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerLifecyclePostStartExecOutputReference.Initializer"></a>
 
 ```typescript
@@ -62579,6 +62903,8 @@ public readonly internalValue: JobSpecTemplateSpecInitContainerLifecyclePostStar
 
 ### JobSpecTemplateSpecInitContainerLifecyclePostStartHttpGetHttpHeaderList <a name="JobSpecTemplateSpecInitContainerLifecyclePostStartHttpGetHttpHeaderList" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerLifecyclePostStartHttpGetHttpHeaderList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerLifecyclePostStartHttpGetHttpHeaderList.Initializer"></a>
 
 ```typescript
@@ -62738,6 +63064,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecInitContainerLif
 
 
 ### JobSpecTemplateSpecInitContainerLifecyclePostStartHttpGetHttpHeaderOutputReference <a name="JobSpecTemplateSpecInitContainerLifecyclePostStartHttpGetHttpHeaderOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerLifecyclePostStartHttpGetHttpHeaderOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerLifecyclePostStartHttpGetHttpHeaderOutputReference.Initializer"></a>
 
@@ -63063,6 +63391,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecInitContainerLif
 
 
 ### JobSpecTemplateSpecInitContainerLifecyclePostStartHttpGetOutputReference <a name="JobSpecTemplateSpecInitContainerLifecyclePostStartHttpGetOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerLifecyclePostStartHttpGetOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerLifecyclePostStartHttpGetOutputReference.Initializer"></a>
 
@@ -63471,6 +63801,8 @@ public readonly internalValue: JobSpecTemplateSpecInitContainerLifecyclePostStar
 
 ### JobSpecTemplateSpecInitContainerLifecyclePostStartList <a name="JobSpecTemplateSpecInitContainerLifecyclePostStartList" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerLifecyclePostStartList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerLifecyclePostStartList.Initializer"></a>
 
 ```typescript
@@ -63630,6 +63962,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecInitContainerLif
 
 
 ### JobSpecTemplateSpecInitContainerLifecyclePostStartOutputReference <a name="JobSpecTemplateSpecInitContainerLifecyclePostStartOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerLifecyclePostStartOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerLifecyclePostStartOutputReference.Initializer"></a>
 
@@ -64024,6 +64358,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecInitContainerLif
 
 ### JobSpecTemplateSpecInitContainerLifecyclePostStartTcpSocketList <a name="JobSpecTemplateSpecInitContainerLifecyclePostStartTcpSocketList" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerLifecyclePostStartTcpSocketList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerLifecyclePostStartTcpSocketList.Initializer"></a>
 
 ```typescript
@@ -64183,6 +64519,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecInitContainerLif
 
 
 ### JobSpecTemplateSpecInitContainerLifecyclePostStartTcpSocketOutputReference <a name="JobSpecTemplateSpecInitContainerLifecyclePostStartTcpSocketOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerLifecyclePostStartTcpSocketOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerLifecyclePostStartTcpSocketOutputReference.Initializer"></a>
 
@@ -64473,6 +64811,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecInitContainerLif
 
 ### JobSpecTemplateSpecInitContainerLifecyclePreStopExecOutputReference <a name="JobSpecTemplateSpecInitContainerLifecyclePreStopExecOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerLifecyclePreStopExecOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerLifecyclePreStopExecOutputReference.Initializer"></a>
 
 ```typescript
@@ -64751,6 +65091,8 @@ public readonly internalValue: JobSpecTemplateSpecInitContainerLifecyclePreStopE
 
 ### JobSpecTemplateSpecInitContainerLifecyclePreStopHttpGetHttpHeaderList <a name="JobSpecTemplateSpecInitContainerLifecyclePreStopHttpGetHttpHeaderList" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerLifecyclePreStopHttpGetHttpHeaderList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerLifecyclePreStopHttpGetHttpHeaderList.Initializer"></a>
 
 ```typescript
@@ -64910,6 +65252,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecInitContainerLif
 
 
 ### JobSpecTemplateSpecInitContainerLifecyclePreStopHttpGetHttpHeaderOutputReference <a name="JobSpecTemplateSpecInitContainerLifecyclePreStopHttpGetHttpHeaderOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerLifecyclePreStopHttpGetHttpHeaderOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerLifecyclePreStopHttpGetHttpHeaderOutputReference.Initializer"></a>
 
@@ -65235,6 +65579,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecInitContainerLif
 
 
 ### JobSpecTemplateSpecInitContainerLifecyclePreStopHttpGetOutputReference <a name="JobSpecTemplateSpecInitContainerLifecyclePreStopHttpGetOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerLifecyclePreStopHttpGetOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerLifecyclePreStopHttpGetOutputReference.Initializer"></a>
 
@@ -65643,6 +65989,8 @@ public readonly internalValue: JobSpecTemplateSpecInitContainerLifecyclePreStopH
 
 ### JobSpecTemplateSpecInitContainerLifecyclePreStopList <a name="JobSpecTemplateSpecInitContainerLifecyclePreStopList" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerLifecyclePreStopList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerLifecyclePreStopList.Initializer"></a>
 
 ```typescript
@@ -65802,6 +66150,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecInitContainerLif
 
 
 ### JobSpecTemplateSpecInitContainerLifecyclePreStopOutputReference <a name="JobSpecTemplateSpecInitContainerLifecyclePreStopOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerLifecyclePreStopOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerLifecyclePreStopOutputReference.Initializer"></a>
 
@@ -66196,6 +66546,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecInitContainerLif
 
 ### JobSpecTemplateSpecInitContainerLifecyclePreStopTcpSocketList <a name="JobSpecTemplateSpecInitContainerLifecyclePreStopTcpSocketList" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerLifecyclePreStopTcpSocketList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerLifecyclePreStopTcpSocketList.Initializer"></a>
 
 ```typescript
@@ -66355,6 +66707,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecInitContainerLif
 
 
 ### JobSpecTemplateSpecInitContainerLifecyclePreStopTcpSocketOutputReference <a name="JobSpecTemplateSpecInitContainerLifecyclePreStopTcpSocketOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerLifecyclePreStopTcpSocketOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerLifecyclePreStopTcpSocketOutputReference.Initializer"></a>
 
@@ -66645,6 +66999,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecInitContainerLif
 
 ### JobSpecTemplateSpecInitContainerList <a name="JobSpecTemplateSpecInitContainerList" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerList.Initializer"></a>
 
 ```typescript
@@ -66804,6 +67160,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecInitContainer[];
 
 
 ### JobSpecTemplateSpecInitContainerLivenessProbeExecOutputReference <a name="JobSpecTemplateSpecInitContainerLivenessProbeExecOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerLivenessProbeExecOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerLivenessProbeExecOutputReference.Initializer"></a>
 
@@ -67083,6 +67441,8 @@ public readonly internalValue: JobSpecTemplateSpecInitContainerLivenessProbeExec
 
 ### JobSpecTemplateSpecInitContainerLivenessProbeGrpcList <a name="JobSpecTemplateSpecInitContainerLivenessProbeGrpcList" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerLivenessProbeGrpcList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerLivenessProbeGrpcList.Initializer"></a>
 
 ```typescript
@@ -67242,6 +67602,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecInitContainerLiv
 
 
 ### JobSpecTemplateSpecInitContainerLivenessProbeGrpcOutputReference <a name="JobSpecTemplateSpecInitContainerLivenessProbeGrpcOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerLivenessProbeGrpcOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerLivenessProbeGrpcOutputReference.Initializer"></a>
 
@@ -67561,6 +67923,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecInitContainerLiv
 
 ### JobSpecTemplateSpecInitContainerLivenessProbeHttpGetHttpHeaderList <a name="JobSpecTemplateSpecInitContainerLivenessProbeHttpGetHttpHeaderList" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerLivenessProbeHttpGetHttpHeaderList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerLivenessProbeHttpGetHttpHeaderList.Initializer"></a>
 
 ```typescript
@@ -67720,6 +68084,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecInitContainerLiv
 
 
 ### JobSpecTemplateSpecInitContainerLivenessProbeHttpGetHttpHeaderOutputReference <a name="JobSpecTemplateSpecInitContainerLivenessProbeHttpGetHttpHeaderOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerLivenessProbeHttpGetHttpHeaderOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerLivenessProbeHttpGetHttpHeaderOutputReference.Initializer"></a>
 
@@ -68045,6 +68411,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecInitContainerLiv
 
 
 ### JobSpecTemplateSpecInitContainerLivenessProbeHttpGetOutputReference <a name="JobSpecTemplateSpecInitContainerLivenessProbeHttpGetOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerLivenessProbeHttpGetOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerLivenessProbeHttpGetOutputReference.Initializer"></a>
 
@@ -68452,6 +68820,8 @@ public readonly internalValue: JobSpecTemplateSpecInitContainerLivenessProbeHttp
 
 
 ### JobSpecTemplateSpecInitContainerLivenessProbeOutputReference <a name="JobSpecTemplateSpecInitContainerLivenessProbeOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerLivenessProbeOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerLivenessProbeOutputReference.Initializer"></a>
 
@@ -69015,6 +69385,8 @@ public readonly internalValue: JobSpecTemplateSpecInitContainerLivenessProbe;
 
 ### JobSpecTemplateSpecInitContainerLivenessProbeTcpSocketList <a name="JobSpecTemplateSpecInitContainerLivenessProbeTcpSocketList" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerLivenessProbeTcpSocketList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerLivenessProbeTcpSocketList.Initializer"></a>
 
 ```typescript
@@ -69174,6 +69546,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecInitContainerLiv
 
 
 ### JobSpecTemplateSpecInitContainerLivenessProbeTcpSocketOutputReference <a name="JobSpecTemplateSpecInitContainerLivenessProbeTcpSocketOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerLivenessProbeTcpSocketOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerLivenessProbeTcpSocketOutputReference.Initializer"></a>
 
@@ -69463,6 +69837,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecInitContainerLiv
 
 
 ### JobSpecTemplateSpecInitContainerOutputReference <a name="JobSpecTemplateSpecInitContainerOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerOutputReference.Initializer"></a>
 
@@ -70534,6 +70910,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecInitContainer;
 
 ### JobSpecTemplateSpecInitContainerPortList <a name="JobSpecTemplateSpecInitContainerPortList" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerPortList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerPortList.Initializer"></a>
 
 ```typescript
@@ -70693,6 +71071,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecInitContainerPor
 
 
 ### JobSpecTemplateSpecInitContainerPortOutputReference <a name="JobSpecTemplateSpecInitContainerPortOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerPortOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerPortOutputReference.Initializer"></a>
 
@@ -71099,6 +71479,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecInitContainerPor
 
 ### JobSpecTemplateSpecInitContainerReadinessProbeExecOutputReference <a name="JobSpecTemplateSpecInitContainerReadinessProbeExecOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerReadinessProbeExecOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerReadinessProbeExecOutputReference.Initializer"></a>
 
 ```typescript
@@ -71377,6 +71759,8 @@ public readonly internalValue: JobSpecTemplateSpecInitContainerReadinessProbeExe
 
 ### JobSpecTemplateSpecInitContainerReadinessProbeGrpcList <a name="JobSpecTemplateSpecInitContainerReadinessProbeGrpcList" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerReadinessProbeGrpcList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerReadinessProbeGrpcList.Initializer"></a>
 
 ```typescript
@@ -71536,6 +71920,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecInitContainerRea
 
 
 ### JobSpecTemplateSpecInitContainerReadinessProbeGrpcOutputReference <a name="JobSpecTemplateSpecInitContainerReadinessProbeGrpcOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerReadinessProbeGrpcOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerReadinessProbeGrpcOutputReference.Initializer"></a>
 
@@ -71855,6 +72241,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecInitContainerRea
 
 ### JobSpecTemplateSpecInitContainerReadinessProbeHttpGetHttpHeaderList <a name="JobSpecTemplateSpecInitContainerReadinessProbeHttpGetHttpHeaderList" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerReadinessProbeHttpGetHttpHeaderList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerReadinessProbeHttpGetHttpHeaderList.Initializer"></a>
 
 ```typescript
@@ -72014,6 +72402,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecInitContainerRea
 
 
 ### JobSpecTemplateSpecInitContainerReadinessProbeHttpGetHttpHeaderOutputReference <a name="JobSpecTemplateSpecInitContainerReadinessProbeHttpGetHttpHeaderOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerReadinessProbeHttpGetHttpHeaderOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerReadinessProbeHttpGetHttpHeaderOutputReference.Initializer"></a>
 
@@ -72339,6 +72729,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecInitContainerRea
 
 
 ### JobSpecTemplateSpecInitContainerReadinessProbeHttpGetOutputReference <a name="JobSpecTemplateSpecInitContainerReadinessProbeHttpGetOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerReadinessProbeHttpGetOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerReadinessProbeHttpGetOutputReference.Initializer"></a>
 
@@ -72746,6 +73138,8 @@ public readonly internalValue: JobSpecTemplateSpecInitContainerReadinessProbeHtt
 
 
 ### JobSpecTemplateSpecInitContainerReadinessProbeOutputReference <a name="JobSpecTemplateSpecInitContainerReadinessProbeOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerReadinessProbeOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerReadinessProbeOutputReference.Initializer"></a>
 
@@ -73309,6 +73703,8 @@ public readonly internalValue: JobSpecTemplateSpecInitContainerReadinessProbe;
 
 ### JobSpecTemplateSpecInitContainerReadinessProbeTcpSocketList <a name="JobSpecTemplateSpecInitContainerReadinessProbeTcpSocketList" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerReadinessProbeTcpSocketList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerReadinessProbeTcpSocketList.Initializer"></a>
 
 ```typescript
@@ -73468,6 +73864,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecInitContainerRea
 
 
 ### JobSpecTemplateSpecInitContainerReadinessProbeTcpSocketOutputReference <a name="JobSpecTemplateSpecInitContainerReadinessProbeTcpSocketOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerReadinessProbeTcpSocketOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerReadinessProbeTcpSocketOutputReference.Initializer"></a>
 
@@ -73757,6 +74155,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecInitContainerRea
 
 
 ### JobSpecTemplateSpecInitContainerResourcesOutputReference <a name="JobSpecTemplateSpecInitContainerResourcesOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerResourcesOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerResourcesOutputReference.Initializer"></a>
 
@@ -74065,6 +74465,8 @@ public readonly internalValue: JobSpecTemplateSpecInitContainerResources;
 
 ### JobSpecTemplateSpecInitContainerSecurityContextCapabilitiesOutputReference <a name="JobSpecTemplateSpecInitContainerSecurityContextCapabilitiesOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerSecurityContextCapabilitiesOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerSecurityContextCapabilitiesOutputReference.Initializer"></a>
 
 ```typescript
@@ -74371,6 +74773,8 @@ public readonly internalValue: JobSpecTemplateSpecInitContainerSecurityContextCa
 
 
 ### JobSpecTemplateSpecInitContainerSecurityContextOutputReference <a name="JobSpecTemplateSpecInitContainerSecurityContextOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerSecurityContextOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerSecurityContextOutputReference.Initializer"></a>
 
@@ -74921,6 +75325,8 @@ public readonly internalValue: JobSpecTemplateSpecInitContainerSecurityContext;
 
 ### JobSpecTemplateSpecInitContainerSecurityContextSeccompProfileOutputReference <a name="JobSpecTemplateSpecInitContainerSecurityContextSeccompProfileOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerSecurityContextSeccompProfileOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerSecurityContextSeccompProfileOutputReference.Initializer"></a>
 
 ```typescript
@@ -75227,6 +75633,8 @@ public readonly internalValue: JobSpecTemplateSpecInitContainerSecurityContextSe
 
 
 ### JobSpecTemplateSpecInitContainerSecurityContextSeLinuxOptionsOutputReference <a name="JobSpecTemplateSpecInitContainerSecurityContextSeLinuxOptionsOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerSecurityContextSeLinuxOptionsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerSecurityContextSeLinuxOptionsOutputReference.Initializer"></a>
 
@@ -75593,6 +76001,8 @@ public readonly internalValue: JobSpecTemplateSpecInitContainerSecurityContextSe
 
 ### JobSpecTemplateSpecInitContainerStartupProbeExecOutputReference <a name="JobSpecTemplateSpecInitContainerStartupProbeExecOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerStartupProbeExecOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerStartupProbeExecOutputReference.Initializer"></a>
 
 ```typescript
@@ -75871,6 +76281,8 @@ public readonly internalValue: JobSpecTemplateSpecInitContainerStartupProbeExec;
 
 ### JobSpecTemplateSpecInitContainerStartupProbeGrpcList <a name="JobSpecTemplateSpecInitContainerStartupProbeGrpcList" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerStartupProbeGrpcList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerStartupProbeGrpcList.Initializer"></a>
 
 ```typescript
@@ -76030,6 +76442,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecInitContainerSta
 
 
 ### JobSpecTemplateSpecInitContainerStartupProbeGrpcOutputReference <a name="JobSpecTemplateSpecInitContainerStartupProbeGrpcOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerStartupProbeGrpcOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerStartupProbeGrpcOutputReference.Initializer"></a>
 
@@ -76349,6 +76763,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecInitContainerSta
 
 ### JobSpecTemplateSpecInitContainerStartupProbeHttpGetHttpHeaderList <a name="JobSpecTemplateSpecInitContainerStartupProbeHttpGetHttpHeaderList" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerStartupProbeHttpGetHttpHeaderList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerStartupProbeHttpGetHttpHeaderList.Initializer"></a>
 
 ```typescript
@@ -76508,6 +76924,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecInitContainerSta
 
 
 ### JobSpecTemplateSpecInitContainerStartupProbeHttpGetHttpHeaderOutputReference <a name="JobSpecTemplateSpecInitContainerStartupProbeHttpGetHttpHeaderOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerStartupProbeHttpGetHttpHeaderOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerStartupProbeHttpGetHttpHeaderOutputReference.Initializer"></a>
 
@@ -76833,6 +77251,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecInitContainerSta
 
 
 ### JobSpecTemplateSpecInitContainerStartupProbeHttpGetOutputReference <a name="JobSpecTemplateSpecInitContainerStartupProbeHttpGetOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerStartupProbeHttpGetOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerStartupProbeHttpGetOutputReference.Initializer"></a>
 
@@ -77240,6 +77660,8 @@ public readonly internalValue: JobSpecTemplateSpecInitContainerStartupProbeHttpG
 
 
 ### JobSpecTemplateSpecInitContainerStartupProbeOutputReference <a name="JobSpecTemplateSpecInitContainerStartupProbeOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerStartupProbeOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerStartupProbeOutputReference.Initializer"></a>
 
@@ -77803,6 +78225,8 @@ public readonly internalValue: JobSpecTemplateSpecInitContainerStartupProbe;
 
 ### JobSpecTemplateSpecInitContainerStartupProbeTcpSocketList <a name="JobSpecTemplateSpecInitContainerStartupProbeTcpSocketList" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerStartupProbeTcpSocketList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerStartupProbeTcpSocketList.Initializer"></a>
 
 ```typescript
@@ -77962,6 +78386,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecInitContainerSta
 
 
 ### JobSpecTemplateSpecInitContainerStartupProbeTcpSocketOutputReference <a name="JobSpecTemplateSpecInitContainerStartupProbeTcpSocketOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerStartupProbeTcpSocketOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerStartupProbeTcpSocketOutputReference.Initializer"></a>
 
@@ -78252,6 +78678,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecInitContainerSta
 
 ### JobSpecTemplateSpecInitContainerVolumeDeviceList <a name="JobSpecTemplateSpecInitContainerVolumeDeviceList" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerVolumeDeviceList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerVolumeDeviceList.Initializer"></a>
 
 ```typescript
@@ -78411,6 +78839,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecInitContainerVol
 
 
 ### JobSpecTemplateSpecInitContainerVolumeDeviceOutputReference <a name="JobSpecTemplateSpecInitContainerVolumeDeviceOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerVolumeDeviceOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerVolumeDeviceOutputReference.Initializer"></a>
 
@@ -78723,6 +79153,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecInitContainerVol
 
 ### JobSpecTemplateSpecInitContainerVolumeMountList <a name="JobSpecTemplateSpecInitContainerVolumeMountList" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerVolumeMountList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerVolumeMountList.Initializer"></a>
 
 ```typescript
@@ -78882,6 +79314,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecInitContainerVol
 
 
 ### JobSpecTemplateSpecInitContainerVolumeMountOutputReference <a name="JobSpecTemplateSpecInitContainerVolumeMountOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerVolumeMountOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecInitContainerVolumeMountOutputReference.Initializer"></a>
 
@@ -79310,6 +79744,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecInitContainerVol
 
 ### JobSpecTemplateSpecOsOutputReference <a name="JobSpecTemplateSpecOsOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecOsOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecOsOutputReference.Initializer"></a>
 
 ```typescript
@@ -79580,6 +80016,8 @@ public readonly internalValue: JobSpecTemplateSpecOs;
 
 
 ### JobSpecTemplateSpecOutputReference <a name="JobSpecTemplateSpecOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecOutputReference.Initializer"></a>
 
@@ -80856,6 +81294,8 @@ public readonly internalValue: JobSpecTemplateSpec;
 
 ### JobSpecTemplateSpecReadinessGateList <a name="JobSpecTemplateSpecReadinessGateList" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecReadinessGateList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecReadinessGateList.Initializer"></a>
 
 ```typescript
@@ -81015,6 +81455,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecReadinessGate[];
 
 
 ### JobSpecTemplateSpecReadinessGateOutputReference <a name="JobSpecTemplateSpecReadinessGateOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecReadinessGateOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecReadinessGateOutputReference.Initializer"></a>
 
@@ -81304,6 +81746,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecReadinessGate;
 
 
 ### JobSpecTemplateSpecSecurityContextOutputReference <a name="JobSpecTemplateSpecSecurityContextOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecSecurityContextOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecSecurityContextOutputReference.Initializer"></a>
 
@@ -81896,6 +82340,8 @@ public readonly internalValue: JobSpecTemplateSpecSecurityContext;
 
 ### JobSpecTemplateSpecSecurityContextSeccompProfileOutputReference <a name="JobSpecTemplateSpecSecurityContextSeccompProfileOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecSecurityContextSeccompProfileOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecSecurityContextSeccompProfileOutputReference.Initializer"></a>
 
 ```typescript
@@ -82202,6 +82648,8 @@ public readonly internalValue: JobSpecTemplateSpecSecurityContextSeccompProfile;
 
 
 ### JobSpecTemplateSpecSecurityContextSeLinuxOptionsOutputReference <a name="JobSpecTemplateSpecSecurityContextSeLinuxOptionsOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecSecurityContextSeLinuxOptionsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecSecurityContextSeLinuxOptionsOutputReference.Initializer"></a>
 
@@ -82568,6 +83016,8 @@ public readonly internalValue: JobSpecTemplateSpecSecurityContextSeLinuxOptions;
 
 ### JobSpecTemplateSpecSecurityContextSysctlList <a name="JobSpecTemplateSpecSecurityContextSysctlList" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecSecurityContextSysctlList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecSecurityContextSysctlList.Initializer"></a>
 
 ```typescript
@@ -82727,6 +83177,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecSecurityContextS
 
 
 ### JobSpecTemplateSpecSecurityContextSysctlOutputReference <a name="JobSpecTemplateSpecSecurityContextSysctlOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecSecurityContextSysctlOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecSecurityContextSysctlOutputReference.Initializer"></a>
 
@@ -83038,6 +83490,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecSecurityContextS
 
 
 ### JobSpecTemplateSpecSecurityContextWindowsOptionsOutputReference <a name="JobSpecTemplateSpecSecurityContextWindowsOptionsOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecSecurityContextWindowsOptionsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecSecurityContextWindowsOptionsOutputReference.Initializer"></a>
 
@@ -83404,6 +83858,8 @@ public readonly internalValue: JobSpecTemplateSpecSecurityContextWindowsOptions;
 
 ### JobSpecTemplateSpecTolerationList <a name="JobSpecTemplateSpecTolerationList" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecTolerationList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecTolerationList.Initializer"></a>
 
 ```typescript
@@ -83563,6 +84019,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecToleration[];
 
 
 ### JobSpecTemplateSpecTolerationOutputReference <a name="JobSpecTemplateSpecTolerationOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecTolerationOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecTolerationOutputReference.Initializer"></a>
 
@@ -83976,6 +84434,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecToleration;
 
 ### JobSpecTemplateSpecTopologySpreadConstraintLabelSelectorList <a name="JobSpecTemplateSpecTopologySpreadConstraintLabelSelectorList" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecTopologySpreadConstraintLabelSelectorList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecTopologySpreadConstraintLabelSelectorList.Initializer"></a>
 
 ```typescript
@@ -84136,6 +84596,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecTopologySpreadCo
 
 ### JobSpecTemplateSpecTopologySpreadConstraintLabelSelectorMatchExpressionsList <a name="JobSpecTemplateSpecTopologySpreadConstraintLabelSelectorMatchExpressionsList" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecTopologySpreadConstraintLabelSelectorMatchExpressionsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecTopologySpreadConstraintLabelSelectorMatchExpressionsList.Initializer"></a>
 
 ```typescript
@@ -84295,6 +84757,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecTopologySpreadCo
 
 
 ### JobSpecTemplateSpecTopologySpreadConstraintLabelSelectorMatchExpressionsOutputReference <a name="JobSpecTemplateSpecTopologySpreadConstraintLabelSelectorMatchExpressionsOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecTopologySpreadConstraintLabelSelectorMatchExpressionsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecTopologySpreadConstraintLabelSelectorMatchExpressionsOutputReference.Initializer"></a>
 
@@ -84650,6 +85114,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecTopologySpreadCo
 
 ### JobSpecTemplateSpecTopologySpreadConstraintLabelSelectorOutputReference <a name="JobSpecTemplateSpecTopologySpreadConstraintLabelSelectorOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecTopologySpreadConstraintLabelSelectorOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecTopologySpreadConstraintLabelSelectorOutputReference.Initializer"></a>
 
 ```typescript
@@ -84988,6 +85454,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecTopologySpreadCo
 
 ### JobSpecTemplateSpecTopologySpreadConstraintList <a name="JobSpecTemplateSpecTopologySpreadConstraintList" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecTopologySpreadConstraintList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecTopologySpreadConstraintList.Initializer"></a>
 
 ```typescript
@@ -85147,6 +85615,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecTopologySpreadCo
 
 
 ### JobSpecTemplateSpecTopologySpreadConstraintOutputReference <a name="JobSpecTemplateSpecTopologySpreadConstraintOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecTopologySpreadConstraintOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecTopologySpreadConstraintOutputReference.Initializer"></a>
 
@@ -85660,6 +86130,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecTopologySpreadCo
 
 ### JobSpecTemplateSpecVolumeAwsElasticBlockStoreOutputReference <a name="JobSpecTemplateSpecVolumeAwsElasticBlockStoreOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecVolumeAwsElasticBlockStoreOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecVolumeAwsElasticBlockStoreOutputReference.Initializer"></a>
 
 ```typescript
@@ -86017,6 +86489,8 @@ public readonly internalValue: JobSpecTemplateSpecVolumeAwsElasticBlockStore;
 
 
 ### JobSpecTemplateSpecVolumeAzureDiskOutputReference <a name="JobSpecTemplateSpecVolumeAzureDiskOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecVolumeAzureDiskOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecVolumeAzureDiskOutputReference.Initializer"></a>
 
@@ -86420,6 +86894,8 @@ public readonly internalValue: JobSpecTemplateSpecVolumeAzureDisk;
 
 ### JobSpecTemplateSpecVolumeAzureFileOutputReference <a name="JobSpecTemplateSpecVolumeAzureFileOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecVolumeAzureFileOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecVolumeAzureFileOutputReference.Initializer"></a>
 
 ```typescript
@@ -86770,6 +87246,8 @@ public readonly internalValue: JobSpecTemplateSpecVolumeAzureFile;
 
 
 ### JobSpecTemplateSpecVolumeCephFsOutputReference <a name="JobSpecTemplateSpecVolumeCephFsOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecVolumeCephFsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecVolumeCephFsOutputReference.Initializer"></a>
 
@@ -87200,6 +87678,8 @@ public readonly internalValue: JobSpecTemplateSpecVolumeCephFs;
 
 ### JobSpecTemplateSpecVolumeCephFsSecretRefOutputReference <a name="JobSpecTemplateSpecVolumeCephFsSecretRefOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecVolumeCephFsSecretRefOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecVolumeCephFsSecretRefOutputReference.Initializer"></a>
 
 ```typescript
@@ -87506,6 +87986,8 @@ public readonly internalValue: JobSpecTemplateSpecVolumeCephFsSecretRef;
 
 
 ### JobSpecTemplateSpecVolumeCinderOutputReference <a name="JobSpecTemplateSpecVolumeCinderOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecVolumeCinderOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecVolumeCinderOutputReference.Initializer"></a>
 
@@ -87836,6 +88318,8 @@ public readonly internalValue: JobSpecTemplateSpecVolumeCinder;
 
 ### JobSpecTemplateSpecVolumeConfigMapItemsList <a name="JobSpecTemplateSpecVolumeConfigMapItemsList" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecVolumeConfigMapItemsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecVolumeConfigMapItemsList.Initializer"></a>
 
 ```typescript
@@ -87995,6 +88479,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecVolumeConfigMapI
 
 
 ### JobSpecTemplateSpecVolumeConfigMapItemsOutputReference <a name="JobSpecTemplateSpecVolumeConfigMapItemsOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecVolumeConfigMapItemsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecVolumeConfigMapItemsOutputReference.Initializer"></a>
 
@@ -88349,6 +88835,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecVolumeConfigMapI
 
 
 ### JobSpecTemplateSpecVolumeConfigMapOutputReference <a name="JobSpecTemplateSpecVolumeConfigMapOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecVolumeConfigMapOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecVolumeConfigMapOutputReference.Initializer"></a>
 
@@ -88728,6 +89216,8 @@ public readonly internalValue: JobSpecTemplateSpecVolumeConfigMap;
 
 ### JobSpecTemplateSpecVolumeCsiNodePublishSecretRefOutputReference <a name="JobSpecTemplateSpecVolumeCsiNodePublishSecretRefOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecVolumeCsiNodePublishSecretRefOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecVolumeCsiNodePublishSecretRefOutputReference.Initializer"></a>
 
 ```typescript
@@ -89005,6 +89495,8 @@ public readonly internalValue: JobSpecTemplateSpecVolumeCsiNodePublishSecretRef;
 
 
 ### JobSpecTemplateSpecVolumeCsiOutputReference <a name="JobSpecTemplateSpecVolumeCsiOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecVolumeCsiOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecVolumeCsiOutputReference.Initializer"></a>
 
@@ -89406,6 +89898,8 @@ public readonly internalValue: JobSpecTemplateSpecVolumeCsi;
 
 ### JobSpecTemplateSpecVolumeDownwardApiItemsFieldRefOutputReference <a name="JobSpecTemplateSpecVolumeDownwardApiItemsFieldRefOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecVolumeDownwardApiItemsFieldRefOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecVolumeDownwardApiItemsFieldRefOutputReference.Initializer"></a>
 
 ```typescript
@@ -89713,6 +90207,8 @@ public readonly internalValue: JobSpecTemplateSpecVolumeDownwardApiItemsFieldRef
 
 ### JobSpecTemplateSpecVolumeDownwardApiItemsList <a name="JobSpecTemplateSpecVolumeDownwardApiItemsList" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecVolumeDownwardApiItemsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecVolumeDownwardApiItemsList.Initializer"></a>
 
 ```typescript
@@ -89872,6 +90368,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecVolumeDownwardAp
 
 
 ### JobSpecTemplateSpecVolumeDownwardApiItemsOutputReference <a name="JobSpecTemplateSpecVolumeDownwardApiItemsOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecVolumeDownwardApiItemsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecVolumeDownwardApiItemsOutputReference.Initializer"></a>
 
@@ -90268,6 +90766,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecVolumeDownwardAp
 
 ### JobSpecTemplateSpecVolumeDownwardApiItemsResourceFieldRefOutputReference <a name="JobSpecTemplateSpecVolumeDownwardApiItemsResourceFieldRefOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecVolumeDownwardApiItemsResourceFieldRefOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecVolumeDownwardApiItemsResourceFieldRefOutputReference.Initializer"></a>
 
 ```typescript
@@ -90590,6 +91090,8 @@ public readonly internalValue: JobSpecTemplateSpecVolumeDownwardApiItemsResource
 
 ### JobSpecTemplateSpecVolumeDownwardApiOutputReference <a name="JobSpecTemplateSpecVolumeDownwardApiOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecVolumeDownwardApiOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecVolumeDownwardApiOutputReference.Initializer"></a>
 
 ```typescript
@@ -90910,6 +91412,8 @@ public readonly internalValue: JobSpecTemplateSpecVolumeDownwardApi;
 
 ### JobSpecTemplateSpecVolumeEmptyDirOutputReference <a name="JobSpecTemplateSpecVolumeEmptyDirOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecVolumeEmptyDirOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecVolumeEmptyDirOutputReference.Initializer"></a>
 
 ```typescript
@@ -91217,6 +91721,8 @@ public readonly internalValue: JobSpecTemplateSpecVolumeEmptyDir;
 
 ### JobSpecTemplateSpecVolumeEphemeralOutputReference <a name="JobSpecTemplateSpecVolumeEphemeralOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecVolumeEphemeralOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecVolumeEphemeralOutputReference.Initializer"></a>
 
 ```typescript
@@ -91500,6 +92006,8 @@ public readonly internalValue: JobSpecTemplateSpecVolumeEphemeral;
 
 
 ### JobSpecTemplateSpecVolumeEphemeralVolumeClaimTemplateMetadataOutputReference <a name="JobSpecTemplateSpecVolumeEphemeralVolumeClaimTemplateMetadataOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecVolumeEphemeralVolumeClaimTemplateMetadataOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecVolumeEphemeralVolumeClaimTemplateMetadataOutputReference.Initializer"></a>
 
@@ -91807,6 +92315,8 @@ public readonly internalValue: JobSpecTemplateSpecVolumeEphemeralVolumeClaimTemp
 
 
 ### JobSpecTemplateSpecVolumeEphemeralVolumeClaimTemplateOutputReference <a name="JobSpecTemplateSpecVolumeEphemeralVolumeClaimTemplateOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecVolumeEphemeralVolumeClaimTemplateOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecVolumeEphemeralVolumeClaimTemplateOutputReference.Initializer"></a>
 
@@ -92133,6 +92643,8 @@ public readonly internalValue: JobSpecTemplateSpecVolumeEphemeralVolumeClaimTemp
 
 
 ### JobSpecTemplateSpecVolumeEphemeralVolumeClaimTemplateSpecOutputReference <a name="JobSpecTemplateSpecVolumeEphemeralVolumeClaimTemplateSpecOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecVolumeEphemeralVolumeClaimTemplateSpecOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecVolumeEphemeralVolumeClaimTemplateSpecOutputReference.Initializer"></a>
 
@@ -92569,6 +93081,8 @@ public readonly internalValue: JobSpecTemplateSpecVolumeEphemeralVolumeClaimTemp
 
 ### JobSpecTemplateSpecVolumeEphemeralVolumeClaimTemplateSpecResourcesOutputReference <a name="JobSpecTemplateSpecVolumeEphemeralVolumeClaimTemplateSpecResourcesOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecVolumeEphemeralVolumeClaimTemplateSpecResourcesOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecVolumeEphemeralVolumeClaimTemplateSpecResourcesOutputReference.Initializer"></a>
 
 ```typescript
@@ -92876,6 +93390,8 @@ public readonly internalValue: JobSpecTemplateSpecVolumeEphemeralVolumeClaimTemp
 
 ### JobSpecTemplateSpecVolumeEphemeralVolumeClaimTemplateSpecSelectorMatchExpressionsList <a name="JobSpecTemplateSpecVolumeEphemeralVolumeClaimTemplateSpecSelectorMatchExpressionsList" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecVolumeEphemeralVolumeClaimTemplateSpecSelectorMatchExpressionsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecVolumeEphemeralVolumeClaimTemplateSpecSelectorMatchExpressionsList.Initializer"></a>
 
 ```typescript
@@ -93035,6 +93551,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecVolumeEphemeralV
 
 
 ### JobSpecTemplateSpecVolumeEphemeralVolumeClaimTemplateSpecSelectorMatchExpressionsOutputReference <a name="JobSpecTemplateSpecVolumeEphemeralVolumeClaimTemplateSpecSelectorMatchExpressionsOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecVolumeEphemeralVolumeClaimTemplateSpecSelectorMatchExpressionsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecVolumeEphemeralVolumeClaimTemplateSpecSelectorMatchExpressionsOutputReference.Initializer"></a>
 
@@ -93390,6 +93908,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecVolumeEphemeralV
 
 ### JobSpecTemplateSpecVolumeEphemeralVolumeClaimTemplateSpecSelectorOutputReference <a name="JobSpecTemplateSpecVolumeEphemeralVolumeClaimTemplateSpecSelectorOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecVolumeEphemeralVolumeClaimTemplateSpecSelectorOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecVolumeEphemeralVolumeClaimTemplateSpecSelectorOutputReference.Initializer"></a>
 
 ```typescript
@@ -93709,6 +94229,8 @@ public readonly internalValue: JobSpecTemplateSpecVolumeEphemeralVolumeClaimTemp
 
 
 ### JobSpecTemplateSpecVolumeFcOutputReference <a name="JobSpecTemplateSpecVolumeFcOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecVolumeFcOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecVolumeFcOutputReference.Initializer"></a>
 
@@ -94060,6 +94582,8 @@ public readonly internalValue: JobSpecTemplateSpecVolumeFc;
 
 
 ### JobSpecTemplateSpecVolumeFlexVolumeOutputReference <a name="JobSpecTemplateSpecVolumeFlexVolumeOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecVolumeFlexVolumeOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecVolumeFlexVolumeOutputReference.Initializer"></a>
 
@@ -94461,6 +94985,8 @@ public readonly internalValue: JobSpecTemplateSpecVolumeFlexVolume;
 
 ### JobSpecTemplateSpecVolumeFlexVolumeSecretRefOutputReference <a name="JobSpecTemplateSpecVolumeFlexVolumeSecretRefOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecVolumeFlexVolumeSecretRefOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecVolumeFlexVolumeSecretRefOutputReference.Initializer"></a>
 
 ```typescript
@@ -94768,6 +95294,8 @@ public readonly internalValue: JobSpecTemplateSpecVolumeFlexVolumeSecretRef;
 
 ### JobSpecTemplateSpecVolumeFlockerOutputReference <a name="JobSpecTemplateSpecVolumeFlockerOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecVolumeFlockerOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecVolumeFlockerOutputReference.Initializer"></a>
 
 ```typescript
@@ -95074,6 +95602,8 @@ public readonly internalValue: JobSpecTemplateSpecVolumeFlocker;
 
 
 ### JobSpecTemplateSpecVolumeGcePersistentDiskOutputReference <a name="JobSpecTemplateSpecVolumeGcePersistentDiskOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecVolumeGcePersistentDiskOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecVolumeGcePersistentDiskOutputReference.Initializer"></a>
 
@@ -95433,6 +95963,8 @@ public readonly internalValue: JobSpecTemplateSpecVolumeGcePersistentDisk;
 
 ### JobSpecTemplateSpecVolumeGitRepoOutputReference <a name="JobSpecTemplateSpecVolumeGitRepoOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecVolumeGitRepoOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecVolumeGitRepoOutputReference.Initializer"></a>
 
 ```typescript
@@ -95769,6 +96301,8 @@ public readonly internalValue: JobSpecTemplateSpecVolumeGitRepo;
 
 ### JobSpecTemplateSpecVolumeGlusterfsOutputReference <a name="JobSpecTemplateSpecVolumeGlusterfsOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecVolumeGlusterfsOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecVolumeGlusterfsOutputReference.Initializer"></a>
 
 ```typescript
@@ -96091,6 +96625,8 @@ public readonly internalValue: JobSpecTemplateSpecVolumeGlusterfs;
 
 ### JobSpecTemplateSpecVolumeHostPathOutputReference <a name="JobSpecTemplateSpecVolumeHostPathOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecVolumeHostPathOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecVolumeHostPathOutputReference.Initializer"></a>
 
 ```typescript
@@ -96397,6 +96933,8 @@ public readonly internalValue: JobSpecTemplateSpecVolumeHostPath;
 
 
 ### JobSpecTemplateSpecVolumeIscsiOutputReference <a name="JobSpecTemplateSpecVolumeIscsiOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecVolumeIscsiOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecVolumeIscsiOutputReference.Initializer"></a>
 
@@ -96807,6 +97345,8 @@ public readonly internalValue: JobSpecTemplateSpecVolumeIscsi;
 
 ### JobSpecTemplateSpecVolumeList <a name="JobSpecTemplateSpecVolumeList" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecVolumeList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecVolumeList.Initializer"></a>
 
 ```typescript
@@ -96966,6 +97506,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecVolume[];
 
 
 ### JobSpecTemplateSpecVolumeLocalOutputReference <a name="JobSpecTemplateSpecVolumeLocalOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecVolumeLocalOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecVolumeLocalOutputReference.Initializer"></a>
 
@@ -97244,6 +97786,8 @@ public readonly internalValue: JobSpecTemplateSpecVolumeLocal;
 
 
 ### JobSpecTemplateSpecVolumeNfsOutputReference <a name="JobSpecTemplateSpecVolumeNfsOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecVolumeNfsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecVolumeNfsOutputReference.Initializer"></a>
 
@@ -97566,6 +98110,8 @@ public readonly internalValue: JobSpecTemplateSpecVolumeNfs;
 
 
 ### JobSpecTemplateSpecVolumeOutputReference <a name="JobSpecTemplateSpecVolumeOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecVolumeOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecVolumeOutputReference.Initializer"></a>
 
@@ -98997,6 +99543,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecVolume;
 
 ### JobSpecTemplateSpecVolumePersistentVolumeClaimOutputReference <a name="JobSpecTemplateSpecVolumePersistentVolumeClaimOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecVolumePersistentVolumeClaimOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecVolumePersistentVolumeClaimOutputReference.Initializer"></a>
 
 ```typescript
@@ -99304,6 +99852,8 @@ public readonly internalValue: JobSpecTemplateSpecVolumePersistentVolumeClaim;
 
 ### JobSpecTemplateSpecVolumePhotonPersistentDiskOutputReference <a name="JobSpecTemplateSpecVolumePhotonPersistentDiskOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecVolumePhotonPersistentDiskOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecVolumePhotonPersistentDiskOutputReference.Initializer"></a>
 
 ```typescript
@@ -99604,6 +100154,8 @@ public readonly internalValue: JobSpecTemplateSpecVolumePhotonPersistentDisk;
 
 ### JobSpecTemplateSpecVolumeProjectedList <a name="JobSpecTemplateSpecVolumeProjectedList" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecVolumeProjectedList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecVolumeProjectedList.Initializer"></a>
 
 ```typescript
@@ -99763,6 +100315,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecVolumeProjected[
 
 
 ### JobSpecTemplateSpecVolumeProjectedOutputReference <a name="JobSpecTemplateSpecVolumeProjectedOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecVolumeProjectedOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecVolumeProjectedOutputReference.Initializer"></a>
 
@@ -100095,6 +100649,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecVolumeProjected;
 
 ### JobSpecTemplateSpecVolumeProjectedSourcesConfigMapItemsList <a name="JobSpecTemplateSpecVolumeProjectedSourcesConfigMapItemsList" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecVolumeProjectedSourcesConfigMapItemsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecVolumeProjectedSourcesConfigMapItemsList.Initializer"></a>
 
 ```typescript
@@ -100254,6 +100810,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecVolumeProjectedS
 
 
 ### JobSpecTemplateSpecVolumeProjectedSourcesConfigMapItemsOutputReference <a name="JobSpecTemplateSpecVolumeProjectedSourcesConfigMapItemsOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecVolumeProjectedSourcesConfigMapItemsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecVolumeProjectedSourcesConfigMapItemsOutputReference.Initializer"></a>
 
@@ -100609,6 +101167,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecVolumeProjectedS
 
 ### JobSpecTemplateSpecVolumeProjectedSourcesConfigMapList <a name="JobSpecTemplateSpecVolumeProjectedSourcesConfigMapList" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecVolumeProjectedSourcesConfigMapList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecVolumeProjectedSourcesConfigMapList.Initializer"></a>
 
 ```typescript
@@ -100768,6 +101328,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecVolumeProjectedS
 
 
 ### JobSpecTemplateSpecVolumeProjectedSourcesConfigMapOutputReference <a name="JobSpecTemplateSpecVolumeProjectedSourcesConfigMapOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecVolumeProjectedSourcesConfigMapOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecVolumeProjectedSourcesConfigMapOutputReference.Initializer"></a>
 
@@ -101136,6 +101698,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecVolumeProjectedS
 
 ### JobSpecTemplateSpecVolumeProjectedSourcesDownwardApiItemsFieldRefOutputReference <a name="JobSpecTemplateSpecVolumeProjectedSourcesDownwardApiItemsFieldRefOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecVolumeProjectedSourcesDownwardApiItemsFieldRefOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecVolumeProjectedSourcesDownwardApiItemsFieldRefOutputReference.Initializer"></a>
 
 ```typescript
@@ -101443,6 +102007,8 @@ public readonly internalValue: JobSpecTemplateSpecVolumeProjectedSourcesDownward
 
 ### JobSpecTemplateSpecVolumeProjectedSourcesDownwardApiItemsList <a name="JobSpecTemplateSpecVolumeProjectedSourcesDownwardApiItemsList" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecVolumeProjectedSourcesDownwardApiItemsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecVolumeProjectedSourcesDownwardApiItemsList.Initializer"></a>
 
 ```typescript
@@ -101602,6 +102168,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecVolumeProjectedS
 
 
 ### JobSpecTemplateSpecVolumeProjectedSourcesDownwardApiItemsOutputReference <a name="JobSpecTemplateSpecVolumeProjectedSourcesDownwardApiItemsOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecVolumeProjectedSourcesDownwardApiItemsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecVolumeProjectedSourcesDownwardApiItemsOutputReference.Initializer"></a>
 
@@ -102005,6 +102573,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecVolumeProjectedS
 
 ### JobSpecTemplateSpecVolumeProjectedSourcesDownwardApiItemsResourceFieldRefOutputReference <a name="JobSpecTemplateSpecVolumeProjectedSourcesDownwardApiItemsResourceFieldRefOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecVolumeProjectedSourcesDownwardApiItemsResourceFieldRefOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecVolumeProjectedSourcesDownwardApiItemsResourceFieldRefOutputReference.Initializer"></a>
 
 ```typescript
@@ -102327,6 +102897,8 @@ public readonly internalValue: JobSpecTemplateSpecVolumeProjectedSourcesDownward
 
 ### JobSpecTemplateSpecVolumeProjectedSourcesDownwardApiOutputReference <a name="JobSpecTemplateSpecVolumeProjectedSourcesDownwardApiOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecVolumeProjectedSourcesDownwardApiOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecVolumeProjectedSourcesDownwardApiOutputReference.Initializer"></a>
 
 ```typescript
@@ -102618,6 +103190,8 @@ public readonly internalValue: JobSpecTemplateSpecVolumeProjectedSourcesDownward
 
 ### JobSpecTemplateSpecVolumeProjectedSourcesList <a name="JobSpecTemplateSpecVolumeProjectedSourcesList" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecVolumeProjectedSourcesList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecVolumeProjectedSourcesList.Initializer"></a>
 
 ```typescript
@@ -102777,6 +103351,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecVolumeProjectedS
 
 
 ### JobSpecTemplateSpecVolumeProjectedSourcesOutputReference <a name="JobSpecTemplateSpecVolumeProjectedSourcesOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecVolumeProjectedSourcesOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecVolumeProjectedSourcesOutputReference.Initializer"></a>
 
@@ -103213,6 +103789,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecVolumeProjectedS
 
 ### JobSpecTemplateSpecVolumeProjectedSourcesSecretItemsList <a name="JobSpecTemplateSpecVolumeProjectedSourcesSecretItemsList" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecVolumeProjectedSourcesSecretItemsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecVolumeProjectedSourcesSecretItemsList.Initializer"></a>
 
 ```typescript
@@ -103372,6 +103950,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecVolumeProjectedS
 
 
 ### JobSpecTemplateSpecVolumeProjectedSourcesSecretItemsOutputReference <a name="JobSpecTemplateSpecVolumeProjectedSourcesSecretItemsOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecVolumeProjectedSourcesSecretItemsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecVolumeProjectedSourcesSecretItemsOutputReference.Initializer"></a>
 
@@ -103727,6 +104307,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecVolumeProjectedS
 
 ### JobSpecTemplateSpecVolumeProjectedSourcesSecretList <a name="JobSpecTemplateSpecVolumeProjectedSourcesSecretList" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecVolumeProjectedSourcesSecretList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecVolumeProjectedSourcesSecretList.Initializer"></a>
 
 ```typescript
@@ -103886,6 +104468,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecVolumeProjectedS
 
 
 ### JobSpecTemplateSpecVolumeProjectedSourcesSecretOutputReference <a name="JobSpecTemplateSpecVolumeProjectedSourcesSecretOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecVolumeProjectedSourcesSecretOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecVolumeProjectedSourcesSecretOutputReference.Initializer"></a>
 
@@ -104254,6 +104838,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecVolumeProjectedS
 
 ### JobSpecTemplateSpecVolumeProjectedSourcesServiceAccountTokenOutputReference <a name="JobSpecTemplateSpecVolumeProjectedSourcesServiceAccountTokenOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecVolumeProjectedSourcesServiceAccountTokenOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecVolumeProjectedSourcesServiceAccountTokenOutputReference.Initializer"></a>
 
 ```typescript
@@ -104582,6 +105168,8 @@ public readonly internalValue: JobSpecTemplateSpecVolumeProjectedSourcesServiceA
 
 
 ### JobSpecTemplateSpecVolumeQuobyteOutputReference <a name="JobSpecTemplateSpecVolumeQuobyteOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecVolumeQuobyteOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecVolumeQuobyteOutputReference.Initializer"></a>
 
@@ -104962,6 +105550,8 @@ public readonly internalValue: JobSpecTemplateSpecVolumeQuobyte;
 
 
 ### JobSpecTemplateSpecVolumeRbdOutputReference <a name="JobSpecTemplateSpecVolumeRbdOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecVolumeRbdOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecVolumeRbdOutputReference.Initializer"></a>
 
@@ -105443,6 +106033,8 @@ public readonly internalValue: JobSpecTemplateSpecVolumeRbd;
 
 ### JobSpecTemplateSpecVolumeRbdSecretRefOutputReference <a name="JobSpecTemplateSpecVolumeRbdSecretRefOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecVolumeRbdSecretRefOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecVolumeRbdSecretRefOutputReference.Initializer"></a>
 
 ```typescript
@@ -105750,6 +106342,8 @@ public readonly internalValue: JobSpecTemplateSpecVolumeRbdSecretRef;
 
 ### JobSpecTemplateSpecVolumeSecretItemsList <a name="JobSpecTemplateSpecVolumeSecretItemsList" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecVolumeSecretItemsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecVolumeSecretItemsList.Initializer"></a>
 
 ```typescript
@@ -105909,6 +106503,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecVolumeSecretItem
 
 
 ### JobSpecTemplateSpecVolumeSecretItemsOutputReference <a name="JobSpecTemplateSpecVolumeSecretItemsOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecVolumeSecretItemsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecVolumeSecretItemsOutputReference.Initializer"></a>
 
@@ -106263,6 +106859,8 @@ public readonly internalValue: IResolvable | JobSpecTemplateSpecVolumeSecretItem
 
 
 ### JobSpecTemplateSpecVolumeSecretOutputReference <a name="JobSpecTemplateSpecVolumeSecretOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecVolumeSecretOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecVolumeSecretOutputReference.Initializer"></a>
 
@@ -106642,6 +107240,8 @@ public readonly internalValue: JobSpecTemplateSpecVolumeSecret;
 
 ### JobSpecTemplateSpecVolumeVsphereVolumeOutputReference <a name="JobSpecTemplateSpecVolumeVsphereVolumeOutputReference" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecVolumeVsphereVolumeOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobSpecTemplateSpecVolumeVsphereVolumeOutputReference.Initializer"></a>
 
 ```typescript
@@ -106941,6 +107541,8 @@ public readonly internalValue: JobSpecTemplateSpecVolumeVsphereVolume;
 
 
 ### JobTimeoutsOutputReference <a name="JobTimeoutsOutputReference" id="@cdktn/provider-kubernetes.job.JobTimeoutsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.job.JobTimeoutsOutputReference.Initializer"></a>
 

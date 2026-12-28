@@ -4,7 +4,9 @@
 
 ### PriorityClassV1 <a name="PriorityClassV1" id="@cdktn/provider-kubernetes.priorityClassV1.PriorityClassV1"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/priority_class_v1 kubernetes_priority_class_v1}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/priority_class_v1 | kubernetes_priority_class_v1}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.priorityClassV1.PriorityClassV1.Initializer"></a>
 
@@ -116,7 +118,7 @@ The value of this priority class.
 
 This is the actual priority that pods receive when they have the name of this class in their pod spec.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/priority_class_v1#value PriorityClassV1#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/priority_class_v1#value | PriorityClassV1#value}
 
 ---
 
@@ -126,7 +128,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 An arbitrary string that usually provides guidelines on when this priority class should be used.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/priority_class_v1#description PriorityClassV1#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/priority_class_v1#description | PriorityClassV1#description}
 
 ---
 
@@ -138,7 +140,7 @@ Specifies whether this PriorityClass should be considered as the default priorit
 
 Only one PriorityClass can be marked as `globalDefault`. However, if more than one PriorityClasses exists with their `globalDefault` field set to true, the smallest value of such global default PriorityClasses will be used as the default priority.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/priority_class_v1#global_default PriorityClassV1#global_default}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/priority_class_v1#global_default | PriorityClassV1#global_default}
 
 ---
 
@@ -148,7 +150,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 metadata block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/priority_class_v1#metadata PriorityClassV1#metadata}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/priority_class_v1#metadata | PriorityClassV1#metadata}
 
 ---
 
@@ -158,7 +160,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 PreemptionPolicy is the Policy for preempting pods with lower priority. One of `Never`, `PreemptLowerPriority`. Defaults to `PreemptLowerPriority` if unset.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/priority_class_v1#preemption_policy PriorityClassV1#preemption_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/priority_class_v1#preemption_policy | PriorityClassV1#preemption_policy}
 
 ---
 
@@ -737,7 +739,7 @@ The construct id used in the generated config for the PriorityClassV1 to import.
 
 The id of the existing PriorityClassV1 that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/priority_class_v1#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/priority_class_v1#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1177,7 +1179,7 @@ The value of this priority class.
 
 This is the actual priority that pods receive when they have the name of this class in their pod spec.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/priority_class_v1#value PriorityClassV1#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/priority_class_v1#value | PriorityClassV1#value}
 
 ---
 
@@ -1191,7 +1193,7 @@ description: str
 
 An arbitrary string that usually provides guidelines on when this priority class should be used.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/priority_class_v1#description PriorityClassV1#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/priority_class_v1#description | PriorityClassV1#description}
 
 ---
 
@@ -1207,7 +1209,7 @@ Specifies whether this PriorityClass should be considered as the default priorit
 
 Only one PriorityClass can be marked as `globalDefault`. However, if more than one PriorityClasses exists with their `globalDefault` field set to true, the smallest value of such global default PriorityClasses will be used as the default priority.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/priority_class_v1#global_default PriorityClassV1#global_default}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/priority_class_v1#global_default | PriorityClassV1#global_default}
 
 ---
 
@@ -1221,7 +1223,7 @@ metadata: IResolvable | typing.List[PriorityClassV1Metadata]
 
 metadata block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/priority_class_v1#metadata PriorityClassV1#metadata}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/priority_class_v1#metadata | PriorityClassV1#metadata}
 
 ---
 
@@ -1235,7 +1237,7 @@ preemption_policy: str
 
 PreemptionPolicy is the Policy for preempting pods with lower priority. One of `Never`, `PreemptLowerPriority`. Defaults to `PreemptLowerPriority` if unset.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/priority_class_v1#preemption_policy PriorityClassV1#preemption_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/priority_class_v1#preemption_policy | PriorityClassV1#preemption_policy}
 
 ---
 
@@ -1277,7 +1279,7 @@ An unstructured key value map stored with the priority class that may be used to
 
 More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/annotations/
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/priority_class_v1#annotations PriorityClassV1#annotations}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/priority_class_v1#annotations | PriorityClassV1#annotations}
 
 ---
 
@@ -1293,7 +1295,7 @@ Prefix, used by the server, to generate a unique name ONLY IF the `name` field h
 
 This value will also be combined with a unique suffix. More info: https://github.com/kubernetes/community/blob/master/contributors/devel/sig-architecture/api-conventions.md#idempotency
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/priority_class_v1#generate_name PriorityClassV1#generate_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/priority_class_v1#generate_name | PriorityClassV1#generate_name}
 
 ---
 
@@ -1309,7 +1311,7 @@ Map of string keys and values that can be used to organize and categorize (scope
 
 May match selectors of replication controllers and services. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/labels/
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/priority_class_v1#labels PriorityClassV1#labels}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/priority_class_v1#labels | PriorityClassV1#labels}
 
 ---
 
@@ -1323,13 +1325,15 @@ name: str
 
 Name of the priority class, must be unique. Cannot be updated. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/priority_class_v1#name PriorityClassV1#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/priority_class_v1#name | PriorityClassV1#name}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### PriorityClassV1MetadataList <a name="PriorityClassV1MetadataList" id="@cdktn/provider-kubernetes.priorityClassV1.PriorityClassV1MetadataList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.priorityClassV1.PriorityClassV1MetadataList.Initializer"></a>
 
@@ -1500,6 +1504,8 @@ internal_value: IResolvable | typing.List[PriorityClassV1Metadata]
 
 
 ### PriorityClassV1MetadataOutputReference <a name="PriorityClassV1MetadataOutputReference" id="@cdktn/provider-kubernetes.priorityClassV1.PriorityClassV1MetadataOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.priorityClassV1.PriorityClassV1MetadataOutputReference.Initializer"></a>
 

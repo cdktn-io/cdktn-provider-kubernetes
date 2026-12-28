@@ -4,7 +4,9 @@
 
 ### ServiceV1 <a name="ServiceV1" id="@cdktn/provider-kubernetes.serviceV1.ServiceV1"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/service_v1 kubernetes_service_v1}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/service_v1 | kubernetes_service_v1}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.serviceV1.ServiceV1.Initializer"></a>
 
@@ -584,7 +586,7 @@ The construct id used in the generated config for the ServiceV1 to import.
 
 The id of the existing ServiceV1 that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/service_v1#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/service_v1#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -936,7 +938,7 @@ import "github.com/cdktn-io/cdktn-provider-kubernetes-go/kubernetes/v18/servicev
 | <code><a href="#@cdktn/provider-kubernetes.serviceV1.ServiceV1Config.property.provisioners">Provisioners</a></code> | <code>*[]interface{}</code> | *No description.* |
 | <code><a href="#@cdktn/provider-kubernetes.serviceV1.ServiceV1Config.property.metadata">Metadata</a></code> | <code><a href="#@cdktn/provider-kubernetes.serviceV1.ServiceV1Metadata">ServiceV1Metadata</a></code> | metadata block. |
 | <code><a href="#@cdktn/provider-kubernetes.serviceV1.ServiceV1Config.property.spec">Spec</a></code> | <code><a href="#@cdktn/provider-kubernetes.serviceV1.ServiceV1Spec">ServiceV1Spec</a></code> | spec block. |
-| <code><a href="#@cdktn/provider-kubernetes.serviceV1.ServiceV1Config.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/service_v1#id ServiceV1#id}. |
+| <code><a href="#@cdktn/provider-kubernetes.serviceV1.ServiceV1Config.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/service_v1#id \| ServiceV1#id}. |
 | <code><a href="#@cdktn/provider-kubernetes.serviceV1.ServiceV1Config.property.timeouts">Timeouts</a></code> | <code><a href="#@cdktn/provider-kubernetes.serviceV1.ServiceV1Timeouts">ServiceV1Timeouts</a></code> | timeouts block. |
 | <code><a href="#@cdktn/provider-kubernetes.serviceV1.ServiceV1Config.property.waitForLoadBalancer">WaitForLoadBalancer</a></code> | <code>interface{}</code> | Terraform will wait for the load balancer to have at least 1 endpoint before considering the resource created. |
 
@@ -1022,7 +1024,7 @@ Metadata ServiceV1Metadata
 
 metadata block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/service_v1#metadata ServiceV1#metadata}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/service_v1#metadata | ServiceV1#metadata}
 
 ---
 
@@ -1036,7 +1038,7 @@ Spec ServiceV1Spec
 
 spec block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/service_v1#spec ServiceV1#spec}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/service_v1#spec | ServiceV1#spec}
 
 ---
 
@@ -1048,7 +1050,7 @@ Id *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/service_v1#id ServiceV1#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/service_v1#id | ServiceV1#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1065,7 +1067,7 @@ Timeouts ServiceV1Timeouts
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/service_v1#timeouts ServiceV1#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/service_v1#timeouts | ServiceV1#timeouts}
 
 ---
 
@@ -1079,7 +1081,7 @@ WaitForLoadBalancer interface{}
 
 Terraform will wait for the load balancer to have at least 1 endpoint before considering the resource created.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/service_v1#wait_for_load_balancer ServiceV1#wait_for_load_balancer}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/service_v1#wait_for_load_balancer | ServiceV1#wait_for_load_balancer}
 
 ---
 
@@ -1123,7 +1125,7 @@ An unstructured key value map stored with the service that may be used to store 
 
 More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/annotations/
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/service_v1#annotations ServiceV1#annotations}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/service_v1#annotations | ServiceV1#annotations}
 
 ---
 
@@ -1139,7 +1141,7 @@ Prefix, used by the server, to generate a unique name ONLY IF the `name` field h
 
 This value will also be combined with a unique suffix. More info: https://github.com/kubernetes/community/blob/master/contributors/devel/sig-architecture/api-conventions.md#idempotency
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/service_v1#generate_name ServiceV1#generate_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/service_v1#generate_name | ServiceV1#generate_name}
 
 ---
 
@@ -1155,7 +1157,7 @@ Map of string keys and values that can be used to organize and categorize (scope
 
 May match selectors of replication controllers and services. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/labels/
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/service_v1#labels ServiceV1#labels}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/service_v1#labels | ServiceV1#labels}
 
 ---
 
@@ -1169,7 +1171,7 @@ Name *string
 
 Name of the service, must be unique. Cannot be updated. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/service_v1#name ServiceV1#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/service_v1#name | ServiceV1#name}
 
 ---
 
@@ -1183,7 +1185,7 @@ Namespace *string
 
 Namespace defines the space within which name of the service must be unique.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/service_v1#namespace ServiceV1#namespace}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/service_v1#namespace | ServiceV1#namespace}
 
 ---
 
@@ -1255,7 +1257,7 @@ Defines if `NodePorts` will be automatically allocated for services with type `L
 
 It may be set to `false` if the cluster load-balancer does not rely on `NodePorts`.  If the caller requests specific `NodePorts` (by specifying a value), those requests will be respected, regardless of this field. This field may only be set for services with type `LoadBalancer`. Default is `true`. More info: https://kubernetes.io/docs/concepts/services-networking/service/#load-balancer-nodeport-allocation
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/service_v1#allocate_load_balancer_node_ports ServiceV1#allocate_load_balancer_node_ports}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/service_v1#allocate_load_balancer_node_ports | ServiceV1#allocate_load_balancer_node_ports}
 
 ---
 
@@ -1271,7 +1273,7 @@ The IP address of the service.
 
 It is usually assigned randomly by the master. If an address is specified manually and is not in use by others, it will be allocated to the service; otherwise, creation of the service will fail. `None` can be specified for headless services when proxying is not required. Ignored if type is `ExternalName`. More info: https://kubernetes.io/docs/concepts/services-networking/service/#virtual-ips-and-service-proxies
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/service_v1#cluster_ip ServiceV1#cluster_ip}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/service_v1#cluster_ip | ServiceV1#cluster_ip}
 
 ---
 
@@ -1287,7 +1289,7 @@ List of IP addresses assigned to this service, and are usually assigned randomly
 
 If an address is specified manually and is not in use by others, it will be allocated to the service; otherwise creation of the service will fail. If this field is not specified, it will be initialized from the `clusterIP` field. If this field is specified, clients must ensure that `clusterIPs[0]` and `clusterIP` have the same value. More info: https://kubernetes.io/docs/concepts/services-networking/service/#virtual-ips-and-service-proxies
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/service_v1#cluster_ips ServiceV1#cluster_ips}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/service_v1#cluster_ips | ServiceV1#cluster_ips}
 
 ---
 
@@ -1303,7 +1305,7 @@ A list of IP addresses for which nodes in the cluster will also accept traffic f
 
 These IPs are not managed by Kubernetes. The user is responsible for ensuring that traffic arrives at a node with this IP.  A common example is external load-balancers that are not part of the Kubernetes system.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/service_v1#external_ips ServiceV1#external_ips}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/service_v1#external_ips | ServiceV1#external_ips}
 
 ---
 
@@ -1319,7 +1321,7 @@ The external reference that kubedns or equivalent will return as a CNAME record 
 
 No proxying will be involved. Must be a valid DNS name and requires `type` to be `ExternalName`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/service_v1#external_name ServiceV1#external_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/service_v1#external_name | ServiceV1#external_name}
 
 ---
 
@@ -1335,7 +1337,7 @@ Denotes if this Service desires to route external traffic to node-local or clust
 
 `Local` preserves the client source IP and avoids a second hop for LoadBalancer and Nodeport type services, but risks potentially imbalanced traffic spreading. `Cluster` obscures the client source IP and may cause a second hop to another node, but should have good overall load-spreading. More info: https://kubernetes.io/docs/tutorials/services/source-ip/
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/service_v1#external_traffic_policy ServiceV1#external_traffic_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/service_v1#external_traffic_policy | ServiceV1#external_traffic_policy}
 
 ---
 
@@ -1351,7 +1353,7 @@ Specifies the Healthcheck NodePort for the service.
 
 Only effects when type is set to `LoadBalancer` and external_traffic_policy is set to `Local`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/service_v1#health_check_node_port ServiceV1#health_check_node_port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/service_v1#health_check_node_port | ServiceV1#health_check_node_port}
 
 ---
 
@@ -1367,7 +1369,7 @@ Specifies if the cluster internal traffic should be routed to all endpoints or n
 
 `Cluster` routes internal traffic to a Service to all endpoints. `Local` routes traffic to node-local endpoints only, traffic is dropped if no node-local endpoints are ready. The default value is `Cluster`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/service_v1#internal_traffic_policy ServiceV1#internal_traffic_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/service_v1#internal_traffic_policy | ServiceV1#internal_traffic_policy}
 
 ---
 
@@ -1381,7 +1383,7 @@ IpFamilies *[]*string
 
 IPFamilies is a list of IP families (e.g. IPv4, IPv6) assigned to this service. This field is usually assigned automatically based on cluster configuration and the ipFamilyPolicy field. If this field is specified manually, the requested family is available in the cluster, and ipFamilyPolicy allows it, it will be used; otherwise creation of the service will fail. This field is conditionally mutable: it allows for adding or removing a secondary IP family, but it does not allow changing the primary IP family of the Service.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/service_v1#ip_families ServiceV1#ip_families}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/service_v1#ip_families | ServiceV1#ip_families}
 
 ---
 
@@ -1397,7 +1399,7 @@ IPFamilyPolicy represents the dual-stack-ness requested or required by this Serv
 
 If there is no value provided, then this field will be set to SingleStack. Services can be 'SingleStack' (a single IP family), 'PreferDualStack' (two IP families on dual-stack configured clusters or a single IP family on single-stack clusters), or 'RequireDualStack' (two IP families on dual-stack configured clusters, otherwise fail). The ipFamilies and clusterIPs fields depend on the value of this field.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/service_v1#ip_family_policy ServiceV1#ip_family_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/service_v1#ip_family_policy | ServiceV1#ip_family_policy}
 
 ---
 
@@ -1413,7 +1415,7 @@ The class of the load balancer implementation this Service belongs to.
 
 If specified, the value of this field must be a label-style identifier, with an optional prefix. This field can only be set when the Service type is `LoadBalancer`. If not set, the default load balancer implementation is used. This field can only be set when creating or updating a Service to type `LoadBalancer`. More info: https://kubernetes.io/docs/concepts/services-networking/service/#load-balancer-class
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/service_v1#load_balancer_class ServiceV1#load_balancer_class}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/service_v1#load_balancer_class | ServiceV1#load_balancer_class}
 
 ---
 
@@ -1429,7 +1431,7 @@ Only applies to `type = LoadBalancer`.
 
 LoadBalancer will get created with the IP specified in this field. This feature depends on whether the underlying cloud-provider supports specifying this field when a load balancer is created. This field will be ignored if the cloud-provider does not support the feature.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/service_v1#load_balancer_ip ServiceV1#load_balancer_ip}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/service_v1#load_balancer_ip | ServiceV1#load_balancer_ip}
 
 ---
 
@@ -1445,7 +1447,7 @@ If specified and supported by the platform, this will restrict traffic through t
 
 This field will be ignored if the cloud-provider does not support the feature. More info: http://kubernetes.io/docs/user-guide/services-firewalls
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/service_v1#load_balancer_source_ranges ServiceV1#load_balancer_source_ranges}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/service_v1#load_balancer_source_ranges | ServiceV1#load_balancer_source_ranges}
 
 ---
 
@@ -1459,7 +1461,7 @@ Port interface{}
 
 port block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/service_v1#port ServiceV1#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/service_v1#port | ServiceV1#port}
 
 ---
 
@@ -1475,7 +1477,7 @@ When set to true, indicates that DNS implementations must publish the `notReadyA
 
 The default value is `false`. The primary use case for setting this field is to use a StatefulSet's Headless Service to propagate `SRV` records for its Pods without respect to their readiness for purpose of peer discovery.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/service_v1#publish_not_ready_addresses ServiceV1#publish_not_ready_addresses}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/service_v1#publish_not_ready_addresses | ServiceV1#publish_not_ready_addresses}
 
 ---
 
@@ -1491,7 +1493,7 @@ Route service traffic to pods with label keys and values matching this selector.
 
 Only applies to types `ClusterIP`, `NodePort`, and `LoadBalancer`. More info: https://kubernetes.io/docs/concepts/services-networking/service/
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/service_v1#selector ServiceV1#selector}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/service_v1#selector | ServiceV1#selector}
 
 ---
 
@@ -1505,7 +1507,7 @@ SessionAffinity *string
 
 Used to maintain session affinity. Supports `ClientIP` and `None`. Defaults to `None`. More info: https://kubernetes.io/docs/concepts/services-networking/service/#virtual-ips-and-service-proxies.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/service_v1#session_affinity ServiceV1#session_affinity}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/service_v1#session_affinity | ServiceV1#session_affinity}
 
 ---
 
@@ -1519,7 +1521,7 @@ SessionAffinityConfig ServiceV1SpecSessionAffinityConfig
 
 session_affinity_config block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/service_v1#session_affinity_config ServiceV1#session_affinity_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/service_v1#session_affinity_config | ServiceV1#session_affinity_config}
 
 ---
 
@@ -1535,7 +1537,7 @@ Determines how the service is exposed.
 
 Defaults to `ClusterIP`. Valid options are `ExternalName`, `ClusterIP`, `NodePort`, and `LoadBalancer`. `ExternalName` maps to the specified `external_name`. More info: https://kubernetes.io/docs/concepts/services-networking/service/#publishing-services-service-types
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/service_v1#type ServiceV1#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/service_v1#type | ServiceV1#type}
 
 ---
 
@@ -1579,7 +1581,7 @@ Port *f64
 
 The port that will be exposed by this service.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/service_v1#port ServiceV1#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/service_v1#port | ServiceV1#port}
 
 ---
 
@@ -1595,7 +1597,7 @@ The application protocol for this port.
 
 This field follows standard Kubernetes label syntax. Un-prefixed names are reserved for IANA standard service names (as per RFC-6335 and http://www.iana.org/assignments/service-names). Non-standard protocols should use prefixed names such as mycompany.com/my-custom-protocol.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/service_v1#app_protocol ServiceV1#app_protocol}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/service_v1#app_protocol | ServiceV1#app_protocol}
 
 ---
 
@@ -1611,7 +1613,7 @@ The name of this port within the service.
 
 All ports within the service must have unique names. Optional if only one ServicePort is defined on this service.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/service_v1#name ServiceV1#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/service_v1#name | ServiceV1#name}
 
 ---
 
@@ -1627,7 +1629,7 @@ The port on each node on which this service is exposed when `type` is `NodePort`
 
 Usually assigned by the system. If specified, it will be allocated to the service if unused or else creation of the service will fail. Default is to auto-allocate a port if the `type` of this service requires one. More info: https://kubernetes.io/docs/concepts/services-networking/service/#type-nodeport
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/service_v1#node_port ServiceV1#node_port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/service_v1#node_port | ServiceV1#node_port}
 
 ---
 
@@ -1641,7 +1643,7 @@ Protocol *string
 
 The IP protocol for this port. Supports `TCP` and `UDP`. Default is `TCP`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/service_v1#protocol ServiceV1#protocol}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/service_v1#protocol | ServiceV1#protocol}
 
 ---
 
@@ -1657,7 +1659,7 @@ Number or name of the port to access on the pods targeted by the service.
 
 Number must be in the range 1 to 65535. This field is ignored for services with `cluster_ip = "None"`. More info: https://kubernetes.io/docs/concepts/services-networking/service/#defining-a-service
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/service_v1#target_port ServiceV1#target_port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/service_v1#target_port | ServiceV1#target_port}
 
 ---
 
@@ -1691,7 +1693,7 @@ ClientIp ServiceV1SpecSessionAffinityConfigClientIp
 
 client_ip block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/service_v1#client_ip ServiceV1#client_ip}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/service_v1#client_ip | ServiceV1#client_ip}
 
 ---
 
@@ -1727,7 +1729,7 @@ Specifies the seconds of `ClientIP` type session sticky time.
 
 The value must be > 0 and <= 86400(for 1 day) if `ServiceAffinity` == `ClientIP`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/service_v1#timeout_seconds ServiceV1#timeout_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/service_v1#timeout_seconds | ServiceV1#timeout_seconds}
 
 ---
 
@@ -1786,7 +1788,7 @@ import "github.com/cdktn-io/cdktn-provider-kubernetes-go/kubernetes/v18/servicev
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-kubernetes.serviceV1.ServiceV1Timeouts.property.create">Create</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/service_v1#create ServiceV1#create}. |
+| <code><a href="#@cdktn/provider-kubernetes.serviceV1.ServiceV1Timeouts.property.create">Create</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/service_v1#create \| ServiceV1#create}. |
 
 ---
 
@@ -1798,13 +1800,15 @@ Create *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/service_v1#create ServiceV1#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/service_v1#create | ServiceV1#create}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### ServiceV1MetadataOutputReference <a name="ServiceV1MetadataOutputReference" id="@cdktn/provider-kubernetes.serviceV1.ServiceV1MetadataOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.serviceV1.ServiceV1MetadataOutputReference.Initializer"></a>
 
@@ -2232,6 +2236,8 @@ func InternalValue() ServiceV1Metadata
 
 
 ### ServiceV1SpecOutputReference <a name="ServiceV1SpecOutputReference" id="@cdktn/provider-kubernetes.serviceV1.ServiceV1SpecOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.serviceV1.ServiceV1SpecOutputReference.Initializer"></a>
 
@@ -3059,6 +3065,8 @@ func InternalValue() ServiceV1Spec
 
 ### ServiceV1SpecPortList <a name="ServiceV1SpecPortList" id="@cdktn/provider-kubernetes.serviceV1.ServiceV1SpecPortList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.serviceV1.ServiceV1SpecPortList.Initializer"></a>
 
 ```go
@@ -3218,6 +3226,8 @@ func InternalValue() interface{}
 
 
 ### ServiceV1SpecPortOutputReference <a name="ServiceV1SpecPortOutputReference" id="@cdktn/provider-kubernetes.serviceV1.ServiceV1SpecPortOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.serviceV1.ServiceV1SpecPortOutputReference.Initializer"></a>
 
@@ -3653,6 +3663,8 @@ func InternalValue() interface{}
 
 ### ServiceV1SpecSessionAffinityConfigClientIpOutputReference <a name="ServiceV1SpecSessionAffinityConfigClientIpOutputReference" id="@cdktn/provider-kubernetes.serviceV1.ServiceV1SpecSessionAffinityConfigClientIpOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.serviceV1.ServiceV1SpecSessionAffinityConfigClientIpOutputReference.Initializer"></a>
 
 ```go
@@ -3930,6 +3942,8 @@ func InternalValue() ServiceV1SpecSessionAffinityConfigClientIp
 
 
 ### ServiceV1SpecSessionAffinityConfigOutputReference <a name="ServiceV1SpecSessionAffinityConfigOutputReference" id="@cdktn/provider-kubernetes.serviceV1.ServiceV1SpecSessionAffinityConfigOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.serviceV1.ServiceV1SpecSessionAffinityConfigOutputReference.Initializer"></a>
 
@@ -4222,6 +4236,8 @@ func InternalValue() ServiceV1SpecSessionAffinityConfig
 
 ### ServiceV1StatusList <a name="ServiceV1StatusList" id="@cdktn/provider-kubernetes.serviceV1.ServiceV1StatusList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.serviceV1.ServiceV1StatusList.Initializer"></a>
 
 ```go
@@ -4371,6 +4387,8 @@ func Fqn() *string
 
 ### ServiceV1StatusLoadBalancerIngressList <a name="ServiceV1StatusLoadBalancerIngressList" id="@cdktn/provider-kubernetes.serviceV1.ServiceV1StatusLoadBalancerIngressList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.serviceV1.ServiceV1StatusLoadBalancerIngressList.Initializer"></a>
 
 ```go
@@ -4519,6 +4537,8 @@ func Fqn() *string
 
 
 ### ServiceV1StatusLoadBalancerIngressOutputReference <a name="ServiceV1StatusLoadBalancerIngressOutputReference" id="@cdktn/provider-kubernetes.serviceV1.ServiceV1StatusLoadBalancerIngressOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.serviceV1.ServiceV1StatusLoadBalancerIngressOutputReference.Initializer"></a>
 
@@ -4820,6 +4840,8 @@ func InternalValue() ServiceV1StatusLoadBalancerIngress
 
 ### ServiceV1StatusLoadBalancerList <a name="ServiceV1StatusLoadBalancerList" id="@cdktn/provider-kubernetes.serviceV1.ServiceV1StatusLoadBalancerList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.serviceV1.ServiceV1StatusLoadBalancerList.Initializer"></a>
 
 ```go
@@ -4968,6 +4990,8 @@ func Fqn() *string
 
 
 ### ServiceV1StatusLoadBalancerOutputReference <a name="ServiceV1StatusLoadBalancerOutputReference" id="@cdktn/provider-kubernetes.serviceV1.ServiceV1StatusLoadBalancerOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.serviceV1.ServiceV1StatusLoadBalancerOutputReference.Initializer"></a>
 
@@ -5247,6 +5271,8 @@ func InternalValue() ServiceV1StatusLoadBalancer
 
 ### ServiceV1StatusOutputReference <a name="ServiceV1StatusOutputReference" id="@cdktn/provider-kubernetes.serviceV1.ServiceV1StatusOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.serviceV1.ServiceV1StatusOutputReference.Initializer"></a>
 
 ```go
@@ -5524,6 +5550,8 @@ func InternalValue() ServiceV1Status
 
 
 ### ServiceV1TimeoutsOutputReference <a name="ServiceV1TimeoutsOutputReference" id="@cdktn/provider-kubernetes.serviceV1.ServiceV1TimeoutsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.serviceV1.ServiceV1TimeoutsOutputReference.Initializer"></a>
 

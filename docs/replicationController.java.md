@@ -4,7 +4,9 @@
 
 ### ReplicationController <a name="ReplicationController" id="@cdktn/provider-kubernetes.replicationController.ReplicationController"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller kubernetes_replication_controller}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller | kubernetes_replication_controller}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationController.Initializer"></a>
 
@@ -39,7 +41,7 @@ ReplicationController.Builder.create(Construct scope, java.lang.String id)
 | <code><a href="#@cdktn/provider-kubernetes.replicationController.ReplicationController.Initializer.parameter.provisioners">provisioners</a></code> | <code>java.util.List<io.cdktn.cdktn.FileProvisioner\|io.cdktn.cdktn.LocalExecProvisioner\|io.cdktn.cdktn.RemoteExecProvisioner></code> | *No description.* |
 | <code><a href="#@cdktn/provider-kubernetes.replicationController.ReplicationController.Initializer.parameter.metadata">metadata</a></code> | <code><a href="#@cdktn/provider-kubernetes.replicationController.ReplicationControllerMetadata">ReplicationControllerMetadata</a></code> | metadata block. |
 | <code><a href="#@cdktn/provider-kubernetes.replicationController.ReplicationController.Initializer.parameter.spec">spec</a></code> | <code><a href="#@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpec">ReplicationControllerSpec</a></code> | spec block. |
-| <code><a href="#@cdktn/provider-kubernetes.replicationController.ReplicationController.Initializer.parameter.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#id ReplicationController#id}. |
+| <code><a href="#@cdktn/provider-kubernetes.replicationController.ReplicationController.Initializer.parameter.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#id \| ReplicationController#id}. |
 | <code><a href="#@cdktn/provider-kubernetes.replicationController.ReplicationController.Initializer.parameter.timeouts">timeouts</a></code> | <code><a href="#@cdktn/provider-kubernetes.replicationController.ReplicationControllerTimeouts">ReplicationControllerTimeouts</a></code> | timeouts block. |
 
 ---
@@ -110,7 +112,7 @@ Must be unique amongst siblings in the same scope
 
 metadata block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#metadata ReplicationController#metadata}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#metadata | ReplicationController#metadata}
 
 ---
 
@@ -120,7 +122,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 spec block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#spec ReplicationController#spec}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#spec | ReplicationController#spec}
 
 ---
 
@@ -128,7 +130,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#id ReplicationController#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#id | ReplicationController#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -141,7 +143,7 @@ If you experience problems setting this value it might not be settable. Please t
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#timeouts ReplicationController#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#timeouts | ReplicationController#timeouts}
 
 ---
 
@@ -678,7 +680,7 @@ The construct id used in the generated config for the ReplicationController to i
 
 The id of the existing ReplicationController that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -996,7 +998,7 @@ ReplicationControllerConfig.builder()
 | <code><a href="#@cdktn/provider-kubernetes.replicationController.ReplicationControllerConfig.property.provisioners">provisioners</a></code> | <code>java.util.List<io.cdktn.cdktn.FileProvisioner\|io.cdktn.cdktn.LocalExecProvisioner\|io.cdktn.cdktn.RemoteExecProvisioner></code> | *No description.* |
 | <code><a href="#@cdktn/provider-kubernetes.replicationController.ReplicationControllerConfig.property.metadata">metadata</a></code> | <code><a href="#@cdktn/provider-kubernetes.replicationController.ReplicationControllerMetadata">ReplicationControllerMetadata</a></code> | metadata block. |
 | <code><a href="#@cdktn/provider-kubernetes.replicationController.ReplicationControllerConfig.property.spec">spec</a></code> | <code><a href="#@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpec">ReplicationControllerSpec</a></code> | spec block. |
-| <code><a href="#@cdktn/provider-kubernetes.replicationController.ReplicationControllerConfig.property.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#id ReplicationController#id}. |
+| <code><a href="#@cdktn/provider-kubernetes.replicationController.ReplicationControllerConfig.property.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#id \| ReplicationController#id}. |
 | <code><a href="#@cdktn/provider-kubernetes.replicationController.ReplicationControllerConfig.property.timeouts">timeouts</a></code> | <code><a href="#@cdktn/provider-kubernetes.replicationController.ReplicationControllerTimeouts">ReplicationControllerTimeouts</a></code> | timeouts block. |
 
 ---
@@ -1081,7 +1083,7 @@ public ReplicationControllerMetadata getMetadata();
 
 metadata block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#metadata ReplicationController#metadata}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#metadata | ReplicationController#metadata}
 
 ---
 
@@ -1095,7 +1097,7 @@ public ReplicationControllerSpec getSpec();
 
 spec block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#spec ReplicationController#spec}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#spec | ReplicationController#spec}
 
 ---
 
@@ -1107,7 +1109,7 @@ public java.lang.String getId();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#id ReplicationController#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#id | ReplicationController#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1124,7 +1126,7 @@ public ReplicationControllerTimeouts getTimeouts();
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#timeouts ReplicationController#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#timeouts | ReplicationController#timeouts}
 
 ---
 
@@ -1168,7 +1170,7 @@ An unstructured key value map stored with the replication controller that may be
 
 More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/annotations/
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#annotations ReplicationController#annotations}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#annotations | ReplicationController#annotations}
 
 ---
 
@@ -1184,7 +1186,7 @@ Prefix, used by the server, to generate a unique name ONLY IF the `name` field h
 
 This value will also be combined with a unique suffix. More info: https://github.com/kubernetes/community/blob/master/contributors/devel/sig-architecture/api-conventions.md#idempotency
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#generate_name ReplicationController#generate_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#generate_name | ReplicationController#generate_name}
 
 ---
 
@@ -1200,7 +1202,7 @@ Map of string keys and values that can be used to organize and categorize (scope
 
 May match selectors of replication controllers and services. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/labels/
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#labels ReplicationController#labels}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#labels | ReplicationController#labels}
 
 ---
 
@@ -1214,7 +1216,7 @@ public java.lang.String getName();
 
 Name of the replication controller, must be unique. Cannot be updated. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#name ReplicationController#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#name | ReplicationController#name}
 
 ---
 
@@ -1228,7 +1230,7 @@ public java.lang.String getNamespace();
 
 Namespace defines the space within which name of the replication controller must be unique.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#namespace ReplicationController#namespace}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#namespace | ReplicationController#namespace}
 
 ---
 
@@ -1270,7 +1272,7 @@ A label query over pods that should match the Replicas count.
 
 If Selector is empty, it is defaulted to the labels present on the Pod template. Label keys and values that must match in order to be controlled by this replication controller, if empty defaulted to labels on Pod template. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/labels/#label-selectors
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#selector ReplicationController#selector}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#selector | ReplicationController#selector}
 
 ---
 
@@ -1284,7 +1286,7 @@ public ReplicationControllerSpecTemplate getTemplate();
 
 template block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#template ReplicationController#template}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#template | ReplicationController#template}
 
 ---
 
@@ -1300,7 +1302,7 @@ Minimum number of seconds for which a newly created pod should be ready without 
 
 Defaults to 0 (pod will be considered available as soon as it is ready)
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#min_ready_seconds ReplicationController#min_ready_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#min_ready_seconds | ReplicationController#min_ready_seconds}
 
 ---
 
@@ -1314,7 +1316,7 @@ public java.lang.Number getReplicas();
 
 The number of desired replicas. Defaults to 1. More info: https://kubernetes.io/docs/concepts/workloads/controllers/replicationcontroller#what-is-a-replicationcontroller.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#replicas ReplicationController#replicas}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#replicas | ReplicationController#replicas}
 
 ---
 
@@ -1350,7 +1352,7 @@ public ReplicationControllerSpecTemplateMetadata getMetadata();
 
 metadata block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#metadata ReplicationController#metadata}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#metadata | ReplicationController#metadata}
 
 ---
 
@@ -1364,7 +1366,7 @@ public ReplicationControllerSpecTemplateSpec getSpec();
 
 spec block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#spec ReplicationController#spec}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#spec | ReplicationController#spec}
 
 ---
 
@@ -1408,7 +1410,7 @@ An unstructured key value map stored with the replication controller's template 
 
 More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/annotations/
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#annotations ReplicationController#annotations}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#annotations | ReplicationController#annotations}
 
 ---
 
@@ -1424,7 +1426,7 @@ Prefix, used by the server, to generate a unique name ONLY IF the `name` field h
 
 This value will also be combined with a unique suffix. More info: https://github.com/kubernetes/community/blob/master/contributors/devel/sig-architecture/api-conventions.md#idempotency
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#generate_name ReplicationController#generate_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#generate_name | ReplicationController#generate_name}
 
 ---
 
@@ -1440,7 +1442,7 @@ Map of string keys and values that can be used to organize and categorize (scope
 
 May match selectors of replication controllers and services. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/labels/
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#labels ReplicationController#labels}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#labels | ReplicationController#labels}
 
 ---
 
@@ -1454,7 +1456,7 @@ public java.lang.String getName();
 
 Name of the replication controller's template, must be unique. Cannot be updated. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#name ReplicationController#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#name | ReplicationController#name}
 
 ---
 
@@ -1468,7 +1470,7 @@ public java.lang.String getNamespace();
 
 Namespace defines the space within which name of the replication controller's template must be unique.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#namespace ReplicationController#namespace}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#namespace | ReplicationController#namespace}
 
 ---
 
@@ -1562,7 +1564,7 @@ Optional duration in seconds the pod may be active on the node relative to Start
 
 Value must be a positive integer.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#active_deadline_seconds ReplicationController#active_deadline_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#active_deadline_seconds | ReplicationController#active_deadline_seconds}
 
 ---
 
@@ -1576,7 +1578,7 @@ public ReplicationControllerSpecTemplateSpecAffinity getAffinity();
 
 affinity block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#affinity ReplicationController#affinity}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#affinity | ReplicationController#affinity}
 
 ---
 
@@ -1590,7 +1592,7 @@ public java.lang.Boolean|IResolvable getAutomountServiceAccountToken();
 
 AutomountServiceAccountToken indicates whether a service account token should be automatically mounted.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#automount_service_account_token ReplicationController#automount_service_account_token}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#automount_service_account_token | ReplicationController#automount_service_account_token}
 
 ---
 
@@ -1604,7 +1606,7 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecContainer
 
 container block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#container ReplicationController#container}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#container | ReplicationController#container}
 
 ---
 
@@ -1618,7 +1620,7 @@ public ReplicationControllerSpecTemplateSpecDnsConfig getDnsConfig();
 
 dns_config block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#dns_config ReplicationController#dns_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#dns_config | ReplicationController#dns_config}
 
 ---
 
@@ -1634,7 +1636,7 @@ Set DNS policy for containers within the pod.
 
 Valid values are 'ClusterFirstWithHostNet', 'ClusterFirst', 'Default' or 'None'. DNS parameters given in DNSConfig will be merged with the policy selected with DNSPolicy. To have DNS options set along with hostNetwork, you have to specify DNS policy explicitly to 'ClusterFirstWithHostNet'. Defaults to 'ClusterFirst'. More info: https://kubernetes.io/docs/concepts/services-networking/dns-pod-service/#pod-s-dns-policy
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#dns_policy ReplicationController#dns_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#dns_policy | ReplicationController#dns_policy}
 
 ---
 
@@ -1648,7 +1650,7 @@ public java.lang.Boolean|IResolvable getEnableServiceLinks();
 
 Enables generating environment variables for service discovery. Defaults to true.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#enable_service_links ReplicationController#enable_service_links}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#enable_service_links | ReplicationController#enable_service_links}
 
 ---
 
@@ -1662,7 +1664,7 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecHostAlias
 
 host_aliases block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#host_aliases ReplicationController#host_aliases}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#host_aliases | ReplicationController#host_aliases}
 
 ---
 
@@ -1676,7 +1678,7 @@ public java.lang.Boolean|IResolvable getHostIpc();
 
 Use the host's ipc namespace. Optional: Defaults to false.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#host_ipc ReplicationController#host_ipc}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#host_ipc | ReplicationController#host_ipc}
 
 ---
 
@@ -1690,7 +1692,7 @@ public java.lang.String getHostname();
 
 Specifies the hostname of the Pod If not specified, the pod's hostname will be set to a system-defined value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#hostname ReplicationController#hostname}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#hostname | ReplicationController#hostname}
 
 ---
 
@@ -1706,7 +1708,7 @@ Host networking requested for this pod.
 
 Use the host's network namespace. If this option is set, the ports that will be used must be specified.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#host_network ReplicationController#host_network}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#host_network | ReplicationController#host_network}
 
 ---
 
@@ -1720,7 +1722,7 @@ public java.lang.Boolean|IResolvable getHostPid();
 
 Use the host's pid namespace.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#host_pid ReplicationController#host_pid}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#host_pid | ReplicationController#host_pid}
 
 ---
 
@@ -1734,7 +1736,7 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecImagePull
 
 image_pull_secrets block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#image_pull_secrets ReplicationController#image_pull_secrets}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#image_pull_secrets | ReplicationController#image_pull_secrets}
 
 ---
 
@@ -1748,7 +1750,7 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecInitConta
 
 init_container block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#init_container ReplicationController#init_container}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#init_container | ReplicationController#init_container}
 
 ---
 
@@ -1764,7 +1766,7 @@ NodeName is a request to schedule this pod onto a specific node.
 
 If it is non-empty, the scheduler simply schedules this pod onto that node, assuming that it fits resource requirements.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#node_name ReplicationController#node_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#node_name | ReplicationController#node_name}
 
 ---
 
@@ -1780,7 +1782,7 @@ NodeSelector is a selector which must be true for the pod to fit on a node.
 
 Selector which must match a node's labels for the pod to be scheduled on that node. More info: https://kubernetes.io/docs/concepts/configuration/assign-pod-node/.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#node_selector ReplicationController#node_selector}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#node_selector | ReplicationController#node_selector}
 
 ---
 
@@ -1794,7 +1796,7 @@ public ReplicationControllerSpecTemplateSpecOs getOs();
 
 os block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#os ReplicationController#os}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#os | ReplicationController#os}
 
 ---
 
@@ -1810,7 +1812,7 @@ If specified, indicates the pod's priority.
 
 "system-node-critical" and "system-cluster-critical" are two special keywords which indicate the highest priorities with the former being the highest priority. Any other name must be defined by creating a PriorityClass object with that name. If not specified, the pod priority will be default or zero if there is no default.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#priority_class_name ReplicationController#priority_class_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#priority_class_name | ReplicationController#priority_class_name}
 
 ---
 
@@ -1824,7 +1826,7 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecReadiness
 
 readiness_gate block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#readiness_gate ReplicationController#readiness_gate}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#readiness_gate | ReplicationController#readiness_gate}
 
 ---
 
@@ -1838,7 +1840,7 @@ public java.lang.String getRestartPolicy();
 
 Restart policy for all containers within the pod. One of Always, OnFailure, Never. More info: https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/#restart-policy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#restart_policy ReplicationController#restart_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#restart_policy | ReplicationController#restart_policy}
 
 ---
 
@@ -1854,7 +1856,7 @@ RuntimeClassName is a feature for selecting the container runtime configuration.
 
 The container runtime configuration is used to run a Pod's containers. More info: https://kubernetes.io/docs/concepts/containers/runtime-class
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#runtime_class_name ReplicationController#runtime_class_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#runtime_class_name | ReplicationController#runtime_class_name}
 
 ---
 
@@ -1870,7 +1872,7 @@ If specified, the pod will be dispatched by specified scheduler.
 
 If not specified, the pod will be dispatched by default scheduler.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#scheduler_name ReplicationController#scheduler_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#scheduler_name | ReplicationController#scheduler_name}
 
 ---
 
@@ -1884,7 +1886,7 @@ public ReplicationControllerSpecTemplateSpecSecurityContext getSecurityContext()
 
 security_context block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#security_context ReplicationController#security_context}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#security_context | ReplicationController#security_context}
 
 ---
 
@@ -1898,7 +1900,7 @@ public java.lang.String getServiceAccountName();
 
 ServiceAccountName is the name of the ServiceAccount to use to run this pod. More info: http://releases.k8s.io/HEAD/docs/design/service_accounts.md.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#service_account_name ReplicationController#service_account_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#service_account_name | ReplicationController#service_account_name}
 
 ---
 
@@ -1914,7 +1916,7 @@ Share a single process namespace between all of the containers in a pod.
 
 When this is set containers will be able to view and signal processes from other containers in the same pod, and the first process in each container will not be assigned PID 1. HostPID and ShareProcessNamespace cannot both be set. Optional: Defaults to false.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#share_process_namespace ReplicationController#share_process_namespace}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#share_process_namespace | ReplicationController#share_process_namespace}
 
 ---
 
@@ -1928,7 +1930,7 @@ public java.lang.String getSubdomain();
 
 If specified, the fully qualified Pod hostname will be "...svc.". If not specified, the pod will not have a domainname at all..
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#subdomain ReplicationController#subdomain}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#subdomain | ReplicationController#subdomain}
 
 ---
 
@@ -1944,7 +1946,7 @@ Optional duration in seconds the pod needs to terminate gracefully.
 
 May be decreased in delete request. Value must be non-negative integer. The value zero indicates delete immediately. If this value is nil, the default grace period will be used instead. The grace period is the duration in seconds after the processes running in the pod are sent a termination signal and the time when the processes are forcibly halted with a kill signal. Set this value longer than the expected cleanup time for your process.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#termination_grace_period_seconds ReplicationController#termination_grace_period_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#termination_grace_period_seconds | ReplicationController#termination_grace_period_seconds}
 
 ---
 
@@ -1958,7 +1960,7 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecToleratio
 
 toleration block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#toleration ReplicationController#toleration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#toleration | ReplicationController#toleration}
 
 ---
 
@@ -1972,7 +1974,7 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecTopologyS
 
 topology_spread_constraint block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#topology_spread_constraint ReplicationController#topology_spread_constraint}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#topology_spread_constraint | ReplicationController#topology_spread_constraint}
 
 ---
 
@@ -1986,7 +1988,7 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecVolume> g
 
 volume block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#volume ReplicationController#volume}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#volume | ReplicationController#volume}
 
 ---
 
@@ -2024,7 +2026,7 @@ public ReplicationControllerSpecTemplateSpecAffinityNodeAffinity getNodeAffinity
 
 node_affinity block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#node_affinity ReplicationController#node_affinity}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#node_affinity | ReplicationController#node_affinity}
 
 ---
 
@@ -2038,7 +2040,7 @@ public ReplicationControllerSpecTemplateSpecAffinityPodAffinity getPodAffinity()
 
 pod_affinity block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#pod_affinity ReplicationController#pod_affinity}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#pod_affinity | ReplicationController#pod_affinity}
 
 ---
 
@@ -2052,7 +2054,7 @@ public ReplicationControllerSpecTemplateSpecAffinityPodAntiAffinity getPodAntiAf
 
 pod_anti_affinity block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#pod_anti_affinity ReplicationController#pod_anti_affinity}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#pod_anti_affinity | ReplicationController#pod_anti_affinity}
 
 ---
 
@@ -2088,7 +2090,7 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecAffinityN
 
 preferred_during_scheduling_ignored_during_execution block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#preferred_during_scheduling_ignored_during_execution ReplicationController#preferred_during_scheduling_ignored_during_execution}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#preferred_during_scheduling_ignored_during_execution | ReplicationController#preferred_during_scheduling_ignored_during_execution}
 
 ---
 
@@ -2102,7 +2104,7 @@ public ReplicationControllerSpecTemplateSpecAffinityNodeAffinityRequiredDuringSc
 
 required_during_scheduling_ignored_during_execution block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#required_during_scheduling_ignored_during_execution ReplicationController#required_during_scheduling_ignored_during_execution}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#required_during_scheduling_ignored_during_execution | ReplicationController#required_during_scheduling_ignored_during_execution}
 
 ---
 
@@ -2138,7 +2140,7 @@ public ReplicationControllerSpecTemplateSpecAffinityNodeAffinityPreferredDuringS
 
 preference block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#preference ReplicationController#preference}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#preference | ReplicationController#preference}
 
 ---
 
@@ -2152,7 +2154,7 @@ public java.lang.Number getWeight();
 
 weight is in the range 1-100.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#weight ReplicationController#weight}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#weight | ReplicationController#weight}
 
 ---
 
@@ -2188,7 +2190,7 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecAffinityN
 
 match_expressions block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#match_expressions ReplicationController#match_expressions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#match_expressions | ReplicationController#match_expressions}
 
 ---
 
@@ -2202,7 +2204,7 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecAffinityN
 
 match_fields block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#match_fields ReplicationController#match_fields}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#match_fields | ReplicationController#match_fields}
 
 ---
 
@@ -2240,7 +2242,7 @@ public java.lang.String getKey();
 
 The label key that the selector applies to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#key ReplicationController#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#key | ReplicationController#key}
 
 ---
 
@@ -2256,7 +2258,7 @@ Operator represents a key's relationship to a set of values.
 
 Valid operators are In, NotIn, Exists, DoesNotExist. Gt, and Lt.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#operator ReplicationController#operator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#operator | ReplicationController#operator}
 
 ---
 
@@ -2272,7 +2274,7 @@ Values is an array of string values.
 
 If the operator is In or NotIn, the values array must be non-empty. If the operator is Exists or DoesNotExist, the values array must be empty. If the operator is Gt or Lt, the values array must have a single element, which will be interpreted as an integer. This array is replaced during a strategic merge patch.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#values ReplicationController#values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#values | ReplicationController#values}
 
 ---
 
@@ -2310,7 +2312,7 @@ public java.lang.String getKey();
 
 The label key that the selector applies to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#key ReplicationController#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#key | ReplicationController#key}
 
 ---
 
@@ -2324,7 +2326,7 @@ public java.lang.String getOperator();
 
 A key's relationship to a set of values. Valid operators ard `In`, `NotIn`, `Exists`, `DoesNotExist`, `Gt`, and `Lt`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#operator ReplicationController#operator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#operator | ReplicationController#operator}
 
 ---
 
@@ -2340,7 +2342,7 @@ An array of string values.
 
 If the operator is `In` or `NotIn`, the values array must be non-empty. If the operator is `Exists` or `DoesNotExist`, the values array must be empty. This array is replaced during a strategic merge patch.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#values ReplicationController#values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#values | ReplicationController#values}
 
 ---
 
@@ -2374,7 +2376,7 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecAffinityN
 
 node_selector_term block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#node_selector_term ReplicationController#node_selector_term}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#node_selector_term | ReplicationController#node_selector_term}
 
 ---
 
@@ -2410,7 +2412,7 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecAffinityN
 
 match_expressions block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#match_expressions ReplicationController#match_expressions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#match_expressions | ReplicationController#match_expressions}
 
 ---
 
@@ -2424,7 +2426,7 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecAffinityN
 
 match_fields block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#match_fields ReplicationController#match_fields}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#match_fields | ReplicationController#match_fields}
 
 ---
 
@@ -2462,7 +2464,7 @@ public java.lang.String getKey();
 
 The label key that the selector applies to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#key ReplicationController#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#key | ReplicationController#key}
 
 ---
 
@@ -2478,7 +2480,7 @@ Operator represents a key's relationship to a set of values.
 
 Valid operators are In, NotIn, Exists, DoesNotExist. Gt, and Lt.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#operator ReplicationController#operator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#operator | ReplicationController#operator}
 
 ---
 
@@ -2494,7 +2496,7 @@ Values is an array of string values.
 
 If the operator is In or NotIn, the values array must be non-empty. If the operator is Exists or DoesNotExist, the values array must be empty. If the operator is Gt or Lt, the values array must have a single element, which will be interpreted as an integer. This array is replaced during a strategic merge patch.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#values ReplicationController#values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#values | ReplicationController#values}
 
 ---
 
@@ -2532,7 +2534,7 @@ public java.lang.String getKey();
 
 The label key that the selector applies to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#key ReplicationController#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#key | ReplicationController#key}
 
 ---
 
@@ -2546,7 +2548,7 @@ public java.lang.String getOperator();
 
 A key's relationship to a set of values. Valid operators ard `In`, `NotIn`, `Exists`, `DoesNotExist`, `Gt`, and `Lt`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#operator ReplicationController#operator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#operator | ReplicationController#operator}
 
 ---
 
@@ -2562,7 +2564,7 @@ An array of string values.
 
 If the operator is `In` or `NotIn`, the values array must be non-empty. If the operator is `Exists` or `DoesNotExist`, the values array must be empty. This array is replaced during a strategic merge patch.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#values ReplicationController#values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#values | ReplicationController#values}
 
 ---
 
@@ -2598,7 +2600,7 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecAffinityP
 
 preferred_during_scheduling_ignored_during_execution block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#preferred_during_scheduling_ignored_during_execution ReplicationController#preferred_during_scheduling_ignored_during_execution}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#preferred_during_scheduling_ignored_during_execution | ReplicationController#preferred_during_scheduling_ignored_during_execution}
 
 ---
 
@@ -2612,7 +2614,7 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecAffinityP
 
 required_during_scheduling_ignored_during_execution block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#required_during_scheduling_ignored_during_execution ReplicationController#required_during_scheduling_ignored_during_execution}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#required_during_scheduling_ignored_during_execution | ReplicationController#required_during_scheduling_ignored_during_execution}
 
 ---
 
@@ -2648,7 +2650,7 @@ public ReplicationControllerSpecTemplateSpecAffinityPodAffinityPreferredDuringSc
 
 pod_affinity_term block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#pod_affinity_term ReplicationController#pod_affinity_term}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#pod_affinity_term | ReplicationController#pod_affinity_term}
 
 ---
 
@@ -2662,7 +2664,7 @@ public java.lang.Number getWeight();
 
 weight associated with matching the corresponding podAffinityTerm, in the range 1-100.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#weight ReplicationController#weight}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#weight | ReplicationController#weight}
 
 ---
 
@@ -2702,7 +2704,7 @@ public java.lang.String getTopologyKey();
 
 empty topology key is interpreted by the scheduler as 'all topologies'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#topology_key ReplicationController#topology_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#topology_key | ReplicationController#topology_key}
 
 ---
 
@@ -2716,7 +2718,7 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecAffinityP
 
 label_selector block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#label_selector ReplicationController#label_selector}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#label_selector | ReplicationController#label_selector}
 
 ---
 
@@ -2730,7 +2732,7 @@ public java.util.List<java.lang.String> getNamespaces();
 
 namespaces specifies which namespaces the labelSelector applies to (matches against); null or empty list means 'this pod's namespace'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#namespaces ReplicationController#namespaces}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#namespaces | ReplicationController#namespaces}
 
 ---
 
@@ -2744,7 +2746,7 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecAffinityP
 
 namespace_selector block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#namespace_selector ReplicationController#namespace_selector}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#namespace_selector | ReplicationController#namespace_selector}
 
 ---
 
@@ -2780,7 +2782,7 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecAffinityP
 
 match_expressions block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#match_expressions ReplicationController#match_expressions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#match_expressions | ReplicationController#match_expressions}
 
 ---
 
@@ -2796,7 +2798,7 @@ A map of {key,value} pairs.
 
 A single {key,value} in the matchLabels map is equivalent to an element of `match_expressions`, whose key field is "key", the operator is "In", and the values array contains only "value". The requirements are ANDed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#match_labels ReplicationController#match_labels}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#match_labels | ReplicationController#match_labels}
 
 ---
 
@@ -2834,7 +2836,7 @@ public java.lang.String getKey();
 
 The label key that the selector applies to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#key ReplicationController#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#key | ReplicationController#key}
 
 ---
 
@@ -2848,7 +2850,7 @@ public java.lang.String getOperator();
 
 A key's relationship to a set of values. Valid operators ard `In`, `NotIn`, `Exists` and `DoesNotExist`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#operator ReplicationController#operator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#operator | ReplicationController#operator}
 
 ---
 
@@ -2864,7 +2866,7 @@ An array of string values.
 
 If the operator is `In` or `NotIn`, the values array must be non-empty. If the operator is `Exists` or `DoesNotExist`, the values array must be empty. This array is replaced during a strategic merge patch.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#values ReplicationController#values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#values | ReplicationController#values}
 
 ---
 
@@ -2900,7 +2902,7 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecAffinityP
 
 match_expressions block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#match_expressions ReplicationController#match_expressions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#match_expressions | ReplicationController#match_expressions}
 
 ---
 
@@ -2916,7 +2918,7 @@ A map of {key,value} pairs.
 
 A single {key,value} in the matchLabels map is equivalent to an element of `match_expressions`, whose key field is "key", the operator is "In", and the values array contains only "value". The requirements are ANDed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#match_labels ReplicationController#match_labels}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#match_labels | ReplicationController#match_labels}
 
 ---
 
@@ -2954,7 +2956,7 @@ public java.lang.String getKey();
 
 The label key that the selector applies to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#key ReplicationController#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#key | ReplicationController#key}
 
 ---
 
@@ -2968,7 +2970,7 @@ public java.lang.String getOperator();
 
 A key's relationship to a set of values. Valid operators ard `In`, `NotIn`, `Exists` and `DoesNotExist`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#operator ReplicationController#operator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#operator | ReplicationController#operator}
 
 ---
 
@@ -2984,7 +2986,7 @@ An array of string values.
 
 If the operator is `In` or `NotIn`, the values array must be non-empty. If the operator is `Exists` or `DoesNotExist`, the values array must be empty. This array is replaced during a strategic merge patch.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#values ReplicationController#values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#values | ReplicationController#values}
 
 ---
 
@@ -3024,7 +3026,7 @@ public java.lang.String getTopologyKey();
 
 empty topology key is interpreted by the scheduler as 'all topologies'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#topology_key ReplicationController#topology_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#topology_key | ReplicationController#topology_key}
 
 ---
 
@@ -3038,7 +3040,7 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecAffinityP
 
 label_selector block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#label_selector ReplicationController#label_selector}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#label_selector | ReplicationController#label_selector}
 
 ---
 
@@ -3052,7 +3054,7 @@ public java.util.List<java.lang.String> getNamespaces();
 
 namespaces specifies which namespaces the labelSelector applies to (matches against); null or empty list means 'this pod's namespace'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#namespaces ReplicationController#namespaces}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#namespaces | ReplicationController#namespaces}
 
 ---
 
@@ -3066,7 +3068,7 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecAffinityP
 
 namespace_selector block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#namespace_selector ReplicationController#namespace_selector}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#namespace_selector | ReplicationController#namespace_selector}
 
 ---
 
@@ -3102,7 +3104,7 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecAffinityP
 
 match_expressions block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#match_expressions ReplicationController#match_expressions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#match_expressions | ReplicationController#match_expressions}
 
 ---
 
@@ -3118,7 +3120,7 @@ A map of {key,value} pairs.
 
 A single {key,value} in the matchLabels map is equivalent to an element of `match_expressions`, whose key field is "key", the operator is "In", and the values array contains only "value". The requirements are ANDed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#match_labels ReplicationController#match_labels}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#match_labels | ReplicationController#match_labels}
 
 ---
 
@@ -3156,7 +3158,7 @@ public java.lang.String getKey();
 
 The label key that the selector applies to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#key ReplicationController#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#key | ReplicationController#key}
 
 ---
 
@@ -3170,7 +3172,7 @@ public java.lang.String getOperator();
 
 A key's relationship to a set of values. Valid operators ard `In`, `NotIn`, `Exists` and `DoesNotExist`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#operator ReplicationController#operator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#operator | ReplicationController#operator}
 
 ---
 
@@ -3186,7 +3188,7 @@ An array of string values.
 
 If the operator is `In` or `NotIn`, the values array must be non-empty. If the operator is `Exists` or `DoesNotExist`, the values array must be empty. This array is replaced during a strategic merge patch.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#values ReplicationController#values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#values | ReplicationController#values}
 
 ---
 
@@ -3222,7 +3224,7 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecAffinityP
 
 match_expressions block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#match_expressions ReplicationController#match_expressions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#match_expressions | ReplicationController#match_expressions}
 
 ---
 
@@ -3238,7 +3240,7 @@ A map of {key,value} pairs.
 
 A single {key,value} in the matchLabels map is equivalent to an element of `match_expressions`, whose key field is "key", the operator is "In", and the values array contains only "value". The requirements are ANDed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#match_labels ReplicationController#match_labels}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#match_labels | ReplicationController#match_labels}
 
 ---
 
@@ -3276,7 +3278,7 @@ public java.lang.String getKey();
 
 The label key that the selector applies to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#key ReplicationController#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#key | ReplicationController#key}
 
 ---
 
@@ -3290,7 +3292,7 @@ public java.lang.String getOperator();
 
 A key's relationship to a set of values. Valid operators ard `In`, `NotIn`, `Exists` and `DoesNotExist`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#operator ReplicationController#operator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#operator | ReplicationController#operator}
 
 ---
 
@@ -3306,7 +3308,7 @@ An array of string values.
 
 If the operator is `In` or `NotIn`, the values array must be non-empty. If the operator is `Exists` or `DoesNotExist`, the values array must be empty. This array is replaced during a strategic merge patch.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#values ReplicationController#values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#values | ReplicationController#values}
 
 ---
 
@@ -3342,7 +3344,7 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecAffinityP
 
 preferred_during_scheduling_ignored_during_execution block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#preferred_during_scheduling_ignored_during_execution ReplicationController#preferred_during_scheduling_ignored_during_execution}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#preferred_during_scheduling_ignored_during_execution | ReplicationController#preferred_during_scheduling_ignored_during_execution}
 
 ---
 
@@ -3356,7 +3358,7 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecAffinityP
 
 required_during_scheduling_ignored_during_execution block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#required_during_scheduling_ignored_during_execution ReplicationController#required_during_scheduling_ignored_during_execution}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#required_during_scheduling_ignored_during_execution | ReplicationController#required_during_scheduling_ignored_during_execution}
 
 ---
 
@@ -3392,7 +3394,7 @@ public ReplicationControllerSpecTemplateSpecAffinityPodAntiAffinityPreferredDuri
 
 pod_affinity_term block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#pod_affinity_term ReplicationController#pod_affinity_term}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#pod_affinity_term | ReplicationController#pod_affinity_term}
 
 ---
 
@@ -3406,7 +3408,7 @@ public java.lang.Number getWeight();
 
 weight associated with matching the corresponding podAffinityTerm, in the range 1-100.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#weight ReplicationController#weight}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#weight | ReplicationController#weight}
 
 ---
 
@@ -3446,7 +3448,7 @@ public java.lang.String getTopologyKey();
 
 empty topology key is interpreted by the scheduler as 'all topologies'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#topology_key ReplicationController#topology_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#topology_key | ReplicationController#topology_key}
 
 ---
 
@@ -3460,7 +3462,7 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecAffinityP
 
 label_selector block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#label_selector ReplicationController#label_selector}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#label_selector | ReplicationController#label_selector}
 
 ---
 
@@ -3474,7 +3476,7 @@ public java.util.List<java.lang.String> getNamespaces();
 
 namespaces specifies which namespaces the labelSelector applies to (matches against); null or empty list means 'this pod's namespace'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#namespaces ReplicationController#namespaces}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#namespaces | ReplicationController#namespaces}
 
 ---
 
@@ -3488,7 +3490,7 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecAffinityP
 
 namespace_selector block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#namespace_selector ReplicationController#namespace_selector}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#namespace_selector | ReplicationController#namespace_selector}
 
 ---
 
@@ -3524,7 +3526,7 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecAffinityP
 
 match_expressions block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#match_expressions ReplicationController#match_expressions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#match_expressions | ReplicationController#match_expressions}
 
 ---
 
@@ -3540,7 +3542,7 @@ A map of {key,value} pairs.
 
 A single {key,value} in the matchLabels map is equivalent to an element of `match_expressions`, whose key field is "key", the operator is "In", and the values array contains only "value". The requirements are ANDed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#match_labels ReplicationController#match_labels}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#match_labels | ReplicationController#match_labels}
 
 ---
 
@@ -3578,7 +3580,7 @@ public java.lang.String getKey();
 
 The label key that the selector applies to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#key ReplicationController#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#key | ReplicationController#key}
 
 ---
 
@@ -3592,7 +3594,7 @@ public java.lang.String getOperator();
 
 A key's relationship to a set of values. Valid operators ard `In`, `NotIn`, `Exists` and `DoesNotExist`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#operator ReplicationController#operator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#operator | ReplicationController#operator}
 
 ---
 
@@ -3608,7 +3610,7 @@ An array of string values.
 
 If the operator is `In` or `NotIn`, the values array must be non-empty. If the operator is `Exists` or `DoesNotExist`, the values array must be empty. This array is replaced during a strategic merge patch.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#values ReplicationController#values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#values | ReplicationController#values}
 
 ---
 
@@ -3644,7 +3646,7 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecAffinityP
 
 match_expressions block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#match_expressions ReplicationController#match_expressions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#match_expressions | ReplicationController#match_expressions}
 
 ---
 
@@ -3660,7 +3662,7 @@ A map of {key,value} pairs.
 
 A single {key,value} in the matchLabels map is equivalent to an element of `match_expressions`, whose key field is "key", the operator is "In", and the values array contains only "value". The requirements are ANDed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#match_labels ReplicationController#match_labels}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#match_labels | ReplicationController#match_labels}
 
 ---
 
@@ -3698,7 +3700,7 @@ public java.lang.String getKey();
 
 The label key that the selector applies to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#key ReplicationController#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#key | ReplicationController#key}
 
 ---
 
@@ -3712,7 +3714,7 @@ public java.lang.String getOperator();
 
 A key's relationship to a set of values. Valid operators ard `In`, `NotIn`, `Exists` and `DoesNotExist`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#operator ReplicationController#operator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#operator | ReplicationController#operator}
 
 ---
 
@@ -3728,7 +3730,7 @@ An array of string values.
 
 If the operator is `In` or `NotIn`, the values array must be non-empty. If the operator is `Exists` or `DoesNotExist`, the values array must be empty. This array is replaced during a strategic merge patch.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#values ReplicationController#values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#values | ReplicationController#values}
 
 ---
 
@@ -3768,7 +3770,7 @@ public java.lang.String getTopologyKey();
 
 empty topology key is interpreted by the scheduler as 'all topologies'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#topology_key ReplicationController#topology_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#topology_key | ReplicationController#topology_key}
 
 ---
 
@@ -3782,7 +3784,7 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecAffinityP
 
 label_selector block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#label_selector ReplicationController#label_selector}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#label_selector | ReplicationController#label_selector}
 
 ---
 
@@ -3796,7 +3798,7 @@ public java.util.List<java.lang.String> getNamespaces();
 
 namespaces specifies which namespaces the labelSelector applies to (matches against); null or empty list means 'this pod's namespace'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#namespaces ReplicationController#namespaces}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#namespaces | ReplicationController#namespaces}
 
 ---
 
@@ -3810,7 +3812,7 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecAffinityP
 
 namespace_selector block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#namespace_selector ReplicationController#namespace_selector}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#namespace_selector | ReplicationController#namespace_selector}
 
 ---
 
@@ -3846,7 +3848,7 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecAffinityP
 
 match_expressions block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#match_expressions ReplicationController#match_expressions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#match_expressions | ReplicationController#match_expressions}
 
 ---
 
@@ -3862,7 +3864,7 @@ A map of {key,value} pairs.
 
 A single {key,value} in the matchLabels map is equivalent to an element of `match_expressions`, whose key field is "key", the operator is "In", and the values array contains only "value". The requirements are ANDed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#match_labels ReplicationController#match_labels}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#match_labels | ReplicationController#match_labels}
 
 ---
 
@@ -3900,7 +3902,7 @@ public java.lang.String getKey();
 
 The label key that the selector applies to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#key ReplicationController#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#key | ReplicationController#key}
 
 ---
 
@@ -3914,7 +3916,7 @@ public java.lang.String getOperator();
 
 A key's relationship to a set of values. Valid operators ard `In`, `NotIn`, `Exists` and `DoesNotExist`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#operator ReplicationController#operator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#operator | ReplicationController#operator}
 
 ---
 
@@ -3930,7 +3932,7 @@ An array of string values.
 
 If the operator is `In` or `NotIn`, the values array must be non-empty. If the operator is `Exists` or `DoesNotExist`, the values array must be empty. This array is replaced during a strategic merge patch.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#values ReplicationController#values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#values | ReplicationController#values}
 
 ---
 
@@ -3966,7 +3968,7 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecAffinityP
 
 match_expressions block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#match_expressions ReplicationController#match_expressions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#match_expressions | ReplicationController#match_expressions}
 
 ---
 
@@ -3982,7 +3984,7 @@ A map of {key,value} pairs.
 
 A single {key,value} in the matchLabels map is equivalent to an element of `match_expressions`, whose key field is "key", the operator is "In", and the values array contains only "value". The requirements are ANDed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#match_labels ReplicationController#match_labels}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#match_labels | ReplicationController#match_labels}
 
 ---
 
@@ -4020,7 +4022,7 @@ public java.lang.String getKey();
 
 The label key that the selector applies to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#key ReplicationController#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#key | ReplicationController#key}
 
 ---
 
@@ -4034,7 +4036,7 @@ public java.lang.String getOperator();
 
 A key's relationship to a set of values. Valid operators ard `In`, `NotIn`, `Exists` and `DoesNotExist`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#operator ReplicationController#operator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#operator | ReplicationController#operator}
 
 ---
 
@@ -4050,7 +4052,7 @@ An array of string values.
 
 If the operator is `In` or `NotIn`, the values array must be non-empty. If the operator is `Exists` or `DoesNotExist`, the values array must be empty. This array is replaced during a strategic merge patch.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#values ReplicationController#values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#values | ReplicationController#values}
 
 ---
 
@@ -4130,7 +4132,7 @@ Name of the container specified as a DNS_LABEL.
 
 Each container in a pod must have a unique name (DNS_LABEL). Cannot be updated.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#name ReplicationController#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#name | ReplicationController#name}
 
 ---
 
@@ -4146,7 +4148,7 @@ Arguments to the entrypoint.
 
 The docker image's CMD is used if this is not provided. Variable references $(VAR_NAME) are expanded using the container's environment. If a variable cannot be resolved, the reference in the input string will be unchanged. The $(VAR_NAME) syntax can be escaped with a double $$, ie: $$(VAR_NAME). Escaped references will never be expanded, regardless of whether the variable exists or not. Cannot be updated. More info: https://kubernetes.io/docs/tasks/inject-data-application/define-command-argument-container/#running-a-command-in-a-shell
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#args ReplicationController#args}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#args | ReplicationController#args}
 
 ---
 
@@ -4162,7 +4164,7 @@ Entrypoint array.
 
 Not executed within a shell. The docker image's ENTRYPOINT is used if this is not provided. Variable references $(VAR_NAME) are expanded using the container's environment. If a variable cannot be resolved, the reference in the input string will be unchanged. The $(VAR_NAME) syntax can be escaped with a double $$, ie: $$(VAR_NAME). Escaped references will never be expanded, regardless of whether the variable exists or not. Cannot be updated. More info: https://kubernetes.io/docs/tasks/inject-data-application/define-command-argument-container/#running-a-command-in-a-shell
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#command ReplicationController#command}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#command | ReplicationController#command}
 
 ---
 
@@ -4176,7 +4178,7 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecContainer
 
 env block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#env ReplicationController#env}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#env | ReplicationController#env}
 
 ---
 
@@ -4190,7 +4192,7 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecContainer
 
 env_from block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#env_from ReplicationController#env_from}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#env_from | ReplicationController#env_from}
 
 ---
 
@@ -4204,7 +4206,7 @@ public java.lang.String getImage();
 
 Docker image name. More info: https://kubernetes.io/docs/concepts/containers/images/.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#image ReplicationController#image}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#image | ReplicationController#image}
 
 ---
 
@@ -4220,7 +4222,7 @@ Image pull policy.
 
 One of Always, Never, IfNotPresent. Defaults to Always if :latest tag is specified, or IfNotPresent otherwise. Cannot be updated. More info: https://kubernetes.io/docs/concepts/containers/images/#updating-images
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#image_pull_policy ReplicationController#image_pull_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#image_pull_policy | ReplicationController#image_pull_policy}
 
 ---
 
@@ -4234,7 +4236,7 @@ public ReplicationControllerSpecTemplateSpecContainerLifecycle getLifecycle();
 
 lifecycle block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#lifecycle ReplicationController#lifecycle}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#lifecycle | ReplicationController#lifecycle}
 
 ---
 
@@ -4248,7 +4250,7 @@ public ReplicationControllerSpecTemplateSpecContainerLivenessProbe getLivenessPr
 
 liveness_probe block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#liveness_probe ReplicationController#liveness_probe}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#liveness_probe | ReplicationController#liveness_probe}
 
 ---
 
@@ -4262,7 +4264,7 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecContainer
 
 port block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#port ReplicationController#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#port | ReplicationController#port}
 
 ---
 
@@ -4276,7 +4278,7 @@ public ReplicationControllerSpecTemplateSpecContainerReadinessProbe getReadiness
 
 readiness_probe block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#readiness_probe ReplicationController#readiness_probe}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#readiness_probe | ReplicationController#readiness_probe}
 
 ---
 
@@ -4290,7 +4292,7 @@ public ReplicationControllerSpecTemplateSpecContainerResources getResources();
 
 resources block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#resources ReplicationController#resources}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#resources | ReplicationController#resources}
 
 ---
 
@@ -4304,7 +4306,7 @@ public java.lang.String getRestartPolicy();
 
 Restart policy for designating init container as a sidecar. Can only be `Always`. More info: https://kubernetes.io/docs/concepts/workloads/pods/sidecar-containers/#pod-sidecar-containers.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#restart_policy ReplicationController#restart_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#restart_policy | ReplicationController#restart_policy}
 
 ---
 
@@ -4318,7 +4320,7 @@ public ReplicationControllerSpecTemplateSpecContainerSecurityContext getSecurity
 
 security_context block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#security_context ReplicationController#security_context}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#security_context | ReplicationController#security_context}
 
 ---
 
@@ -4332,7 +4334,7 @@ public ReplicationControllerSpecTemplateSpecContainerStartupProbe getStartupProb
 
 startup_probe block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#startup_probe ReplicationController#startup_probe}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#startup_probe | ReplicationController#startup_probe}
 
 ---
 
@@ -4348,7 +4350,7 @@ Whether this container should allocate a buffer for stdin in the container runti
 
 If this is not set, reads from stdin in the container will always result in EOF.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#stdin ReplicationController#stdin}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#stdin | ReplicationController#stdin}
 
 ---
 
@@ -4364,7 +4366,7 @@ Whether the container runtime should close the stdin channel after it has been o
 
 When stdin is true the stdin stream will remain open across multiple attach sessions. If stdinOnce is set to true, stdin is opened on container start, is empty until the first client attaches to stdin, and then remains open and accepts data until the client disconnects, at which time stdin is closed and remains closed until the container is restarted. If this flag is false, a container processes that reads from stdin will never receive an EOF.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#stdin_once ReplicationController#stdin_once}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#stdin_once | ReplicationController#stdin_once}
 
 ---
 
@@ -4380,7 +4382,7 @@ Optional: Path at which the file to which the container's termination message wi
 
 Message written is intended to be brief final status, such as an assertion failure message. Defaults to /dev/termination-log. Cannot be updated.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#termination_message_path ReplicationController#termination_message_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#termination_message_path | ReplicationController#termination_message_path}
 
 ---
 
@@ -4396,7 +4398,7 @@ Optional: Indicate how the termination message should be populated.
 
 File will use the contents of terminationMessagePath to populate the container status message on both success and failure. FallbackToLogsOnError will use the last chunk of container log output if the termination message file is empty and the container exited with an error. The log output is limited to 2048 bytes or 80 lines, whichever is smaller. Defaults to File. Cannot be updated.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#termination_message_policy ReplicationController#termination_message_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#termination_message_policy | ReplicationController#termination_message_policy}
 
 ---
 
@@ -4410,7 +4412,7 @@ public java.lang.Boolean|IResolvable getTty();
 
 Whether this container should allocate a TTY for itself.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#tty ReplicationController#tty}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#tty | ReplicationController#tty}
 
 ---
 
@@ -4424,7 +4426,7 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecContainer
 
 volume_device block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#volume_device ReplicationController#volume_device}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#volume_device | ReplicationController#volume_device}
 
 ---
 
@@ -4438,7 +4440,7 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecContainer
 
 volume_mount block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#volume_mount ReplicationController#volume_mount}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#volume_mount | ReplicationController#volume_mount}
 
 ---
 
@@ -4454,7 +4456,7 @@ Container's working directory.
 
 If not specified, the container runtime's default will be used, which might be configured in the container image. Cannot be updated.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#working_dir ReplicationController#working_dir}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#working_dir | ReplicationController#working_dir}
 
 ---
 
@@ -4492,7 +4494,7 @@ public java.lang.String getName();
 
 Name of the environment variable. Must be a C_IDENTIFIER.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#name ReplicationController#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#name | ReplicationController#name}
 
 ---
 
@@ -4508,7 +4510,7 @@ Variable references $(VAR_NAME) are expanded using the previous defined environm
 
 If a variable cannot be resolved, the reference in the input string will be unchanged. The $(VAR_NAME) syntax can be escaped with a double $$, ie: $$(VAR_NAME). Escaped references will never be expanded, regardless of whether the variable exists or not. Defaults to "".
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#value ReplicationController#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#value | ReplicationController#value}
 
 ---
 
@@ -4522,7 +4524,7 @@ public ReplicationControllerSpecTemplateSpecContainerEnvValueFrom getValueFrom()
 
 value_from block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#value_from ReplicationController#value_from}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#value_from | ReplicationController#value_from}
 
 ---
 
@@ -4560,7 +4562,7 @@ public ReplicationControllerSpecTemplateSpecContainerEnvFromConfigMapRef getConf
 
 config_map_ref block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#config_map_ref ReplicationController#config_map_ref}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#config_map_ref | ReplicationController#config_map_ref}
 
 ---
 
@@ -4574,7 +4576,7 @@ public java.lang.String getPrefix();
 
 An optional identifer to prepend to each key in the ConfigMap. Must be a C_IDENTIFIER.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#prefix ReplicationController#prefix}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#prefix | ReplicationController#prefix}
 
 ---
 
@@ -4588,7 +4590,7 @@ public ReplicationControllerSpecTemplateSpecContainerEnvFromSecretRef getSecretR
 
 secret_ref block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#secret_ref ReplicationController#secret_ref}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#secret_ref | ReplicationController#secret_ref}
 
 ---
 
@@ -4624,7 +4626,7 @@ public java.lang.String getName();
 
 Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#name ReplicationController#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#name | ReplicationController#name}
 
 ---
 
@@ -4638,7 +4640,7 @@ public java.lang.Boolean|IResolvable getOptional();
 
 Specify whether the ConfigMap must be defined.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#optional ReplicationController#optional}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#optional | ReplicationController#optional}
 
 ---
 
@@ -4674,7 +4676,7 @@ public java.lang.String getName();
 
 Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#name ReplicationController#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#name | ReplicationController#name}
 
 ---
 
@@ -4688,7 +4690,7 @@ public java.lang.Boolean|IResolvable getOptional();
 
 Specify whether the Secret must be defined.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#optional ReplicationController#optional}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#optional | ReplicationController#optional}
 
 ---
 
@@ -4728,7 +4730,7 @@ public ReplicationControllerSpecTemplateSpecContainerEnvValueFromConfigMapKeyRef
 
 config_map_key_ref block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#config_map_key_ref ReplicationController#config_map_key_ref}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#config_map_key_ref | ReplicationController#config_map_key_ref}
 
 ---
 
@@ -4742,7 +4744,7 @@ public ReplicationControllerSpecTemplateSpecContainerEnvValueFromFieldRef getFie
 
 field_ref block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#field_ref ReplicationController#field_ref}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#field_ref | ReplicationController#field_ref}
 
 ---
 
@@ -4756,7 +4758,7 @@ public ReplicationControllerSpecTemplateSpecContainerEnvValueFromResourceFieldRe
 
 resource_field_ref block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#resource_field_ref ReplicationController#resource_field_ref}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#resource_field_ref | ReplicationController#resource_field_ref}
 
 ---
 
@@ -4770,7 +4772,7 @@ public ReplicationControllerSpecTemplateSpecContainerEnvValueFromSecretKeyRef ge
 
 secret_key_ref block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#secret_key_ref ReplicationController#secret_key_ref}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#secret_key_ref | ReplicationController#secret_key_ref}
 
 ---
 
@@ -4808,7 +4810,7 @@ public java.lang.String getKey();
 
 The key to select.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#key ReplicationController#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#key | ReplicationController#key}
 
 ---
 
@@ -4822,7 +4824,7 @@ public java.lang.String getName();
 
 Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#name ReplicationController#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#name | ReplicationController#name}
 
 ---
 
@@ -4836,7 +4838,7 @@ public java.lang.Boolean|IResolvable getOptional();
 
 Specify whether the ConfigMap or its key must be defined.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#optional ReplicationController#optional}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#optional | ReplicationController#optional}
 
 ---
 
@@ -4872,7 +4874,7 @@ public java.lang.String getApiVersion();
 
 Version of the schema the FieldPath is written in terms of, defaults to "v1".
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#api_version ReplicationController#api_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#api_version | ReplicationController#api_version}
 
 ---
 
@@ -4886,7 +4888,7 @@ public java.lang.String getFieldPath();
 
 Path of the field to select in the specified API version.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#field_path ReplicationController#field_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#field_path | ReplicationController#field_path}
 
 ---
 
@@ -4909,8 +4911,8 @@ ReplicationControllerSpecTemplateSpecContainerEnvValueFromResourceFieldRef.build
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
 | <code><a href="#@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerEnvValueFromResourceFieldRef.property.resource">resource</a></code> | <code>java.lang.String</code> | Resource to select. |
-| <code><a href="#@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerEnvValueFromResourceFieldRef.property.containerName">containerName</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#container_name ReplicationController#container_name}. |
-| <code><a href="#@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerEnvValueFromResourceFieldRef.property.divisor">divisor</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#divisor ReplicationController#divisor}. |
+| <code><a href="#@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerEnvValueFromResourceFieldRef.property.containerName">containerName</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#container_name \| ReplicationController#container_name}. |
+| <code><a href="#@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerEnvValueFromResourceFieldRef.property.divisor">divisor</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#divisor \| ReplicationController#divisor}. |
 
 ---
 
@@ -4924,7 +4926,7 @@ public java.lang.String getResource();
 
 Resource to select.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#resource ReplicationController#resource}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#resource | ReplicationController#resource}
 
 ---
 
@@ -4936,7 +4938,7 @@ public java.lang.String getContainerName();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#container_name ReplicationController#container_name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#container_name | ReplicationController#container_name}.
 
 ---
 
@@ -4948,7 +4950,7 @@ public java.lang.String getDivisor();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#divisor ReplicationController#divisor}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#divisor | ReplicationController#divisor}.
 
 ---
 
@@ -4986,7 +4988,7 @@ public java.lang.String getKey();
 
 The key of the secret to select from. Must be a valid secret key.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#key ReplicationController#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#key | ReplicationController#key}
 
 ---
 
@@ -5000,7 +5002,7 @@ public java.lang.String getName();
 
 Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#name ReplicationController#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#name | ReplicationController#name}
 
 ---
 
@@ -5014,7 +5016,7 @@ public java.lang.Boolean|IResolvable getOptional();
 
 Specify whether the Secret or its key must be defined.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#optional ReplicationController#optional}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#optional | ReplicationController#optional}
 
 ---
 
@@ -5050,7 +5052,7 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecContainer
 
 post_start block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#post_start ReplicationController#post_start}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#post_start | ReplicationController#post_start}
 
 ---
 
@@ -5064,7 +5066,7 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecContainer
 
 pre_stop block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#pre_stop ReplicationController#pre_stop}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#pre_stop | ReplicationController#pre_stop}
 
 ---
 
@@ -5102,7 +5104,7 @@ public ReplicationControllerSpecTemplateSpecContainerLifecyclePostStartExec getE
 
 exec block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#exec ReplicationController#exec}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#exec | ReplicationController#exec}
 
 ---
 
@@ -5116,7 +5118,7 @@ public ReplicationControllerSpecTemplateSpecContainerLifecyclePostStartHttpGet g
 
 http_get block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#http_get ReplicationController#http_get}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#http_get | ReplicationController#http_get}
 
 ---
 
@@ -5130,7 +5132,7 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecContainer
 
 tcp_socket block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#tcp_socket ReplicationController#tcp_socket}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#tcp_socket | ReplicationController#tcp_socket}
 
 ---
 
@@ -5166,7 +5168,7 @@ Command is the command line to execute inside the container, the working directo
 
 The command is simply exec'd, it is not run inside a shell, so traditional shell instructions. To use a shell, you need to explicitly call out to that shell. Exit status of 0 is treated as live/healthy and non-zero is unhealthy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#command ReplicationController#command}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#command | ReplicationController#command}
 
 ---
 
@@ -5208,7 +5210,7 @@ public java.lang.String getHost();
 
 Host name to connect to, defaults to the pod IP. You probably want to set "Host" in httpHeaders instead.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#host ReplicationController#host}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#host | ReplicationController#host}
 
 ---
 
@@ -5222,7 +5224,7 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecContainer
 
 http_header block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#http_header ReplicationController#http_header}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#http_header | ReplicationController#http_header}
 
 ---
 
@@ -5236,7 +5238,7 @@ public java.lang.String getPath();
 
 Path to access on the HTTP server.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#path ReplicationController#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#path | ReplicationController#path}
 
 ---
 
@@ -5252,7 +5254,7 @@ Name or number of the port to access on the container.
 
 Number must be in the range 1 to 65535. Name must be an IANA_SVC_NAME.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#port ReplicationController#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#port | ReplicationController#port}
 
 ---
 
@@ -5266,7 +5268,7 @@ public java.lang.String getScheme();
 
 Scheme to use for connecting to the host.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#scheme ReplicationController#scheme}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#scheme | ReplicationController#scheme}
 
 ---
 
@@ -5302,7 +5304,7 @@ public java.lang.String getName();
 
 The header field name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#name ReplicationController#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#name | ReplicationController#name}
 
 ---
 
@@ -5316,7 +5318,7 @@ public java.lang.String getValue();
 
 The header field value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#value ReplicationController#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#value | ReplicationController#value}
 
 ---
 
@@ -5352,7 +5354,7 @@ Number or name of the port to access on the container.
 
 Number must be in the range 1 to 65535. Name must be an IANA_SVC_NAME.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#port ReplicationController#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#port | ReplicationController#port}
 
 ---
 
@@ -5390,7 +5392,7 @@ public ReplicationControllerSpecTemplateSpecContainerLifecyclePreStopExec getExe
 
 exec block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#exec ReplicationController#exec}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#exec | ReplicationController#exec}
 
 ---
 
@@ -5404,7 +5406,7 @@ public ReplicationControllerSpecTemplateSpecContainerLifecyclePreStopHttpGet get
 
 http_get block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#http_get ReplicationController#http_get}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#http_get | ReplicationController#http_get}
 
 ---
 
@@ -5418,7 +5420,7 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecContainer
 
 tcp_socket block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#tcp_socket ReplicationController#tcp_socket}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#tcp_socket | ReplicationController#tcp_socket}
 
 ---
 
@@ -5454,7 +5456,7 @@ Command is the command line to execute inside the container, the working directo
 
 The command is simply exec'd, it is not run inside a shell, so traditional shell instructions. To use a shell, you need to explicitly call out to that shell. Exit status of 0 is treated as live/healthy and non-zero is unhealthy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#command ReplicationController#command}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#command | ReplicationController#command}
 
 ---
 
@@ -5496,7 +5498,7 @@ public java.lang.String getHost();
 
 Host name to connect to, defaults to the pod IP. You probably want to set "Host" in httpHeaders instead.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#host ReplicationController#host}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#host | ReplicationController#host}
 
 ---
 
@@ -5510,7 +5512,7 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecContainer
 
 http_header block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#http_header ReplicationController#http_header}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#http_header | ReplicationController#http_header}
 
 ---
 
@@ -5524,7 +5526,7 @@ public java.lang.String getPath();
 
 Path to access on the HTTP server.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#path ReplicationController#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#path | ReplicationController#path}
 
 ---
 
@@ -5540,7 +5542,7 @@ Name or number of the port to access on the container.
 
 Number must be in the range 1 to 65535. Name must be an IANA_SVC_NAME.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#port ReplicationController#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#port | ReplicationController#port}
 
 ---
 
@@ -5554,7 +5556,7 @@ public java.lang.String getScheme();
 
 Scheme to use for connecting to the host.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#scheme ReplicationController#scheme}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#scheme | ReplicationController#scheme}
 
 ---
 
@@ -5590,7 +5592,7 @@ public java.lang.String getName();
 
 The header field name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#name ReplicationController#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#name | ReplicationController#name}
 
 ---
 
@@ -5604,7 +5606,7 @@ public java.lang.String getValue();
 
 The header field value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#value ReplicationController#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#value | ReplicationController#value}
 
 ---
 
@@ -5640,7 +5642,7 @@ Number or name of the port to access on the container.
 
 Number must be in the range 1 to 65535. Name must be an IANA_SVC_NAME.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#port ReplicationController#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#port | ReplicationController#port}
 
 ---
 
@@ -5690,7 +5692,7 @@ public ReplicationControllerSpecTemplateSpecContainerLivenessProbeExec getExec()
 
 exec block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#exec ReplicationController#exec}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#exec | ReplicationController#exec}
 
 ---
 
@@ -5704,7 +5706,7 @@ public java.lang.Number getFailureThreshold();
 
 Minimum consecutive failures for the probe to be considered failed after having succeeded.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#failure_threshold ReplicationController#failure_threshold}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#failure_threshold | ReplicationController#failure_threshold}
 
 ---
 
@@ -5718,7 +5720,7 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecContainer
 
 grpc block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#grpc ReplicationController#grpc}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#grpc | ReplicationController#grpc}
 
 ---
 
@@ -5732,7 +5734,7 @@ public ReplicationControllerSpecTemplateSpecContainerLivenessProbeHttpGet getHtt
 
 http_get block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#http_get ReplicationController#http_get}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#http_get | ReplicationController#http_get}
 
 ---
 
@@ -5746,7 +5748,7 @@ public java.lang.Number getInitialDelaySeconds();
 
 Number of seconds after the container has started before liveness probes are initiated. More info: https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/#container-probes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#initial_delay_seconds ReplicationController#initial_delay_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#initial_delay_seconds | ReplicationController#initial_delay_seconds}
 
 ---
 
@@ -5760,7 +5762,7 @@ public java.lang.Number getPeriodSeconds();
 
 How often (in seconds) to perform the probe.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#period_seconds ReplicationController#period_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#period_seconds | ReplicationController#period_seconds}
 
 ---
 
@@ -5774,7 +5776,7 @@ public java.lang.Number getSuccessThreshold();
 
 Minimum consecutive successes for the probe to be considered successful after having failed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#success_threshold ReplicationController#success_threshold}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#success_threshold | ReplicationController#success_threshold}
 
 ---
 
@@ -5788,7 +5790,7 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecContainer
 
 tcp_socket block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#tcp_socket ReplicationController#tcp_socket}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#tcp_socket | ReplicationController#tcp_socket}
 
 ---
 
@@ -5802,7 +5804,7 @@ public java.lang.Number getTimeoutSeconds();
 
 Number of seconds after which the probe times out. More info: https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/#container-probes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#timeout_seconds ReplicationController#timeout_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#timeout_seconds | ReplicationController#timeout_seconds}
 
 ---
 
@@ -5838,7 +5840,7 @@ Command is the command line to execute inside the container, the working directo
 
 The command is simply exec'd, it is not run inside a shell, so traditional shell instructions. To use a shell, you need to explicitly call out to that shell. Exit status of 0 is treated as live/healthy and non-zero is unhealthy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#command ReplicationController#command}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#command | ReplicationController#command}
 
 ---
 
@@ -5874,7 +5876,7 @@ public java.lang.Number getPort();
 
 Number of the port to access on the container. Number must be in the range 1 to 65535.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#port ReplicationController#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#port | ReplicationController#port}
 
 ---
 
@@ -5888,7 +5890,7 @@ public java.lang.String getService();
 
 Name of the service to place in the gRPC HealthCheckRequest (see https://github.com/grpc/grpc/blob/master/doc/health-checking.md). If this is not specified, the default behavior is defined by gRPC.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#service ReplicationController#service}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#service | ReplicationController#service}
 
 ---
 
@@ -5930,7 +5932,7 @@ public java.lang.String getHost();
 
 Host name to connect to, defaults to the pod IP. You probably want to set "Host" in httpHeaders instead.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#host ReplicationController#host}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#host | ReplicationController#host}
 
 ---
 
@@ -5944,7 +5946,7 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecContainer
 
 http_header block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#http_header ReplicationController#http_header}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#http_header | ReplicationController#http_header}
 
 ---
 
@@ -5958,7 +5960,7 @@ public java.lang.String getPath();
 
 Path to access on the HTTP server.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#path ReplicationController#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#path | ReplicationController#path}
 
 ---
 
@@ -5974,7 +5976,7 @@ Name or number of the port to access on the container.
 
 Number must be in the range 1 to 65535. Name must be an IANA_SVC_NAME.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#port ReplicationController#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#port | ReplicationController#port}
 
 ---
 
@@ -5988,7 +5990,7 @@ public java.lang.String getScheme();
 
 Scheme to use for connecting to the host.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#scheme ReplicationController#scheme}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#scheme | ReplicationController#scheme}
 
 ---
 
@@ -6024,7 +6026,7 @@ public java.lang.String getName();
 
 The header field name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#name ReplicationController#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#name | ReplicationController#name}
 
 ---
 
@@ -6038,7 +6040,7 @@ public java.lang.String getValue();
 
 The header field value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#value ReplicationController#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#value | ReplicationController#value}
 
 ---
 
@@ -6074,7 +6076,7 @@ Number or name of the port to access on the container.
 
 Number must be in the range 1 to 65535. Name must be an IANA_SVC_NAME.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#port ReplicationController#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#port | ReplicationController#port}
 
 ---
 
@@ -6118,7 +6120,7 @@ Number of port to expose on the pod's IP address.
 
 This must be a valid port number, 0 < x < 65536.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#container_port ReplicationController#container_port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#container_port | ReplicationController#container_port}
 
 ---
 
@@ -6132,7 +6134,7 @@ public java.lang.String getHostIp();
 
 What host IP to bind the external port to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#host_ip ReplicationController#host_ip}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#host_ip | ReplicationController#host_ip}
 
 ---
 
@@ -6148,7 +6150,7 @@ Number of port to expose on the host.
 
 If specified, this must be a valid port number, 0 < x < 65536. If HostNetwork is specified, this must match ContainerPort. Most containers do not need this.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#host_port ReplicationController#host_port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#host_port | ReplicationController#host_port}
 
 ---
 
@@ -6164,7 +6166,7 @@ If specified, this must be an IANA_SVC_NAME and unique within the pod.
 
 Each named port in a pod must have a unique name. Name for the port that can be referred to by services
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#name ReplicationController#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#name | ReplicationController#name}
 
 ---
 
@@ -6178,7 +6180,7 @@ public java.lang.String getProtocol();
 
 Protocol for port. Must be UDP or TCP. Defaults to "TCP".
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#protocol ReplicationController#protocol}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#protocol | ReplicationController#protocol}
 
 ---
 
@@ -6228,7 +6230,7 @@ public ReplicationControllerSpecTemplateSpecContainerReadinessProbeExec getExec(
 
 exec block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#exec ReplicationController#exec}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#exec | ReplicationController#exec}
 
 ---
 
@@ -6242,7 +6244,7 @@ public java.lang.Number getFailureThreshold();
 
 Minimum consecutive failures for the probe to be considered failed after having succeeded.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#failure_threshold ReplicationController#failure_threshold}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#failure_threshold | ReplicationController#failure_threshold}
 
 ---
 
@@ -6256,7 +6258,7 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecContainer
 
 grpc block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#grpc ReplicationController#grpc}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#grpc | ReplicationController#grpc}
 
 ---
 
@@ -6270,7 +6272,7 @@ public ReplicationControllerSpecTemplateSpecContainerReadinessProbeHttpGet getHt
 
 http_get block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#http_get ReplicationController#http_get}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#http_get | ReplicationController#http_get}
 
 ---
 
@@ -6284,7 +6286,7 @@ public java.lang.Number getInitialDelaySeconds();
 
 Number of seconds after the container has started before liveness probes are initiated. More info: https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/#container-probes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#initial_delay_seconds ReplicationController#initial_delay_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#initial_delay_seconds | ReplicationController#initial_delay_seconds}
 
 ---
 
@@ -6298,7 +6300,7 @@ public java.lang.Number getPeriodSeconds();
 
 How often (in seconds) to perform the probe.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#period_seconds ReplicationController#period_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#period_seconds | ReplicationController#period_seconds}
 
 ---
 
@@ -6312,7 +6314,7 @@ public java.lang.Number getSuccessThreshold();
 
 Minimum consecutive successes for the probe to be considered successful after having failed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#success_threshold ReplicationController#success_threshold}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#success_threshold | ReplicationController#success_threshold}
 
 ---
 
@@ -6326,7 +6328,7 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecContainer
 
 tcp_socket block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#tcp_socket ReplicationController#tcp_socket}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#tcp_socket | ReplicationController#tcp_socket}
 
 ---
 
@@ -6340,7 +6342,7 @@ public java.lang.Number getTimeoutSeconds();
 
 Number of seconds after which the probe times out. More info: https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/#container-probes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#timeout_seconds ReplicationController#timeout_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#timeout_seconds | ReplicationController#timeout_seconds}
 
 ---
 
@@ -6376,7 +6378,7 @@ Command is the command line to execute inside the container, the working directo
 
 The command is simply exec'd, it is not run inside a shell, so traditional shell instructions. To use a shell, you need to explicitly call out to that shell. Exit status of 0 is treated as live/healthy and non-zero is unhealthy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#command ReplicationController#command}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#command | ReplicationController#command}
 
 ---
 
@@ -6412,7 +6414,7 @@ public java.lang.Number getPort();
 
 Number of the port to access on the container. Number must be in the range 1 to 65535.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#port ReplicationController#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#port | ReplicationController#port}
 
 ---
 
@@ -6426,7 +6428,7 @@ public java.lang.String getService();
 
 Name of the service to place in the gRPC HealthCheckRequest (see https://github.com/grpc/grpc/blob/master/doc/health-checking.md). If this is not specified, the default behavior is defined by gRPC.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#service ReplicationController#service}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#service | ReplicationController#service}
 
 ---
 
@@ -6468,7 +6470,7 @@ public java.lang.String getHost();
 
 Host name to connect to, defaults to the pod IP. You probably want to set "Host" in httpHeaders instead.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#host ReplicationController#host}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#host | ReplicationController#host}
 
 ---
 
@@ -6482,7 +6484,7 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecContainer
 
 http_header block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#http_header ReplicationController#http_header}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#http_header | ReplicationController#http_header}
 
 ---
 
@@ -6496,7 +6498,7 @@ public java.lang.String getPath();
 
 Path to access on the HTTP server.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#path ReplicationController#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#path | ReplicationController#path}
 
 ---
 
@@ -6512,7 +6514,7 @@ Name or number of the port to access on the container.
 
 Number must be in the range 1 to 65535. Name must be an IANA_SVC_NAME.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#port ReplicationController#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#port | ReplicationController#port}
 
 ---
 
@@ -6526,7 +6528,7 @@ public java.lang.String getScheme();
 
 Scheme to use for connecting to the host.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#scheme ReplicationController#scheme}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#scheme | ReplicationController#scheme}
 
 ---
 
@@ -6562,7 +6564,7 @@ public java.lang.String getName();
 
 The header field name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#name ReplicationController#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#name | ReplicationController#name}
 
 ---
 
@@ -6576,7 +6578,7 @@ public java.lang.String getValue();
 
 The header field value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#value ReplicationController#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#value | ReplicationController#value}
 
 ---
 
@@ -6612,7 +6614,7 @@ Number or name of the port to access on the container.
 
 Number must be in the range 1 to 65535. Name must be an IANA_SVC_NAME.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#port ReplicationController#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#port | ReplicationController#port}
 
 ---
 
@@ -6648,7 +6650,7 @@ public java.util.Map<java.lang.String, java.lang.String> getLimits();
 
 Describes the maximum amount of compute resources allowed. More info: https://kubernetes.io/docs/concepts/configuration/manage-resources-containers/.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#limits ReplicationController#limits}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#limits | ReplicationController#limits}
 
 ---
 
@@ -6664,7 +6666,7 @@ Requests describes the minimum amount of compute resources required.
 
 If Requests is omitted for a container, it defaults to Limits if that is explicitly specified, otherwise to an implementation-defined value. More info: https://kubernetes.io/docs/concepts/configuration/manage-compute-resources-container/
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#requests ReplicationController#requests}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#requests | ReplicationController#requests}
 
 ---
 
@@ -6716,7 +6718,7 @@ AllowPrivilegeEscalation controls whether a process can gain more privileges tha
 
 This bool directly controls if the no_new_privs flag will be set on the container process. AllowPrivilegeEscalation is true always when the container is: 1) run as Privileged 2) has CAP_SYS_ADMIN
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#allow_privilege_escalation ReplicationController#allow_privilege_escalation}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#allow_privilege_escalation | ReplicationController#allow_privilege_escalation}
 
 ---
 
@@ -6730,7 +6732,7 @@ public ReplicationControllerSpecTemplateSpecContainerSecurityContextCapabilities
 
 capabilities block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#capabilities ReplicationController#capabilities}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#capabilities | ReplicationController#capabilities}
 
 ---
 
@@ -6746,7 +6748,7 @@ Run container in privileged mode.
 
 Processes in privileged containers are essentially equivalent to root on the host. Defaults to false.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#privileged ReplicationController#privileged}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#privileged | ReplicationController#privileged}
 
 ---
 
@@ -6760,7 +6762,7 @@ public java.lang.Boolean|IResolvable getReadOnlyRootFilesystem();
 
 Whether this container has a read-only root filesystem. Default is false.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#read_only_root_filesystem ReplicationController#read_only_root_filesystem}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#read_only_root_filesystem | ReplicationController#read_only_root_filesystem}
 
 ---
 
@@ -6776,7 +6778,7 @@ The GID to run the entrypoint of the container process.
 
 Uses runtime default if unset. May also be set in PodSecurityContext. If set in both SecurityContext and PodSecurityContext, the value specified in SecurityContext takes precedence.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#run_as_group ReplicationController#run_as_group}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#run_as_group | ReplicationController#run_as_group}
 
 ---
 
@@ -6792,7 +6794,7 @@ Indicates that the container must run as a non-root user.
 
 If true, the Kubelet will validate the image at runtime to ensure that it does not run as UID 0 (root) and fail to start the container if it does. If unset or false, no such validation will be performed. May also be set in PodSecurityContext. If set in both SecurityContext and PodSecurityContext, the value specified in SecurityContext takes precedence.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#run_as_non_root ReplicationController#run_as_non_root}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#run_as_non_root | ReplicationController#run_as_non_root}
 
 ---
 
@@ -6808,7 +6810,7 @@ The UID to run the entrypoint of the container process.
 
 Defaults to user specified in image metadata if unspecified. May also be set in PodSecurityContext. If set in both SecurityContext and PodSecurityContext, the value specified in SecurityContext takes precedence.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#run_as_user ReplicationController#run_as_user}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#run_as_user | ReplicationController#run_as_user}
 
 ---
 
@@ -6822,7 +6824,7 @@ public ReplicationControllerSpecTemplateSpecContainerSecurityContextSeccompProfi
 
 seccomp_profile block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#seccomp_profile ReplicationController#seccomp_profile}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#seccomp_profile | ReplicationController#seccomp_profile}
 
 ---
 
@@ -6836,7 +6838,7 @@ public ReplicationControllerSpecTemplateSpecContainerSecurityContextSeLinuxOptio
 
 se_linux_options block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#se_linux_options ReplicationController#se_linux_options}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#se_linux_options | ReplicationController#se_linux_options}
 
 ---
 
@@ -6872,7 +6874,7 @@ public java.util.List<java.lang.String> getAdd();
 
 Added capabilities.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#add ReplicationController#add}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#add | ReplicationController#add}
 
 ---
 
@@ -6886,7 +6888,7 @@ public java.util.List<java.lang.String> getDrop();
 
 Removed capabilities.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#drop ReplicationController#drop}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#drop | ReplicationController#drop}
 
 ---
 
@@ -6924,7 +6926,7 @@ Localhost Profile indicates a profile defined in a file on the node should be us
 
 The profile must be preconfigured on the node to work.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#localhost_profile ReplicationController#localhost_profile}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#localhost_profile | ReplicationController#localhost_profile}
 
 ---
 
@@ -6938,7 +6940,7 @@ public java.lang.String getType();
 
 Type indicates which kind of seccomp profile will be applied. Valid options are: Localhost, RuntimeDefault, Unconfined.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#type ReplicationController#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#type | ReplicationController#type}
 
 ---
 
@@ -6978,7 +6980,7 @@ public java.lang.String getLevel();
 
 Level is SELinux level label that applies to the container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#level ReplicationController#level}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#level | ReplicationController#level}
 
 ---
 
@@ -6992,7 +6994,7 @@ public java.lang.String getRole();
 
 Role is a SELinux role label that applies to the container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#role ReplicationController#role}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#role | ReplicationController#role}
 
 ---
 
@@ -7006,7 +7008,7 @@ public java.lang.String getType();
 
 Type is a SELinux type label that applies to the container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#type ReplicationController#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#type | ReplicationController#type}
 
 ---
 
@@ -7020,7 +7022,7 @@ public java.lang.String getUser();
 
 User is a SELinux user label that applies to the container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#user ReplicationController#user}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#user | ReplicationController#user}
 
 ---
 
@@ -7070,7 +7072,7 @@ public ReplicationControllerSpecTemplateSpecContainerStartupProbeExec getExec();
 
 exec block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#exec ReplicationController#exec}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#exec | ReplicationController#exec}
 
 ---
 
@@ -7084,7 +7086,7 @@ public java.lang.Number getFailureThreshold();
 
 Minimum consecutive failures for the probe to be considered failed after having succeeded.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#failure_threshold ReplicationController#failure_threshold}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#failure_threshold | ReplicationController#failure_threshold}
 
 ---
 
@@ -7098,7 +7100,7 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecContainer
 
 grpc block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#grpc ReplicationController#grpc}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#grpc | ReplicationController#grpc}
 
 ---
 
@@ -7112,7 +7114,7 @@ public ReplicationControllerSpecTemplateSpecContainerStartupProbeHttpGet getHttp
 
 http_get block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#http_get ReplicationController#http_get}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#http_get | ReplicationController#http_get}
 
 ---
 
@@ -7126,7 +7128,7 @@ public java.lang.Number getInitialDelaySeconds();
 
 Number of seconds after the container has started before liveness probes are initiated. More info: https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/#container-probes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#initial_delay_seconds ReplicationController#initial_delay_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#initial_delay_seconds | ReplicationController#initial_delay_seconds}
 
 ---
 
@@ -7140,7 +7142,7 @@ public java.lang.Number getPeriodSeconds();
 
 How often (in seconds) to perform the probe.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#period_seconds ReplicationController#period_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#period_seconds | ReplicationController#period_seconds}
 
 ---
 
@@ -7154,7 +7156,7 @@ public java.lang.Number getSuccessThreshold();
 
 Minimum consecutive successes for the probe to be considered successful after having failed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#success_threshold ReplicationController#success_threshold}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#success_threshold | ReplicationController#success_threshold}
 
 ---
 
@@ -7168,7 +7170,7 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecContainer
 
 tcp_socket block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#tcp_socket ReplicationController#tcp_socket}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#tcp_socket | ReplicationController#tcp_socket}
 
 ---
 
@@ -7182,7 +7184,7 @@ public java.lang.Number getTimeoutSeconds();
 
 Number of seconds after which the probe times out. More info: https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/#container-probes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#timeout_seconds ReplicationController#timeout_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#timeout_seconds | ReplicationController#timeout_seconds}
 
 ---
 
@@ -7218,7 +7220,7 @@ Command is the command line to execute inside the container, the working directo
 
 The command is simply exec'd, it is not run inside a shell, so traditional shell instructions. To use a shell, you need to explicitly call out to that shell. Exit status of 0 is treated as live/healthy and non-zero is unhealthy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#command ReplicationController#command}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#command | ReplicationController#command}
 
 ---
 
@@ -7254,7 +7256,7 @@ public java.lang.Number getPort();
 
 Number of the port to access on the container. Number must be in the range 1 to 65535.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#port ReplicationController#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#port | ReplicationController#port}
 
 ---
 
@@ -7268,7 +7270,7 @@ public java.lang.String getService();
 
 Name of the service to place in the gRPC HealthCheckRequest (see https://github.com/grpc/grpc/blob/master/doc/health-checking.md). If this is not specified, the default behavior is defined by gRPC.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#service ReplicationController#service}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#service | ReplicationController#service}
 
 ---
 
@@ -7310,7 +7312,7 @@ public java.lang.String getHost();
 
 Host name to connect to, defaults to the pod IP. You probably want to set "Host" in httpHeaders instead.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#host ReplicationController#host}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#host | ReplicationController#host}
 
 ---
 
@@ -7324,7 +7326,7 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecContainer
 
 http_header block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#http_header ReplicationController#http_header}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#http_header | ReplicationController#http_header}
 
 ---
 
@@ -7338,7 +7340,7 @@ public java.lang.String getPath();
 
 Path to access on the HTTP server.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#path ReplicationController#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#path | ReplicationController#path}
 
 ---
 
@@ -7354,7 +7356,7 @@ Name or number of the port to access on the container.
 
 Number must be in the range 1 to 65535. Name must be an IANA_SVC_NAME.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#port ReplicationController#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#port | ReplicationController#port}
 
 ---
 
@@ -7368,7 +7370,7 @@ public java.lang.String getScheme();
 
 Scheme to use for connecting to the host.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#scheme ReplicationController#scheme}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#scheme | ReplicationController#scheme}
 
 ---
 
@@ -7404,7 +7406,7 @@ public java.lang.String getName();
 
 The header field name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#name ReplicationController#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#name | ReplicationController#name}
 
 ---
 
@@ -7418,7 +7420,7 @@ public java.lang.String getValue();
 
 The header field value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#value ReplicationController#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#value | ReplicationController#value}
 
 ---
 
@@ -7454,7 +7456,7 @@ Number or name of the port to access on the container.
 
 Number must be in the range 1 to 65535. Name must be an IANA_SVC_NAME.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#port ReplicationController#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#port | ReplicationController#port}
 
 ---
 
@@ -7490,7 +7492,7 @@ public java.lang.String getDevicePath();
 
 Path within the container at which the volume device should be attached. For example '/dev/xvda'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#device_path ReplicationController#device_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#device_path | ReplicationController#device_path}
 
 ---
 
@@ -7504,7 +7506,7 @@ public java.lang.String getName();
 
 This must match the Name of a PersistentVolumeClaim.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#name ReplicationController#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#name | ReplicationController#name}
 
 ---
 
@@ -7548,7 +7550,7 @@ public java.lang.String getMountPath();
 
 Path within the container at which the volume should be mounted. Must not contain ':'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#mount_path ReplicationController#mount_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#mount_path | ReplicationController#mount_path}
 
 ---
 
@@ -7562,7 +7564,7 @@ public java.lang.String getName();
 
 This must match the Name of a Volume.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#name ReplicationController#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#name | ReplicationController#name}
 
 ---
 
@@ -7578,7 +7580,7 @@ Mount propagation mode.
 
 mount_propagation determines how mounts are propagated from the host to container and the other way around. Valid values are None (default), HostToContainer and Bidirectional.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#mount_propagation ReplicationController#mount_propagation}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#mount_propagation | ReplicationController#mount_propagation}
 
 ---
 
@@ -7592,7 +7594,7 @@ public java.lang.Boolean|IResolvable getReadOnly();
 
 Mounted read-only if true, read-write otherwise (false or unspecified). Defaults to false.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#read_only ReplicationController#read_only}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#read_only | ReplicationController#read_only}
 
 ---
 
@@ -7606,7 +7608,7 @@ public java.lang.String getSubPath();
 
 Path within the volume from which the container's volume should be mounted. Defaults to "" (volume's root).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#sub_path ReplicationController#sub_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#sub_path | ReplicationController#sub_path}
 
 ---
 
@@ -7620,7 +7622,7 @@ public java.lang.String getSubPathExpr();
 
 Dynamic path within the volume from which the container's volume should be mounted. Defaults to "" (volume's root).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#sub_path_expr ReplicationController#sub_path_expr}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#sub_path_expr | ReplicationController#sub_path_expr}
 
 ---
 
@@ -7660,7 +7662,7 @@ A list of DNS name server IP addresses.
 
 This will be appended to the base nameservers generated from DNSPolicy. Duplicated nameservers will be removed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#nameservers ReplicationController#nameservers}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#nameservers | ReplicationController#nameservers}
 
 ---
 
@@ -7674,7 +7676,7 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecDnsConfig
 
 option block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#option ReplicationController#option}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#option | ReplicationController#option}
 
 ---
 
@@ -7690,7 +7692,7 @@ A list of DNS search domains for host-name lookup.
 
 This will be appended to the base search paths generated from DNSPolicy. Duplicated search paths will be removed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#searches ReplicationController#searches}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#searches | ReplicationController#searches}
 
 ---
 
@@ -7726,7 +7728,7 @@ public java.lang.String getName();
 
 Name of the option.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#name ReplicationController#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#name | ReplicationController#name}
 
 ---
 
@@ -7740,7 +7742,7 @@ public java.lang.String getValue();
 
 Value of the option. Optional: Defaults to empty.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#value ReplicationController#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#value | ReplicationController#value}
 
 ---
 
@@ -7776,7 +7778,7 @@ public java.util.List<java.lang.String> getHostnames();
 
 Hostnames for the IP address.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#hostnames ReplicationController#hostnames}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#hostnames | ReplicationController#hostnames}
 
 ---
 
@@ -7790,7 +7792,7 @@ public java.lang.String getIp();
 
 IP address of the host file entry.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#ip ReplicationController#ip}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#ip | ReplicationController#ip}
 
 ---
 
@@ -7824,7 +7826,7 @@ public java.lang.String getName();
 
 Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#name ReplicationController#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#name | ReplicationController#name}
 
 ---
 
@@ -7904,7 +7906,7 @@ Name of the container specified as a DNS_LABEL.
 
 Each container in a pod must have a unique name (DNS_LABEL). Cannot be updated.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#name ReplicationController#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#name | ReplicationController#name}
 
 ---
 
@@ -7920,7 +7922,7 @@ Arguments to the entrypoint.
 
 The docker image's CMD is used if this is not provided. Variable references $(VAR_NAME) are expanded using the container's environment. If a variable cannot be resolved, the reference in the input string will be unchanged. The $(VAR_NAME) syntax can be escaped with a double $$, ie: $$(VAR_NAME). Escaped references will never be expanded, regardless of whether the variable exists or not. Cannot be updated. More info: https://kubernetes.io/docs/tasks/inject-data-application/define-command-argument-container/#running-a-command-in-a-shell
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#args ReplicationController#args}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#args | ReplicationController#args}
 
 ---
 
@@ -7936,7 +7938,7 @@ Entrypoint array.
 
 Not executed within a shell. The docker image's ENTRYPOINT is used if this is not provided. Variable references $(VAR_NAME) are expanded using the container's environment. If a variable cannot be resolved, the reference in the input string will be unchanged. The $(VAR_NAME) syntax can be escaped with a double $$, ie: $$(VAR_NAME). Escaped references will never be expanded, regardless of whether the variable exists or not. Cannot be updated. More info: https://kubernetes.io/docs/tasks/inject-data-application/define-command-argument-container/#running-a-command-in-a-shell
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#command ReplicationController#command}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#command | ReplicationController#command}
 
 ---
 
@@ -7950,7 +7952,7 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecInitConta
 
 env block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#env ReplicationController#env}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#env | ReplicationController#env}
 
 ---
 
@@ -7964,7 +7966,7 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecInitConta
 
 env_from block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#env_from ReplicationController#env_from}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#env_from | ReplicationController#env_from}
 
 ---
 
@@ -7978,7 +7980,7 @@ public java.lang.String getImage();
 
 Docker image name. More info: https://kubernetes.io/docs/concepts/containers/images/.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#image ReplicationController#image}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#image | ReplicationController#image}
 
 ---
 
@@ -7994,7 +7996,7 @@ Image pull policy.
 
 One of Always, Never, IfNotPresent. Defaults to Always if :latest tag is specified, or IfNotPresent otherwise. Cannot be updated. More info: https://kubernetes.io/docs/concepts/containers/images/#updating-images
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#image_pull_policy ReplicationController#image_pull_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#image_pull_policy | ReplicationController#image_pull_policy}
 
 ---
 
@@ -8008,7 +8010,7 @@ public ReplicationControllerSpecTemplateSpecInitContainerLifecycle getLifecycle(
 
 lifecycle block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#lifecycle ReplicationController#lifecycle}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#lifecycle | ReplicationController#lifecycle}
 
 ---
 
@@ -8022,7 +8024,7 @@ public ReplicationControllerSpecTemplateSpecInitContainerLivenessProbe getLivene
 
 liveness_probe block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#liveness_probe ReplicationController#liveness_probe}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#liveness_probe | ReplicationController#liveness_probe}
 
 ---
 
@@ -8036,7 +8038,7 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecInitConta
 
 port block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#port ReplicationController#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#port | ReplicationController#port}
 
 ---
 
@@ -8050,7 +8052,7 @@ public ReplicationControllerSpecTemplateSpecInitContainerReadinessProbe getReadi
 
 readiness_probe block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#readiness_probe ReplicationController#readiness_probe}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#readiness_probe | ReplicationController#readiness_probe}
 
 ---
 
@@ -8064,7 +8066,7 @@ public ReplicationControllerSpecTemplateSpecInitContainerResources getResources(
 
 resources block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#resources ReplicationController#resources}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#resources | ReplicationController#resources}
 
 ---
 
@@ -8078,7 +8080,7 @@ public java.lang.String getRestartPolicy();
 
 Restart policy for designating init container as a sidecar. Can only be `Always`. More info: https://kubernetes.io/docs/concepts/workloads/pods/sidecar-containers/#pod-sidecar-containers.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#restart_policy ReplicationController#restart_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#restart_policy | ReplicationController#restart_policy}
 
 ---
 
@@ -8092,7 +8094,7 @@ public ReplicationControllerSpecTemplateSpecInitContainerSecurityContext getSecu
 
 security_context block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#security_context ReplicationController#security_context}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#security_context | ReplicationController#security_context}
 
 ---
 
@@ -8106,7 +8108,7 @@ public ReplicationControllerSpecTemplateSpecInitContainerStartupProbe getStartup
 
 startup_probe block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#startup_probe ReplicationController#startup_probe}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#startup_probe | ReplicationController#startup_probe}
 
 ---
 
@@ -8122,7 +8124,7 @@ Whether this container should allocate a buffer for stdin in the container runti
 
 If this is not set, reads from stdin in the container will always result in EOF.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#stdin ReplicationController#stdin}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#stdin | ReplicationController#stdin}
 
 ---
 
@@ -8138,7 +8140,7 @@ Whether the container runtime should close the stdin channel after it has been o
 
 When stdin is true the stdin stream will remain open across multiple attach sessions. If stdinOnce is set to true, stdin is opened on container start, is empty until the first client attaches to stdin, and then remains open and accepts data until the client disconnects, at which time stdin is closed and remains closed until the container is restarted. If this flag is false, a container processes that reads from stdin will never receive an EOF.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#stdin_once ReplicationController#stdin_once}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#stdin_once | ReplicationController#stdin_once}
 
 ---
 
@@ -8154,7 +8156,7 @@ Optional: Path at which the file to which the container's termination message wi
 
 Message written is intended to be brief final status, such as an assertion failure message. Defaults to /dev/termination-log. Cannot be updated.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#termination_message_path ReplicationController#termination_message_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#termination_message_path | ReplicationController#termination_message_path}
 
 ---
 
@@ -8170,7 +8172,7 @@ Optional: Indicate how the termination message should be populated.
 
 File will use the contents of terminationMessagePath to populate the container status message on both success and failure. FallbackToLogsOnError will use the last chunk of container log output if the termination message file is empty and the container exited with an error. The log output is limited to 2048 bytes or 80 lines, whichever is smaller. Defaults to File. Cannot be updated.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#termination_message_policy ReplicationController#termination_message_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#termination_message_policy | ReplicationController#termination_message_policy}
 
 ---
 
@@ -8184,7 +8186,7 @@ public java.lang.Boolean|IResolvable getTty();
 
 Whether this container should allocate a TTY for itself.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#tty ReplicationController#tty}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#tty | ReplicationController#tty}
 
 ---
 
@@ -8198,7 +8200,7 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecInitConta
 
 volume_device block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#volume_device ReplicationController#volume_device}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#volume_device | ReplicationController#volume_device}
 
 ---
 
@@ -8212,7 +8214,7 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecInitConta
 
 volume_mount block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#volume_mount ReplicationController#volume_mount}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#volume_mount | ReplicationController#volume_mount}
 
 ---
 
@@ -8228,7 +8230,7 @@ Container's working directory.
 
 If not specified, the container runtime's default will be used, which might be configured in the container image. Cannot be updated.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#working_dir ReplicationController#working_dir}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#working_dir | ReplicationController#working_dir}
 
 ---
 
@@ -8266,7 +8268,7 @@ public java.lang.String getName();
 
 Name of the environment variable. Must be a C_IDENTIFIER.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#name ReplicationController#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#name | ReplicationController#name}
 
 ---
 
@@ -8282,7 +8284,7 @@ Variable references $(VAR_NAME) are expanded using the previous defined environm
 
 If a variable cannot be resolved, the reference in the input string will be unchanged. The $(VAR_NAME) syntax can be escaped with a double $$, ie: $$(VAR_NAME). Escaped references will never be expanded, regardless of whether the variable exists or not. Defaults to "".
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#value ReplicationController#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#value | ReplicationController#value}
 
 ---
 
@@ -8296,7 +8298,7 @@ public ReplicationControllerSpecTemplateSpecInitContainerEnvValueFrom getValueFr
 
 value_from block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#value_from ReplicationController#value_from}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#value_from | ReplicationController#value_from}
 
 ---
 
@@ -8334,7 +8336,7 @@ public ReplicationControllerSpecTemplateSpecInitContainerEnvFromConfigMapRef get
 
 config_map_ref block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#config_map_ref ReplicationController#config_map_ref}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#config_map_ref | ReplicationController#config_map_ref}
 
 ---
 
@@ -8348,7 +8350,7 @@ public java.lang.String getPrefix();
 
 An optional identifer to prepend to each key in the ConfigMap. Must be a C_IDENTIFIER.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#prefix ReplicationController#prefix}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#prefix | ReplicationController#prefix}
 
 ---
 
@@ -8362,7 +8364,7 @@ public ReplicationControllerSpecTemplateSpecInitContainerEnvFromSecretRef getSec
 
 secret_ref block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#secret_ref ReplicationController#secret_ref}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#secret_ref | ReplicationController#secret_ref}
 
 ---
 
@@ -8398,7 +8400,7 @@ public java.lang.String getName();
 
 Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#name ReplicationController#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#name | ReplicationController#name}
 
 ---
 
@@ -8412,7 +8414,7 @@ public java.lang.Boolean|IResolvable getOptional();
 
 Specify whether the ConfigMap must be defined.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#optional ReplicationController#optional}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#optional | ReplicationController#optional}
 
 ---
 
@@ -8448,7 +8450,7 @@ public java.lang.String getName();
 
 Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#name ReplicationController#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#name | ReplicationController#name}
 
 ---
 
@@ -8462,7 +8464,7 @@ public java.lang.Boolean|IResolvable getOptional();
 
 Specify whether the Secret must be defined.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#optional ReplicationController#optional}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#optional | ReplicationController#optional}
 
 ---
 
@@ -8502,7 +8504,7 @@ public ReplicationControllerSpecTemplateSpecInitContainerEnvValueFromConfigMapKe
 
 config_map_key_ref block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#config_map_key_ref ReplicationController#config_map_key_ref}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#config_map_key_ref | ReplicationController#config_map_key_ref}
 
 ---
 
@@ -8516,7 +8518,7 @@ public ReplicationControllerSpecTemplateSpecInitContainerEnvValueFromFieldRef ge
 
 field_ref block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#field_ref ReplicationController#field_ref}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#field_ref | ReplicationController#field_ref}
 
 ---
 
@@ -8530,7 +8532,7 @@ public ReplicationControllerSpecTemplateSpecInitContainerEnvValueFromResourceFie
 
 resource_field_ref block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#resource_field_ref ReplicationController#resource_field_ref}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#resource_field_ref | ReplicationController#resource_field_ref}
 
 ---
 
@@ -8544,7 +8546,7 @@ public ReplicationControllerSpecTemplateSpecInitContainerEnvValueFromSecretKeyRe
 
 secret_key_ref block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#secret_key_ref ReplicationController#secret_key_ref}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#secret_key_ref | ReplicationController#secret_key_ref}
 
 ---
 
@@ -8582,7 +8584,7 @@ public java.lang.String getKey();
 
 The key to select.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#key ReplicationController#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#key | ReplicationController#key}
 
 ---
 
@@ -8596,7 +8598,7 @@ public java.lang.String getName();
 
 Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#name ReplicationController#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#name | ReplicationController#name}
 
 ---
 
@@ -8610,7 +8612,7 @@ public java.lang.Boolean|IResolvable getOptional();
 
 Specify whether the ConfigMap or its key must be defined.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#optional ReplicationController#optional}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#optional | ReplicationController#optional}
 
 ---
 
@@ -8646,7 +8648,7 @@ public java.lang.String getApiVersion();
 
 Version of the schema the FieldPath is written in terms of, defaults to "v1".
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#api_version ReplicationController#api_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#api_version | ReplicationController#api_version}
 
 ---
 
@@ -8660,7 +8662,7 @@ public java.lang.String getFieldPath();
 
 Path of the field to select in the specified API version.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#field_path ReplicationController#field_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#field_path | ReplicationController#field_path}
 
 ---
 
@@ -8683,8 +8685,8 @@ ReplicationControllerSpecTemplateSpecInitContainerEnvValueFromResourceFieldRef.b
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
 | <code><a href="#@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerEnvValueFromResourceFieldRef.property.resource">resource</a></code> | <code>java.lang.String</code> | Resource to select. |
-| <code><a href="#@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerEnvValueFromResourceFieldRef.property.containerName">containerName</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#container_name ReplicationController#container_name}. |
-| <code><a href="#@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerEnvValueFromResourceFieldRef.property.divisor">divisor</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#divisor ReplicationController#divisor}. |
+| <code><a href="#@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerEnvValueFromResourceFieldRef.property.containerName">containerName</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#container_name \| ReplicationController#container_name}. |
+| <code><a href="#@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerEnvValueFromResourceFieldRef.property.divisor">divisor</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#divisor \| ReplicationController#divisor}. |
 
 ---
 
@@ -8698,7 +8700,7 @@ public java.lang.String getResource();
 
 Resource to select.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#resource ReplicationController#resource}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#resource | ReplicationController#resource}
 
 ---
 
@@ -8710,7 +8712,7 @@ public java.lang.String getContainerName();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#container_name ReplicationController#container_name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#container_name | ReplicationController#container_name}.
 
 ---
 
@@ -8722,7 +8724,7 @@ public java.lang.String getDivisor();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#divisor ReplicationController#divisor}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#divisor | ReplicationController#divisor}.
 
 ---
 
@@ -8760,7 +8762,7 @@ public java.lang.String getKey();
 
 The key of the secret to select from. Must be a valid secret key.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#key ReplicationController#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#key | ReplicationController#key}
 
 ---
 
@@ -8774,7 +8776,7 @@ public java.lang.String getName();
 
 Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#name ReplicationController#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#name | ReplicationController#name}
 
 ---
 
@@ -8788,7 +8790,7 @@ public java.lang.Boolean|IResolvable getOptional();
 
 Specify whether the Secret or its key must be defined.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#optional ReplicationController#optional}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#optional | ReplicationController#optional}
 
 ---
 
@@ -8824,7 +8826,7 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecInitConta
 
 post_start block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#post_start ReplicationController#post_start}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#post_start | ReplicationController#post_start}
 
 ---
 
@@ -8838,7 +8840,7 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecInitConta
 
 pre_stop block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#pre_stop ReplicationController#pre_stop}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#pre_stop | ReplicationController#pre_stop}
 
 ---
 
@@ -8876,7 +8878,7 @@ public ReplicationControllerSpecTemplateSpecInitContainerLifecyclePostStartExec 
 
 exec block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#exec ReplicationController#exec}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#exec | ReplicationController#exec}
 
 ---
 
@@ -8890,7 +8892,7 @@ public ReplicationControllerSpecTemplateSpecInitContainerLifecyclePostStartHttpG
 
 http_get block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#http_get ReplicationController#http_get}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#http_get | ReplicationController#http_get}
 
 ---
 
@@ -8904,7 +8906,7 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecInitConta
 
 tcp_socket block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#tcp_socket ReplicationController#tcp_socket}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#tcp_socket | ReplicationController#tcp_socket}
 
 ---
 
@@ -8940,7 +8942,7 @@ Command is the command line to execute inside the container, the working directo
 
 The command is simply exec'd, it is not run inside a shell, so traditional shell instructions. To use a shell, you need to explicitly call out to that shell. Exit status of 0 is treated as live/healthy and non-zero is unhealthy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#command ReplicationController#command}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#command | ReplicationController#command}
 
 ---
 
@@ -8982,7 +8984,7 @@ public java.lang.String getHost();
 
 Host name to connect to, defaults to the pod IP. You probably want to set "Host" in httpHeaders instead.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#host ReplicationController#host}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#host | ReplicationController#host}
 
 ---
 
@@ -8996,7 +8998,7 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecInitConta
 
 http_header block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#http_header ReplicationController#http_header}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#http_header | ReplicationController#http_header}
 
 ---
 
@@ -9010,7 +9012,7 @@ public java.lang.String getPath();
 
 Path to access on the HTTP server.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#path ReplicationController#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#path | ReplicationController#path}
 
 ---
 
@@ -9026,7 +9028,7 @@ Name or number of the port to access on the container.
 
 Number must be in the range 1 to 65535. Name must be an IANA_SVC_NAME.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#port ReplicationController#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#port | ReplicationController#port}
 
 ---
 
@@ -9040,7 +9042,7 @@ public java.lang.String getScheme();
 
 Scheme to use for connecting to the host.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#scheme ReplicationController#scheme}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#scheme | ReplicationController#scheme}
 
 ---
 
@@ -9076,7 +9078,7 @@ public java.lang.String getName();
 
 The header field name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#name ReplicationController#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#name | ReplicationController#name}
 
 ---
 
@@ -9090,7 +9092,7 @@ public java.lang.String getValue();
 
 The header field value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#value ReplicationController#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#value | ReplicationController#value}
 
 ---
 
@@ -9126,7 +9128,7 @@ Number or name of the port to access on the container.
 
 Number must be in the range 1 to 65535. Name must be an IANA_SVC_NAME.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#port ReplicationController#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#port | ReplicationController#port}
 
 ---
 
@@ -9164,7 +9166,7 @@ public ReplicationControllerSpecTemplateSpecInitContainerLifecyclePreStopExec ge
 
 exec block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#exec ReplicationController#exec}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#exec | ReplicationController#exec}
 
 ---
 
@@ -9178,7 +9180,7 @@ public ReplicationControllerSpecTemplateSpecInitContainerLifecyclePreStopHttpGet
 
 http_get block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#http_get ReplicationController#http_get}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#http_get | ReplicationController#http_get}
 
 ---
 
@@ -9192,7 +9194,7 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecInitConta
 
 tcp_socket block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#tcp_socket ReplicationController#tcp_socket}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#tcp_socket | ReplicationController#tcp_socket}
 
 ---
 
@@ -9228,7 +9230,7 @@ Command is the command line to execute inside the container, the working directo
 
 The command is simply exec'd, it is not run inside a shell, so traditional shell instructions. To use a shell, you need to explicitly call out to that shell. Exit status of 0 is treated as live/healthy and non-zero is unhealthy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#command ReplicationController#command}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#command | ReplicationController#command}
 
 ---
 
@@ -9270,7 +9272,7 @@ public java.lang.String getHost();
 
 Host name to connect to, defaults to the pod IP. You probably want to set "Host" in httpHeaders instead.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#host ReplicationController#host}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#host | ReplicationController#host}
 
 ---
 
@@ -9284,7 +9286,7 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecInitConta
 
 http_header block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#http_header ReplicationController#http_header}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#http_header | ReplicationController#http_header}
 
 ---
 
@@ -9298,7 +9300,7 @@ public java.lang.String getPath();
 
 Path to access on the HTTP server.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#path ReplicationController#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#path | ReplicationController#path}
 
 ---
 
@@ -9314,7 +9316,7 @@ Name or number of the port to access on the container.
 
 Number must be in the range 1 to 65535. Name must be an IANA_SVC_NAME.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#port ReplicationController#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#port | ReplicationController#port}
 
 ---
 
@@ -9328,7 +9330,7 @@ public java.lang.String getScheme();
 
 Scheme to use for connecting to the host.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#scheme ReplicationController#scheme}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#scheme | ReplicationController#scheme}
 
 ---
 
@@ -9364,7 +9366,7 @@ public java.lang.String getName();
 
 The header field name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#name ReplicationController#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#name | ReplicationController#name}
 
 ---
 
@@ -9378,7 +9380,7 @@ public java.lang.String getValue();
 
 The header field value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#value ReplicationController#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#value | ReplicationController#value}
 
 ---
 
@@ -9414,7 +9416,7 @@ Number or name of the port to access on the container.
 
 Number must be in the range 1 to 65535. Name must be an IANA_SVC_NAME.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#port ReplicationController#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#port | ReplicationController#port}
 
 ---
 
@@ -9464,7 +9466,7 @@ public ReplicationControllerSpecTemplateSpecInitContainerLivenessProbeExec getEx
 
 exec block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#exec ReplicationController#exec}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#exec | ReplicationController#exec}
 
 ---
 
@@ -9478,7 +9480,7 @@ public java.lang.Number getFailureThreshold();
 
 Minimum consecutive failures for the probe to be considered failed after having succeeded.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#failure_threshold ReplicationController#failure_threshold}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#failure_threshold | ReplicationController#failure_threshold}
 
 ---
 
@@ -9492,7 +9494,7 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecInitConta
 
 grpc block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#grpc ReplicationController#grpc}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#grpc | ReplicationController#grpc}
 
 ---
 
@@ -9506,7 +9508,7 @@ public ReplicationControllerSpecTemplateSpecInitContainerLivenessProbeHttpGet ge
 
 http_get block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#http_get ReplicationController#http_get}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#http_get | ReplicationController#http_get}
 
 ---
 
@@ -9520,7 +9522,7 @@ public java.lang.Number getInitialDelaySeconds();
 
 Number of seconds after the container has started before liveness probes are initiated. More info: https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/#container-probes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#initial_delay_seconds ReplicationController#initial_delay_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#initial_delay_seconds | ReplicationController#initial_delay_seconds}
 
 ---
 
@@ -9534,7 +9536,7 @@ public java.lang.Number getPeriodSeconds();
 
 How often (in seconds) to perform the probe.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#period_seconds ReplicationController#period_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#period_seconds | ReplicationController#period_seconds}
 
 ---
 
@@ -9548,7 +9550,7 @@ public java.lang.Number getSuccessThreshold();
 
 Minimum consecutive successes for the probe to be considered successful after having failed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#success_threshold ReplicationController#success_threshold}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#success_threshold | ReplicationController#success_threshold}
 
 ---
 
@@ -9562,7 +9564,7 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecInitConta
 
 tcp_socket block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#tcp_socket ReplicationController#tcp_socket}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#tcp_socket | ReplicationController#tcp_socket}
 
 ---
 
@@ -9576,7 +9578,7 @@ public java.lang.Number getTimeoutSeconds();
 
 Number of seconds after which the probe times out. More info: https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/#container-probes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#timeout_seconds ReplicationController#timeout_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#timeout_seconds | ReplicationController#timeout_seconds}
 
 ---
 
@@ -9612,7 +9614,7 @@ Command is the command line to execute inside the container, the working directo
 
 The command is simply exec'd, it is not run inside a shell, so traditional shell instructions. To use a shell, you need to explicitly call out to that shell. Exit status of 0 is treated as live/healthy and non-zero is unhealthy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#command ReplicationController#command}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#command | ReplicationController#command}
 
 ---
 
@@ -9648,7 +9650,7 @@ public java.lang.Number getPort();
 
 Number of the port to access on the container. Number must be in the range 1 to 65535.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#port ReplicationController#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#port | ReplicationController#port}
 
 ---
 
@@ -9662,7 +9664,7 @@ public java.lang.String getService();
 
 Name of the service to place in the gRPC HealthCheckRequest (see https://github.com/grpc/grpc/blob/master/doc/health-checking.md). If this is not specified, the default behavior is defined by gRPC.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#service ReplicationController#service}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#service | ReplicationController#service}
 
 ---
 
@@ -9704,7 +9706,7 @@ public java.lang.String getHost();
 
 Host name to connect to, defaults to the pod IP. You probably want to set "Host" in httpHeaders instead.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#host ReplicationController#host}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#host | ReplicationController#host}
 
 ---
 
@@ -9718,7 +9720,7 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecInitConta
 
 http_header block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#http_header ReplicationController#http_header}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#http_header | ReplicationController#http_header}
 
 ---
 
@@ -9732,7 +9734,7 @@ public java.lang.String getPath();
 
 Path to access on the HTTP server.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#path ReplicationController#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#path | ReplicationController#path}
 
 ---
 
@@ -9748,7 +9750,7 @@ Name or number of the port to access on the container.
 
 Number must be in the range 1 to 65535. Name must be an IANA_SVC_NAME.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#port ReplicationController#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#port | ReplicationController#port}
 
 ---
 
@@ -9762,7 +9764,7 @@ public java.lang.String getScheme();
 
 Scheme to use for connecting to the host.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#scheme ReplicationController#scheme}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#scheme | ReplicationController#scheme}
 
 ---
 
@@ -9798,7 +9800,7 @@ public java.lang.String getName();
 
 The header field name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#name ReplicationController#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#name | ReplicationController#name}
 
 ---
 
@@ -9812,7 +9814,7 @@ public java.lang.String getValue();
 
 The header field value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#value ReplicationController#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#value | ReplicationController#value}
 
 ---
 
@@ -9848,7 +9850,7 @@ Number or name of the port to access on the container.
 
 Number must be in the range 1 to 65535. Name must be an IANA_SVC_NAME.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#port ReplicationController#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#port | ReplicationController#port}
 
 ---
 
@@ -9892,7 +9894,7 @@ Number of port to expose on the pod's IP address.
 
 This must be a valid port number, 0 < x < 65536.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#container_port ReplicationController#container_port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#container_port | ReplicationController#container_port}
 
 ---
 
@@ -9906,7 +9908,7 @@ public java.lang.String getHostIp();
 
 What host IP to bind the external port to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#host_ip ReplicationController#host_ip}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#host_ip | ReplicationController#host_ip}
 
 ---
 
@@ -9922,7 +9924,7 @@ Number of port to expose on the host.
 
 If specified, this must be a valid port number, 0 < x < 65536. If HostNetwork is specified, this must match ContainerPort. Most containers do not need this.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#host_port ReplicationController#host_port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#host_port | ReplicationController#host_port}
 
 ---
 
@@ -9938,7 +9940,7 @@ If specified, this must be an IANA_SVC_NAME and unique within the pod.
 
 Each named port in a pod must have a unique name. Name for the port that can be referred to by services
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#name ReplicationController#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#name | ReplicationController#name}
 
 ---
 
@@ -9952,7 +9954,7 @@ public java.lang.String getProtocol();
 
 Protocol for port. Must be UDP or TCP. Defaults to "TCP".
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#protocol ReplicationController#protocol}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#protocol | ReplicationController#protocol}
 
 ---
 
@@ -10002,7 +10004,7 @@ public ReplicationControllerSpecTemplateSpecInitContainerReadinessProbeExec getE
 
 exec block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#exec ReplicationController#exec}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#exec | ReplicationController#exec}
 
 ---
 
@@ -10016,7 +10018,7 @@ public java.lang.Number getFailureThreshold();
 
 Minimum consecutive failures for the probe to be considered failed after having succeeded.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#failure_threshold ReplicationController#failure_threshold}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#failure_threshold | ReplicationController#failure_threshold}
 
 ---
 
@@ -10030,7 +10032,7 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecInitConta
 
 grpc block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#grpc ReplicationController#grpc}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#grpc | ReplicationController#grpc}
 
 ---
 
@@ -10044,7 +10046,7 @@ public ReplicationControllerSpecTemplateSpecInitContainerReadinessProbeHttpGet g
 
 http_get block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#http_get ReplicationController#http_get}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#http_get | ReplicationController#http_get}
 
 ---
 
@@ -10058,7 +10060,7 @@ public java.lang.Number getInitialDelaySeconds();
 
 Number of seconds after the container has started before liveness probes are initiated. More info: https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/#container-probes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#initial_delay_seconds ReplicationController#initial_delay_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#initial_delay_seconds | ReplicationController#initial_delay_seconds}
 
 ---
 
@@ -10072,7 +10074,7 @@ public java.lang.Number getPeriodSeconds();
 
 How often (in seconds) to perform the probe.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#period_seconds ReplicationController#period_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#period_seconds | ReplicationController#period_seconds}
 
 ---
 
@@ -10086,7 +10088,7 @@ public java.lang.Number getSuccessThreshold();
 
 Minimum consecutive successes for the probe to be considered successful after having failed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#success_threshold ReplicationController#success_threshold}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#success_threshold | ReplicationController#success_threshold}
 
 ---
 
@@ -10100,7 +10102,7 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecInitConta
 
 tcp_socket block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#tcp_socket ReplicationController#tcp_socket}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#tcp_socket | ReplicationController#tcp_socket}
 
 ---
 
@@ -10114,7 +10116,7 @@ public java.lang.Number getTimeoutSeconds();
 
 Number of seconds after which the probe times out. More info: https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/#container-probes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#timeout_seconds ReplicationController#timeout_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#timeout_seconds | ReplicationController#timeout_seconds}
 
 ---
 
@@ -10150,7 +10152,7 @@ Command is the command line to execute inside the container, the working directo
 
 The command is simply exec'd, it is not run inside a shell, so traditional shell instructions. To use a shell, you need to explicitly call out to that shell. Exit status of 0 is treated as live/healthy and non-zero is unhealthy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#command ReplicationController#command}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#command | ReplicationController#command}
 
 ---
 
@@ -10186,7 +10188,7 @@ public java.lang.Number getPort();
 
 Number of the port to access on the container. Number must be in the range 1 to 65535.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#port ReplicationController#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#port | ReplicationController#port}
 
 ---
 
@@ -10200,7 +10202,7 @@ public java.lang.String getService();
 
 Name of the service to place in the gRPC HealthCheckRequest (see https://github.com/grpc/grpc/blob/master/doc/health-checking.md). If this is not specified, the default behavior is defined by gRPC.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#service ReplicationController#service}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#service | ReplicationController#service}
 
 ---
 
@@ -10242,7 +10244,7 @@ public java.lang.String getHost();
 
 Host name to connect to, defaults to the pod IP. You probably want to set "Host" in httpHeaders instead.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#host ReplicationController#host}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#host | ReplicationController#host}
 
 ---
 
@@ -10256,7 +10258,7 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecInitConta
 
 http_header block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#http_header ReplicationController#http_header}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#http_header | ReplicationController#http_header}
 
 ---
 
@@ -10270,7 +10272,7 @@ public java.lang.String getPath();
 
 Path to access on the HTTP server.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#path ReplicationController#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#path | ReplicationController#path}
 
 ---
 
@@ -10286,7 +10288,7 @@ Name or number of the port to access on the container.
 
 Number must be in the range 1 to 65535. Name must be an IANA_SVC_NAME.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#port ReplicationController#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#port | ReplicationController#port}
 
 ---
 
@@ -10300,7 +10302,7 @@ public java.lang.String getScheme();
 
 Scheme to use for connecting to the host.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#scheme ReplicationController#scheme}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#scheme | ReplicationController#scheme}
 
 ---
 
@@ -10336,7 +10338,7 @@ public java.lang.String getName();
 
 The header field name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#name ReplicationController#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#name | ReplicationController#name}
 
 ---
 
@@ -10350,7 +10352,7 @@ public java.lang.String getValue();
 
 The header field value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#value ReplicationController#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#value | ReplicationController#value}
 
 ---
 
@@ -10386,7 +10388,7 @@ Number or name of the port to access on the container.
 
 Number must be in the range 1 to 65535. Name must be an IANA_SVC_NAME.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#port ReplicationController#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#port | ReplicationController#port}
 
 ---
 
@@ -10422,7 +10424,7 @@ public java.util.Map<java.lang.String, java.lang.String> getLimits();
 
 Describes the maximum amount of compute resources allowed. More info: https://kubernetes.io/docs/concepts/configuration/manage-resources-containers/.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#limits ReplicationController#limits}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#limits | ReplicationController#limits}
 
 ---
 
@@ -10438,7 +10440,7 @@ Requests describes the minimum amount of compute resources required.
 
 If Requests is omitted for a container, it defaults to Limits if that is explicitly specified, otherwise to an implementation-defined value. More info: https://kubernetes.io/docs/concepts/configuration/manage-compute-resources-container/
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#requests ReplicationController#requests}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#requests | ReplicationController#requests}
 
 ---
 
@@ -10490,7 +10492,7 @@ AllowPrivilegeEscalation controls whether a process can gain more privileges tha
 
 This bool directly controls if the no_new_privs flag will be set on the container process. AllowPrivilegeEscalation is true always when the container is: 1) run as Privileged 2) has CAP_SYS_ADMIN
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#allow_privilege_escalation ReplicationController#allow_privilege_escalation}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#allow_privilege_escalation | ReplicationController#allow_privilege_escalation}
 
 ---
 
@@ -10504,7 +10506,7 @@ public ReplicationControllerSpecTemplateSpecInitContainerSecurityContextCapabili
 
 capabilities block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#capabilities ReplicationController#capabilities}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#capabilities | ReplicationController#capabilities}
 
 ---
 
@@ -10520,7 +10522,7 @@ Run container in privileged mode.
 
 Processes in privileged containers are essentially equivalent to root on the host. Defaults to false.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#privileged ReplicationController#privileged}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#privileged | ReplicationController#privileged}
 
 ---
 
@@ -10534,7 +10536,7 @@ public java.lang.Boolean|IResolvable getReadOnlyRootFilesystem();
 
 Whether this container has a read-only root filesystem. Default is false.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#read_only_root_filesystem ReplicationController#read_only_root_filesystem}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#read_only_root_filesystem | ReplicationController#read_only_root_filesystem}
 
 ---
 
@@ -10550,7 +10552,7 @@ The GID to run the entrypoint of the container process.
 
 Uses runtime default if unset. May also be set in PodSecurityContext. If set in both SecurityContext and PodSecurityContext, the value specified in SecurityContext takes precedence.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#run_as_group ReplicationController#run_as_group}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#run_as_group | ReplicationController#run_as_group}
 
 ---
 
@@ -10566,7 +10568,7 @@ Indicates that the container must run as a non-root user.
 
 If true, the Kubelet will validate the image at runtime to ensure that it does not run as UID 0 (root) and fail to start the container if it does. If unset or false, no such validation will be performed. May also be set in PodSecurityContext. If set in both SecurityContext and PodSecurityContext, the value specified in SecurityContext takes precedence.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#run_as_non_root ReplicationController#run_as_non_root}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#run_as_non_root | ReplicationController#run_as_non_root}
 
 ---
 
@@ -10582,7 +10584,7 @@ The UID to run the entrypoint of the container process.
 
 Defaults to user specified in image metadata if unspecified. May also be set in PodSecurityContext. If set in both SecurityContext and PodSecurityContext, the value specified in SecurityContext takes precedence.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#run_as_user ReplicationController#run_as_user}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#run_as_user | ReplicationController#run_as_user}
 
 ---
 
@@ -10596,7 +10598,7 @@ public ReplicationControllerSpecTemplateSpecInitContainerSecurityContextSeccompP
 
 seccomp_profile block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#seccomp_profile ReplicationController#seccomp_profile}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#seccomp_profile | ReplicationController#seccomp_profile}
 
 ---
 
@@ -10610,7 +10612,7 @@ public ReplicationControllerSpecTemplateSpecInitContainerSecurityContextSeLinuxO
 
 se_linux_options block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#se_linux_options ReplicationController#se_linux_options}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#se_linux_options | ReplicationController#se_linux_options}
 
 ---
 
@@ -10646,7 +10648,7 @@ public java.util.List<java.lang.String> getAdd();
 
 Added capabilities.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#add ReplicationController#add}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#add | ReplicationController#add}
 
 ---
 
@@ -10660,7 +10662,7 @@ public java.util.List<java.lang.String> getDrop();
 
 Removed capabilities.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#drop ReplicationController#drop}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#drop | ReplicationController#drop}
 
 ---
 
@@ -10698,7 +10700,7 @@ Localhost Profile indicates a profile defined in a file on the node should be us
 
 The profile must be preconfigured on the node to work.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#localhost_profile ReplicationController#localhost_profile}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#localhost_profile | ReplicationController#localhost_profile}
 
 ---
 
@@ -10712,7 +10714,7 @@ public java.lang.String getType();
 
 Type indicates which kind of seccomp profile will be applied. Valid options are: Localhost, RuntimeDefault, Unconfined.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#type ReplicationController#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#type | ReplicationController#type}
 
 ---
 
@@ -10752,7 +10754,7 @@ public java.lang.String getLevel();
 
 Level is SELinux level label that applies to the container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#level ReplicationController#level}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#level | ReplicationController#level}
 
 ---
 
@@ -10766,7 +10768,7 @@ public java.lang.String getRole();
 
 Role is a SELinux role label that applies to the container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#role ReplicationController#role}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#role | ReplicationController#role}
 
 ---
 
@@ -10780,7 +10782,7 @@ public java.lang.String getType();
 
 Type is a SELinux type label that applies to the container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#type ReplicationController#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#type | ReplicationController#type}
 
 ---
 
@@ -10794,7 +10796,7 @@ public java.lang.String getUser();
 
 User is a SELinux user label that applies to the container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#user ReplicationController#user}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#user | ReplicationController#user}
 
 ---
 
@@ -10844,7 +10846,7 @@ public ReplicationControllerSpecTemplateSpecInitContainerStartupProbeExec getExe
 
 exec block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#exec ReplicationController#exec}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#exec | ReplicationController#exec}
 
 ---
 
@@ -10858,7 +10860,7 @@ public java.lang.Number getFailureThreshold();
 
 Minimum consecutive failures for the probe to be considered failed after having succeeded.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#failure_threshold ReplicationController#failure_threshold}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#failure_threshold | ReplicationController#failure_threshold}
 
 ---
 
@@ -10872,7 +10874,7 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecInitConta
 
 grpc block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#grpc ReplicationController#grpc}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#grpc | ReplicationController#grpc}
 
 ---
 
@@ -10886,7 +10888,7 @@ public ReplicationControllerSpecTemplateSpecInitContainerStartupProbeHttpGet get
 
 http_get block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#http_get ReplicationController#http_get}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#http_get | ReplicationController#http_get}
 
 ---
 
@@ -10900,7 +10902,7 @@ public java.lang.Number getInitialDelaySeconds();
 
 Number of seconds after the container has started before liveness probes are initiated. More info: https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/#container-probes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#initial_delay_seconds ReplicationController#initial_delay_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#initial_delay_seconds | ReplicationController#initial_delay_seconds}
 
 ---
 
@@ -10914,7 +10916,7 @@ public java.lang.Number getPeriodSeconds();
 
 How often (in seconds) to perform the probe.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#period_seconds ReplicationController#period_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#period_seconds | ReplicationController#period_seconds}
 
 ---
 
@@ -10928,7 +10930,7 @@ public java.lang.Number getSuccessThreshold();
 
 Minimum consecutive successes for the probe to be considered successful after having failed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#success_threshold ReplicationController#success_threshold}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#success_threshold | ReplicationController#success_threshold}
 
 ---
 
@@ -10942,7 +10944,7 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecInitConta
 
 tcp_socket block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#tcp_socket ReplicationController#tcp_socket}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#tcp_socket | ReplicationController#tcp_socket}
 
 ---
 
@@ -10956,7 +10958,7 @@ public java.lang.Number getTimeoutSeconds();
 
 Number of seconds after which the probe times out. More info: https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/#container-probes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#timeout_seconds ReplicationController#timeout_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#timeout_seconds | ReplicationController#timeout_seconds}
 
 ---
 
@@ -10992,7 +10994,7 @@ Command is the command line to execute inside the container, the working directo
 
 The command is simply exec'd, it is not run inside a shell, so traditional shell instructions. To use a shell, you need to explicitly call out to that shell. Exit status of 0 is treated as live/healthy and non-zero is unhealthy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#command ReplicationController#command}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#command | ReplicationController#command}
 
 ---
 
@@ -11028,7 +11030,7 @@ public java.lang.Number getPort();
 
 Number of the port to access on the container. Number must be in the range 1 to 65535.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#port ReplicationController#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#port | ReplicationController#port}
 
 ---
 
@@ -11042,7 +11044,7 @@ public java.lang.String getService();
 
 Name of the service to place in the gRPC HealthCheckRequest (see https://github.com/grpc/grpc/blob/master/doc/health-checking.md). If this is not specified, the default behavior is defined by gRPC.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#service ReplicationController#service}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#service | ReplicationController#service}
 
 ---
 
@@ -11084,7 +11086,7 @@ public java.lang.String getHost();
 
 Host name to connect to, defaults to the pod IP. You probably want to set "Host" in httpHeaders instead.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#host ReplicationController#host}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#host | ReplicationController#host}
 
 ---
 
@@ -11098,7 +11100,7 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecInitConta
 
 http_header block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#http_header ReplicationController#http_header}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#http_header | ReplicationController#http_header}
 
 ---
 
@@ -11112,7 +11114,7 @@ public java.lang.String getPath();
 
 Path to access on the HTTP server.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#path ReplicationController#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#path | ReplicationController#path}
 
 ---
 
@@ -11128,7 +11130,7 @@ Name or number of the port to access on the container.
 
 Number must be in the range 1 to 65535. Name must be an IANA_SVC_NAME.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#port ReplicationController#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#port | ReplicationController#port}
 
 ---
 
@@ -11142,7 +11144,7 @@ public java.lang.String getScheme();
 
 Scheme to use for connecting to the host.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#scheme ReplicationController#scheme}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#scheme | ReplicationController#scheme}
 
 ---
 
@@ -11178,7 +11180,7 @@ public java.lang.String getName();
 
 The header field name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#name ReplicationController#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#name | ReplicationController#name}
 
 ---
 
@@ -11192,7 +11194,7 @@ public java.lang.String getValue();
 
 The header field value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#value ReplicationController#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#value | ReplicationController#value}
 
 ---
 
@@ -11228,7 +11230,7 @@ Number or name of the port to access on the container.
 
 Number must be in the range 1 to 65535. Name must be an IANA_SVC_NAME.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#port ReplicationController#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#port | ReplicationController#port}
 
 ---
 
@@ -11264,7 +11266,7 @@ public java.lang.String getDevicePath();
 
 Path within the container at which the volume device should be attached. For example '/dev/xvda'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#device_path ReplicationController#device_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#device_path | ReplicationController#device_path}
 
 ---
 
@@ -11278,7 +11280,7 @@ public java.lang.String getName();
 
 This must match the Name of a PersistentVolumeClaim.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#name ReplicationController#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#name | ReplicationController#name}
 
 ---
 
@@ -11322,7 +11324,7 @@ public java.lang.String getMountPath();
 
 Path within the container at which the volume should be mounted. Must not contain ':'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#mount_path ReplicationController#mount_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#mount_path | ReplicationController#mount_path}
 
 ---
 
@@ -11336,7 +11338,7 @@ public java.lang.String getName();
 
 This must match the Name of a Volume.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#name ReplicationController#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#name | ReplicationController#name}
 
 ---
 
@@ -11352,7 +11354,7 @@ Mount propagation mode.
 
 mount_propagation determines how mounts are propagated from the host to container and the other way around. Valid values are None (default), HostToContainer and Bidirectional.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#mount_propagation ReplicationController#mount_propagation}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#mount_propagation | ReplicationController#mount_propagation}
 
 ---
 
@@ -11366,7 +11368,7 @@ public java.lang.Boolean|IResolvable getReadOnly();
 
 Mounted read-only if true, read-write otherwise (false or unspecified). Defaults to false.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#read_only ReplicationController#read_only}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#read_only | ReplicationController#read_only}
 
 ---
 
@@ -11380,7 +11382,7 @@ public java.lang.String getSubPath();
 
 Path within the volume from which the container's volume should be mounted. Defaults to "" (volume's root).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#sub_path ReplicationController#sub_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#sub_path | ReplicationController#sub_path}
 
 ---
 
@@ -11394,7 +11396,7 @@ public java.lang.String getSubPathExpr();
 
 Dynamic path within the volume from which the container's volume should be mounted. Defaults to "" (volume's root).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#sub_path_expr ReplicationController#sub_path_expr}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#sub_path_expr | ReplicationController#sub_path_expr}
 
 ---
 
@@ -11428,7 +11430,7 @@ public java.lang.String getName();
 
 Name is the name of the operating system. The currently supported values are linux and windows.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#name ReplicationController#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#name | ReplicationController#name}
 
 ---
 
@@ -11462,7 +11464,7 @@ public java.lang.String getConditionType();
 
 refers to a condition in the pod's condition list with matching type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#condition_type ReplicationController#condition_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#condition_type | ReplicationController#condition_type}
 
 ---
 
@@ -11516,7 +11518,7 @@ A special supplemental group that applies to all containers in a pod.
 
 Some volume types allow the Kubelet to change the ownership of that volume to be owned by the pod: 1. The owning GID will be the FSGroup 2. The setgid bit is set (new files created in the volume will be owned by FSGroup) 3. The permission bits are OR'd with rw-rw---- If unset, the Kubelet will not modify the ownership and permissions of any volume.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#fs_group ReplicationController#fs_group}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#fs_group | ReplicationController#fs_group}
 
 ---
 
@@ -11532,7 +11534,7 @@ fsGroupChangePolicy defines behavior of changing ownership and permission of the
 
 This field will only apply to volume types which support fsGroup based ownership(and permissions). It will have no effect on ephemeral volume types such as: secret, configmaps and emptydir.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#fs_group_change_policy ReplicationController#fs_group_change_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#fs_group_change_policy | ReplicationController#fs_group_change_policy}
 
 ---
 
@@ -11548,7 +11550,7 @@ The GID to run the entrypoint of the container process.
 
 Uses runtime default if unset. May also be set in SecurityContext. If set in both SecurityContext and PodSecurityContext, the value specified in SecurityContext takes precedence for that container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#run_as_group ReplicationController#run_as_group}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#run_as_group | ReplicationController#run_as_group}
 
 ---
 
@@ -11564,7 +11566,7 @@ Indicates that the container must run as a non-root user.
 
 If true, the Kubelet will validate the image at runtime to ensure that it does not run as UID 0 (root) and fail to start the container if it does. If unset or false, no such validation will be performed. May also be set in SecurityContext. If set in both SecurityContext and PodSecurityContext, the value specified in SecurityContext takes precedence.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#run_as_non_root ReplicationController#run_as_non_root}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#run_as_non_root | ReplicationController#run_as_non_root}
 
 ---
 
@@ -11580,7 +11582,7 @@ The UID to run the entrypoint of the container process.
 
 Defaults to user specified in image metadata if unspecified. May also be set in SecurityContext. If set in both SecurityContext and PodSecurityContext, the value specified in SecurityContext takes precedence for that container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#run_as_user ReplicationController#run_as_user}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#run_as_user | ReplicationController#run_as_user}
 
 ---
 
@@ -11594,7 +11596,7 @@ public ReplicationControllerSpecTemplateSpecSecurityContextSeccompProfile getSec
 
 seccomp_profile block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#seccomp_profile ReplicationController#seccomp_profile}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#seccomp_profile | ReplicationController#seccomp_profile}
 
 ---
 
@@ -11608,7 +11610,7 @@ public ReplicationControllerSpecTemplateSpecSecurityContextSeLinuxOptions getSeL
 
 se_linux_options block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#se_linux_options ReplicationController#se_linux_options}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#se_linux_options | ReplicationController#se_linux_options}
 
 ---
 
@@ -11624,7 +11626,7 @@ A list of groups applied to the first process run in each container, in addition
 
 If unspecified, no groups will be added to any container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#supplemental_groups ReplicationController#supplemental_groups}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#supplemental_groups | ReplicationController#supplemental_groups}
 
 ---
 
@@ -11638,7 +11640,7 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecSecurityC
 
 sysctl block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#sysctl ReplicationController#sysctl}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#sysctl | ReplicationController#sysctl}
 
 ---
 
@@ -11652,7 +11654,7 @@ public ReplicationControllerSpecTemplateSpecSecurityContextWindowsOptions getWin
 
 windows_options block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#windows_options ReplicationController#windows_options}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#windows_options | ReplicationController#windows_options}
 
 ---
 
@@ -11690,7 +11692,7 @@ Localhost Profile indicates a profile defined in a file on the node should be us
 
 The profile must be preconfigured on the node to work.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#localhost_profile ReplicationController#localhost_profile}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#localhost_profile | ReplicationController#localhost_profile}
 
 ---
 
@@ -11704,7 +11706,7 @@ public java.lang.String getType();
 
 Type indicates which kind of seccomp profile will be applied. Valid options are: Localhost, RuntimeDefault, Unconfined.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#type ReplicationController#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#type | ReplicationController#type}
 
 ---
 
@@ -11744,7 +11746,7 @@ public java.lang.String getLevel();
 
 Level is SELinux level label that applies to the container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#level ReplicationController#level}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#level | ReplicationController#level}
 
 ---
 
@@ -11758,7 +11760,7 @@ public java.lang.String getRole();
 
 Role is a SELinux role label that applies to the container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#role ReplicationController#role}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#role | ReplicationController#role}
 
 ---
 
@@ -11772,7 +11774,7 @@ public java.lang.String getType();
 
 Type is a SELinux type label that applies to the container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#type ReplicationController#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#type | ReplicationController#type}
 
 ---
 
@@ -11786,7 +11788,7 @@ public java.lang.String getUser();
 
 User is a SELinux user label that applies to the container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#user ReplicationController#user}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#user | ReplicationController#user}
 
 ---
 
@@ -11822,7 +11824,7 @@ public java.lang.String getName();
 
 Name of a property to set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#name ReplicationController#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#name | ReplicationController#name}
 
 ---
 
@@ -11836,7 +11838,7 @@ public java.lang.String getValue();
 
 Value of a property to set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#value ReplicationController#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#value | ReplicationController#value}
 
 ---
 
@@ -11876,7 +11878,7 @@ public java.lang.String getGmsaCredentialSpec();
 
 GMSACredentialSpec is where the GMSA admission webhook inlines the contents of the GMSA credential spec named by the GMSACredentialSpecName field.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#gmsa_credential_spec ReplicationController#gmsa_credential_spec}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#gmsa_credential_spec | ReplicationController#gmsa_credential_spec}
 
 ---
 
@@ -11890,7 +11892,7 @@ public java.lang.String getGmsaCredentialSpecName();
 
 GMSACredentialSpecName is the name of the GMSA credential spec to use.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#gmsa_credential_spec_name ReplicationController#gmsa_credential_spec_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#gmsa_credential_spec_name | ReplicationController#gmsa_credential_spec_name}
 
 ---
 
@@ -11904,7 +11906,7 @@ public java.lang.Boolean|IResolvable getHostProcess();
 
 HostProcess determines if a container should be run as a 'Host Process' container. Default value is false.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#host_process ReplicationController#host_process}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#host_process | ReplicationController#host_process}
 
 ---
 
@@ -11920,7 +11922,7 @@ The UserName in Windows to run the entrypoint of the container process.
 
 Defaults to the user specified in image metadata if unspecified. May also be set in PodSecurityContext. If set in both SecurityContext and PodSecurityContext, the value specified in SecurityContext takes precedence.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#run_as_username ReplicationController#run_as_username}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#run_as_username | ReplicationController#run_as_username}
 
 ---
 
@@ -11964,7 +11966,7 @@ Effect indicates the taint effect to match.
 
 Empty means match all taint effects. When specified, allowed values are NoSchedule, PreferNoSchedule and NoExecute.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#effect ReplicationController#effect}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#effect | ReplicationController#effect}
 
 ---
 
@@ -11980,7 +11982,7 @@ Key is the taint key that the toleration applies to.
 
 Empty means match all taint keys. If the key is empty, operator must be Exists; this combination means to match all values and all keys.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#key ReplicationController#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#key | ReplicationController#key}
 
 ---
 
@@ -11996,7 +11998,7 @@ Operator represents a key's relationship to the value.
 
 Valid operators are Exists and Equal. Defaults to Equal. Exists is equivalent to wildcard for value, so that a pod can tolerate all taints of a particular category.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#operator ReplicationController#operator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#operator | ReplicationController#operator}
 
 ---
 
@@ -12012,7 +12014,7 @@ TolerationSeconds represents the period of time the toleration (which must be of
 
 By default, it is not set, which means tolerate the taint forever (do not evict). Zero and negative values will be treated as 0 (evict immediately) by the system.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#toleration_seconds ReplicationController#toleration_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#toleration_seconds | ReplicationController#toleration_seconds}
 
 ---
 
@@ -12028,7 +12030,7 @@ Value is the taint value the toleration matches to.
 
 If the operator is Exists, the value should be empty, otherwise just a regular string.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#value ReplicationController#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#value | ReplicationController#value}
 
 ---
 
@@ -12076,7 +12078,7 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecTopologyS
 
 label_selector block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#label_selector ReplicationController#label_selector}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#label_selector | ReplicationController#label_selector}
 
 ---
 
@@ -12090,7 +12092,7 @@ public java.util.List<java.lang.String> getMatchLabelKeys();
 
 is a set of pod label keys to select the pods over which spreading will be calculated.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#match_label_keys ReplicationController#match_label_keys}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#match_label_keys | ReplicationController#match_label_keys}
 
 ---
 
@@ -12104,7 +12106,7 @@ public java.lang.Number getMaxSkew();
 
 describes the degree to which pods may be unevenly distributed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#max_skew ReplicationController#max_skew}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#max_skew | ReplicationController#max_skew}
 
 ---
 
@@ -12118,7 +12120,7 @@ public java.lang.Number getMinDomains();
 
 indicates a minimum number of eligible domains.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#min_domains ReplicationController#min_domains}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#min_domains | ReplicationController#min_domains}
 
 ---
 
@@ -12132,7 +12134,7 @@ public java.lang.String getNodeAffinityPolicy();
 
 indicates how we will treat Pod's nodeAffinity/nodeSelector when calculating pod topology spread skew.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#node_affinity_policy ReplicationController#node_affinity_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#node_affinity_policy | ReplicationController#node_affinity_policy}
 
 ---
 
@@ -12146,7 +12148,7 @@ public java.lang.String getNodeTaintsPolicy();
 
 indicates how we will treat node taints when calculating pod topology spread skew.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#node_taints_policy ReplicationController#node_taints_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#node_taints_policy | ReplicationController#node_taints_policy}
 
 ---
 
@@ -12162,7 +12164,7 @@ the key of node labels.
 
 Nodes that have a label with this key and identical values are considered to be in the same topology.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#topology_key ReplicationController#topology_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#topology_key | ReplicationController#topology_key}
 
 ---
 
@@ -12176,7 +12178,7 @@ public java.lang.String getWhenUnsatisfiable();
 
 indicates how to deal with a pod if it doesn't satisfy the spread constraint.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#when_unsatisfiable ReplicationController#when_unsatisfiable}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#when_unsatisfiable | ReplicationController#when_unsatisfiable}
 
 ---
 
@@ -12212,7 +12214,7 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecTopologyS
 
 match_expressions block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#match_expressions ReplicationController#match_expressions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#match_expressions | ReplicationController#match_expressions}
 
 ---
 
@@ -12228,7 +12230,7 @@ A map of {key,value} pairs.
 
 A single {key,value} in the matchLabels map is equivalent to an element of `match_expressions`, whose key field is "key", the operator is "In", and the values array contains only "value". The requirements are ANDed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#match_labels ReplicationController#match_labels}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#match_labels | ReplicationController#match_labels}
 
 ---
 
@@ -12266,7 +12268,7 @@ public java.lang.String getKey();
 
 The label key that the selector applies to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#key ReplicationController#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#key | ReplicationController#key}
 
 ---
 
@@ -12280,7 +12282,7 @@ public java.lang.String getOperator();
 
 A key's relationship to a set of values. Valid operators ard `In`, `NotIn`, `Exists` and `DoesNotExist`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#operator ReplicationController#operator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#operator | ReplicationController#operator}
 
 ---
 
@@ -12296,7 +12298,7 @@ An array of string values.
 
 If the operator is `In` or `NotIn`, the values array must be non-empty. If the operator is `Exists` or `DoesNotExist`, the values array must be empty. This array is replaced during a strategic merge patch.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#values ReplicationController#values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#values | ReplicationController#values}
 
 ---
 
@@ -12384,7 +12386,7 @@ public ReplicationControllerSpecTemplateSpecVolumeAwsElasticBlockStore getAwsEla
 
 aws_elastic_block_store block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#aws_elastic_block_store ReplicationController#aws_elastic_block_store}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#aws_elastic_block_store | ReplicationController#aws_elastic_block_store}
 
 ---
 
@@ -12398,7 +12400,7 @@ public ReplicationControllerSpecTemplateSpecVolumeAzureDisk getAzureDisk();
 
 azure_disk block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#azure_disk ReplicationController#azure_disk}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#azure_disk | ReplicationController#azure_disk}
 
 ---
 
@@ -12412,7 +12414,7 @@ public ReplicationControllerSpecTemplateSpecVolumeAzureFile getAzureFile();
 
 azure_file block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#azure_file ReplicationController#azure_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#azure_file | ReplicationController#azure_file}
 
 ---
 
@@ -12426,7 +12428,7 @@ public ReplicationControllerSpecTemplateSpecVolumeCephFs getCephFs();
 
 ceph_fs block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#ceph_fs ReplicationController#ceph_fs}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#ceph_fs | ReplicationController#ceph_fs}
 
 ---
 
@@ -12440,7 +12442,7 @@ public ReplicationControllerSpecTemplateSpecVolumeCinder getCinder();
 
 cinder block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#cinder ReplicationController#cinder}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#cinder | ReplicationController#cinder}
 
 ---
 
@@ -12454,7 +12456,7 @@ public ReplicationControllerSpecTemplateSpecVolumeConfigMap getConfigMap();
 
 config_map block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#config_map ReplicationController#config_map}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#config_map | ReplicationController#config_map}
 
 ---
 
@@ -12468,7 +12470,7 @@ public ReplicationControllerSpecTemplateSpecVolumeCsi getCsi();
 
 csi block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#csi ReplicationController#csi}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#csi | ReplicationController#csi}
 
 ---
 
@@ -12482,7 +12484,7 @@ public ReplicationControllerSpecTemplateSpecVolumeDownwardApi getDownwardApi();
 
 downward_api block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#downward_api ReplicationController#downward_api}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#downward_api | ReplicationController#downward_api}
 
 ---
 
@@ -12496,7 +12498,7 @@ public ReplicationControllerSpecTemplateSpecVolumeEmptyDir getEmptyDir();
 
 empty_dir block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#empty_dir ReplicationController#empty_dir}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#empty_dir | ReplicationController#empty_dir}
 
 ---
 
@@ -12510,7 +12512,7 @@ public ReplicationControllerSpecTemplateSpecVolumeEphemeral getEphemeral();
 
 ephemeral block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#ephemeral ReplicationController#ephemeral}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#ephemeral | ReplicationController#ephemeral}
 
 ---
 
@@ -12524,7 +12526,7 @@ public ReplicationControllerSpecTemplateSpecVolumeFc getFc();
 
 fc block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#fc ReplicationController#fc}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#fc | ReplicationController#fc}
 
 ---
 
@@ -12538,7 +12540,7 @@ public ReplicationControllerSpecTemplateSpecVolumeFlexVolume getFlexVolume();
 
 flex_volume block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#flex_volume ReplicationController#flex_volume}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#flex_volume | ReplicationController#flex_volume}
 
 ---
 
@@ -12552,7 +12554,7 @@ public ReplicationControllerSpecTemplateSpecVolumeFlocker getFlocker();
 
 flocker block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#flocker ReplicationController#flocker}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#flocker | ReplicationController#flocker}
 
 ---
 
@@ -12566,7 +12568,7 @@ public ReplicationControllerSpecTemplateSpecVolumeGcePersistentDisk getGcePersis
 
 gce_persistent_disk block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#gce_persistent_disk ReplicationController#gce_persistent_disk}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#gce_persistent_disk | ReplicationController#gce_persistent_disk}
 
 ---
 
@@ -12580,7 +12582,7 @@ public ReplicationControllerSpecTemplateSpecVolumeGitRepo getGitRepo();
 
 git_repo block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#git_repo ReplicationController#git_repo}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#git_repo | ReplicationController#git_repo}
 
 ---
 
@@ -12594,7 +12596,7 @@ public ReplicationControllerSpecTemplateSpecVolumeGlusterfs getGlusterfs();
 
 glusterfs block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#glusterfs ReplicationController#glusterfs}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#glusterfs | ReplicationController#glusterfs}
 
 ---
 
@@ -12608,7 +12610,7 @@ public ReplicationControllerSpecTemplateSpecVolumeHostPath getHostPath();
 
 host_path block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#host_path ReplicationController#host_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#host_path | ReplicationController#host_path}
 
 ---
 
@@ -12622,7 +12624,7 @@ public ReplicationControllerSpecTemplateSpecVolumeIscsi getIscsi();
 
 iscsi block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#iscsi ReplicationController#iscsi}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#iscsi | ReplicationController#iscsi}
 
 ---
 
@@ -12636,7 +12638,7 @@ public ReplicationControllerSpecTemplateSpecVolumeLocal getLocal();
 
 local block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#local ReplicationController#local}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#local | ReplicationController#local}
 
 ---
 
@@ -12650,7 +12652,7 @@ public java.lang.String getName();
 
 Volume's name. Must be a DNS_LABEL and unique within the pod. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#name ReplicationController#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#name | ReplicationController#name}
 
 ---
 
@@ -12664,7 +12666,7 @@ public ReplicationControllerSpecTemplateSpecVolumeNfs getNfs();
 
 nfs block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#nfs ReplicationController#nfs}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#nfs | ReplicationController#nfs}
 
 ---
 
@@ -12678,7 +12680,7 @@ public ReplicationControllerSpecTemplateSpecVolumePersistentVolumeClaim getPersi
 
 persistent_volume_claim block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#persistent_volume_claim ReplicationController#persistent_volume_claim}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#persistent_volume_claim | ReplicationController#persistent_volume_claim}
 
 ---
 
@@ -12692,7 +12694,7 @@ public ReplicationControllerSpecTemplateSpecVolumePhotonPersistentDisk getPhoton
 
 photon_persistent_disk block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#photon_persistent_disk ReplicationController#photon_persistent_disk}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#photon_persistent_disk | ReplicationController#photon_persistent_disk}
 
 ---
 
@@ -12706,7 +12708,7 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecVolumePro
 
 projected block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#projected ReplicationController#projected}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#projected | ReplicationController#projected}
 
 ---
 
@@ -12720,7 +12722,7 @@ public ReplicationControllerSpecTemplateSpecVolumeQuobyte getQuobyte();
 
 quobyte block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#quobyte ReplicationController#quobyte}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#quobyte | ReplicationController#quobyte}
 
 ---
 
@@ -12734,7 +12736,7 @@ public ReplicationControllerSpecTemplateSpecVolumeRbd getRbd();
 
 rbd block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#rbd ReplicationController#rbd}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#rbd | ReplicationController#rbd}
 
 ---
 
@@ -12748,7 +12750,7 @@ public ReplicationControllerSpecTemplateSpecVolumeSecret getSecret();
 
 secret block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#secret ReplicationController#secret}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#secret | ReplicationController#secret}
 
 ---
 
@@ -12762,7 +12764,7 @@ public ReplicationControllerSpecTemplateSpecVolumeVsphereVolume getVsphereVolume
 
 vsphere_volume block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#vsphere_volume ReplicationController#vsphere_volume}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#vsphere_volume | ReplicationController#vsphere_volume}
 
 ---
 
@@ -12802,7 +12804,7 @@ public java.lang.String getVolumeId();
 
 Unique ID of the persistent disk resource in AWS (Amazon EBS volume). More info: https://kubernetes.io/docs/concepts/storage/volumes#awselasticblockstore.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#volume_id ReplicationController#volume_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#volume_id | ReplicationController#volume_id}
 
 ---
 
@@ -12818,7 +12820,7 @@ Filesystem type of the volume that you want to mount.
 
 Tip: Ensure that the filesystem type is supported by the host operating system. Examples: "ext4", "xfs", "ntfs". Implicitly inferred to be "ext4" if unspecified. More info: https://kubernetes.io/docs/concepts/storage/volumes#awselasticblockstore
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#fs_type ReplicationController#fs_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#fs_type | ReplicationController#fs_type}
 
 ---
 
@@ -12834,7 +12836,7 @@ The partition in the volume that you want to mount.
 
 If omitted, the default is to mount by volume name. Examples: For volume /dev/sda1, you specify the partition as "1". Similarly, the volume partition for /dev/sda is "0" (or you can leave the property empty).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#partition ReplicationController#partition}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#partition | ReplicationController#partition}
 
 ---
 
@@ -12848,7 +12850,7 @@ public java.lang.Boolean|IResolvable getReadOnly();
 
 Whether to set the read-only property in VolumeMounts to "true". If omitted, the default is "false". More info: https://kubernetes.io/docs/concepts/storage/volumes#awselasticblockstore.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#read_only ReplicationController#read_only}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#read_only | ReplicationController#read_only}
 
 ---
 
@@ -12892,7 +12894,7 @@ public java.lang.String getCachingMode();
 
 Host Caching mode: None, Read Only, Read Write.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#caching_mode ReplicationController#caching_mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#caching_mode | ReplicationController#caching_mode}
 
 ---
 
@@ -12906,7 +12908,7 @@ public java.lang.String getDataDiskUri();
 
 The URI the data disk in the blob storage.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#data_disk_uri ReplicationController#data_disk_uri}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#data_disk_uri | ReplicationController#data_disk_uri}
 
 ---
 
@@ -12920,7 +12922,7 @@ public java.lang.String getDiskName();
 
 The Name of the data disk in the blob storage.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#disk_name ReplicationController#disk_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#disk_name | ReplicationController#disk_name}
 
 ---
 
@@ -12936,7 +12938,7 @@ Filesystem type to mount.
 
 Must be a filesystem type supported by the host operating system. Ex. "ext4", "xfs", "ntfs". Implicitly inferred to be "ext4" if unspecified.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#fs_type ReplicationController#fs_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#fs_type | ReplicationController#fs_type}
 
 ---
 
@@ -12950,7 +12952,7 @@ public java.lang.String getKind();
 
 The type for the data disk. Expected values: Shared, Dedicated, Managed. Defaults to Shared.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#kind ReplicationController#kind}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#kind | ReplicationController#kind}
 
 ---
 
@@ -12964,7 +12966,7 @@ public java.lang.Boolean|IResolvable getReadOnly();
 
 Whether to force the read-only setting in VolumeMounts. Defaults to false (read/write).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#read_only ReplicationController#read_only}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#read_only | ReplicationController#read_only}
 
 ---
 
@@ -13004,7 +13006,7 @@ public java.lang.String getSecretName();
 
 The name of secret that contains Azure Storage Account Name and Key.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#secret_name ReplicationController#secret_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#secret_name | ReplicationController#secret_name}
 
 ---
 
@@ -13018,7 +13020,7 @@ public java.lang.String getShareName();
 
 Share Name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#share_name ReplicationController#share_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#share_name | ReplicationController#share_name}
 
 ---
 
@@ -13032,7 +13034,7 @@ public java.lang.Boolean|IResolvable getReadOnly();
 
 Whether to force the read-only setting in VolumeMounts. Defaults to false (read/write).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#read_only ReplicationController#read_only}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#read_only | ReplicationController#read_only}
 
 ---
 
@@ -13048,7 +13050,7 @@ The namespace of the secret that contains Azure Storage Account Name and Key.
 
 For Kubernetes up to 1.18.x the default is the same as the Pod. For Kubernetes 1.19.x and later the default is "default" namespace.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#secret_namespace ReplicationController#secret_namespace}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#secret_namespace | ReplicationController#secret_namespace}
 
 ---
 
@@ -13092,7 +13094,7 @@ public java.util.List<java.lang.String> getMonitors();
 
 Monitors is a collection of Ceph monitors. More info: https://examples.k8s.io/volumes/cephfs/README.md#how-to-use-it.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#monitors ReplicationController#monitors}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#monitors | ReplicationController#monitors}
 
 ---
 
@@ -13106,7 +13108,7 @@ public java.lang.String getPath();
 
 Used as the mounted root, rather than the full Ceph tree, default is /.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#path ReplicationController#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#path | ReplicationController#path}
 
 ---
 
@@ -13120,7 +13122,7 @@ public java.lang.Boolean|IResolvable getReadOnly();
 
 Whether to force the read-only setting in VolumeMounts. Defaults to `false` (read/write). More info: https://examples.k8s.io/volumes/cephfs/README.md#how-to-use-it.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#read_only ReplicationController#read_only}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#read_only | ReplicationController#read_only}
 
 ---
 
@@ -13134,7 +13136,7 @@ public java.lang.String getSecretFile();
 
 The path to key ring for User, default is `/etc/ceph/user.secret`. More info: https://examples.k8s.io/volumes/cephfs/README.md#how-to-use-it.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#secret_file ReplicationController#secret_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#secret_file | ReplicationController#secret_file}
 
 ---
 
@@ -13148,7 +13150,7 @@ public ReplicationControllerSpecTemplateSpecVolumeCephFsSecretRef getSecretRef()
 
 secret_ref block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#secret_ref ReplicationController#secret_ref}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#secret_ref | ReplicationController#secret_ref}
 
 ---
 
@@ -13162,7 +13164,7 @@ public java.lang.String getUser();
 
 User is the rados user name, default is admin. More info: https://examples.k8s.io/volumes/cephfs/README.md#how-to-use-it.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#user ReplicationController#user}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#user | ReplicationController#user}
 
 ---
 
@@ -13198,7 +13200,7 @@ public java.lang.String getName();
 
 Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#name ReplicationController#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#name | ReplicationController#name}
 
 ---
 
@@ -13212,7 +13214,7 @@ public java.lang.String getNamespace();
 
 Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#namespace ReplicationController#namespace}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#namespace | ReplicationController#namespace}
 
 ---
 
@@ -13250,7 +13252,7 @@ public java.lang.String getVolumeId();
 
 Volume ID used to identify the volume in Cinder. More info: https://examples.k8s.io/mysql-cinder-pd/README.md.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#volume_id ReplicationController#volume_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#volume_id | ReplicationController#volume_id}
 
 ---
 
@@ -13266,7 +13268,7 @@ Filesystem type to mount.
 
 Must be a filesystem type supported by the host operating system. Examples: "ext4", "xfs", "ntfs". Implicitly inferred to be "ext4" if unspecified. More info: https://examples.k8s.io/mysql-cinder-pd/README.md
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#fs_type ReplicationController#fs_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#fs_type | ReplicationController#fs_type}
 
 ---
 
@@ -13280,7 +13282,7 @@ public java.lang.Boolean|IResolvable getReadOnly();
 
 Whether to force the read-only setting in VolumeMounts. Defaults to false (read/write). More info: https://examples.k8s.io/mysql-cinder-pd/README.md.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#read_only ReplicationController#read_only}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#read_only | ReplicationController#read_only}
 
 ---
 
@@ -13322,7 +13324,7 @@ Optional: mode bits to use on created files by default.
 
 Must be a value between 0 and 0777. Defaults to 0644. Directories within the path are not affected by this setting. This might be in conflict with other options that affect the file mode, like fsGroup, and the result can be other mode bits set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#default_mode ReplicationController#default_mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#default_mode | ReplicationController#default_mode}
 
 ---
 
@@ -13336,7 +13338,7 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecVolumeCon
 
 items block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#items ReplicationController#items}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#items | ReplicationController#items}
 
 ---
 
@@ -13350,7 +13352,7 @@ public java.lang.String getName();
 
 Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#name ReplicationController#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#name | ReplicationController#name}
 
 ---
 
@@ -13364,7 +13366,7 @@ public java.lang.Boolean|IResolvable getOptional();
 
 Optional: Specify whether the ConfigMap or its keys must be defined.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#optional ReplicationController#optional}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#optional | ReplicationController#optional}
 
 ---
 
@@ -13402,7 +13404,7 @@ public java.lang.String getKey();
 
 The key to project.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#key ReplicationController#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#key | ReplicationController#key}
 
 ---
 
@@ -13418,7 +13420,7 @@ Optional: mode bits to use on this file, must be a value between 0 and 0777.
 
 If not specified, the volume defaultMode will be used. This might be in conflict with other options that affect the file mode, like fsGroup, and the result can be other mode bits set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#mode ReplicationController#mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#mode | ReplicationController#mode}
 
 ---
 
@@ -13434,7 +13436,7 @@ The relative path of the file to map the key to.
 
 May not be an absolute path. May not contain the path element '..'. May not start with the string '..'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#path ReplicationController#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#path | ReplicationController#path}
 
 ---
 
@@ -13476,7 +13478,7 @@ public java.lang.String getDriver();
 
 the name of the volume driver to use. More info: https://kubernetes.io/docs/concepts/storage/volumes/#csi.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#driver ReplicationController#driver}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#driver | ReplicationController#driver}
 
 ---
 
@@ -13492,7 +13494,7 @@ Filesystem type to mount.
 
 Must be a filesystem type supported by the host operating system. Ex. "ext4", "xfs", "ntfs". Implicitly inferred to be "ext4" if unspecified.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#fs_type ReplicationController#fs_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#fs_type | ReplicationController#fs_type}
 
 ---
 
@@ -13506,7 +13508,7 @@ public ReplicationControllerSpecTemplateSpecVolumeCsiNodePublishSecretRef getNod
 
 node_publish_secret_ref block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#node_publish_secret_ref ReplicationController#node_publish_secret_ref}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#node_publish_secret_ref | ReplicationController#node_publish_secret_ref}
 
 ---
 
@@ -13520,7 +13522,7 @@ public java.lang.Boolean|IResolvable getReadOnly();
 
 Whether to set the read-only property in VolumeMounts to "true". If omitted, the default is "false". More info: https://kubernetes.io/docs/concepts/storage/volumes#csi.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#read_only ReplicationController#read_only}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#read_only | ReplicationController#read_only}
 
 ---
 
@@ -13534,7 +13536,7 @@ public java.util.Map<java.lang.String, java.lang.String> getVolumeAttributes();
 
 Attributes of the volume to publish.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#volume_attributes ReplicationController#volume_attributes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#volume_attributes | ReplicationController#volume_attributes}
 
 ---
 
@@ -13568,7 +13570,7 @@ public java.lang.String getName();
 
 Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#name ReplicationController#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#name | ReplicationController#name}
 
 ---
 
@@ -13606,7 +13608,7 @@ Optional: mode bits to use on created files by default.
 
 Must be a value between 0 and 0777. Defaults to 0644. Directories within the path are not affected by this setting. This might be in conflict with other options that affect the file mode, like fsGroup, and the result can be other mode bits set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#default_mode ReplicationController#default_mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#default_mode | ReplicationController#default_mode}
 
 ---
 
@@ -13620,7 +13622,7 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecVolumeDow
 
 items block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#items ReplicationController#items}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#items | ReplicationController#items}
 
 ---
 
@@ -13660,7 +13662,7 @@ public ReplicationControllerSpecTemplateSpecVolumeDownwardApiItemsFieldRef getFi
 
 field_ref block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#field_ref ReplicationController#field_ref}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#field_ref | ReplicationController#field_ref}
 
 ---
 
@@ -13676,7 +13678,7 @@ Path is the relative path name of the file to be created.
 
 Must not be absolute or contain the '..' path. Must be utf-8 encoded. The first item of the relative path must not start with '..'
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#path ReplicationController#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#path | ReplicationController#path}
 
 ---
 
@@ -13692,7 +13694,7 @@ Optional: mode bits to use on this file, must be a value between 0 and 0777.
 
 If not specified, the volume defaultMode will be used. This might be in conflict with other options that affect the file mode, like fsGroup, and the result can be other mode bits set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#mode ReplicationController#mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#mode | ReplicationController#mode}
 
 ---
 
@@ -13706,7 +13708,7 @@ public ReplicationControllerSpecTemplateSpecVolumeDownwardApiItemsResourceFieldR
 
 resource_field_ref block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#resource_field_ref ReplicationController#resource_field_ref}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#resource_field_ref | ReplicationController#resource_field_ref}
 
 ---
 
@@ -13742,7 +13744,7 @@ public java.lang.String getApiVersion();
 
 Version of the schema the FieldPath is written in terms of, defaults to "v1".
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#api_version ReplicationController#api_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#api_version | ReplicationController#api_version}
 
 ---
 
@@ -13756,7 +13758,7 @@ public java.lang.String getFieldPath();
 
 Path of the field to select in the specified API version.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#field_path ReplicationController#field_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#field_path | ReplicationController#field_path}
 
 ---
 
@@ -13778,9 +13780,9 @@ ReplicationControllerSpecTemplateSpecVolumeDownwardApiItemsResourceFieldRef.buil
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecVolumeDownwardApiItemsResourceFieldRef.property.containerName">containerName</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#container_name ReplicationController#container_name}. |
+| <code><a href="#@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecVolumeDownwardApiItemsResourceFieldRef.property.containerName">containerName</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#container_name \| ReplicationController#container_name}. |
 | <code><a href="#@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecVolumeDownwardApiItemsResourceFieldRef.property.resource">resource</a></code> | <code>java.lang.String</code> | Resource to select. |
-| <code><a href="#@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecVolumeDownwardApiItemsResourceFieldRef.property.divisor">divisor</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#divisor ReplicationController#divisor}. |
+| <code><a href="#@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecVolumeDownwardApiItemsResourceFieldRef.property.divisor">divisor</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#divisor \| ReplicationController#divisor}. |
 
 ---
 
@@ -13792,7 +13794,7 @@ public java.lang.String getContainerName();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#container_name ReplicationController#container_name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#container_name | ReplicationController#container_name}.
 
 ---
 
@@ -13806,7 +13808,7 @@ public java.lang.String getResource();
 
 Resource to select.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#resource ReplicationController#resource}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#resource | ReplicationController#resource}
 
 ---
 
@@ -13818,7 +13820,7 @@ public java.lang.String getDivisor();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#divisor ReplicationController#divisor}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#divisor | ReplicationController#divisor}.
 
 ---
 
@@ -13856,7 +13858,7 @@ What type of storage medium should back this directory.
 
 The default is "" which means to use the node's default medium. Must be one of ["" "Memory" "HugePages" "HugePages-2Mi" "HugePages-1Gi"]. More info: https://kubernetes.io/docs/concepts/storage/volumes#emptydir
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#medium ReplicationController#medium}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#medium | ReplicationController#medium}
 
 ---
 
@@ -13870,7 +13872,7 @@ public java.lang.String getSizeLimit();
 
 Total amount of local storage required for this EmptyDir volume.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#size_limit ReplicationController#size_limit}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#size_limit | ReplicationController#size_limit}
 
 ---
 
@@ -13904,7 +13906,7 @@ public ReplicationControllerSpecTemplateSpecVolumeEphemeralVolumeClaimTemplate g
 
 volume_claim_template block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#volume_claim_template ReplicationController#volume_claim_template}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#volume_claim_template | ReplicationController#volume_claim_template}
 
 ---
 
@@ -13940,7 +13942,7 @@ public ReplicationControllerSpecTemplateSpecVolumeEphemeralVolumeClaimTemplateSp
 
 spec block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#spec ReplicationController#spec}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#spec | ReplicationController#spec}
 
 ---
 
@@ -13954,7 +13956,7 @@ public ReplicationControllerSpecTemplateSpecVolumeEphemeralVolumeClaimTemplateMe
 
 metadata block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#metadata ReplicationController#metadata}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#metadata | ReplicationController#metadata}
 
 ---
 
@@ -13992,7 +13994,7 @@ An unstructured key value map stored with the persistent volume claim that may b
 
 More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/annotations/
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#annotations ReplicationController#annotations}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#annotations | ReplicationController#annotations}
 
 ---
 
@@ -14008,7 +14010,7 @@ Map of string keys and values that can be used to organize and categorize (scope
 
 May match selectors of replication controllers and services. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/labels/
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#labels ReplicationController#labels}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#labels | ReplicationController#labels}
 
 ---
 
@@ -14052,7 +14054,7 @@ public java.util.List<java.lang.String> getAccessModes();
 
 A set of the desired access modes the volume should have. More info: https://kubernetes.io/docs/concepts/storage/persistent-volumes#access-modes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#access_modes ReplicationController#access_modes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#access_modes | ReplicationController#access_modes}
 
 ---
 
@@ -14066,7 +14068,7 @@ public ReplicationControllerSpecTemplateSpecVolumeEphemeralVolumeClaimTemplateSp
 
 resources block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#resources ReplicationController#resources}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#resources | ReplicationController#resources}
 
 ---
 
@@ -14080,7 +14082,7 @@ public ReplicationControllerSpecTemplateSpecVolumeEphemeralVolumeClaimTemplateSp
 
 selector block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#selector ReplicationController#selector}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#selector | ReplicationController#selector}
 
 ---
 
@@ -14094,7 +14096,7 @@ public java.lang.String getStorageClassName();
 
 Name of the storage class requested by the claim.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#storage_class_name ReplicationController#storage_class_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#storage_class_name | ReplicationController#storage_class_name}
 
 ---
 
@@ -14108,7 +14110,7 @@ public java.lang.String getVolumeMode();
 
 Defines what type of volume is required by the claim.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#volume_mode ReplicationController#volume_mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#volume_mode | ReplicationController#volume_mode}
 
 ---
 
@@ -14122,7 +14124,7 @@ public java.lang.String getVolumeName();
 
 The binding reference to the PersistentVolume backing this claim.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#volume_name ReplicationController#volume_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#volume_name | ReplicationController#volume_name}
 
 ---
 
@@ -14158,7 +14160,7 @@ public java.util.Map<java.lang.String, java.lang.String> getLimits();
 
 Map describing the maximum amount of compute resources allowed. More info: https://kubernetes.io/docs/concepts/configuration/manage-resources-containers/.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#limits ReplicationController#limits}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#limits | ReplicationController#limits}
 
 ---
 
@@ -14174,7 +14176,7 @@ Map describing the minimum amount of compute resources required.
 
 If this is omitted for a container, it defaults to `limits` if that is explicitly specified, otherwise to an implementation-defined value. More info: https://kubernetes.io/docs/concepts/configuration/manage-resources-containers/
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#requests ReplicationController#requests}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#requests | ReplicationController#requests}
 
 ---
 
@@ -14210,7 +14212,7 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecVolumeEph
 
 match_expressions block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#match_expressions ReplicationController#match_expressions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#match_expressions | ReplicationController#match_expressions}
 
 ---
 
@@ -14226,7 +14228,7 @@ A map of {key,value} pairs.
 
 A single {key,value} in the matchLabels map is equivalent to an element of `match_expressions`, whose key field is "key", the operator is "In", and the values array contains only "value". The requirements are ANDed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#match_labels ReplicationController#match_labels}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#match_labels | ReplicationController#match_labels}
 
 ---
 
@@ -14264,7 +14266,7 @@ public java.lang.String getKey();
 
 The label key that the selector applies to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#key ReplicationController#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#key | ReplicationController#key}
 
 ---
 
@@ -14278,7 +14280,7 @@ public java.lang.String getOperator();
 
 A key's relationship to a set of values. Valid operators ard `In`, `NotIn`, `Exists` and `DoesNotExist`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#operator ReplicationController#operator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#operator | ReplicationController#operator}
 
 ---
 
@@ -14294,7 +14296,7 @@ An array of string values.
 
 If the operator is `In` or `NotIn`, the values array must be non-empty. If the operator is `Exists` or `DoesNotExist`, the values array must be empty. This array is replaced during a strategic merge patch.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#values ReplicationController#values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#values | ReplicationController#values}
 
 ---
 
@@ -14334,7 +14336,7 @@ public java.lang.Number getLun();
 
 FC target lun number.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#lun ReplicationController#lun}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#lun | ReplicationController#lun}
 
 ---
 
@@ -14348,7 +14350,7 @@ public java.util.List<java.lang.String> getTargetWwNs();
 
 FC target worldwide names (WWNs).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#target_ww_ns ReplicationController#target_ww_ns}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#target_ww_ns | ReplicationController#target_ww_ns}
 
 ---
 
@@ -14364,7 +14366,7 @@ Filesystem type to mount.
 
 Must be a filesystem type supported by the host operating system. Ex. "ext4", "xfs", "ntfs". Implicitly inferred to be "ext4" if unspecified.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#fs_type ReplicationController#fs_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#fs_type | ReplicationController#fs_type}
 
 ---
 
@@ -14378,7 +14380,7 @@ public java.lang.Boolean|IResolvable getReadOnly();
 
 Whether to force the read-only setting in VolumeMounts. Defaults to false (read/write).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#read_only ReplicationController#read_only}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#read_only | ReplicationController#read_only}
 
 ---
 
@@ -14420,7 +14422,7 @@ public java.lang.String getDriver();
 
 Driver is the name of the driver to use for this volume.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#driver ReplicationController#driver}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#driver | ReplicationController#driver}
 
 ---
 
@@ -14436,7 +14438,7 @@ Filesystem type to mount.
 
 Must be a filesystem type supported by the host operating system. Ex. "ext4", "xfs", "ntfs". The default filesystem depends on FlexVolume script.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#fs_type ReplicationController#fs_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#fs_type | ReplicationController#fs_type}
 
 ---
 
@@ -14450,7 +14452,7 @@ public java.util.Map<java.lang.String, java.lang.String> getOptions();
 
 Extra command options if any.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#options ReplicationController#options}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#options | ReplicationController#options}
 
 ---
 
@@ -14464,7 +14466,7 @@ public java.lang.Boolean|IResolvable getReadOnly();
 
 Whether to force the ReadOnly setting in VolumeMounts. Defaults to false (read/write).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#read_only ReplicationController#read_only}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#read_only | ReplicationController#read_only}
 
 ---
 
@@ -14478,7 +14480,7 @@ public ReplicationControllerSpecTemplateSpecVolumeFlexVolumeSecretRef getSecretR
 
 secret_ref block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#secret_ref ReplicationController#secret_ref}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#secret_ref | ReplicationController#secret_ref}
 
 ---
 
@@ -14514,7 +14516,7 @@ public java.lang.String getName();
 
 Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#name ReplicationController#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#name | ReplicationController#name}
 
 ---
 
@@ -14528,7 +14530,7 @@ public java.lang.String getNamespace();
 
 Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#namespace ReplicationController#namespace}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#namespace | ReplicationController#namespace}
 
 ---
 
@@ -14564,7 +14566,7 @@ public java.lang.String getDatasetName();
 
 Name of the dataset stored as metadata -> name on the dataset for Flocker should be considered as deprecated.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#dataset_name ReplicationController#dataset_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#dataset_name | ReplicationController#dataset_name}
 
 ---
 
@@ -14578,7 +14580,7 @@ public java.lang.String getDatasetUuid();
 
 UUID of the dataset. This is unique identifier of a Flocker dataset.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#dataset_uuid ReplicationController#dataset_uuid}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#dataset_uuid | ReplicationController#dataset_uuid}
 
 ---
 
@@ -14618,7 +14620,7 @@ public java.lang.String getPdName();
 
 Unique name of the PD resource in GCE. Used to identify the disk in GCE. More info: https://kubernetes.io/docs/concepts/storage/volumes#gcepersistentdisk.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#pd_name ReplicationController#pd_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#pd_name | ReplicationController#pd_name}
 
 ---
 
@@ -14634,7 +14636,7 @@ Filesystem type of the volume that you want to mount.
 
 Tip: Ensure that the filesystem type is supported by the host operating system. Examples: "ext4", "xfs", "ntfs". Implicitly inferred to be "ext4" if unspecified. More info: https://kubernetes.io/docs/concepts/storage/volumes#gcepersistentdisk
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#fs_type ReplicationController#fs_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#fs_type | ReplicationController#fs_type}
 
 ---
 
@@ -14650,7 +14652,7 @@ The partition in the volume that you want to mount.
 
 If omitted, the default is to mount by volume name. Examples: For volume /dev/sda1, you specify the partition as "1". Similarly, the volume partition for /dev/sda is "0" (or you can leave the property empty). More info: https://kubernetes.io/docs/concepts/storage/volumes#gcepersistentdisk
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#partition ReplicationController#partition}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#partition | ReplicationController#partition}
 
 ---
 
@@ -14664,7 +14666,7 @@ public java.lang.Boolean|IResolvable getReadOnly();
 
 Whether to force the ReadOnly setting in VolumeMounts. Defaults to false. More info: https://kubernetes.io/docs/concepts/storage/volumes#gcepersistentdisk.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#read_only ReplicationController#read_only}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#read_only | ReplicationController#read_only}
 
 ---
 
@@ -14704,7 +14706,7 @@ Target directory name.
 
 Must not contain or start with '..'. If '.' is supplied, the volume directory will be the git repository. Otherwise, if specified, the volume will contain the git repository in the subdirectory with the given name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#directory ReplicationController#directory}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#directory | ReplicationController#directory}
 
 ---
 
@@ -14718,7 +14720,7 @@ public java.lang.String getRepository();
 
 Repository URL.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#repository ReplicationController#repository}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#repository | ReplicationController#repository}
 
 ---
 
@@ -14732,7 +14734,7 @@ public java.lang.String getRevision();
 
 Commit hash for the specified revision.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#revision ReplicationController#revision}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#revision | ReplicationController#revision}
 
 ---
 
@@ -14770,7 +14772,7 @@ public java.lang.String getEndpointsName();
 
 The endpoint name that details Glusterfs topology. More info: https://examples.k8s.io/volumes/glusterfs/README.md#create-a-pod.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#endpoints_name ReplicationController#endpoints_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#endpoints_name | ReplicationController#endpoints_name}
 
 ---
 
@@ -14784,7 +14786,7 @@ public java.lang.String getPath();
 
 The Glusterfs volume path. More info: https://examples.k8s.io/volumes/glusterfs/README.md#create-a-pod.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#path ReplicationController#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#path | ReplicationController#path}
 
 ---
 
@@ -14798,7 +14800,7 @@ public java.lang.Boolean|IResolvable getReadOnly();
 
 Whether to force the Glusterfs volume to be mounted with read-only permissions. Defaults to false. More info: https://examples.k8s.io/volumes/glusterfs/README.md#create-a-pod.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#read_only ReplicationController#read_only}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#read_only | ReplicationController#read_only}
 
 ---
 
@@ -14834,7 +14836,7 @@ public java.lang.String getPath();
 
 Path of the directory on the host. More info: https://kubernetes.io/docs/concepts/storage/volumes#hostpath.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#path ReplicationController#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#path | ReplicationController#path}
 
 ---
 
@@ -14848,7 +14850,7 @@ public java.lang.String getType();
 
 Type for HostPath volume. Allowed values are "" (default), DirectoryOrCreate, Directory, FileOrCreate, File, Socket, CharDevice and BlockDevice.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#type ReplicationController#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#type | ReplicationController#type}
 
 ---
 
@@ -14892,7 +14894,7 @@ public java.lang.String getIqn();
 
 Target iSCSI Qualified Name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#iqn ReplicationController#iqn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#iqn | ReplicationController#iqn}
 
 ---
 
@@ -14908,7 +14910,7 @@ iSCSI target portal.
 
 The portal is either an IP or ip_addr:port if the port is other than default (typically TCP ports 860 and 3260).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#target_portal ReplicationController#target_portal}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#target_portal | ReplicationController#target_portal}
 
 ---
 
@@ -14924,7 +14926,7 @@ Filesystem type of the volume that you want to mount.
 
 Tip: Ensure that the filesystem type is supported by the host operating system. Examples: "ext4", "xfs", "ntfs". Implicitly inferred to be "ext4" if unspecified. More info: https://kubernetes.io/docs/concepts/storage/volumes#iscsi
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#fs_type ReplicationController#fs_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#fs_type | ReplicationController#fs_type}
 
 ---
 
@@ -14938,7 +14940,7 @@ public java.lang.String getIscsiInterface();
 
 iSCSI interface name that uses an iSCSI transport. Defaults to 'default' (tcp).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#iscsi_interface ReplicationController#iscsi_interface}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#iscsi_interface | ReplicationController#iscsi_interface}
 
 ---
 
@@ -14952,7 +14954,7 @@ public java.lang.Number getLun();
 
 iSCSI target lun number.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#lun ReplicationController#lun}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#lun | ReplicationController#lun}
 
 ---
 
@@ -14966,7 +14968,7 @@ public java.lang.Boolean|IResolvable getReadOnly();
 
 Whether to force the read-only setting in VolumeMounts. Defaults to false.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#read_only ReplicationController#read_only}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#read_only | ReplicationController#read_only}
 
 ---
 
@@ -15000,7 +15002,7 @@ public java.lang.String getPath();
 
 Path of the directory on the host. More info: https://kubernetes.io/docs/concepts/storage/volumes#local.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#path ReplicationController#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#path | ReplicationController#path}
 
 ---
 
@@ -15038,7 +15040,7 @@ public java.lang.String getPath();
 
 Path that is exported by the NFS server. More info: https://kubernetes.io/docs/concepts/storage/volumes#nfs.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#path ReplicationController#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#path | ReplicationController#path}
 
 ---
 
@@ -15052,7 +15054,7 @@ public java.lang.String getServer();
 
 Server is the hostname or IP address of the NFS server. More info: https://kubernetes.io/docs/concepts/storage/volumes#nfs.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#server ReplicationController#server}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#server | ReplicationController#server}
 
 ---
 
@@ -15066,7 +15068,7 @@ public java.lang.Boolean|IResolvable getReadOnly();
 
 Whether to force the NFS export to be mounted with read-only permissions. Defaults to false. More info: https://kubernetes.io/docs/concepts/storage/volumes#nfs.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#read_only ReplicationController#read_only}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#read_only | ReplicationController#read_only}
 
 ---
 
@@ -15102,7 +15104,7 @@ public java.lang.String getClaimName();
 
 ClaimName is the name of a PersistentVolumeClaim in the same.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#claim_name ReplicationController#claim_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#claim_name | ReplicationController#claim_name}
 
 ---
 
@@ -15116,7 +15118,7 @@ public java.lang.Boolean|IResolvable getReadOnly();
 
 Will force the ReadOnly setting in VolumeMounts.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#read_only ReplicationController#read_only}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#read_only | ReplicationController#read_only}
 
 ---
 
@@ -15152,7 +15154,7 @@ public java.lang.String getPdId();
 
 ID that identifies Photon Controller persistent disk.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#pd_id ReplicationController#pd_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#pd_id | ReplicationController#pd_id}
 
 ---
 
@@ -15168,7 +15170,7 @@ Filesystem type to mount.
 
 Must be a filesystem type supported by the host operating system. Ex. "ext4", "xfs", "ntfs". Implicitly inferred to be "ext4" if unspecified.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#fs_type ReplicationController#fs_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#fs_type | ReplicationController#fs_type}
 
 ---
 
@@ -15204,7 +15206,7 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecVolumePro
 
 sources block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#sources ReplicationController#sources}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#sources | ReplicationController#sources}
 
 ---
 
@@ -15220,7 +15222,7 @@ Optional: mode bits to use on created files by default.
 
 Must be a value between 0 and 0777. Defaults to 0644. Directories within the path are not affected by this setting. This might be in conflict with other options that affect the file mode, like fsGroup, and the result can be other mode bits set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#default_mode ReplicationController#default_mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#default_mode | ReplicationController#default_mode}
 
 ---
 
@@ -15260,7 +15262,7 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecVolumePro
 
 config_map block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#config_map ReplicationController#config_map}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#config_map | ReplicationController#config_map}
 
 ---
 
@@ -15274,7 +15276,7 @@ public ReplicationControllerSpecTemplateSpecVolumeProjectedSourcesDownwardApi ge
 
 downward_api block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#downward_api ReplicationController#downward_api}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#downward_api | ReplicationController#downward_api}
 
 ---
 
@@ -15288,7 +15290,7 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecVolumePro
 
 secret block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#secret ReplicationController#secret}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#secret | ReplicationController#secret}
 
 ---
 
@@ -15302,7 +15304,7 @@ public ReplicationControllerSpecTemplateSpecVolumeProjectedSourcesServiceAccount
 
 service_account_token block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#service_account_token ReplicationController#service_account_token}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#service_account_token | ReplicationController#service_account_token}
 
 ---
 
@@ -15340,7 +15342,7 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecVolumePro
 
 items block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#items ReplicationController#items}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#items | ReplicationController#items}
 
 ---
 
@@ -15354,7 +15356,7 @@ public java.lang.String getName();
 
 Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#name ReplicationController#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#name | ReplicationController#name}
 
 ---
 
@@ -15368,7 +15370,7 @@ public java.lang.Boolean|IResolvable getOptional();
 
 Optional: Specify whether the ConfigMap or it's keys must be defined.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#optional ReplicationController#optional}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#optional | ReplicationController#optional}
 
 ---
 
@@ -15406,7 +15408,7 @@ public java.lang.String getKey();
 
 The key to project.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#key ReplicationController#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#key | ReplicationController#key}
 
 ---
 
@@ -15422,7 +15424,7 @@ Optional: mode bits to use on this file, must be a value between 0 and 0777.
 
 If not specified, the volume defaultMode will be used. This might be in conflict with other options that affect the file mode, like fsGroup, and the result can be other mode bits set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#mode ReplicationController#mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#mode | ReplicationController#mode}
 
 ---
 
@@ -15438,7 +15440,7 @@ The relative path of the file to map the key to.
 
 May not be an absolute path. May not contain the path element '..'. May not start with the string '..'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#path ReplicationController#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#path | ReplicationController#path}
 
 ---
 
@@ -15472,7 +15474,7 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecVolumePro
 
 items block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#items ReplicationController#items}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#items | ReplicationController#items}
 
 ---
 
@@ -15514,7 +15516,7 @@ Path is the relative path name of the file to be created.
 
 Must not be absolute or contain the '..' path. Must be utf-8 encoded. The first item of the relative path must not start with '..'
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#path ReplicationController#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#path | ReplicationController#path}
 
 ---
 
@@ -15528,7 +15530,7 @@ public ReplicationControllerSpecTemplateSpecVolumeProjectedSourcesDownwardApiIte
 
 field_ref block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#field_ref ReplicationController#field_ref}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#field_ref | ReplicationController#field_ref}
 
 ---
 
@@ -15544,7 +15546,7 @@ Mode bits to use on this file, must be a value between 0 and 0777.
 
 If not specified, the volume defaultMode will be used. This might be in conflict with other options that affect the file mode, like fsGroup, and the result can be other mode bits set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#mode ReplicationController#mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#mode | ReplicationController#mode}
 
 ---
 
@@ -15558,7 +15560,7 @@ public ReplicationControllerSpecTemplateSpecVolumeProjectedSourcesDownwardApiIte
 
 resource_field_ref block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#resource_field_ref ReplicationController#resource_field_ref}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#resource_field_ref | ReplicationController#resource_field_ref}
 
 ---
 
@@ -15594,7 +15596,7 @@ public java.lang.String getApiVersion();
 
 Version of the schema the FieldPath is written in terms of, defaults to 'v1'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#api_version ReplicationController#api_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#api_version | ReplicationController#api_version}
 
 ---
 
@@ -15608,7 +15610,7 @@ public java.lang.String getFieldPath();
 
 Path of the field to select in the specified API version.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#field_path ReplicationController#field_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#field_path | ReplicationController#field_path}
 
 ---
 
@@ -15630,9 +15632,9 @@ ReplicationControllerSpecTemplateSpecVolumeProjectedSourcesDownwardApiItemsResou
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecVolumeProjectedSourcesDownwardApiItemsResourceFieldRef.property.containerName">containerName</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#container_name ReplicationController#container_name}. |
+| <code><a href="#@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecVolumeProjectedSourcesDownwardApiItemsResourceFieldRef.property.containerName">containerName</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#container_name \| ReplicationController#container_name}. |
 | <code><a href="#@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecVolumeProjectedSourcesDownwardApiItemsResourceFieldRef.property.resource">resource</a></code> | <code>java.lang.String</code> | Resource to select. |
-| <code><a href="#@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecVolumeProjectedSourcesDownwardApiItemsResourceFieldRef.property.divisor">divisor</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#divisor ReplicationController#divisor}. |
+| <code><a href="#@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecVolumeProjectedSourcesDownwardApiItemsResourceFieldRef.property.divisor">divisor</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#divisor \| ReplicationController#divisor}. |
 
 ---
 
@@ -15644,7 +15646,7 @@ public java.lang.String getContainerName();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#container_name ReplicationController#container_name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#container_name | ReplicationController#container_name}.
 
 ---
 
@@ -15658,7 +15660,7 @@ public java.lang.String getResource();
 
 Resource to select.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#resource ReplicationController#resource}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#resource | ReplicationController#resource}
 
 ---
 
@@ -15670,7 +15672,7 @@ public java.lang.String getDivisor();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#divisor ReplicationController#divisor}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#divisor | ReplicationController#divisor}.
 
 ---
 
@@ -15708,7 +15710,7 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecVolumePro
 
 items block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#items ReplicationController#items}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#items | ReplicationController#items}
 
 ---
 
@@ -15722,7 +15724,7 @@ public java.lang.String getName();
 
 Name of the secret in the pod's namespace to use. More info: https://kubernetes.io/docs/concepts/storage/volumes#secrets.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#name ReplicationController#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#name | ReplicationController#name}
 
 ---
 
@@ -15736,7 +15738,7 @@ public java.lang.Boolean|IResolvable getOptional();
 
 Optional: Specify whether the Secret or it's keys must be defined.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#optional ReplicationController#optional}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#optional | ReplicationController#optional}
 
 ---
 
@@ -15774,7 +15776,7 @@ public java.lang.String getKey();
 
 The key to project.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#key ReplicationController#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#key | ReplicationController#key}
 
 ---
 
@@ -15790,7 +15792,7 @@ Optional: mode bits to use on this file, must be a value between 0 and 0777.
 
 If not specified, the volume defaultMode will be used. This might be in conflict with other options that affect the file mode, like fsGroup, and the result can be other mode bits set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#mode ReplicationController#mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#mode | ReplicationController#mode}
 
 ---
 
@@ -15806,7 +15808,7 @@ The relative path of the file to map the key to.
 
 May not be an absolute path. May not contain the path element '..'. May not start with the string '..'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#path ReplicationController#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#path | ReplicationController#path}
 
 ---
 
@@ -15844,7 +15846,7 @@ public java.lang.String getPath();
 
 Path specifies a relative path to the mount point of the projected volume.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#path ReplicationController#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#path | ReplicationController#path}
 
 ---
 
@@ -15858,7 +15860,7 @@ public java.lang.String getAudience();
 
 Audience is the intended audience of the token.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#audience ReplicationController#audience}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#audience | ReplicationController#audience}
 
 ---
 
@@ -15874,7 +15876,7 @@ ExpirationSeconds is the expected duration of validity of the service account to
 
 It defaults to 1 hour and must be at least 10 minutes (600 seconds).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#expiration_seconds ReplicationController#expiration_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#expiration_seconds | ReplicationController#expiration_seconds}
 
 ---
 
@@ -15916,7 +15918,7 @@ public java.lang.String getRegistry();
 
 Registry represents a single or multiple Quobyte Registry services specified as a string as host:port pair (multiple entries are separated with commas) which acts as the central registry for volumes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#registry ReplicationController#registry}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#registry | ReplicationController#registry}
 
 ---
 
@@ -15930,7 +15932,7 @@ public java.lang.String getVolume();
 
 Volume is a string that references an already created Quobyte volume by name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#volume ReplicationController#volume}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#volume | ReplicationController#volume}
 
 ---
 
@@ -15944,7 +15946,7 @@ public java.lang.String getGroup();
 
 Group to map volume access to Default is no group.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#group ReplicationController#group}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#group | ReplicationController#group}
 
 ---
 
@@ -15958,7 +15960,7 @@ public java.lang.Boolean|IResolvable getReadOnly();
 
 Whether to force the Quobyte volume to be mounted with read-only permissions. Defaults to false.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#read_only ReplicationController#read_only}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#read_only | ReplicationController#read_only}
 
 ---
 
@@ -15972,7 +15974,7 @@ public java.lang.String getUser();
 
 User to map volume access to Defaults to serivceaccount user.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#user ReplicationController#user}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#user | ReplicationController#user}
 
 ---
 
@@ -16020,7 +16022,7 @@ public java.util.List<java.lang.String> getCephMonitors();
 
 A collection of Ceph monitors. More info: https://examples.k8s.io/volumes/rbd/README.md#how-to-use-it.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#ceph_monitors ReplicationController#ceph_monitors}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#ceph_monitors | ReplicationController#ceph_monitors}
 
 ---
 
@@ -16034,7 +16036,7 @@ public java.lang.String getRbdImage();
 
 The rados image name. More info: https://examples.k8s.io/volumes/rbd/README.md#how-to-use-it.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#rbd_image ReplicationController#rbd_image}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#rbd_image | ReplicationController#rbd_image}
 
 ---
 
@@ -16050,7 +16052,7 @@ Filesystem type of the volume that you want to mount.
 
 Tip: Ensure that the filesystem type is supported by the host operating system. Examples: "ext4", "xfs", "ntfs". Implicitly inferred to be "ext4" if unspecified. More info: https://kubernetes.io/docs/concepts/storage/volumes#rbd
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#fs_type ReplicationController#fs_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#fs_type | ReplicationController#fs_type}
 
 ---
 
@@ -16064,7 +16066,7 @@ public java.lang.String getKeyring();
 
 Keyring is the path to key ring for RBDUser. Default is /etc/ceph/keyring. More info: https://examples.k8s.io/volumes/rbd/README.md#how-to-use-it.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#keyring ReplicationController#keyring}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#keyring | ReplicationController#keyring}
 
 ---
 
@@ -16078,7 +16080,7 @@ public java.lang.String getRadosUser();
 
 The rados user name. Default is admin. More info: https://examples.k8s.io/volumes/rbd/README.md#how-to-use-it.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#rados_user ReplicationController#rados_user}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#rados_user | ReplicationController#rados_user}
 
 ---
 
@@ -16092,7 +16094,7 @@ public java.lang.String getRbdPool();
 
 The rados pool name. Default is rbd. More info: https://examples.k8s.io/volumes/rbd/README.md#how-to-use-it.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#rbd_pool ReplicationController#rbd_pool}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#rbd_pool | ReplicationController#rbd_pool}
 
 ---
 
@@ -16106,7 +16108,7 @@ public java.lang.Boolean|IResolvable getReadOnly();
 
 Whether to force the read-only setting in VolumeMounts. Defaults to false. More info: https://examples.k8s.io/volumes/rbd/README.md#how-to-use-it.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#read_only ReplicationController#read_only}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#read_only | ReplicationController#read_only}
 
 ---
 
@@ -16120,7 +16122,7 @@ public ReplicationControllerSpecTemplateSpecVolumeRbdSecretRef getSecretRef();
 
 secret_ref block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#secret_ref ReplicationController#secret_ref}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#secret_ref | ReplicationController#secret_ref}
 
 ---
 
@@ -16156,7 +16158,7 @@ public java.lang.String getName();
 
 Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#name ReplicationController#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#name | ReplicationController#name}
 
 ---
 
@@ -16170,7 +16172,7 @@ public java.lang.String getNamespace();
 
 Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#namespace ReplicationController#namespace}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#namespace | ReplicationController#namespace}
 
 ---
 
@@ -16212,7 +16214,7 @@ Optional: mode bits to use on created files by default.
 
 Must be a value between 0 and 0777. Defaults to 0644. Directories within the path are not affected by this setting. This might be in conflict with other options that affect the file mode, like fsGroup, and the result can be other mode bits set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#default_mode ReplicationController#default_mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#default_mode | ReplicationController#default_mode}
 
 ---
 
@@ -16226,7 +16228,7 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecVolumeSec
 
 items block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#items ReplicationController#items}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#items | ReplicationController#items}
 
 ---
 
@@ -16240,7 +16242,7 @@ public java.lang.Boolean|IResolvable getOptional();
 
 Optional: Specify whether the Secret or its keys must be defined.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#optional ReplicationController#optional}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#optional | ReplicationController#optional}
 
 ---
 
@@ -16254,7 +16256,7 @@ public java.lang.String getSecretName();
 
 Name of the secret in the pod's namespace to use. More info: https://kubernetes.io/docs/concepts/storage/volumes#secrets.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#secret_name ReplicationController#secret_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#secret_name | ReplicationController#secret_name}
 
 ---
 
@@ -16292,7 +16294,7 @@ public java.lang.String getKey();
 
 The key to project.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#key ReplicationController#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#key | ReplicationController#key}
 
 ---
 
@@ -16308,7 +16310,7 @@ Optional: mode bits to use on this file, must be a value between 0 and 0777.
 
 If not specified, the volume defaultMode will be used. This might be in conflict with other options that affect the file mode, like fsGroup, and the result can be other mode bits set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#mode ReplicationController#mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#mode | ReplicationController#mode}
 
 ---
 
@@ -16324,7 +16326,7 @@ The relative path of the file to map the key to.
 
 May not be an absolute path. May not contain the path element '..'. May not start with the string '..'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#path ReplicationController#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#path | ReplicationController#path}
 
 ---
 
@@ -16360,7 +16362,7 @@ public java.lang.String getVolumePath();
 
 Path that identifies vSphere volume vmdk.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#volume_path ReplicationController#volume_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#volume_path | ReplicationController#volume_path}
 
 ---
 
@@ -16376,7 +16378,7 @@ Filesystem type to mount.
 
 Must be a filesystem type supported by the host operating system. Ex. "ext4", "xfs", "ntfs". Implicitly inferred to be "ext4" if unspecified.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#fs_type ReplicationController#fs_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#fs_type | ReplicationController#fs_type}
 
 ---
 
@@ -16398,9 +16400,9 @@ ReplicationControllerTimeouts.builder()
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-kubernetes.replicationController.ReplicationControllerTimeouts.property.create">create</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#create ReplicationController#create}. |
-| <code><a href="#@cdktn/provider-kubernetes.replicationController.ReplicationControllerTimeouts.property.delete">delete</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#delete ReplicationController#delete}. |
-| <code><a href="#@cdktn/provider-kubernetes.replicationController.ReplicationControllerTimeouts.property.update">update</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#update ReplicationController#update}. |
+| <code><a href="#@cdktn/provider-kubernetes.replicationController.ReplicationControllerTimeouts.property.create">create</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#create \| ReplicationController#create}. |
+| <code><a href="#@cdktn/provider-kubernetes.replicationController.ReplicationControllerTimeouts.property.delete">delete</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#delete \| ReplicationController#delete}. |
+| <code><a href="#@cdktn/provider-kubernetes.replicationController.ReplicationControllerTimeouts.property.update">update</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#update \| ReplicationController#update}. |
 
 ---
 
@@ -16412,7 +16414,7 @@ public java.lang.String getCreate();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#create ReplicationController#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#create | ReplicationController#create}.
 
 ---
 
@@ -16424,7 +16426,7 @@ public java.lang.String getDelete();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#delete ReplicationController#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#delete | ReplicationController#delete}.
 
 ---
 
@@ -16436,13 +16438,15 @@ public java.lang.String getUpdate();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#update ReplicationController#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller#update | ReplicationController#update}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### ReplicationControllerMetadataOutputReference <a name="ReplicationControllerMetadataOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerMetadataOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerMetadataOutputReference.Initializer"></a>
 
@@ -16871,6 +16875,8 @@ public ReplicationControllerMetadata getInternalValue();
 
 ### ReplicationControllerSpecOutputReference <a name="ReplicationControllerSpecOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecOutputReference.Initializer"></a>
 
 ```java
@@ -17234,6 +17240,8 @@ public ReplicationControllerSpec getInternalValue();
 
 
 ### ReplicationControllerSpecTemplateMetadataOutputReference <a name="ReplicationControllerSpecTemplateMetadataOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateMetadataOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateMetadataOutputReference.Initializer"></a>
 
@@ -17662,6 +17670,8 @@ public ReplicationControllerSpecTemplateMetadata getInternalValue();
 
 ### ReplicationControllerSpecTemplateOutputReference <a name="ReplicationControllerSpecTemplateOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateOutputReference.Initializer"></a>
 
 ```java
@@ -17980,6 +17990,8 @@ public ReplicationControllerSpecTemplate getInternalValue();
 
 
 ### ReplicationControllerSpecTemplateSpecAffinityNodeAffinityOutputReference <a name="ReplicationControllerSpecTemplateSpecAffinityNodeAffinityOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecAffinityNodeAffinityOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecAffinityNodeAffinityOutputReference.Initializer"></a>
 
@@ -18314,6 +18326,8 @@ public ReplicationControllerSpecTemplateSpecAffinityNodeAffinity getInternalValu
 
 ### ReplicationControllerSpecTemplateSpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionList <a name="ReplicationControllerSpecTemplateSpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionList" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionList.Initializer"></a>
 
 ```java
@@ -18473,6 +18487,8 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecAffinityN
 
 
 ### ReplicationControllerSpecTemplateSpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionOutputReference <a name="ReplicationControllerSpecTemplateSpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionOutputReference.Initializer"></a>
 
@@ -18798,6 +18814,8 @@ public IResolvable|ReplicationControllerSpecTemplateSpecAffinityNodeAffinityPref
 
 ### ReplicationControllerSpecTemplateSpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceMatchExpressionsList <a name="ReplicationControllerSpecTemplateSpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceMatchExpressionsList" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceMatchExpressionsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceMatchExpressionsList.Initializer"></a>
 
 ```java
@@ -18957,6 +18975,8 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecAffinityN
 
 
 ### ReplicationControllerSpecTemplateSpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceMatchExpressionsOutputReference <a name="ReplicationControllerSpecTemplateSpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceMatchExpressionsOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceMatchExpressionsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceMatchExpressionsOutputReference.Initializer"></a>
 
@@ -19312,6 +19332,8 @@ public IResolvable|ReplicationControllerSpecTemplateSpecAffinityNodeAffinityPref
 
 ### ReplicationControllerSpecTemplateSpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceMatchFieldsList <a name="ReplicationControllerSpecTemplateSpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceMatchFieldsList" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceMatchFieldsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceMatchFieldsList.Initializer"></a>
 
 ```java
@@ -19471,6 +19493,8 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecAffinityN
 
 
 ### ReplicationControllerSpecTemplateSpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceMatchFieldsOutputReference <a name="ReplicationControllerSpecTemplateSpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceMatchFieldsOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceMatchFieldsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceMatchFieldsOutputReference.Initializer"></a>
 
@@ -19812,6 +19836,8 @@ public IResolvable|ReplicationControllerSpecTemplateSpecAffinityNodeAffinityPref
 
 ### ReplicationControllerSpecTemplateSpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceOutputReference <a name="ReplicationControllerSpecTemplateSpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceOutputReference.Initializer"></a>
 
 ```java
@@ -20145,6 +20171,8 @@ public ReplicationControllerSpecTemplateSpecAffinityNodeAffinityPreferredDuringS
 
 ### ReplicationControllerSpecTemplateSpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermList <a name="ReplicationControllerSpecTemplateSpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermList" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermList.Initializer"></a>
 
 ```java
@@ -20305,6 +20333,8 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecAffinityN
 
 ### ReplicationControllerSpecTemplateSpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermMatchExpressionsList <a name="ReplicationControllerSpecTemplateSpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermMatchExpressionsList" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermMatchExpressionsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermMatchExpressionsList.Initializer"></a>
 
 ```java
@@ -20464,6 +20494,8 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecAffinityN
 
 
 ### ReplicationControllerSpecTemplateSpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermMatchExpressionsOutputReference <a name="ReplicationControllerSpecTemplateSpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermMatchExpressionsOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermMatchExpressionsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermMatchExpressionsOutputReference.Initializer"></a>
 
@@ -20819,6 +20851,8 @@ public IResolvable|ReplicationControllerSpecTemplateSpecAffinityNodeAffinityRequ
 
 ### ReplicationControllerSpecTemplateSpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermMatchFieldsList <a name="ReplicationControllerSpecTemplateSpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermMatchFieldsList" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermMatchFieldsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermMatchFieldsList.Initializer"></a>
 
 ```java
@@ -20978,6 +21012,8 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecAffinityN
 
 
 ### ReplicationControllerSpecTemplateSpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermMatchFieldsOutputReference <a name="ReplicationControllerSpecTemplateSpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermMatchFieldsOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermMatchFieldsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermMatchFieldsOutputReference.Initializer"></a>
 
@@ -21318,6 +21354,8 @@ public IResolvable|ReplicationControllerSpecTemplateSpecAffinityNodeAffinityRequ
 
 
 ### ReplicationControllerSpecTemplateSpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermOutputReference <a name="ReplicationControllerSpecTemplateSpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermOutputReference.Initializer"></a>
 
@@ -21670,6 +21708,8 @@ public IResolvable|ReplicationControllerSpecTemplateSpecAffinityNodeAffinityRequ
 
 ### ReplicationControllerSpecTemplateSpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionOutputReference <a name="ReplicationControllerSpecTemplateSpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionOutputReference.Initializer"></a>
 
 ```java
@@ -21960,6 +22000,8 @@ public ReplicationControllerSpecTemplateSpecAffinityNodeAffinityRequiredDuringSc
 
 
 ### ReplicationControllerSpecTemplateSpecAffinityOutputReference <a name="ReplicationControllerSpecTemplateSpecAffinityOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecAffinityOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecAffinityOutputReference.Initializer"></a>
 
@@ -22336,6 +22378,8 @@ public ReplicationControllerSpecTemplateSpecAffinity getInternalValue();
 
 ### ReplicationControllerSpecTemplateSpecAffinityPodAffinityOutputReference <a name="ReplicationControllerSpecTemplateSpecAffinityPodAffinityOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecAffinityPodAffinityOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecAffinityPodAffinityOutputReference.Initializer"></a>
 
 ```java
@@ -22669,6 +22713,8 @@ public ReplicationControllerSpecTemplateSpecAffinityPodAffinity getInternalValue
 
 ### ReplicationControllerSpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionList <a name="ReplicationControllerSpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionList" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionList.Initializer"></a>
 
 ```java
@@ -22828,6 +22874,8 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecAffinityP
 
 
 ### ReplicationControllerSpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionOutputReference <a name="ReplicationControllerSpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionOutputReference.Initializer"></a>
 
@@ -23153,6 +23201,8 @@ public IResolvable|ReplicationControllerSpecTemplateSpecAffinityPodAffinityPrefe
 
 ### ReplicationControllerSpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorList <a name="ReplicationControllerSpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorList" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorList.Initializer"></a>
 
 ```java
@@ -23313,6 +23363,8 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecAffinityP
 
 ### ReplicationControllerSpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorMatchExpressionsList <a name="ReplicationControllerSpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorMatchExpressionsList" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorMatchExpressionsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorMatchExpressionsList.Initializer"></a>
 
 ```java
@@ -23472,6 +23524,8 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecAffinityP
 
 
 ### ReplicationControllerSpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorMatchExpressionsOutputReference <a name="ReplicationControllerSpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorMatchExpressionsOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorMatchExpressionsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorMatchExpressionsOutputReference.Initializer"></a>
 
@@ -23827,6 +23881,8 @@ public IResolvable|ReplicationControllerSpecTemplateSpecAffinityPodAffinityPrefe
 
 ### ReplicationControllerSpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorOutputReference <a name="ReplicationControllerSpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorOutputReference.Initializer"></a>
 
 ```java
@@ -24165,6 +24221,8 @@ public IResolvable|ReplicationControllerSpecTemplateSpecAffinityPodAffinityPrefe
 
 ### ReplicationControllerSpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorList <a name="ReplicationControllerSpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorList" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorList.Initializer"></a>
 
 ```java
@@ -24325,6 +24383,8 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecAffinityP
 
 ### ReplicationControllerSpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorMatchExpressionsList <a name="ReplicationControllerSpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorMatchExpressionsList" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorMatchExpressionsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorMatchExpressionsList.Initializer"></a>
 
 ```java
@@ -24484,6 +24544,8 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecAffinityP
 
 
 ### ReplicationControllerSpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorMatchExpressionsOutputReference <a name="ReplicationControllerSpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorMatchExpressionsOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorMatchExpressionsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorMatchExpressionsOutputReference.Initializer"></a>
 
@@ -24839,6 +24901,8 @@ public IResolvable|ReplicationControllerSpecTemplateSpecAffinityPodAffinityPrefe
 
 ### ReplicationControllerSpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorOutputReference <a name="ReplicationControllerSpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorOutputReference.Initializer"></a>
 
 ```java
@@ -25176,6 +25240,8 @@ public IResolvable|ReplicationControllerSpecTemplateSpecAffinityPodAffinityPrefe
 
 
 ### ReplicationControllerSpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermOutputReference <a name="ReplicationControllerSpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermOutputReference.Initializer"></a>
 
@@ -25561,6 +25627,8 @@ public ReplicationControllerSpecTemplateSpecAffinityPodAffinityPreferredDuringSc
 
 ### ReplicationControllerSpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorList <a name="ReplicationControllerSpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorList" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorList.Initializer"></a>
 
 ```java
@@ -25721,6 +25789,8 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecAffinityP
 
 ### ReplicationControllerSpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorMatchExpressionsList <a name="ReplicationControllerSpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorMatchExpressionsList" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorMatchExpressionsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorMatchExpressionsList.Initializer"></a>
 
 ```java
@@ -25880,6 +25950,8 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecAffinityP
 
 
 ### ReplicationControllerSpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorMatchExpressionsOutputReference <a name="ReplicationControllerSpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorMatchExpressionsOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorMatchExpressionsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorMatchExpressionsOutputReference.Initializer"></a>
 
@@ -26235,6 +26307,8 @@ public IResolvable|ReplicationControllerSpecTemplateSpecAffinityPodAffinityRequi
 
 ### ReplicationControllerSpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorOutputReference <a name="ReplicationControllerSpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorOutputReference.Initializer"></a>
 
 ```java
@@ -26573,6 +26647,8 @@ public IResolvable|ReplicationControllerSpecTemplateSpecAffinityPodAffinityRequi
 
 ### ReplicationControllerSpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionList <a name="ReplicationControllerSpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionList" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionList.Initializer"></a>
 
 ```java
@@ -26732,6 +26808,8 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecAffinityP
 
 
 ### ReplicationControllerSpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorList <a name="ReplicationControllerSpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorList" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorList"></a>
+
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorList.Initializer"></a>
 
@@ -26893,6 +26971,8 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecAffinityP
 
 ### ReplicationControllerSpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorMatchExpressionsList <a name="ReplicationControllerSpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorMatchExpressionsList" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorMatchExpressionsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorMatchExpressionsList.Initializer"></a>
 
 ```java
@@ -27052,6 +27132,8 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecAffinityP
 
 
 ### ReplicationControllerSpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorMatchExpressionsOutputReference <a name="ReplicationControllerSpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorMatchExpressionsOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorMatchExpressionsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorMatchExpressionsOutputReference.Initializer"></a>
 
@@ -27407,6 +27489,8 @@ public IResolvable|ReplicationControllerSpecTemplateSpecAffinityPodAffinityRequi
 
 ### ReplicationControllerSpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorOutputReference <a name="ReplicationControllerSpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorOutputReference.Initializer"></a>
 
 ```java
@@ -27744,6 +27828,8 @@ public IResolvable|ReplicationControllerSpecTemplateSpecAffinityPodAffinityRequi
 
 
 ### ReplicationControllerSpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionOutputReference <a name="ReplicationControllerSpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionOutputReference.Initializer"></a>
 
@@ -28147,6 +28233,8 @@ public IResolvable|ReplicationControllerSpecTemplateSpecAffinityPodAffinityRequi
 
 ### ReplicationControllerSpecTemplateSpecAffinityPodAntiAffinityOutputReference <a name="ReplicationControllerSpecTemplateSpecAffinityPodAntiAffinityOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecAffinityPodAntiAffinityOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecAffinityPodAntiAffinityOutputReference.Initializer"></a>
 
 ```java
@@ -28480,6 +28568,8 @@ public ReplicationControllerSpecTemplateSpecAffinityPodAntiAffinity getInternalV
 
 ### ReplicationControllerSpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionList <a name="ReplicationControllerSpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionList" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionList.Initializer"></a>
 
 ```java
@@ -28639,6 +28729,8 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecAffinityP
 
 
 ### ReplicationControllerSpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionOutputReference <a name="ReplicationControllerSpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionOutputReference.Initializer"></a>
 
@@ -28964,6 +29056,8 @@ public IResolvable|ReplicationControllerSpecTemplateSpecAffinityPodAntiAffinityP
 
 ### ReplicationControllerSpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorList <a name="ReplicationControllerSpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorList" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorList.Initializer"></a>
 
 ```java
@@ -29124,6 +29218,8 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecAffinityP
 
 ### ReplicationControllerSpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorMatchExpressionsList <a name="ReplicationControllerSpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorMatchExpressionsList" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorMatchExpressionsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorMatchExpressionsList.Initializer"></a>
 
 ```java
@@ -29283,6 +29379,8 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecAffinityP
 
 
 ### ReplicationControllerSpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorMatchExpressionsOutputReference <a name="ReplicationControllerSpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorMatchExpressionsOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorMatchExpressionsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorMatchExpressionsOutputReference.Initializer"></a>
 
@@ -29638,6 +29736,8 @@ public IResolvable|ReplicationControllerSpecTemplateSpecAffinityPodAntiAffinityP
 
 ### ReplicationControllerSpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorOutputReference <a name="ReplicationControllerSpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorOutputReference.Initializer"></a>
 
 ```java
@@ -29976,6 +30076,8 @@ public IResolvable|ReplicationControllerSpecTemplateSpecAffinityPodAntiAffinityP
 
 ### ReplicationControllerSpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorList <a name="ReplicationControllerSpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorList" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorList.Initializer"></a>
 
 ```java
@@ -30136,6 +30238,8 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecAffinityP
 
 ### ReplicationControllerSpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorMatchExpressionsList <a name="ReplicationControllerSpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorMatchExpressionsList" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorMatchExpressionsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorMatchExpressionsList.Initializer"></a>
 
 ```java
@@ -30295,6 +30399,8 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecAffinityP
 
 
 ### ReplicationControllerSpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorMatchExpressionsOutputReference <a name="ReplicationControllerSpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorMatchExpressionsOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorMatchExpressionsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorMatchExpressionsOutputReference.Initializer"></a>
 
@@ -30650,6 +30756,8 @@ public IResolvable|ReplicationControllerSpecTemplateSpecAffinityPodAntiAffinityP
 
 ### ReplicationControllerSpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorOutputReference <a name="ReplicationControllerSpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorOutputReference.Initializer"></a>
 
 ```java
@@ -30987,6 +31095,8 @@ public IResolvable|ReplicationControllerSpecTemplateSpecAffinityPodAntiAffinityP
 
 
 ### ReplicationControllerSpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermOutputReference <a name="ReplicationControllerSpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermOutputReference.Initializer"></a>
 
@@ -31372,6 +31482,8 @@ public ReplicationControllerSpecTemplateSpecAffinityPodAntiAffinityPreferredDuri
 
 ### ReplicationControllerSpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorList <a name="ReplicationControllerSpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorList" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorList.Initializer"></a>
 
 ```java
@@ -31532,6 +31644,8 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecAffinityP
 
 ### ReplicationControllerSpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorMatchExpressionsList <a name="ReplicationControllerSpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorMatchExpressionsList" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorMatchExpressionsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorMatchExpressionsList.Initializer"></a>
 
 ```java
@@ -31691,6 +31805,8 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecAffinityP
 
 
 ### ReplicationControllerSpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorMatchExpressionsOutputReference <a name="ReplicationControllerSpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorMatchExpressionsOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorMatchExpressionsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorMatchExpressionsOutputReference.Initializer"></a>
 
@@ -32046,6 +32162,8 @@ public IResolvable|ReplicationControllerSpecTemplateSpecAffinityPodAntiAffinityR
 
 ### ReplicationControllerSpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorOutputReference <a name="ReplicationControllerSpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorOutputReference.Initializer"></a>
 
 ```java
@@ -32384,6 +32502,8 @@ public IResolvable|ReplicationControllerSpecTemplateSpecAffinityPodAntiAffinityR
 
 ### ReplicationControllerSpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionList <a name="ReplicationControllerSpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionList" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionList.Initializer"></a>
 
 ```java
@@ -32543,6 +32663,8 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecAffinityP
 
 
 ### ReplicationControllerSpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorList <a name="ReplicationControllerSpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorList" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorList"></a>
+
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorList.Initializer"></a>
 
@@ -32704,6 +32826,8 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecAffinityP
 
 ### ReplicationControllerSpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorMatchExpressionsList <a name="ReplicationControllerSpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorMatchExpressionsList" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorMatchExpressionsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorMatchExpressionsList.Initializer"></a>
 
 ```java
@@ -32863,6 +32987,8 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecAffinityP
 
 
 ### ReplicationControllerSpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorMatchExpressionsOutputReference <a name="ReplicationControllerSpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorMatchExpressionsOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorMatchExpressionsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorMatchExpressionsOutputReference.Initializer"></a>
 
@@ -33218,6 +33344,8 @@ public IResolvable|ReplicationControllerSpecTemplateSpecAffinityPodAntiAffinityR
 
 ### ReplicationControllerSpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorOutputReference <a name="ReplicationControllerSpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorOutputReference.Initializer"></a>
 
 ```java
@@ -33555,6 +33683,8 @@ public IResolvable|ReplicationControllerSpecTemplateSpecAffinityPodAntiAffinityR
 
 
 ### ReplicationControllerSpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionOutputReference <a name="ReplicationControllerSpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionOutputReference.Initializer"></a>
 
@@ -33958,6 +34088,8 @@ public IResolvable|ReplicationControllerSpecTemplateSpecAffinityPodAntiAffinityR
 
 ### ReplicationControllerSpecTemplateSpecContainerEnvFromConfigMapRefOutputReference <a name="ReplicationControllerSpecTemplateSpecContainerEnvFromConfigMapRefOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerEnvFromConfigMapRefOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerEnvFromConfigMapRefOutputReference.Initializer"></a>
 
 ```java
@@ -34258,6 +34390,8 @@ public ReplicationControllerSpecTemplateSpecContainerEnvFromConfigMapRef getInte
 
 ### ReplicationControllerSpecTemplateSpecContainerEnvFromList <a name="ReplicationControllerSpecTemplateSpecContainerEnvFromList" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerEnvFromList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerEnvFromList.Initializer"></a>
 
 ```java
@@ -34417,6 +34551,8 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecContainer
 
 
 ### ReplicationControllerSpecTemplateSpecContainerEnvFromOutputReference <a name="ReplicationControllerSpecTemplateSpecContainerEnvFromOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerEnvFromOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerEnvFromOutputReference.Initializer"></a>
 
@@ -34798,6 +34934,8 @@ public IResolvable|ReplicationControllerSpecTemplateSpecContainerEnvFrom getInte
 
 ### ReplicationControllerSpecTemplateSpecContainerEnvFromSecretRefOutputReference <a name="ReplicationControllerSpecTemplateSpecContainerEnvFromSecretRefOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerEnvFromSecretRefOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerEnvFromSecretRefOutputReference.Initializer"></a>
 
 ```java
@@ -35098,6 +35236,8 @@ public ReplicationControllerSpecTemplateSpecContainerEnvFromSecretRef getInterna
 
 ### ReplicationControllerSpecTemplateSpecContainerEnvList <a name="ReplicationControllerSpecTemplateSpecContainerEnvList" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerEnvList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerEnvList.Initializer"></a>
 
 ```java
@@ -35257,6 +35397,8 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecContainer
 
 
 ### ReplicationControllerSpecTemplateSpecContainerEnvOutputReference <a name="ReplicationControllerSpecTemplateSpecContainerEnvOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerEnvOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerEnvOutputReference.Initializer"></a>
 
@@ -35618,6 +35760,8 @@ public IResolvable|ReplicationControllerSpecTemplateSpecContainerEnv getInternal
 
 ### ReplicationControllerSpecTemplateSpecContainerEnvValueFromConfigMapKeyRefOutputReference <a name="ReplicationControllerSpecTemplateSpecContainerEnvValueFromConfigMapKeyRefOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerEnvValueFromConfigMapKeyRefOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerEnvValueFromConfigMapKeyRefOutputReference.Initializer"></a>
 
 ```java
@@ -35954,6 +36098,8 @@ public ReplicationControllerSpecTemplateSpecContainerEnvValueFromConfigMapKeyRef
 
 ### ReplicationControllerSpecTemplateSpecContainerEnvValueFromFieldRefOutputReference <a name="ReplicationControllerSpecTemplateSpecContainerEnvValueFromFieldRefOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerEnvValueFromFieldRefOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerEnvValueFromFieldRefOutputReference.Initializer"></a>
 
 ```java
@@ -36260,6 +36406,8 @@ public ReplicationControllerSpecTemplateSpecContainerEnvValueFromFieldRef getInt
 
 
 ### ReplicationControllerSpecTemplateSpecContainerEnvValueFromOutputReference <a name="ReplicationControllerSpecTemplateSpecContainerEnvValueFromOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerEnvValueFromOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerEnvValueFromOutputReference.Initializer"></a>
 
@@ -36678,6 +36826,8 @@ public ReplicationControllerSpecTemplateSpecContainerEnvValueFrom getInternalVal
 
 ### ReplicationControllerSpecTemplateSpecContainerEnvValueFromResourceFieldRefOutputReference <a name="ReplicationControllerSpecTemplateSpecContainerEnvValueFromResourceFieldRefOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerEnvValueFromResourceFieldRefOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerEnvValueFromResourceFieldRefOutputReference.Initializer"></a>
 
 ```java
@@ -37006,6 +37156,8 @@ public ReplicationControllerSpecTemplateSpecContainerEnvValueFromResourceFieldRe
 
 
 ### ReplicationControllerSpecTemplateSpecContainerEnvValueFromSecretKeyRefOutputReference <a name="ReplicationControllerSpecTemplateSpecContainerEnvValueFromSecretKeyRefOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerEnvValueFromSecretKeyRefOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerEnvValueFromSecretKeyRefOutputReference.Initializer"></a>
 
@@ -37343,6 +37495,8 @@ public ReplicationControllerSpecTemplateSpecContainerEnvValueFromSecretKeyRef ge
 
 ### ReplicationControllerSpecTemplateSpecContainerLifecycleOutputReference <a name="ReplicationControllerSpecTemplateSpecContainerLifecycleOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerLifecycleOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerLifecycleOutputReference.Initializer"></a>
 
 ```java
@@ -37676,6 +37830,8 @@ public ReplicationControllerSpecTemplateSpecContainerLifecycle getInternalValue(
 
 ### ReplicationControllerSpecTemplateSpecContainerLifecyclePostStartExecOutputReference <a name="ReplicationControllerSpecTemplateSpecContainerLifecyclePostStartExecOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerLifecyclePostStartExecOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerLifecyclePostStartExecOutputReference.Initializer"></a>
 
 ```java
@@ -37954,6 +38110,8 @@ public ReplicationControllerSpecTemplateSpecContainerLifecyclePostStartExec getI
 
 ### ReplicationControllerSpecTemplateSpecContainerLifecyclePostStartHttpGetHttpHeaderList <a name="ReplicationControllerSpecTemplateSpecContainerLifecyclePostStartHttpGetHttpHeaderList" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerLifecyclePostStartHttpGetHttpHeaderList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerLifecyclePostStartHttpGetHttpHeaderList.Initializer"></a>
 
 ```java
@@ -38113,6 +38271,8 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecContainer
 
 
 ### ReplicationControllerSpecTemplateSpecContainerLifecyclePostStartHttpGetHttpHeaderOutputReference <a name="ReplicationControllerSpecTemplateSpecContainerLifecyclePostStartHttpGetHttpHeaderOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerLifecyclePostStartHttpGetHttpHeaderOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerLifecyclePostStartHttpGetHttpHeaderOutputReference.Initializer"></a>
 
@@ -38438,6 +38598,8 @@ public IResolvable|ReplicationControllerSpecTemplateSpecContainerLifecyclePostSt
 
 
 ### ReplicationControllerSpecTemplateSpecContainerLifecyclePostStartHttpGetOutputReference <a name="ReplicationControllerSpecTemplateSpecContainerLifecyclePostStartHttpGetOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerLifecyclePostStartHttpGetOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerLifecyclePostStartHttpGetOutputReference.Initializer"></a>
 
@@ -38846,6 +39008,8 @@ public ReplicationControllerSpecTemplateSpecContainerLifecyclePostStartHttpGet g
 
 ### ReplicationControllerSpecTemplateSpecContainerLifecyclePostStartList <a name="ReplicationControllerSpecTemplateSpecContainerLifecyclePostStartList" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerLifecyclePostStartList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerLifecyclePostStartList.Initializer"></a>
 
 ```java
@@ -39005,6 +39169,8 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecContainer
 
 
 ### ReplicationControllerSpecTemplateSpecContainerLifecyclePostStartOutputReference <a name="ReplicationControllerSpecTemplateSpecContainerLifecyclePostStartOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerLifecyclePostStartOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerLifecyclePostStartOutputReference.Initializer"></a>
 
@@ -39399,6 +39565,8 @@ public IResolvable|ReplicationControllerSpecTemplateSpecContainerLifecyclePostSt
 
 ### ReplicationControllerSpecTemplateSpecContainerLifecyclePostStartTcpSocketList <a name="ReplicationControllerSpecTemplateSpecContainerLifecyclePostStartTcpSocketList" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerLifecyclePostStartTcpSocketList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerLifecyclePostStartTcpSocketList.Initializer"></a>
 
 ```java
@@ -39558,6 +39726,8 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecContainer
 
 
 ### ReplicationControllerSpecTemplateSpecContainerLifecyclePostStartTcpSocketOutputReference <a name="ReplicationControllerSpecTemplateSpecContainerLifecyclePostStartTcpSocketOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerLifecyclePostStartTcpSocketOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerLifecyclePostStartTcpSocketOutputReference.Initializer"></a>
 
@@ -39848,6 +40018,8 @@ public IResolvable|ReplicationControllerSpecTemplateSpecContainerLifecyclePostSt
 
 ### ReplicationControllerSpecTemplateSpecContainerLifecyclePreStopExecOutputReference <a name="ReplicationControllerSpecTemplateSpecContainerLifecyclePreStopExecOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerLifecyclePreStopExecOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerLifecyclePreStopExecOutputReference.Initializer"></a>
 
 ```java
@@ -40126,6 +40298,8 @@ public ReplicationControllerSpecTemplateSpecContainerLifecyclePreStopExec getInt
 
 ### ReplicationControllerSpecTemplateSpecContainerLifecyclePreStopHttpGetHttpHeaderList <a name="ReplicationControllerSpecTemplateSpecContainerLifecyclePreStopHttpGetHttpHeaderList" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerLifecyclePreStopHttpGetHttpHeaderList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerLifecyclePreStopHttpGetHttpHeaderList.Initializer"></a>
 
 ```java
@@ -40285,6 +40459,8 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecContainer
 
 
 ### ReplicationControllerSpecTemplateSpecContainerLifecyclePreStopHttpGetHttpHeaderOutputReference <a name="ReplicationControllerSpecTemplateSpecContainerLifecyclePreStopHttpGetHttpHeaderOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerLifecyclePreStopHttpGetHttpHeaderOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerLifecyclePreStopHttpGetHttpHeaderOutputReference.Initializer"></a>
 
@@ -40610,6 +40786,8 @@ public IResolvable|ReplicationControllerSpecTemplateSpecContainerLifecyclePreSto
 
 
 ### ReplicationControllerSpecTemplateSpecContainerLifecyclePreStopHttpGetOutputReference <a name="ReplicationControllerSpecTemplateSpecContainerLifecyclePreStopHttpGetOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerLifecyclePreStopHttpGetOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerLifecyclePreStopHttpGetOutputReference.Initializer"></a>
 
@@ -41018,6 +41196,8 @@ public ReplicationControllerSpecTemplateSpecContainerLifecyclePreStopHttpGet get
 
 ### ReplicationControllerSpecTemplateSpecContainerLifecyclePreStopList <a name="ReplicationControllerSpecTemplateSpecContainerLifecyclePreStopList" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerLifecyclePreStopList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerLifecyclePreStopList.Initializer"></a>
 
 ```java
@@ -41177,6 +41357,8 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecContainer
 
 
 ### ReplicationControllerSpecTemplateSpecContainerLifecyclePreStopOutputReference <a name="ReplicationControllerSpecTemplateSpecContainerLifecyclePreStopOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerLifecyclePreStopOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerLifecyclePreStopOutputReference.Initializer"></a>
 
@@ -41571,6 +41753,8 @@ public IResolvable|ReplicationControllerSpecTemplateSpecContainerLifecyclePreSto
 
 ### ReplicationControllerSpecTemplateSpecContainerLifecyclePreStopTcpSocketList <a name="ReplicationControllerSpecTemplateSpecContainerLifecyclePreStopTcpSocketList" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerLifecyclePreStopTcpSocketList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerLifecyclePreStopTcpSocketList.Initializer"></a>
 
 ```java
@@ -41730,6 +41914,8 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecContainer
 
 
 ### ReplicationControllerSpecTemplateSpecContainerLifecyclePreStopTcpSocketOutputReference <a name="ReplicationControllerSpecTemplateSpecContainerLifecyclePreStopTcpSocketOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerLifecyclePreStopTcpSocketOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerLifecyclePreStopTcpSocketOutputReference.Initializer"></a>
 
@@ -42020,6 +42206,8 @@ public IResolvable|ReplicationControllerSpecTemplateSpecContainerLifecyclePreSto
 
 ### ReplicationControllerSpecTemplateSpecContainerList <a name="ReplicationControllerSpecTemplateSpecContainerList" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerList.Initializer"></a>
 
 ```java
@@ -42179,6 +42367,8 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecContainer
 
 
 ### ReplicationControllerSpecTemplateSpecContainerLivenessProbeExecOutputReference <a name="ReplicationControllerSpecTemplateSpecContainerLivenessProbeExecOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerLivenessProbeExecOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerLivenessProbeExecOutputReference.Initializer"></a>
 
@@ -42458,6 +42648,8 @@ public ReplicationControllerSpecTemplateSpecContainerLivenessProbeExec getIntern
 
 ### ReplicationControllerSpecTemplateSpecContainerLivenessProbeGrpcList <a name="ReplicationControllerSpecTemplateSpecContainerLivenessProbeGrpcList" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerLivenessProbeGrpcList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerLivenessProbeGrpcList.Initializer"></a>
 
 ```java
@@ -42617,6 +42809,8 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecContainer
 
 
 ### ReplicationControllerSpecTemplateSpecContainerLivenessProbeGrpcOutputReference <a name="ReplicationControllerSpecTemplateSpecContainerLivenessProbeGrpcOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerLivenessProbeGrpcOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerLivenessProbeGrpcOutputReference.Initializer"></a>
 
@@ -42936,6 +43130,8 @@ public IResolvable|ReplicationControllerSpecTemplateSpecContainerLivenessProbeGr
 
 ### ReplicationControllerSpecTemplateSpecContainerLivenessProbeHttpGetHttpHeaderList <a name="ReplicationControllerSpecTemplateSpecContainerLivenessProbeHttpGetHttpHeaderList" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerLivenessProbeHttpGetHttpHeaderList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerLivenessProbeHttpGetHttpHeaderList.Initializer"></a>
 
 ```java
@@ -43095,6 +43291,8 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecContainer
 
 
 ### ReplicationControllerSpecTemplateSpecContainerLivenessProbeHttpGetHttpHeaderOutputReference <a name="ReplicationControllerSpecTemplateSpecContainerLivenessProbeHttpGetHttpHeaderOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerLivenessProbeHttpGetHttpHeaderOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerLivenessProbeHttpGetHttpHeaderOutputReference.Initializer"></a>
 
@@ -43420,6 +43618,8 @@ public IResolvable|ReplicationControllerSpecTemplateSpecContainerLivenessProbeHt
 
 
 ### ReplicationControllerSpecTemplateSpecContainerLivenessProbeHttpGetOutputReference <a name="ReplicationControllerSpecTemplateSpecContainerLivenessProbeHttpGetOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerLivenessProbeHttpGetOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerLivenessProbeHttpGetOutputReference.Initializer"></a>
 
@@ -43827,6 +44027,8 @@ public ReplicationControllerSpecTemplateSpecContainerLivenessProbeHttpGet getInt
 
 
 ### ReplicationControllerSpecTemplateSpecContainerLivenessProbeOutputReference <a name="ReplicationControllerSpecTemplateSpecContainerLivenessProbeOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerLivenessProbeOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerLivenessProbeOutputReference.Initializer"></a>
 
@@ -44390,6 +44592,8 @@ public ReplicationControllerSpecTemplateSpecContainerLivenessProbe getInternalVa
 
 ### ReplicationControllerSpecTemplateSpecContainerLivenessProbeTcpSocketList <a name="ReplicationControllerSpecTemplateSpecContainerLivenessProbeTcpSocketList" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerLivenessProbeTcpSocketList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerLivenessProbeTcpSocketList.Initializer"></a>
 
 ```java
@@ -44549,6 +44753,8 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecContainer
 
 
 ### ReplicationControllerSpecTemplateSpecContainerLivenessProbeTcpSocketOutputReference <a name="ReplicationControllerSpecTemplateSpecContainerLivenessProbeTcpSocketOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerLivenessProbeTcpSocketOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerLivenessProbeTcpSocketOutputReference.Initializer"></a>
 
@@ -44838,6 +45044,8 @@ public IResolvable|ReplicationControllerSpecTemplateSpecContainerLivenessProbeTc
 
 
 ### ReplicationControllerSpecTemplateSpecContainerOutputReference <a name="ReplicationControllerSpecTemplateSpecContainerOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerOutputReference.Initializer"></a>
 
@@ -45909,6 +46117,8 @@ public IResolvable|ReplicationControllerSpecTemplateSpecContainer getInternalVal
 
 ### ReplicationControllerSpecTemplateSpecContainerPortList <a name="ReplicationControllerSpecTemplateSpecContainerPortList" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerPortList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerPortList.Initializer"></a>
 
 ```java
@@ -46068,6 +46278,8 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecContainer
 
 
 ### ReplicationControllerSpecTemplateSpecContainerPortOutputReference <a name="ReplicationControllerSpecTemplateSpecContainerPortOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerPortOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerPortOutputReference.Initializer"></a>
 
@@ -46474,6 +46686,8 @@ public IResolvable|ReplicationControllerSpecTemplateSpecContainerPort getInterna
 
 ### ReplicationControllerSpecTemplateSpecContainerReadinessProbeExecOutputReference <a name="ReplicationControllerSpecTemplateSpecContainerReadinessProbeExecOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerReadinessProbeExecOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerReadinessProbeExecOutputReference.Initializer"></a>
 
 ```java
@@ -46752,6 +46966,8 @@ public ReplicationControllerSpecTemplateSpecContainerReadinessProbeExec getInter
 
 ### ReplicationControllerSpecTemplateSpecContainerReadinessProbeGrpcList <a name="ReplicationControllerSpecTemplateSpecContainerReadinessProbeGrpcList" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerReadinessProbeGrpcList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerReadinessProbeGrpcList.Initializer"></a>
 
 ```java
@@ -46911,6 +47127,8 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecContainer
 
 
 ### ReplicationControllerSpecTemplateSpecContainerReadinessProbeGrpcOutputReference <a name="ReplicationControllerSpecTemplateSpecContainerReadinessProbeGrpcOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerReadinessProbeGrpcOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerReadinessProbeGrpcOutputReference.Initializer"></a>
 
@@ -47230,6 +47448,8 @@ public IResolvable|ReplicationControllerSpecTemplateSpecContainerReadinessProbeG
 
 ### ReplicationControllerSpecTemplateSpecContainerReadinessProbeHttpGetHttpHeaderList <a name="ReplicationControllerSpecTemplateSpecContainerReadinessProbeHttpGetHttpHeaderList" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerReadinessProbeHttpGetHttpHeaderList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerReadinessProbeHttpGetHttpHeaderList.Initializer"></a>
 
 ```java
@@ -47389,6 +47609,8 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecContainer
 
 
 ### ReplicationControllerSpecTemplateSpecContainerReadinessProbeHttpGetHttpHeaderOutputReference <a name="ReplicationControllerSpecTemplateSpecContainerReadinessProbeHttpGetHttpHeaderOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerReadinessProbeHttpGetHttpHeaderOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerReadinessProbeHttpGetHttpHeaderOutputReference.Initializer"></a>
 
@@ -47714,6 +47936,8 @@ public IResolvable|ReplicationControllerSpecTemplateSpecContainerReadinessProbeH
 
 
 ### ReplicationControllerSpecTemplateSpecContainerReadinessProbeHttpGetOutputReference <a name="ReplicationControllerSpecTemplateSpecContainerReadinessProbeHttpGetOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerReadinessProbeHttpGetOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerReadinessProbeHttpGetOutputReference.Initializer"></a>
 
@@ -48121,6 +48345,8 @@ public ReplicationControllerSpecTemplateSpecContainerReadinessProbeHttpGet getIn
 
 
 ### ReplicationControllerSpecTemplateSpecContainerReadinessProbeOutputReference <a name="ReplicationControllerSpecTemplateSpecContainerReadinessProbeOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerReadinessProbeOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerReadinessProbeOutputReference.Initializer"></a>
 
@@ -48684,6 +48910,8 @@ public ReplicationControllerSpecTemplateSpecContainerReadinessProbe getInternalV
 
 ### ReplicationControllerSpecTemplateSpecContainerReadinessProbeTcpSocketList <a name="ReplicationControllerSpecTemplateSpecContainerReadinessProbeTcpSocketList" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerReadinessProbeTcpSocketList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerReadinessProbeTcpSocketList.Initializer"></a>
 
 ```java
@@ -48843,6 +49071,8 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecContainer
 
 
 ### ReplicationControllerSpecTemplateSpecContainerReadinessProbeTcpSocketOutputReference <a name="ReplicationControllerSpecTemplateSpecContainerReadinessProbeTcpSocketOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerReadinessProbeTcpSocketOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerReadinessProbeTcpSocketOutputReference.Initializer"></a>
 
@@ -49132,6 +49362,8 @@ public IResolvable|ReplicationControllerSpecTemplateSpecContainerReadinessProbeT
 
 
 ### ReplicationControllerSpecTemplateSpecContainerResourcesOutputReference <a name="ReplicationControllerSpecTemplateSpecContainerResourcesOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerResourcesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerResourcesOutputReference.Initializer"></a>
 
@@ -49440,6 +49672,8 @@ public ReplicationControllerSpecTemplateSpecContainerResources getInternalValue(
 
 ### ReplicationControllerSpecTemplateSpecContainerSecurityContextCapabilitiesOutputReference <a name="ReplicationControllerSpecTemplateSpecContainerSecurityContextCapabilitiesOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerSecurityContextCapabilitiesOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerSecurityContextCapabilitiesOutputReference.Initializer"></a>
 
 ```java
@@ -49746,6 +49980,8 @@ public ReplicationControllerSpecTemplateSpecContainerSecurityContextCapabilities
 
 
 ### ReplicationControllerSpecTemplateSpecContainerSecurityContextOutputReference <a name="ReplicationControllerSpecTemplateSpecContainerSecurityContextOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerSecurityContextOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerSecurityContextOutputReference.Initializer"></a>
 
@@ -50296,6 +50532,8 @@ public ReplicationControllerSpecTemplateSpecContainerSecurityContext getInternal
 
 ### ReplicationControllerSpecTemplateSpecContainerSecurityContextSeccompProfileOutputReference <a name="ReplicationControllerSpecTemplateSpecContainerSecurityContextSeccompProfileOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerSecurityContextSeccompProfileOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerSecurityContextSeccompProfileOutputReference.Initializer"></a>
 
 ```java
@@ -50602,6 +50840,8 @@ public ReplicationControllerSpecTemplateSpecContainerSecurityContextSeccompProfi
 
 
 ### ReplicationControllerSpecTemplateSpecContainerSecurityContextSeLinuxOptionsOutputReference <a name="ReplicationControllerSpecTemplateSpecContainerSecurityContextSeLinuxOptionsOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerSecurityContextSeLinuxOptionsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerSecurityContextSeLinuxOptionsOutputReference.Initializer"></a>
 
@@ -50968,6 +51208,8 @@ public ReplicationControllerSpecTemplateSpecContainerSecurityContextSeLinuxOptio
 
 ### ReplicationControllerSpecTemplateSpecContainerStartupProbeExecOutputReference <a name="ReplicationControllerSpecTemplateSpecContainerStartupProbeExecOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerStartupProbeExecOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerStartupProbeExecOutputReference.Initializer"></a>
 
 ```java
@@ -51246,6 +51488,8 @@ public ReplicationControllerSpecTemplateSpecContainerStartupProbeExec getInterna
 
 ### ReplicationControllerSpecTemplateSpecContainerStartupProbeGrpcList <a name="ReplicationControllerSpecTemplateSpecContainerStartupProbeGrpcList" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerStartupProbeGrpcList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerStartupProbeGrpcList.Initializer"></a>
 
 ```java
@@ -51405,6 +51649,8 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecContainer
 
 
 ### ReplicationControllerSpecTemplateSpecContainerStartupProbeGrpcOutputReference <a name="ReplicationControllerSpecTemplateSpecContainerStartupProbeGrpcOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerStartupProbeGrpcOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerStartupProbeGrpcOutputReference.Initializer"></a>
 
@@ -51724,6 +51970,8 @@ public IResolvable|ReplicationControllerSpecTemplateSpecContainerStartupProbeGrp
 
 ### ReplicationControllerSpecTemplateSpecContainerStartupProbeHttpGetHttpHeaderList <a name="ReplicationControllerSpecTemplateSpecContainerStartupProbeHttpGetHttpHeaderList" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerStartupProbeHttpGetHttpHeaderList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerStartupProbeHttpGetHttpHeaderList.Initializer"></a>
 
 ```java
@@ -51883,6 +52131,8 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecContainer
 
 
 ### ReplicationControllerSpecTemplateSpecContainerStartupProbeHttpGetHttpHeaderOutputReference <a name="ReplicationControllerSpecTemplateSpecContainerStartupProbeHttpGetHttpHeaderOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerStartupProbeHttpGetHttpHeaderOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerStartupProbeHttpGetHttpHeaderOutputReference.Initializer"></a>
 
@@ -52208,6 +52458,8 @@ public IResolvable|ReplicationControllerSpecTemplateSpecContainerStartupProbeHtt
 
 
 ### ReplicationControllerSpecTemplateSpecContainerStartupProbeHttpGetOutputReference <a name="ReplicationControllerSpecTemplateSpecContainerStartupProbeHttpGetOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerStartupProbeHttpGetOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerStartupProbeHttpGetOutputReference.Initializer"></a>
 
@@ -52615,6 +52867,8 @@ public ReplicationControllerSpecTemplateSpecContainerStartupProbeHttpGet getInte
 
 
 ### ReplicationControllerSpecTemplateSpecContainerStartupProbeOutputReference <a name="ReplicationControllerSpecTemplateSpecContainerStartupProbeOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerStartupProbeOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerStartupProbeOutputReference.Initializer"></a>
 
@@ -53178,6 +53432,8 @@ public ReplicationControllerSpecTemplateSpecContainerStartupProbe getInternalVal
 
 ### ReplicationControllerSpecTemplateSpecContainerStartupProbeTcpSocketList <a name="ReplicationControllerSpecTemplateSpecContainerStartupProbeTcpSocketList" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerStartupProbeTcpSocketList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerStartupProbeTcpSocketList.Initializer"></a>
 
 ```java
@@ -53337,6 +53593,8 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecContainer
 
 
 ### ReplicationControllerSpecTemplateSpecContainerStartupProbeTcpSocketOutputReference <a name="ReplicationControllerSpecTemplateSpecContainerStartupProbeTcpSocketOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerStartupProbeTcpSocketOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerStartupProbeTcpSocketOutputReference.Initializer"></a>
 
@@ -53627,6 +53885,8 @@ public IResolvable|ReplicationControllerSpecTemplateSpecContainerStartupProbeTcp
 
 ### ReplicationControllerSpecTemplateSpecContainerVolumeDeviceList <a name="ReplicationControllerSpecTemplateSpecContainerVolumeDeviceList" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerVolumeDeviceList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerVolumeDeviceList.Initializer"></a>
 
 ```java
@@ -53786,6 +54046,8 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecContainer
 
 
 ### ReplicationControllerSpecTemplateSpecContainerVolumeDeviceOutputReference <a name="ReplicationControllerSpecTemplateSpecContainerVolumeDeviceOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerVolumeDeviceOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerVolumeDeviceOutputReference.Initializer"></a>
 
@@ -54098,6 +54360,8 @@ public IResolvable|ReplicationControllerSpecTemplateSpecContainerVolumeDevice ge
 
 ### ReplicationControllerSpecTemplateSpecContainerVolumeMountList <a name="ReplicationControllerSpecTemplateSpecContainerVolumeMountList" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerVolumeMountList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerVolumeMountList.Initializer"></a>
 
 ```java
@@ -54257,6 +54521,8 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecContainer
 
 
 ### ReplicationControllerSpecTemplateSpecContainerVolumeMountOutputReference <a name="ReplicationControllerSpecTemplateSpecContainerVolumeMountOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerVolumeMountOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecContainerVolumeMountOutputReference.Initializer"></a>
 
@@ -54685,6 +54951,8 @@ public IResolvable|ReplicationControllerSpecTemplateSpecContainerVolumeMount get
 
 ### ReplicationControllerSpecTemplateSpecDnsConfigOptionList <a name="ReplicationControllerSpecTemplateSpecDnsConfigOptionList" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecDnsConfigOptionList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecDnsConfigOptionList.Initializer"></a>
 
 ```java
@@ -54844,6 +55112,8 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecDnsConfig
 
 
 ### ReplicationControllerSpecTemplateSpecDnsConfigOptionOutputReference <a name="ReplicationControllerSpecTemplateSpecDnsConfigOptionOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecDnsConfigOptionOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecDnsConfigOptionOutputReference.Initializer"></a>
 
@@ -55162,6 +55432,8 @@ public IResolvable|ReplicationControllerSpecTemplateSpecDnsConfigOption getInter
 
 
 ### ReplicationControllerSpecTemplateSpecDnsConfigOutputReference <a name="ReplicationControllerSpecTemplateSpecDnsConfigOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecDnsConfigOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecDnsConfigOutputReference.Initializer"></a>
 
@@ -55512,6 +55784,8 @@ public ReplicationControllerSpecTemplateSpecDnsConfig getInternalValue();
 
 ### ReplicationControllerSpecTemplateSpecHostAliasesList <a name="ReplicationControllerSpecTemplateSpecHostAliasesList" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecHostAliasesList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecHostAliasesList.Initializer"></a>
 
 ```java
@@ -55671,6 +55945,8 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecHostAlias
 
 
 ### ReplicationControllerSpecTemplateSpecHostAliasesOutputReference <a name="ReplicationControllerSpecTemplateSpecHostAliasesOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecHostAliasesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecHostAliasesOutputReference.Initializer"></a>
 
@@ -55983,6 +56259,8 @@ public IResolvable|ReplicationControllerSpecTemplateSpecHostAliases getInternalV
 
 ### ReplicationControllerSpecTemplateSpecImagePullSecretsList <a name="ReplicationControllerSpecTemplateSpecImagePullSecretsList" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecImagePullSecretsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecImagePullSecretsList.Initializer"></a>
 
 ```java
@@ -56142,6 +56420,8 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecImagePull
 
 
 ### ReplicationControllerSpecTemplateSpecImagePullSecretsOutputReference <a name="ReplicationControllerSpecTemplateSpecImagePullSecretsOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecImagePullSecretsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecImagePullSecretsOutputReference.Initializer"></a>
 
@@ -56431,6 +56711,8 @@ public IResolvable|ReplicationControllerSpecTemplateSpecImagePullSecrets getInte
 
 
 ### ReplicationControllerSpecTemplateSpecInitContainerEnvFromConfigMapRefOutputReference <a name="ReplicationControllerSpecTemplateSpecInitContainerEnvFromConfigMapRefOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerEnvFromConfigMapRefOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerEnvFromConfigMapRefOutputReference.Initializer"></a>
 
@@ -56732,6 +57014,8 @@ public ReplicationControllerSpecTemplateSpecInitContainerEnvFromConfigMapRef get
 
 ### ReplicationControllerSpecTemplateSpecInitContainerEnvFromList <a name="ReplicationControllerSpecTemplateSpecInitContainerEnvFromList" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerEnvFromList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerEnvFromList.Initializer"></a>
 
 ```java
@@ -56891,6 +57175,8 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecInitConta
 
 
 ### ReplicationControllerSpecTemplateSpecInitContainerEnvFromOutputReference <a name="ReplicationControllerSpecTemplateSpecInitContainerEnvFromOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerEnvFromOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerEnvFromOutputReference.Initializer"></a>
 
@@ -57272,6 +57558,8 @@ public IResolvable|ReplicationControllerSpecTemplateSpecInitContainerEnvFrom get
 
 ### ReplicationControllerSpecTemplateSpecInitContainerEnvFromSecretRefOutputReference <a name="ReplicationControllerSpecTemplateSpecInitContainerEnvFromSecretRefOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerEnvFromSecretRefOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerEnvFromSecretRefOutputReference.Initializer"></a>
 
 ```java
@@ -57572,6 +57860,8 @@ public ReplicationControllerSpecTemplateSpecInitContainerEnvFromSecretRef getInt
 
 ### ReplicationControllerSpecTemplateSpecInitContainerEnvList <a name="ReplicationControllerSpecTemplateSpecInitContainerEnvList" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerEnvList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerEnvList.Initializer"></a>
 
 ```java
@@ -57731,6 +58021,8 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecInitConta
 
 
 ### ReplicationControllerSpecTemplateSpecInitContainerEnvOutputReference <a name="ReplicationControllerSpecTemplateSpecInitContainerEnvOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerEnvOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerEnvOutputReference.Initializer"></a>
 
@@ -58092,6 +58384,8 @@ public IResolvable|ReplicationControllerSpecTemplateSpecInitContainerEnv getInte
 
 ### ReplicationControllerSpecTemplateSpecInitContainerEnvValueFromConfigMapKeyRefOutputReference <a name="ReplicationControllerSpecTemplateSpecInitContainerEnvValueFromConfigMapKeyRefOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerEnvValueFromConfigMapKeyRefOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerEnvValueFromConfigMapKeyRefOutputReference.Initializer"></a>
 
 ```java
@@ -58428,6 +58722,8 @@ public ReplicationControllerSpecTemplateSpecInitContainerEnvValueFromConfigMapKe
 
 ### ReplicationControllerSpecTemplateSpecInitContainerEnvValueFromFieldRefOutputReference <a name="ReplicationControllerSpecTemplateSpecInitContainerEnvValueFromFieldRefOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerEnvValueFromFieldRefOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerEnvValueFromFieldRefOutputReference.Initializer"></a>
 
 ```java
@@ -58734,6 +59030,8 @@ public ReplicationControllerSpecTemplateSpecInitContainerEnvValueFromFieldRef ge
 
 
 ### ReplicationControllerSpecTemplateSpecInitContainerEnvValueFromOutputReference <a name="ReplicationControllerSpecTemplateSpecInitContainerEnvValueFromOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerEnvValueFromOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerEnvValueFromOutputReference.Initializer"></a>
 
@@ -59152,6 +59450,8 @@ public ReplicationControllerSpecTemplateSpecInitContainerEnvValueFrom getInterna
 
 ### ReplicationControllerSpecTemplateSpecInitContainerEnvValueFromResourceFieldRefOutputReference <a name="ReplicationControllerSpecTemplateSpecInitContainerEnvValueFromResourceFieldRefOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerEnvValueFromResourceFieldRefOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerEnvValueFromResourceFieldRefOutputReference.Initializer"></a>
 
 ```java
@@ -59480,6 +59780,8 @@ public ReplicationControllerSpecTemplateSpecInitContainerEnvValueFromResourceFie
 
 
 ### ReplicationControllerSpecTemplateSpecInitContainerEnvValueFromSecretKeyRefOutputReference <a name="ReplicationControllerSpecTemplateSpecInitContainerEnvValueFromSecretKeyRefOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerEnvValueFromSecretKeyRefOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerEnvValueFromSecretKeyRefOutputReference.Initializer"></a>
 
@@ -59817,6 +60119,8 @@ public ReplicationControllerSpecTemplateSpecInitContainerEnvValueFromSecretKeyRe
 
 ### ReplicationControllerSpecTemplateSpecInitContainerLifecycleOutputReference <a name="ReplicationControllerSpecTemplateSpecInitContainerLifecycleOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerLifecycleOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerLifecycleOutputReference.Initializer"></a>
 
 ```java
@@ -60150,6 +60454,8 @@ public ReplicationControllerSpecTemplateSpecInitContainerLifecycle getInternalVa
 
 ### ReplicationControllerSpecTemplateSpecInitContainerLifecyclePostStartExecOutputReference <a name="ReplicationControllerSpecTemplateSpecInitContainerLifecyclePostStartExecOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerLifecyclePostStartExecOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerLifecyclePostStartExecOutputReference.Initializer"></a>
 
 ```java
@@ -60428,6 +60734,8 @@ public ReplicationControllerSpecTemplateSpecInitContainerLifecyclePostStartExec 
 
 ### ReplicationControllerSpecTemplateSpecInitContainerLifecyclePostStartHttpGetHttpHeaderList <a name="ReplicationControllerSpecTemplateSpecInitContainerLifecyclePostStartHttpGetHttpHeaderList" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerLifecyclePostStartHttpGetHttpHeaderList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerLifecyclePostStartHttpGetHttpHeaderList.Initializer"></a>
 
 ```java
@@ -60587,6 +60895,8 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecInitConta
 
 
 ### ReplicationControllerSpecTemplateSpecInitContainerLifecyclePostStartHttpGetHttpHeaderOutputReference <a name="ReplicationControllerSpecTemplateSpecInitContainerLifecyclePostStartHttpGetHttpHeaderOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerLifecyclePostStartHttpGetHttpHeaderOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerLifecyclePostStartHttpGetHttpHeaderOutputReference.Initializer"></a>
 
@@ -60912,6 +61222,8 @@ public IResolvable|ReplicationControllerSpecTemplateSpecInitContainerLifecyclePo
 
 
 ### ReplicationControllerSpecTemplateSpecInitContainerLifecyclePostStartHttpGetOutputReference <a name="ReplicationControllerSpecTemplateSpecInitContainerLifecyclePostStartHttpGetOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerLifecyclePostStartHttpGetOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerLifecyclePostStartHttpGetOutputReference.Initializer"></a>
 
@@ -61320,6 +61632,8 @@ public ReplicationControllerSpecTemplateSpecInitContainerLifecyclePostStartHttpG
 
 ### ReplicationControllerSpecTemplateSpecInitContainerLifecyclePostStartList <a name="ReplicationControllerSpecTemplateSpecInitContainerLifecyclePostStartList" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerLifecyclePostStartList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerLifecyclePostStartList.Initializer"></a>
 
 ```java
@@ -61479,6 +61793,8 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecInitConta
 
 
 ### ReplicationControllerSpecTemplateSpecInitContainerLifecyclePostStartOutputReference <a name="ReplicationControllerSpecTemplateSpecInitContainerLifecyclePostStartOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerLifecyclePostStartOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerLifecyclePostStartOutputReference.Initializer"></a>
 
@@ -61873,6 +62189,8 @@ public IResolvable|ReplicationControllerSpecTemplateSpecInitContainerLifecyclePo
 
 ### ReplicationControllerSpecTemplateSpecInitContainerLifecyclePostStartTcpSocketList <a name="ReplicationControllerSpecTemplateSpecInitContainerLifecyclePostStartTcpSocketList" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerLifecyclePostStartTcpSocketList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerLifecyclePostStartTcpSocketList.Initializer"></a>
 
 ```java
@@ -62032,6 +62350,8 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecInitConta
 
 
 ### ReplicationControllerSpecTemplateSpecInitContainerLifecyclePostStartTcpSocketOutputReference <a name="ReplicationControllerSpecTemplateSpecInitContainerLifecyclePostStartTcpSocketOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerLifecyclePostStartTcpSocketOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerLifecyclePostStartTcpSocketOutputReference.Initializer"></a>
 
@@ -62322,6 +62642,8 @@ public IResolvable|ReplicationControllerSpecTemplateSpecInitContainerLifecyclePo
 
 ### ReplicationControllerSpecTemplateSpecInitContainerLifecyclePreStopExecOutputReference <a name="ReplicationControllerSpecTemplateSpecInitContainerLifecyclePreStopExecOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerLifecyclePreStopExecOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerLifecyclePreStopExecOutputReference.Initializer"></a>
 
 ```java
@@ -62600,6 +62922,8 @@ public ReplicationControllerSpecTemplateSpecInitContainerLifecyclePreStopExec ge
 
 ### ReplicationControllerSpecTemplateSpecInitContainerLifecyclePreStopHttpGetHttpHeaderList <a name="ReplicationControllerSpecTemplateSpecInitContainerLifecyclePreStopHttpGetHttpHeaderList" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerLifecyclePreStopHttpGetHttpHeaderList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerLifecyclePreStopHttpGetHttpHeaderList.Initializer"></a>
 
 ```java
@@ -62759,6 +63083,8 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecInitConta
 
 
 ### ReplicationControllerSpecTemplateSpecInitContainerLifecyclePreStopHttpGetHttpHeaderOutputReference <a name="ReplicationControllerSpecTemplateSpecInitContainerLifecyclePreStopHttpGetHttpHeaderOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerLifecyclePreStopHttpGetHttpHeaderOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerLifecyclePreStopHttpGetHttpHeaderOutputReference.Initializer"></a>
 
@@ -63084,6 +63410,8 @@ public IResolvable|ReplicationControllerSpecTemplateSpecInitContainerLifecyclePr
 
 
 ### ReplicationControllerSpecTemplateSpecInitContainerLifecyclePreStopHttpGetOutputReference <a name="ReplicationControllerSpecTemplateSpecInitContainerLifecyclePreStopHttpGetOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerLifecyclePreStopHttpGetOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerLifecyclePreStopHttpGetOutputReference.Initializer"></a>
 
@@ -63492,6 +63820,8 @@ public ReplicationControllerSpecTemplateSpecInitContainerLifecyclePreStopHttpGet
 
 ### ReplicationControllerSpecTemplateSpecInitContainerLifecyclePreStopList <a name="ReplicationControllerSpecTemplateSpecInitContainerLifecyclePreStopList" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerLifecyclePreStopList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerLifecyclePreStopList.Initializer"></a>
 
 ```java
@@ -63651,6 +63981,8 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecInitConta
 
 
 ### ReplicationControllerSpecTemplateSpecInitContainerLifecyclePreStopOutputReference <a name="ReplicationControllerSpecTemplateSpecInitContainerLifecyclePreStopOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerLifecyclePreStopOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerLifecyclePreStopOutputReference.Initializer"></a>
 
@@ -64045,6 +64377,8 @@ public IResolvable|ReplicationControllerSpecTemplateSpecInitContainerLifecyclePr
 
 ### ReplicationControllerSpecTemplateSpecInitContainerLifecyclePreStopTcpSocketList <a name="ReplicationControllerSpecTemplateSpecInitContainerLifecyclePreStopTcpSocketList" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerLifecyclePreStopTcpSocketList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerLifecyclePreStopTcpSocketList.Initializer"></a>
 
 ```java
@@ -64204,6 +64538,8 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecInitConta
 
 
 ### ReplicationControllerSpecTemplateSpecInitContainerLifecyclePreStopTcpSocketOutputReference <a name="ReplicationControllerSpecTemplateSpecInitContainerLifecyclePreStopTcpSocketOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerLifecyclePreStopTcpSocketOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerLifecyclePreStopTcpSocketOutputReference.Initializer"></a>
 
@@ -64494,6 +64830,8 @@ public IResolvable|ReplicationControllerSpecTemplateSpecInitContainerLifecyclePr
 
 ### ReplicationControllerSpecTemplateSpecInitContainerList <a name="ReplicationControllerSpecTemplateSpecInitContainerList" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerList.Initializer"></a>
 
 ```java
@@ -64653,6 +64991,8 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecInitConta
 
 
 ### ReplicationControllerSpecTemplateSpecInitContainerLivenessProbeExecOutputReference <a name="ReplicationControllerSpecTemplateSpecInitContainerLivenessProbeExecOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerLivenessProbeExecOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerLivenessProbeExecOutputReference.Initializer"></a>
 
@@ -64932,6 +65272,8 @@ public ReplicationControllerSpecTemplateSpecInitContainerLivenessProbeExec getIn
 
 ### ReplicationControllerSpecTemplateSpecInitContainerLivenessProbeGrpcList <a name="ReplicationControllerSpecTemplateSpecInitContainerLivenessProbeGrpcList" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerLivenessProbeGrpcList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerLivenessProbeGrpcList.Initializer"></a>
 
 ```java
@@ -65091,6 +65433,8 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecInitConta
 
 
 ### ReplicationControllerSpecTemplateSpecInitContainerLivenessProbeGrpcOutputReference <a name="ReplicationControllerSpecTemplateSpecInitContainerLivenessProbeGrpcOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerLivenessProbeGrpcOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerLivenessProbeGrpcOutputReference.Initializer"></a>
 
@@ -65410,6 +65754,8 @@ public IResolvable|ReplicationControllerSpecTemplateSpecInitContainerLivenessPro
 
 ### ReplicationControllerSpecTemplateSpecInitContainerLivenessProbeHttpGetHttpHeaderList <a name="ReplicationControllerSpecTemplateSpecInitContainerLivenessProbeHttpGetHttpHeaderList" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerLivenessProbeHttpGetHttpHeaderList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerLivenessProbeHttpGetHttpHeaderList.Initializer"></a>
 
 ```java
@@ -65569,6 +65915,8 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecInitConta
 
 
 ### ReplicationControllerSpecTemplateSpecInitContainerLivenessProbeHttpGetHttpHeaderOutputReference <a name="ReplicationControllerSpecTemplateSpecInitContainerLivenessProbeHttpGetHttpHeaderOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerLivenessProbeHttpGetHttpHeaderOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerLivenessProbeHttpGetHttpHeaderOutputReference.Initializer"></a>
 
@@ -65894,6 +66242,8 @@ public IResolvable|ReplicationControllerSpecTemplateSpecInitContainerLivenessPro
 
 
 ### ReplicationControllerSpecTemplateSpecInitContainerLivenessProbeHttpGetOutputReference <a name="ReplicationControllerSpecTemplateSpecInitContainerLivenessProbeHttpGetOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerLivenessProbeHttpGetOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerLivenessProbeHttpGetOutputReference.Initializer"></a>
 
@@ -66301,6 +66651,8 @@ public ReplicationControllerSpecTemplateSpecInitContainerLivenessProbeHttpGet ge
 
 
 ### ReplicationControllerSpecTemplateSpecInitContainerLivenessProbeOutputReference <a name="ReplicationControllerSpecTemplateSpecInitContainerLivenessProbeOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerLivenessProbeOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerLivenessProbeOutputReference.Initializer"></a>
 
@@ -66864,6 +67216,8 @@ public ReplicationControllerSpecTemplateSpecInitContainerLivenessProbe getIntern
 
 ### ReplicationControllerSpecTemplateSpecInitContainerLivenessProbeTcpSocketList <a name="ReplicationControllerSpecTemplateSpecInitContainerLivenessProbeTcpSocketList" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerLivenessProbeTcpSocketList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerLivenessProbeTcpSocketList.Initializer"></a>
 
 ```java
@@ -67023,6 +67377,8 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecInitConta
 
 
 ### ReplicationControllerSpecTemplateSpecInitContainerLivenessProbeTcpSocketOutputReference <a name="ReplicationControllerSpecTemplateSpecInitContainerLivenessProbeTcpSocketOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerLivenessProbeTcpSocketOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerLivenessProbeTcpSocketOutputReference.Initializer"></a>
 
@@ -67312,6 +67668,8 @@ public IResolvable|ReplicationControllerSpecTemplateSpecInitContainerLivenessPro
 
 
 ### ReplicationControllerSpecTemplateSpecInitContainerOutputReference <a name="ReplicationControllerSpecTemplateSpecInitContainerOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerOutputReference.Initializer"></a>
 
@@ -68383,6 +68741,8 @@ public IResolvable|ReplicationControllerSpecTemplateSpecInitContainer getInterna
 
 ### ReplicationControllerSpecTemplateSpecInitContainerPortList <a name="ReplicationControllerSpecTemplateSpecInitContainerPortList" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerPortList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerPortList.Initializer"></a>
 
 ```java
@@ -68542,6 +68902,8 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecInitConta
 
 
 ### ReplicationControllerSpecTemplateSpecInitContainerPortOutputReference <a name="ReplicationControllerSpecTemplateSpecInitContainerPortOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerPortOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerPortOutputReference.Initializer"></a>
 
@@ -68948,6 +69310,8 @@ public IResolvable|ReplicationControllerSpecTemplateSpecInitContainerPort getInt
 
 ### ReplicationControllerSpecTemplateSpecInitContainerReadinessProbeExecOutputReference <a name="ReplicationControllerSpecTemplateSpecInitContainerReadinessProbeExecOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerReadinessProbeExecOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerReadinessProbeExecOutputReference.Initializer"></a>
 
 ```java
@@ -69226,6 +69590,8 @@ public ReplicationControllerSpecTemplateSpecInitContainerReadinessProbeExec getI
 
 ### ReplicationControllerSpecTemplateSpecInitContainerReadinessProbeGrpcList <a name="ReplicationControllerSpecTemplateSpecInitContainerReadinessProbeGrpcList" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerReadinessProbeGrpcList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerReadinessProbeGrpcList.Initializer"></a>
 
 ```java
@@ -69385,6 +69751,8 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecInitConta
 
 
 ### ReplicationControllerSpecTemplateSpecInitContainerReadinessProbeGrpcOutputReference <a name="ReplicationControllerSpecTemplateSpecInitContainerReadinessProbeGrpcOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerReadinessProbeGrpcOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerReadinessProbeGrpcOutputReference.Initializer"></a>
 
@@ -69704,6 +70072,8 @@ public IResolvable|ReplicationControllerSpecTemplateSpecInitContainerReadinessPr
 
 ### ReplicationControllerSpecTemplateSpecInitContainerReadinessProbeHttpGetHttpHeaderList <a name="ReplicationControllerSpecTemplateSpecInitContainerReadinessProbeHttpGetHttpHeaderList" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerReadinessProbeHttpGetHttpHeaderList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerReadinessProbeHttpGetHttpHeaderList.Initializer"></a>
 
 ```java
@@ -69863,6 +70233,8 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecInitConta
 
 
 ### ReplicationControllerSpecTemplateSpecInitContainerReadinessProbeHttpGetHttpHeaderOutputReference <a name="ReplicationControllerSpecTemplateSpecInitContainerReadinessProbeHttpGetHttpHeaderOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerReadinessProbeHttpGetHttpHeaderOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerReadinessProbeHttpGetHttpHeaderOutputReference.Initializer"></a>
 
@@ -70188,6 +70560,8 @@ public IResolvable|ReplicationControllerSpecTemplateSpecInitContainerReadinessPr
 
 
 ### ReplicationControllerSpecTemplateSpecInitContainerReadinessProbeHttpGetOutputReference <a name="ReplicationControllerSpecTemplateSpecInitContainerReadinessProbeHttpGetOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerReadinessProbeHttpGetOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerReadinessProbeHttpGetOutputReference.Initializer"></a>
 
@@ -70595,6 +70969,8 @@ public ReplicationControllerSpecTemplateSpecInitContainerReadinessProbeHttpGet g
 
 
 ### ReplicationControllerSpecTemplateSpecInitContainerReadinessProbeOutputReference <a name="ReplicationControllerSpecTemplateSpecInitContainerReadinessProbeOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerReadinessProbeOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerReadinessProbeOutputReference.Initializer"></a>
 
@@ -71158,6 +71534,8 @@ public ReplicationControllerSpecTemplateSpecInitContainerReadinessProbe getInter
 
 ### ReplicationControllerSpecTemplateSpecInitContainerReadinessProbeTcpSocketList <a name="ReplicationControllerSpecTemplateSpecInitContainerReadinessProbeTcpSocketList" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerReadinessProbeTcpSocketList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerReadinessProbeTcpSocketList.Initializer"></a>
 
 ```java
@@ -71317,6 +71695,8 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecInitConta
 
 
 ### ReplicationControllerSpecTemplateSpecInitContainerReadinessProbeTcpSocketOutputReference <a name="ReplicationControllerSpecTemplateSpecInitContainerReadinessProbeTcpSocketOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerReadinessProbeTcpSocketOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerReadinessProbeTcpSocketOutputReference.Initializer"></a>
 
@@ -71606,6 +71986,8 @@ public IResolvable|ReplicationControllerSpecTemplateSpecInitContainerReadinessPr
 
 
 ### ReplicationControllerSpecTemplateSpecInitContainerResourcesOutputReference <a name="ReplicationControllerSpecTemplateSpecInitContainerResourcesOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerResourcesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerResourcesOutputReference.Initializer"></a>
 
@@ -71914,6 +72296,8 @@ public ReplicationControllerSpecTemplateSpecInitContainerResources getInternalVa
 
 ### ReplicationControllerSpecTemplateSpecInitContainerSecurityContextCapabilitiesOutputReference <a name="ReplicationControllerSpecTemplateSpecInitContainerSecurityContextCapabilitiesOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerSecurityContextCapabilitiesOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerSecurityContextCapabilitiesOutputReference.Initializer"></a>
 
 ```java
@@ -72220,6 +72604,8 @@ public ReplicationControllerSpecTemplateSpecInitContainerSecurityContextCapabili
 
 
 ### ReplicationControllerSpecTemplateSpecInitContainerSecurityContextOutputReference <a name="ReplicationControllerSpecTemplateSpecInitContainerSecurityContextOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerSecurityContextOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerSecurityContextOutputReference.Initializer"></a>
 
@@ -72770,6 +73156,8 @@ public ReplicationControllerSpecTemplateSpecInitContainerSecurityContext getInte
 
 ### ReplicationControllerSpecTemplateSpecInitContainerSecurityContextSeccompProfileOutputReference <a name="ReplicationControllerSpecTemplateSpecInitContainerSecurityContextSeccompProfileOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerSecurityContextSeccompProfileOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerSecurityContextSeccompProfileOutputReference.Initializer"></a>
 
 ```java
@@ -73076,6 +73464,8 @@ public ReplicationControllerSpecTemplateSpecInitContainerSecurityContextSeccompP
 
 
 ### ReplicationControllerSpecTemplateSpecInitContainerSecurityContextSeLinuxOptionsOutputReference <a name="ReplicationControllerSpecTemplateSpecInitContainerSecurityContextSeLinuxOptionsOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerSecurityContextSeLinuxOptionsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerSecurityContextSeLinuxOptionsOutputReference.Initializer"></a>
 
@@ -73442,6 +73832,8 @@ public ReplicationControllerSpecTemplateSpecInitContainerSecurityContextSeLinuxO
 
 ### ReplicationControllerSpecTemplateSpecInitContainerStartupProbeExecOutputReference <a name="ReplicationControllerSpecTemplateSpecInitContainerStartupProbeExecOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerStartupProbeExecOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerStartupProbeExecOutputReference.Initializer"></a>
 
 ```java
@@ -73720,6 +74112,8 @@ public ReplicationControllerSpecTemplateSpecInitContainerStartupProbeExec getInt
 
 ### ReplicationControllerSpecTemplateSpecInitContainerStartupProbeGrpcList <a name="ReplicationControllerSpecTemplateSpecInitContainerStartupProbeGrpcList" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerStartupProbeGrpcList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerStartupProbeGrpcList.Initializer"></a>
 
 ```java
@@ -73879,6 +74273,8 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecInitConta
 
 
 ### ReplicationControllerSpecTemplateSpecInitContainerStartupProbeGrpcOutputReference <a name="ReplicationControllerSpecTemplateSpecInitContainerStartupProbeGrpcOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerStartupProbeGrpcOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerStartupProbeGrpcOutputReference.Initializer"></a>
 
@@ -74198,6 +74594,8 @@ public IResolvable|ReplicationControllerSpecTemplateSpecInitContainerStartupProb
 
 ### ReplicationControllerSpecTemplateSpecInitContainerStartupProbeHttpGetHttpHeaderList <a name="ReplicationControllerSpecTemplateSpecInitContainerStartupProbeHttpGetHttpHeaderList" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerStartupProbeHttpGetHttpHeaderList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerStartupProbeHttpGetHttpHeaderList.Initializer"></a>
 
 ```java
@@ -74357,6 +74755,8 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecInitConta
 
 
 ### ReplicationControllerSpecTemplateSpecInitContainerStartupProbeHttpGetHttpHeaderOutputReference <a name="ReplicationControllerSpecTemplateSpecInitContainerStartupProbeHttpGetHttpHeaderOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerStartupProbeHttpGetHttpHeaderOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerStartupProbeHttpGetHttpHeaderOutputReference.Initializer"></a>
 
@@ -74682,6 +75082,8 @@ public IResolvable|ReplicationControllerSpecTemplateSpecInitContainerStartupProb
 
 
 ### ReplicationControllerSpecTemplateSpecInitContainerStartupProbeHttpGetOutputReference <a name="ReplicationControllerSpecTemplateSpecInitContainerStartupProbeHttpGetOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerStartupProbeHttpGetOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerStartupProbeHttpGetOutputReference.Initializer"></a>
 
@@ -75089,6 +75491,8 @@ public ReplicationControllerSpecTemplateSpecInitContainerStartupProbeHttpGet get
 
 
 ### ReplicationControllerSpecTemplateSpecInitContainerStartupProbeOutputReference <a name="ReplicationControllerSpecTemplateSpecInitContainerStartupProbeOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerStartupProbeOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerStartupProbeOutputReference.Initializer"></a>
 
@@ -75652,6 +76056,8 @@ public ReplicationControllerSpecTemplateSpecInitContainerStartupProbe getInterna
 
 ### ReplicationControllerSpecTemplateSpecInitContainerStartupProbeTcpSocketList <a name="ReplicationControllerSpecTemplateSpecInitContainerStartupProbeTcpSocketList" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerStartupProbeTcpSocketList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerStartupProbeTcpSocketList.Initializer"></a>
 
 ```java
@@ -75811,6 +76217,8 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecInitConta
 
 
 ### ReplicationControllerSpecTemplateSpecInitContainerStartupProbeTcpSocketOutputReference <a name="ReplicationControllerSpecTemplateSpecInitContainerStartupProbeTcpSocketOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerStartupProbeTcpSocketOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerStartupProbeTcpSocketOutputReference.Initializer"></a>
 
@@ -76101,6 +76509,8 @@ public IResolvable|ReplicationControllerSpecTemplateSpecInitContainerStartupProb
 
 ### ReplicationControllerSpecTemplateSpecInitContainerVolumeDeviceList <a name="ReplicationControllerSpecTemplateSpecInitContainerVolumeDeviceList" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerVolumeDeviceList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerVolumeDeviceList.Initializer"></a>
 
 ```java
@@ -76260,6 +76670,8 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecInitConta
 
 
 ### ReplicationControllerSpecTemplateSpecInitContainerVolumeDeviceOutputReference <a name="ReplicationControllerSpecTemplateSpecInitContainerVolumeDeviceOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerVolumeDeviceOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerVolumeDeviceOutputReference.Initializer"></a>
 
@@ -76572,6 +76984,8 @@ public IResolvable|ReplicationControllerSpecTemplateSpecInitContainerVolumeDevic
 
 ### ReplicationControllerSpecTemplateSpecInitContainerVolumeMountList <a name="ReplicationControllerSpecTemplateSpecInitContainerVolumeMountList" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerVolumeMountList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerVolumeMountList.Initializer"></a>
 
 ```java
@@ -76731,6 +77145,8 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecInitConta
 
 
 ### ReplicationControllerSpecTemplateSpecInitContainerVolumeMountOutputReference <a name="ReplicationControllerSpecTemplateSpecInitContainerVolumeMountOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerVolumeMountOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecInitContainerVolumeMountOutputReference.Initializer"></a>
 
@@ -77159,6 +77575,8 @@ public IResolvable|ReplicationControllerSpecTemplateSpecInitContainerVolumeMount
 
 ### ReplicationControllerSpecTemplateSpecOsOutputReference <a name="ReplicationControllerSpecTemplateSpecOsOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecOsOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecOsOutputReference.Initializer"></a>
 
 ```java
@@ -77429,6 +77847,8 @@ public ReplicationControllerSpecTemplateSpecOs getInternalValue();
 
 
 ### ReplicationControllerSpecTemplateSpecOutputReference <a name="ReplicationControllerSpecTemplateSpecOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecOutputReference.Initializer"></a>
 
@@ -78705,6 +79125,8 @@ public ReplicationControllerSpecTemplateSpec getInternalValue();
 
 ### ReplicationControllerSpecTemplateSpecReadinessGateList <a name="ReplicationControllerSpecTemplateSpecReadinessGateList" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecReadinessGateList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecReadinessGateList.Initializer"></a>
 
 ```java
@@ -78864,6 +79286,8 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecReadiness
 
 
 ### ReplicationControllerSpecTemplateSpecReadinessGateOutputReference <a name="ReplicationControllerSpecTemplateSpecReadinessGateOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecReadinessGateOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecReadinessGateOutputReference.Initializer"></a>
 
@@ -79153,6 +79577,8 @@ public IResolvable|ReplicationControllerSpecTemplateSpecReadinessGate getInterna
 
 
 ### ReplicationControllerSpecTemplateSpecSecurityContextOutputReference <a name="ReplicationControllerSpecTemplateSpecSecurityContextOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecSecurityContextOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecSecurityContextOutputReference.Initializer"></a>
 
@@ -79745,6 +80171,8 @@ public ReplicationControllerSpecTemplateSpecSecurityContext getInternalValue();
 
 ### ReplicationControllerSpecTemplateSpecSecurityContextSeccompProfileOutputReference <a name="ReplicationControllerSpecTemplateSpecSecurityContextSeccompProfileOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecSecurityContextSeccompProfileOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecSecurityContextSeccompProfileOutputReference.Initializer"></a>
 
 ```java
@@ -80051,6 +80479,8 @@ public ReplicationControllerSpecTemplateSpecSecurityContextSeccompProfile getInt
 
 
 ### ReplicationControllerSpecTemplateSpecSecurityContextSeLinuxOptionsOutputReference <a name="ReplicationControllerSpecTemplateSpecSecurityContextSeLinuxOptionsOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecSecurityContextSeLinuxOptionsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecSecurityContextSeLinuxOptionsOutputReference.Initializer"></a>
 
@@ -80417,6 +80847,8 @@ public ReplicationControllerSpecTemplateSpecSecurityContextSeLinuxOptions getInt
 
 ### ReplicationControllerSpecTemplateSpecSecurityContextSysctlList <a name="ReplicationControllerSpecTemplateSpecSecurityContextSysctlList" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecSecurityContextSysctlList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecSecurityContextSysctlList.Initializer"></a>
 
 ```java
@@ -80576,6 +81008,8 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecSecurityC
 
 
 ### ReplicationControllerSpecTemplateSpecSecurityContextSysctlOutputReference <a name="ReplicationControllerSpecTemplateSpecSecurityContextSysctlOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecSecurityContextSysctlOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecSecurityContextSysctlOutputReference.Initializer"></a>
 
@@ -80887,6 +81321,8 @@ public IResolvable|ReplicationControllerSpecTemplateSpecSecurityContextSysctl ge
 
 
 ### ReplicationControllerSpecTemplateSpecSecurityContextWindowsOptionsOutputReference <a name="ReplicationControllerSpecTemplateSpecSecurityContextWindowsOptionsOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecSecurityContextWindowsOptionsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecSecurityContextWindowsOptionsOutputReference.Initializer"></a>
 
@@ -81253,6 +81689,8 @@ public ReplicationControllerSpecTemplateSpecSecurityContextWindowsOptions getInt
 
 ### ReplicationControllerSpecTemplateSpecTolerationList <a name="ReplicationControllerSpecTemplateSpecTolerationList" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecTolerationList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecTolerationList.Initializer"></a>
 
 ```java
@@ -81412,6 +81850,8 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecToleratio
 
 
 ### ReplicationControllerSpecTemplateSpecTolerationOutputReference <a name="ReplicationControllerSpecTemplateSpecTolerationOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecTolerationOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecTolerationOutputReference.Initializer"></a>
 
@@ -81825,6 +82265,8 @@ public IResolvable|ReplicationControllerSpecTemplateSpecToleration getInternalVa
 
 ### ReplicationControllerSpecTemplateSpecTopologySpreadConstraintLabelSelectorList <a name="ReplicationControllerSpecTemplateSpecTopologySpreadConstraintLabelSelectorList" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecTopologySpreadConstraintLabelSelectorList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecTopologySpreadConstraintLabelSelectorList.Initializer"></a>
 
 ```java
@@ -81985,6 +82427,8 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecTopologyS
 
 ### ReplicationControllerSpecTemplateSpecTopologySpreadConstraintLabelSelectorMatchExpressionsList <a name="ReplicationControllerSpecTemplateSpecTopologySpreadConstraintLabelSelectorMatchExpressionsList" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecTopologySpreadConstraintLabelSelectorMatchExpressionsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecTopologySpreadConstraintLabelSelectorMatchExpressionsList.Initializer"></a>
 
 ```java
@@ -82144,6 +82588,8 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecTopologyS
 
 
 ### ReplicationControllerSpecTemplateSpecTopologySpreadConstraintLabelSelectorMatchExpressionsOutputReference <a name="ReplicationControllerSpecTemplateSpecTopologySpreadConstraintLabelSelectorMatchExpressionsOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecTopologySpreadConstraintLabelSelectorMatchExpressionsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecTopologySpreadConstraintLabelSelectorMatchExpressionsOutputReference.Initializer"></a>
 
@@ -82499,6 +82945,8 @@ public IResolvable|ReplicationControllerSpecTemplateSpecTopologySpreadConstraint
 
 ### ReplicationControllerSpecTemplateSpecTopologySpreadConstraintLabelSelectorOutputReference <a name="ReplicationControllerSpecTemplateSpecTopologySpreadConstraintLabelSelectorOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecTopologySpreadConstraintLabelSelectorOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecTopologySpreadConstraintLabelSelectorOutputReference.Initializer"></a>
 
 ```java
@@ -82837,6 +83285,8 @@ public IResolvable|ReplicationControllerSpecTemplateSpecTopologySpreadConstraint
 
 ### ReplicationControllerSpecTemplateSpecTopologySpreadConstraintList <a name="ReplicationControllerSpecTemplateSpecTopologySpreadConstraintList" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecTopologySpreadConstraintList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecTopologySpreadConstraintList.Initializer"></a>
 
 ```java
@@ -82996,6 +83446,8 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecTopologyS
 
 
 ### ReplicationControllerSpecTemplateSpecTopologySpreadConstraintOutputReference <a name="ReplicationControllerSpecTemplateSpecTopologySpreadConstraintOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecTopologySpreadConstraintOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecTopologySpreadConstraintOutputReference.Initializer"></a>
 
@@ -83509,6 +83961,8 @@ public IResolvable|ReplicationControllerSpecTemplateSpecTopologySpreadConstraint
 
 ### ReplicationControllerSpecTemplateSpecVolumeAwsElasticBlockStoreOutputReference <a name="ReplicationControllerSpecTemplateSpecVolumeAwsElasticBlockStoreOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecVolumeAwsElasticBlockStoreOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecVolumeAwsElasticBlockStoreOutputReference.Initializer"></a>
 
 ```java
@@ -83866,6 +84320,8 @@ public ReplicationControllerSpecTemplateSpecVolumeAwsElasticBlockStore getIntern
 
 
 ### ReplicationControllerSpecTemplateSpecVolumeAzureDiskOutputReference <a name="ReplicationControllerSpecTemplateSpecVolumeAzureDiskOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecVolumeAzureDiskOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecVolumeAzureDiskOutputReference.Initializer"></a>
 
@@ -84269,6 +84725,8 @@ public ReplicationControllerSpecTemplateSpecVolumeAzureDisk getInternalValue();
 
 ### ReplicationControllerSpecTemplateSpecVolumeAzureFileOutputReference <a name="ReplicationControllerSpecTemplateSpecVolumeAzureFileOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecVolumeAzureFileOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecVolumeAzureFileOutputReference.Initializer"></a>
 
 ```java
@@ -84619,6 +85077,8 @@ public ReplicationControllerSpecTemplateSpecVolumeAzureFile getInternalValue();
 
 
 ### ReplicationControllerSpecTemplateSpecVolumeCephFsOutputReference <a name="ReplicationControllerSpecTemplateSpecVolumeCephFsOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecVolumeCephFsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecVolumeCephFsOutputReference.Initializer"></a>
 
@@ -85049,6 +85509,8 @@ public ReplicationControllerSpecTemplateSpecVolumeCephFs getInternalValue();
 
 ### ReplicationControllerSpecTemplateSpecVolumeCephFsSecretRefOutputReference <a name="ReplicationControllerSpecTemplateSpecVolumeCephFsSecretRefOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecVolumeCephFsSecretRefOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecVolumeCephFsSecretRefOutputReference.Initializer"></a>
 
 ```java
@@ -85355,6 +85817,8 @@ public ReplicationControllerSpecTemplateSpecVolumeCephFsSecretRef getInternalVal
 
 
 ### ReplicationControllerSpecTemplateSpecVolumeCinderOutputReference <a name="ReplicationControllerSpecTemplateSpecVolumeCinderOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecVolumeCinderOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecVolumeCinderOutputReference.Initializer"></a>
 
@@ -85685,6 +86149,8 @@ public ReplicationControllerSpecTemplateSpecVolumeCinder getInternalValue();
 
 ### ReplicationControllerSpecTemplateSpecVolumeConfigMapItemsList <a name="ReplicationControllerSpecTemplateSpecVolumeConfigMapItemsList" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecVolumeConfigMapItemsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecVolumeConfigMapItemsList.Initializer"></a>
 
 ```java
@@ -85844,6 +86310,8 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecVolumeCon
 
 
 ### ReplicationControllerSpecTemplateSpecVolumeConfigMapItemsOutputReference <a name="ReplicationControllerSpecTemplateSpecVolumeConfigMapItemsOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecVolumeConfigMapItemsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecVolumeConfigMapItemsOutputReference.Initializer"></a>
 
@@ -86198,6 +86666,8 @@ public IResolvable|ReplicationControllerSpecTemplateSpecVolumeConfigMapItems get
 
 
 ### ReplicationControllerSpecTemplateSpecVolumeConfigMapOutputReference <a name="ReplicationControllerSpecTemplateSpecVolumeConfigMapOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecVolumeConfigMapOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecVolumeConfigMapOutputReference.Initializer"></a>
 
@@ -86577,6 +87047,8 @@ public ReplicationControllerSpecTemplateSpecVolumeConfigMap getInternalValue();
 
 ### ReplicationControllerSpecTemplateSpecVolumeCsiNodePublishSecretRefOutputReference <a name="ReplicationControllerSpecTemplateSpecVolumeCsiNodePublishSecretRefOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecVolumeCsiNodePublishSecretRefOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecVolumeCsiNodePublishSecretRefOutputReference.Initializer"></a>
 
 ```java
@@ -86854,6 +87326,8 @@ public ReplicationControllerSpecTemplateSpecVolumeCsiNodePublishSecretRef getInt
 
 
 ### ReplicationControllerSpecTemplateSpecVolumeCsiOutputReference <a name="ReplicationControllerSpecTemplateSpecVolumeCsiOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecVolumeCsiOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecVolumeCsiOutputReference.Initializer"></a>
 
@@ -87255,6 +87729,8 @@ public ReplicationControllerSpecTemplateSpecVolumeCsi getInternalValue();
 
 ### ReplicationControllerSpecTemplateSpecVolumeDownwardApiItemsFieldRefOutputReference <a name="ReplicationControllerSpecTemplateSpecVolumeDownwardApiItemsFieldRefOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecVolumeDownwardApiItemsFieldRefOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecVolumeDownwardApiItemsFieldRefOutputReference.Initializer"></a>
 
 ```java
@@ -87562,6 +88038,8 @@ public ReplicationControllerSpecTemplateSpecVolumeDownwardApiItemsFieldRef getIn
 
 ### ReplicationControllerSpecTemplateSpecVolumeDownwardApiItemsList <a name="ReplicationControllerSpecTemplateSpecVolumeDownwardApiItemsList" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecVolumeDownwardApiItemsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecVolumeDownwardApiItemsList.Initializer"></a>
 
 ```java
@@ -87721,6 +88199,8 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecVolumeDow
 
 
 ### ReplicationControllerSpecTemplateSpecVolumeDownwardApiItemsOutputReference <a name="ReplicationControllerSpecTemplateSpecVolumeDownwardApiItemsOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecVolumeDownwardApiItemsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecVolumeDownwardApiItemsOutputReference.Initializer"></a>
 
@@ -88117,6 +88597,8 @@ public IResolvable|ReplicationControllerSpecTemplateSpecVolumeDownwardApiItems g
 
 ### ReplicationControllerSpecTemplateSpecVolumeDownwardApiItemsResourceFieldRefOutputReference <a name="ReplicationControllerSpecTemplateSpecVolumeDownwardApiItemsResourceFieldRefOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecVolumeDownwardApiItemsResourceFieldRefOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecVolumeDownwardApiItemsResourceFieldRefOutputReference.Initializer"></a>
 
 ```java
@@ -88439,6 +88921,8 @@ public ReplicationControllerSpecTemplateSpecVolumeDownwardApiItemsResourceFieldR
 
 ### ReplicationControllerSpecTemplateSpecVolumeDownwardApiOutputReference <a name="ReplicationControllerSpecTemplateSpecVolumeDownwardApiOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecVolumeDownwardApiOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecVolumeDownwardApiOutputReference.Initializer"></a>
 
 ```java
@@ -88759,6 +89243,8 @@ public ReplicationControllerSpecTemplateSpecVolumeDownwardApi getInternalValue()
 
 ### ReplicationControllerSpecTemplateSpecVolumeEmptyDirOutputReference <a name="ReplicationControllerSpecTemplateSpecVolumeEmptyDirOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecVolumeEmptyDirOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecVolumeEmptyDirOutputReference.Initializer"></a>
 
 ```java
@@ -89066,6 +89552,8 @@ public ReplicationControllerSpecTemplateSpecVolumeEmptyDir getInternalValue();
 
 ### ReplicationControllerSpecTemplateSpecVolumeEphemeralOutputReference <a name="ReplicationControllerSpecTemplateSpecVolumeEphemeralOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecVolumeEphemeralOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecVolumeEphemeralOutputReference.Initializer"></a>
 
 ```java
@@ -89349,6 +89837,8 @@ public ReplicationControllerSpecTemplateSpecVolumeEphemeral getInternalValue();
 
 
 ### ReplicationControllerSpecTemplateSpecVolumeEphemeralVolumeClaimTemplateMetadataOutputReference <a name="ReplicationControllerSpecTemplateSpecVolumeEphemeralVolumeClaimTemplateMetadataOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecVolumeEphemeralVolumeClaimTemplateMetadataOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecVolumeEphemeralVolumeClaimTemplateMetadataOutputReference.Initializer"></a>
 
@@ -89656,6 +90146,8 @@ public ReplicationControllerSpecTemplateSpecVolumeEphemeralVolumeClaimTemplateMe
 
 
 ### ReplicationControllerSpecTemplateSpecVolumeEphemeralVolumeClaimTemplateOutputReference <a name="ReplicationControllerSpecTemplateSpecVolumeEphemeralVolumeClaimTemplateOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecVolumeEphemeralVolumeClaimTemplateOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecVolumeEphemeralVolumeClaimTemplateOutputReference.Initializer"></a>
 
@@ -89982,6 +90474,8 @@ public ReplicationControllerSpecTemplateSpecVolumeEphemeralVolumeClaimTemplate g
 
 
 ### ReplicationControllerSpecTemplateSpecVolumeEphemeralVolumeClaimTemplateSpecOutputReference <a name="ReplicationControllerSpecTemplateSpecVolumeEphemeralVolumeClaimTemplateSpecOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecVolumeEphemeralVolumeClaimTemplateSpecOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecVolumeEphemeralVolumeClaimTemplateSpecOutputReference.Initializer"></a>
 
@@ -90418,6 +90912,8 @@ public ReplicationControllerSpecTemplateSpecVolumeEphemeralVolumeClaimTemplateSp
 
 ### ReplicationControllerSpecTemplateSpecVolumeEphemeralVolumeClaimTemplateSpecResourcesOutputReference <a name="ReplicationControllerSpecTemplateSpecVolumeEphemeralVolumeClaimTemplateSpecResourcesOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecVolumeEphemeralVolumeClaimTemplateSpecResourcesOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecVolumeEphemeralVolumeClaimTemplateSpecResourcesOutputReference.Initializer"></a>
 
 ```java
@@ -90725,6 +91221,8 @@ public ReplicationControllerSpecTemplateSpecVolumeEphemeralVolumeClaimTemplateSp
 
 ### ReplicationControllerSpecTemplateSpecVolumeEphemeralVolumeClaimTemplateSpecSelectorMatchExpressionsList <a name="ReplicationControllerSpecTemplateSpecVolumeEphemeralVolumeClaimTemplateSpecSelectorMatchExpressionsList" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecVolumeEphemeralVolumeClaimTemplateSpecSelectorMatchExpressionsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecVolumeEphemeralVolumeClaimTemplateSpecSelectorMatchExpressionsList.Initializer"></a>
 
 ```java
@@ -90884,6 +91382,8 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecVolumeEph
 
 
 ### ReplicationControllerSpecTemplateSpecVolumeEphemeralVolumeClaimTemplateSpecSelectorMatchExpressionsOutputReference <a name="ReplicationControllerSpecTemplateSpecVolumeEphemeralVolumeClaimTemplateSpecSelectorMatchExpressionsOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecVolumeEphemeralVolumeClaimTemplateSpecSelectorMatchExpressionsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecVolumeEphemeralVolumeClaimTemplateSpecSelectorMatchExpressionsOutputReference.Initializer"></a>
 
@@ -91239,6 +91739,8 @@ public IResolvable|ReplicationControllerSpecTemplateSpecVolumeEphemeralVolumeCla
 
 ### ReplicationControllerSpecTemplateSpecVolumeEphemeralVolumeClaimTemplateSpecSelectorOutputReference <a name="ReplicationControllerSpecTemplateSpecVolumeEphemeralVolumeClaimTemplateSpecSelectorOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecVolumeEphemeralVolumeClaimTemplateSpecSelectorOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecVolumeEphemeralVolumeClaimTemplateSpecSelectorOutputReference.Initializer"></a>
 
 ```java
@@ -91558,6 +92060,8 @@ public ReplicationControllerSpecTemplateSpecVolumeEphemeralVolumeClaimTemplateSp
 
 
 ### ReplicationControllerSpecTemplateSpecVolumeFcOutputReference <a name="ReplicationControllerSpecTemplateSpecVolumeFcOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecVolumeFcOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecVolumeFcOutputReference.Initializer"></a>
 
@@ -91909,6 +92413,8 @@ public ReplicationControllerSpecTemplateSpecVolumeFc getInternalValue();
 
 
 ### ReplicationControllerSpecTemplateSpecVolumeFlexVolumeOutputReference <a name="ReplicationControllerSpecTemplateSpecVolumeFlexVolumeOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecVolumeFlexVolumeOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecVolumeFlexVolumeOutputReference.Initializer"></a>
 
@@ -92310,6 +92816,8 @@ public ReplicationControllerSpecTemplateSpecVolumeFlexVolume getInternalValue();
 
 ### ReplicationControllerSpecTemplateSpecVolumeFlexVolumeSecretRefOutputReference <a name="ReplicationControllerSpecTemplateSpecVolumeFlexVolumeSecretRefOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecVolumeFlexVolumeSecretRefOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecVolumeFlexVolumeSecretRefOutputReference.Initializer"></a>
 
 ```java
@@ -92617,6 +93125,8 @@ public ReplicationControllerSpecTemplateSpecVolumeFlexVolumeSecretRef getInterna
 
 ### ReplicationControllerSpecTemplateSpecVolumeFlockerOutputReference <a name="ReplicationControllerSpecTemplateSpecVolumeFlockerOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecVolumeFlockerOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecVolumeFlockerOutputReference.Initializer"></a>
 
 ```java
@@ -92923,6 +93433,8 @@ public ReplicationControllerSpecTemplateSpecVolumeFlocker getInternalValue();
 
 
 ### ReplicationControllerSpecTemplateSpecVolumeGcePersistentDiskOutputReference <a name="ReplicationControllerSpecTemplateSpecVolumeGcePersistentDiskOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecVolumeGcePersistentDiskOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecVolumeGcePersistentDiskOutputReference.Initializer"></a>
 
@@ -93282,6 +93794,8 @@ public ReplicationControllerSpecTemplateSpecVolumeGcePersistentDisk getInternalV
 
 ### ReplicationControllerSpecTemplateSpecVolumeGitRepoOutputReference <a name="ReplicationControllerSpecTemplateSpecVolumeGitRepoOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecVolumeGitRepoOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecVolumeGitRepoOutputReference.Initializer"></a>
 
 ```java
@@ -93618,6 +94132,8 @@ public ReplicationControllerSpecTemplateSpecVolumeGitRepo getInternalValue();
 
 ### ReplicationControllerSpecTemplateSpecVolumeGlusterfsOutputReference <a name="ReplicationControllerSpecTemplateSpecVolumeGlusterfsOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecVolumeGlusterfsOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecVolumeGlusterfsOutputReference.Initializer"></a>
 
 ```java
@@ -93940,6 +94456,8 @@ public ReplicationControllerSpecTemplateSpecVolumeGlusterfs getInternalValue();
 
 ### ReplicationControllerSpecTemplateSpecVolumeHostPathOutputReference <a name="ReplicationControllerSpecTemplateSpecVolumeHostPathOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecVolumeHostPathOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecVolumeHostPathOutputReference.Initializer"></a>
 
 ```java
@@ -94246,6 +94764,8 @@ public ReplicationControllerSpecTemplateSpecVolumeHostPath getInternalValue();
 
 
 ### ReplicationControllerSpecTemplateSpecVolumeIscsiOutputReference <a name="ReplicationControllerSpecTemplateSpecVolumeIscsiOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecVolumeIscsiOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecVolumeIscsiOutputReference.Initializer"></a>
 
@@ -94656,6 +95176,8 @@ public ReplicationControllerSpecTemplateSpecVolumeIscsi getInternalValue();
 
 ### ReplicationControllerSpecTemplateSpecVolumeList <a name="ReplicationControllerSpecTemplateSpecVolumeList" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecVolumeList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecVolumeList.Initializer"></a>
 
 ```java
@@ -94815,6 +95337,8 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecVolume> g
 
 
 ### ReplicationControllerSpecTemplateSpecVolumeLocalOutputReference <a name="ReplicationControllerSpecTemplateSpecVolumeLocalOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecVolumeLocalOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecVolumeLocalOutputReference.Initializer"></a>
 
@@ -95093,6 +95617,8 @@ public ReplicationControllerSpecTemplateSpecVolumeLocal getInternalValue();
 
 
 ### ReplicationControllerSpecTemplateSpecVolumeNfsOutputReference <a name="ReplicationControllerSpecTemplateSpecVolumeNfsOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecVolumeNfsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecVolumeNfsOutputReference.Initializer"></a>
 
@@ -95415,6 +95941,8 @@ public ReplicationControllerSpecTemplateSpecVolumeNfs getInternalValue();
 
 
 ### ReplicationControllerSpecTemplateSpecVolumeOutputReference <a name="ReplicationControllerSpecTemplateSpecVolumeOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecVolumeOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecVolumeOutputReference.Initializer"></a>
 
@@ -96846,6 +97374,8 @@ public IResolvable|ReplicationControllerSpecTemplateSpecVolume getInternalValue(
 
 ### ReplicationControllerSpecTemplateSpecVolumePersistentVolumeClaimOutputReference <a name="ReplicationControllerSpecTemplateSpecVolumePersistentVolumeClaimOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecVolumePersistentVolumeClaimOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecVolumePersistentVolumeClaimOutputReference.Initializer"></a>
 
 ```java
@@ -97153,6 +97683,8 @@ public ReplicationControllerSpecTemplateSpecVolumePersistentVolumeClaim getInter
 
 ### ReplicationControllerSpecTemplateSpecVolumePhotonPersistentDiskOutputReference <a name="ReplicationControllerSpecTemplateSpecVolumePhotonPersistentDiskOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecVolumePhotonPersistentDiskOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecVolumePhotonPersistentDiskOutputReference.Initializer"></a>
 
 ```java
@@ -97453,6 +97985,8 @@ public ReplicationControllerSpecTemplateSpecVolumePhotonPersistentDisk getIntern
 
 ### ReplicationControllerSpecTemplateSpecVolumeProjectedList <a name="ReplicationControllerSpecTemplateSpecVolumeProjectedList" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecVolumeProjectedList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecVolumeProjectedList.Initializer"></a>
 
 ```java
@@ -97612,6 +98146,8 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecVolumePro
 
 
 ### ReplicationControllerSpecTemplateSpecVolumeProjectedOutputReference <a name="ReplicationControllerSpecTemplateSpecVolumeProjectedOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecVolumeProjectedOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecVolumeProjectedOutputReference.Initializer"></a>
 
@@ -97944,6 +98480,8 @@ public IResolvable|ReplicationControllerSpecTemplateSpecVolumeProjected getInter
 
 ### ReplicationControllerSpecTemplateSpecVolumeProjectedSourcesConfigMapItemsList <a name="ReplicationControllerSpecTemplateSpecVolumeProjectedSourcesConfigMapItemsList" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecVolumeProjectedSourcesConfigMapItemsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecVolumeProjectedSourcesConfigMapItemsList.Initializer"></a>
 
 ```java
@@ -98103,6 +98641,8 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecVolumePro
 
 
 ### ReplicationControllerSpecTemplateSpecVolumeProjectedSourcesConfigMapItemsOutputReference <a name="ReplicationControllerSpecTemplateSpecVolumeProjectedSourcesConfigMapItemsOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecVolumeProjectedSourcesConfigMapItemsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecVolumeProjectedSourcesConfigMapItemsOutputReference.Initializer"></a>
 
@@ -98458,6 +98998,8 @@ public IResolvable|ReplicationControllerSpecTemplateSpecVolumeProjectedSourcesCo
 
 ### ReplicationControllerSpecTemplateSpecVolumeProjectedSourcesConfigMapList <a name="ReplicationControllerSpecTemplateSpecVolumeProjectedSourcesConfigMapList" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecVolumeProjectedSourcesConfigMapList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecVolumeProjectedSourcesConfigMapList.Initializer"></a>
 
 ```java
@@ -98617,6 +99159,8 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecVolumePro
 
 
 ### ReplicationControllerSpecTemplateSpecVolumeProjectedSourcesConfigMapOutputReference <a name="ReplicationControllerSpecTemplateSpecVolumeProjectedSourcesConfigMapOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecVolumeProjectedSourcesConfigMapOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecVolumeProjectedSourcesConfigMapOutputReference.Initializer"></a>
 
@@ -98985,6 +99529,8 @@ public IResolvable|ReplicationControllerSpecTemplateSpecVolumeProjectedSourcesCo
 
 ### ReplicationControllerSpecTemplateSpecVolumeProjectedSourcesDownwardApiItemsFieldRefOutputReference <a name="ReplicationControllerSpecTemplateSpecVolumeProjectedSourcesDownwardApiItemsFieldRefOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecVolumeProjectedSourcesDownwardApiItemsFieldRefOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecVolumeProjectedSourcesDownwardApiItemsFieldRefOutputReference.Initializer"></a>
 
 ```java
@@ -99292,6 +99838,8 @@ public ReplicationControllerSpecTemplateSpecVolumeProjectedSourcesDownwardApiIte
 
 ### ReplicationControllerSpecTemplateSpecVolumeProjectedSourcesDownwardApiItemsList <a name="ReplicationControllerSpecTemplateSpecVolumeProjectedSourcesDownwardApiItemsList" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecVolumeProjectedSourcesDownwardApiItemsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecVolumeProjectedSourcesDownwardApiItemsList.Initializer"></a>
 
 ```java
@@ -99451,6 +99999,8 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecVolumePro
 
 
 ### ReplicationControllerSpecTemplateSpecVolumeProjectedSourcesDownwardApiItemsOutputReference <a name="ReplicationControllerSpecTemplateSpecVolumeProjectedSourcesDownwardApiItemsOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecVolumeProjectedSourcesDownwardApiItemsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecVolumeProjectedSourcesDownwardApiItemsOutputReference.Initializer"></a>
 
@@ -99854,6 +100404,8 @@ public IResolvable|ReplicationControllerSpecTemplateSpecVolumeProjectedSourcesDo
 
 ### ReplicationControllerSpecTemplateSpecVolumeProjectedSourcesDownwardApiItemsResourceFieldRefOutputReference <a name="ReplicationControllerSpecTemplateSpecVolumeProjectedSourcesDownwardApiItemsResourceFieldRefOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecVolumeProjectedSourcesDownwardApiItemsResourceFieldRefOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecVolumeProjectedSourcesDownwardApiItemsResourceFieldRefOutputReference.Initializer"></a>
 
 ```java
@@ -100176,6 +100728,8 @@ public ReplicationControllerSpecTemplateSpecVolumeProjectedSourcesDownwardApiIte
 
 ### ReplicationControllerSpecTemplateSpecVolumeProjectedSourcesDownwardApiOutputReference <a name="ReplicationControllerSpecTemplateSpecVolumeProjectedSourcesDownwardApiOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecVolumeProjectedSourcesDownwardApiOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecVolumeProjectedSourcesDownwardApiOutputReference.Initializer"></a>
 
 ```java
@@ -100467,6 +101021,8 @@ public ReplicationControllerSpecTemplateSpecVolumeProjectedSourcesDownwardApi ge
 
 ### ReplicationControllerSpecTemplateSpecVolumeProjectedSourcesList <a name="ReplicationControllerSpecTemplateSpecVolumeProjectedSourcesList" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecVolumeProjectedSourcesList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecVolumeProjectedSourcesList.Initializer"></a>
 
 ```java
@@ -100626,6 +101182,8 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecVolumePro
 
 
 ### ReplicationControllerSpecTemplateSpecVolumeProjectedSourcesOutputReference <a name="ReplicationControllerSpecTemplateSpecVolumeProjectedSourcesOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecVolumeProjectedSourcesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecVolumeProjectedSourcesOutputReference.Initializer"></a>
 
@@ -101062,6 +101620,8 @@ public IResolvable|ReplicationControllerSpecTemplateSpecVolumeProjectedSources g
 
 ### ReplicationControllerSpecTemplateSpecVolumeProjectedSourcesSecretItemsList <a name="ReplicationControllerSpecTemplateSpecVolumeProjectedSourcesSecretItemsList" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecVolumeProjectedSourcesSecretItemsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecVolumeProjectedSourcesSecretItemsList.Initializer"></a>
 
 ```java
@@ -101221,6 +101781,8 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecVolumePro
 
 
 ### ReplicationControllerSpecTemplateSpecVolumeProjectedSourcesSecretItemsOutputReference <a name="ReplicationControllerSpecTemplateSpecVolumeProjectedSourcesSecretItemsOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecVolumeProjectedSourcesSecretItemsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecVolumeProjectedSourcesSecretItemsOutputReference.Initializer"></a>
 
@@ -101576,6 +102138,8 @@ public IResolvable|ReplicationControllerSpecTemplateSpecVolumeProjectedSourcesSe
 
 ### ReplicationControllerSpecTemplateSpecVolumeProjectedSourcesSecretList <a name="ReplicationControllerSpecTemplateSpecVolumeProjectedSourcesSecretList" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecVolumeProjectedSourcesSecretList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecVolumeProjectedSourcesSecretList.Initializer"></a>
 
 ```java
@@ -101735,6 +102299,8 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecVolumePro
 
 
 ### ReplicationControllerSpecTemplateSpecVolumeProjectedSourcesSecretOutputReference <a name="ReplicationControllerSpecTemplateSpecVolumeProjectedSourcesSecretOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecVolumeProjectedSourcesSecretOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecVolumeProjectedSourcesSecretOutputReference.Initializer"></a>
 
@@ -102103,6 +102669,8 @@ public IResolvable|ReplicationControllerSpecTemplateSpecVolumeProjectedSourcesSe
 
 ### ReplicationControllerSpecTemplateSpecVolumeProjectedSourcesServiceAccountTokenOutputReference <a name="ReplicationControllerSpecTemplateSpecVolumeProjectedSourcesServiceAccountTokenOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecVolumeProjectedSourcesServiceAccountTokenOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecVolumeProjectedSourcesServiceAccountTokenOutputReference.Initializer"></a>
 
 ```java
@@ -102431,6 +102999,8 @@ public ReplicationControllerSpecTemplateSpecVolumeProjectedSourcesServiceAccount
 
 
 ### ReplicationControllerSpecTemplateSpecVolumeQuobyteOutputReference <a name="ReplicationControllerSpecTemplateSpecVolumeQuobyteOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecVolumeQuobyteOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecVolumeQuobyteOutputReference.Initializer"></a>
 
@@ -102811,6 +103381,8 @@ public ReplicationControllerSpecTemplateSpecVolumeQuobyte getInternalValue();
 
 
 ### ReplicationControllerSpecTemplateSpecVolumeRbdOutputReference <a name="ReplicationControllerSpecTemplateSpecVolumeRbdOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecVolumeRbdOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecVolumeRbdOutputReference.Initializer"></a>
 
@@ -103292,6 +103864,8 @@ public ReplicationControllerSpecTemplateSpecVolumeRbd getInternalValue();
 
 ### ReplicationControllerSpecTemplateSpecVolumeRbdSecretRefOutputReference <a name="ReplicationControllerSpecTemplateSpecVolumeRbdSecretRefOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecVolumeRbdSecretRefOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecVolumeRbdSecretRefOutputReference.Initializer"></a>
 
 ```java
@@ -103599,6 +104173,8 @@ public ReplicationControllerSpecTemplateSpecVolumeRbdSecretRef getInternalValue(
 
 ### ReplicationControllerSpecTemplateSpecVolumeSecretItemsList <a name="ReplicationControllerSpecTemplateSpecVolumeSecretItemsList" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecVolumeSecretItemsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecVolumeSecretItemsList.Initializer"></a>
 
 ```java
@@ -103758,6 +104334,8 @@ public IResolvable|java.util.List<ReplicationControllerSpecTemplateSpecVolumeSec
 
 
 ### ReplicationControllerSpecTemplateSpecVolumeSecretItemsOutputReference <a name="ReplicationControllerSpecTemplateSpecVolumeSecretItemsOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecVolumeSecretItemsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecVolumeSecretItemsOutputReference.Initializer"></a>
 
@@ -104112,6 +104690,8 @@ public IResolvable|ReplicationControllerSpecTemplateSpecVolumeSecretItems getInt
 
 
 ### ReplicationControllerSpecTemplateSpecVolumeSecretOutputReference <a name="ReplicationControllerSpecTemplateSpecVolumeSecretOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecVolumeSecretOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecVolumeSecretOutputReference.Initializer"></a>
 
@@ -104491,6 +105071,8 @@ public ReplicationControllerSpecTemplateSpecVolumeSecret getInternalValue();
 
 ### ReplicationControllerSpecTemplateSpecVolumeVsphereVolumeOutputReference <a name="ReplicationControllerSpecTemplateSpecVolumeVsphereVolumeOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecVolumeVsphereVolumeOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerSpecTemplateSpecVolumeVsphereVolumeOutputReference.Initializer"></a>
 
 ```java
@@ -104790,6 +105372,8 @@ public ReplicationControllerSpecTemplateSpecVolumeVsphereVolume getInternalValue
 
 
 ### ReplicationControllerTimeoutsOutputReference <a name="ReplicationControllerTimeoutsOutputReference" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerTimeoutsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationController.ReplicationControllerTimeoutsOutputReference.Initializer"></a>
 

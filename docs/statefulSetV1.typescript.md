@@ -4,7 +4,9 @@
 
 ### StatefulSetV1 <a name="StatefulSetV1" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1 kubernetes_stateful_set_v1}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1 | kubernetes_stateful_set_v1}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1.Initializer"></a>
 
@@ -584,7 +586,7 @@ The construct id used in the generated config for the StatefulSetV1 to import.
 
 The id of the existing StatefulSetV1 that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -912,7 +914,7 @@ const statefulSetV1Config: statefulSetV1.StatefulSetV1Config = { ... }
 | <code><a href="#@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1Config.property.provisioners">provisioners</a></code> | <code>cdktn.FileProvisioner \| cdktn.LocalExecProvisioner \| cdktn.RemoteExecProvisioner[]</code> | *No description.* |
 | <code><a href="#@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1Config.property.metadata">metadata</a></code> | <code><a href="#@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1Metadata">StatefulSetV1Metadata</a></code> | metadata block. |
 | <code><a href="#@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1Config.property.spec">spec</a></code> | <code><a href="#@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1Spec">StatefulSetV1Spec</a></code> | spec block. |
-| <code><a href="#@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1Config.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#id StatefulSetV1#id}. |
+| <code><a href="#@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1Config.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#id \| StatefulSetV1#id}. |
 | <code><a href="#@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1Config.property.timeouts">timeouts</a></code> | <code><a href="#@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1Timeouts">StatefulSetV1Timeouts</a></code> | timeouts block. |
 | <code><a href="#@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1Config.property.waitForRollout">waitForRollout</a></code> | <code>boolean \| cdktn.IResolvable</code> | Wait for the rollout of the stateful set to complete. Defaults to true. |
 
@@ -998,7 +1000,7 @@ public readonly metadata: StatefulSetV1Metadata;
 
 metadata block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#metadata StatefulSetV1#metadata}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#metadata | StatefulSetV1#metadata}
 
 ---
 
@@ -1012,7 +1014,7 @@ public readonly spec: StatefulSetV1Spec;
 
 spec block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#spec StatefulSetV1#spec}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#spec | StatefulSetV1#spec}
 
 ---
 
@@ -1024,7 +1026,7 @@ public readonly id: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#id StatefulSetV1#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#id | StatefulSetV1#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1041,7 +1043,7 @@ public readonly timeouts: StatefulSetV1Timeouts;
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#timeouts StatefulSetV1#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#timeouts | StatefulSetV1#timeouts}
 
 ---
 
@@ -1055,7 +1057,7 @@ public readonly waitForRollout: boolean | IResolvable;
 
 Wait for the rollout of the stateful set to complete. Defaults to true.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#wait_for_rollout StatefulSetV1#wait_for_rollout}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#wait_for_rollout | StatefulSetV1#wait_for_rollout}
 
 ---
 
@@ -1093,7 +1095,7 @@ An unstructured key value map stored with the stateful set that may be used to s
 
 More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/annotations/
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#annotations StatefulSetV1#annotations}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#annotations | StatefulSetV1#annotations}
 
 ---
 
@@ -1109,7 +1111,7 @@ Prefix, used by the server, to generate a unique name ONLY IF the `name` field h
 
 This value will also be combined with a unique suffix. More info: https://github.com/kubernetes/community/blob/master/contributors/devel/sig-architecture/api-conventions.md#idempotency
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#generate_name StatefulSetV1#generate_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#generate_name | StatefulSetV1#generate_name}
 
 ---
 
@@ -1125,7 +1127,7 @@ Map of string keys and values that can be used to organize and categorize (scope
 
 May match selectors of replication controllers and services. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/labels/
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#labels StatefulSetV1#labels}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#labels | StatefulSetV1#labels}
 
 ---
 
@@ -1139,7 +1141,7 @@ public readonly name: string;
 
 Name of the stateful set, must be unique. Cannot be updated. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#name StatefulSetV1#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#name | StatefulSetV1#name}
 
 ---
 
@@ -1153,7 +1155,7 @@ public readonly namespace: string;
 
 Namespace defines the space within which name of the stateful set must be unique.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#namespace StatefulSetV1#namespace}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#namespace | StatefulSetV1#namespace}
 
 ---
 
@@ -1194,7 +1196,7 @@ public readonly selector: StatefulSetV1SpecSelector;
 
 selector block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#selector StatefulSetV1#selector}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#selector | StatefulSetV1#selector}
 
 ---
 
@@ -1210,7 +1212,7 @@ The name of the service that governs this StatefulSet.
 
 This service must exist before the StatefulSet, and is responsible for the network identity of the set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#service_name StatefulSetV1#service_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#service_name | StatefulSetV1#service_name}
 
 ---
 
@@ -1224,7 +1226,7 @@ public readonly template: StatefulSetV1SpecTemplate;
 
 template block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#template StatefulSetV1#template}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#template | StatefulSetV1#template}
 
 ---
 
@@ -1240,7 +1242,7 @@ Minimum number of seconds for which a newly created pod should be ready without 
 
 Defaults to 0. (pod will be considered available as soon as it is ready)
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#min_ready_seconds StatefulSetV1#min_ready_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#min_ready_seconds | StatefulSetV1#min_ready_seconds}
 
 ---
 
@@ -1254,7 +1256,7 @@ public readonly persistentVolumeClaimRetentionPolicy: IResolvable | StatefulSetV
 
 persistent_volume_claim_retention_policy block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#persistent_volume_claim_retention_policy StatefulSetV1#persistent_volume_claim_retention_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#persistent_volume_claim_retention_policy | StatefulSetV1#persistent_volume_claim_retention_policy}
 
 ---
 
@@ -1268,7 +1270,7 @@ public readonly podManagementPolicy: string;
 
 Controls how pods are created during initial scale up, when replacing pods on nodes, or when scaling down.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#pod_management_policy StatefulSetV1#pod_management_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#pod_management_policy | StatefulSetV1#pod_management_policy}
 
 ---
 
@@ -1284,7 +1286,7 @@ The desired number of replicas of the given Template, in the sense that they are
 
 Value must be a positive integer.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#replicas StatefulSetV1#replicas}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#replicas | StatefulSetV1#replicas}
 
 ---
 
@@ -1298,7 +1300,7 @@ public readonly revisionHistoryLimit: number;
 
 The maximum number of revisions that will be maintained in the StatefulSet's revision history. The default value is 10.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#revision_history_limit StatefulSetV1#revision_history_limit}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#revision_history_limit | StatefulSetV1#revision_history_limit}
 
 ---
 
@@ -1312,7 +1314,7 @@ public readonly updateStrategy: IResolvable | StatefulSetV1SpecUpdateStrategy[];
 
 update_strategy block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#update_strategy StatefulSetV1#update_strategy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#update_strategy | StatefulSetV1#update_strategy}
 
 ---
 
@@ -1326,7 +1328,7 @@ public readonly volumeClaimTemplate: IResolvable | StatefulSetV1SpecVolumeClaimT
 
 volume_claim_template block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#volume_claim_template StatefulSetV1#volume_claim_template}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#volume_claim_template | StatefulSetV1#volume_claim_template}
 
 ---
 
@@ -1359,7 +1361,7 @@ public readonly whenDeleted: string;
 
 This field controls what happens when a Statefulset is deleted. Default is Retain.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#when_deleted StatefulSetV1#when_deleted}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#when_deleted | StatefulSetV1#when_deleted}
 
 ---
 
@@ -1373,7 +1375,7 @@ public readonly whenScaled: string;
 
 This field controls what happens when a Statefulset is scaled. Default is Retain.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#when_scaled StatefulSetV1#when_scaled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#when_scaled | StatefulSetV1#when_scaled}
 
 ---
 
@@ -1406,7 +1408,7 @@ public readonly matchExpressions: IResolvable | StatefulSetV1SpecSelectorMatchEx
 
 match_expressions block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#match_expressions StatefulSetV1#match_expressions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#match_expressions | StatefulSetV1#match_expressions}
 
 ---
 
@@ -1422,7 +1424,7 @@ A map of {key,value} pairs.
 
 A single {key,value} in the matchLabels map is equivalent to an element of `match_expressions`, whose key field is "key", the operator is "In", and the values array contains only "value". The requirements are ANDed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#match_labels StatefulSetV1#match_labels}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#match_labels | StatefulSetV1#match_labels}
 
 ---
 
@@ -1456,7 +1458,7 @@ public readonly key: string;
 
 The label key that the selector applies to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#key StatefulSetV1#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#key | StatefulSetV1#key}
 
 ---
 
@@ -1470,7 +1472,7 @@ public readonly operator: string;
 
 A key's relationship to a set of values. Valid operators ard `In`, `NotIn`, `Exists` and `DoesNotExist`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#operator StatefulSetV1#operator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#operator | StatefulSetV1#operator}
 
 ---
 
@@ -1486,7 +1488,7 @@ An array of string values.
 
 If the operator is `In` or `NotIn`, the values array must be non-empty. If the operator is `Exists` or `DoesNotExist`, the values array must be empty. This array is replaced during a strategic merge patch.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#values StatefulSetV1#values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#values | StatefulSetV1#values}
 
 ---
 
@@ -1519,7 +1521,7 @@ public readonly metadata: StatefulSetV1SpecTemplateMetadata;
 
 metadata block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#metadata StatefulSetV1#metadata}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#metadata | StatefulSetV1#metadata}
 
 ---
 
@@ -1533,7 +1535,7 @@ public readonly spec: StatefulSetV1SpecTemplateSpec;
 
 spec block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#spec StatefulSetV1#spec}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#spec | StatefulSetV1#spec}
 
 ---
 
@@ -1571,7 +1573,7 @@ An unstructured key value map stored with the stateful set that may be used to s
 
 More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/annotations/
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#annotations StatefulSetV1#annotations}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#annotations | StatefulSetV1#annotations}
 
 ---
 
@@ -1587,7 +1589,7 @@ Prefix, used by the server, to generate a unique name ONLY IF the `name` field h
 
 This value will also be combined with a unique suffix. More info: https://github.com/kubernetes/community/blob/master/contributors/devel/sig-architecture/api-conventions.md#idempotency
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#generate_name StatefulSetV1#generate_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#generate_name | StatefulSetV1#generate_name}
 
 ---
 
@@ -1603,7 +1605,7 @@ Map of string keys and values that can be used to organize and categorize (scope
 
 May match selectors of replication controllers and services. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/labels/
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#labels StatefulSetV1#labels}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#labels | StatefulSetV1#labels}
 
 ---
 
@@ -1617,7 +1619,7 @@ public readonly name: string;
 
 Name of the stateful set, must be unique. Cannot be updated. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#name StatefulSetV1#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#name | StatefulSetV1#name}
 
 ---
 
@@ -1631,7 +1633,7 @@ public readonly namespace: string;
 
 Namespace defines the space within which name of the stateful set must be unique.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#namespace StatefulSetV1#namespace}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#namespace | StatefulSetV1#namespace}
 
 ---
 
@@ -1694,7 +1696,7 @@ Optional duration in seconds the pod may be active on the node relative to Start
 
 Value must be a positive integer.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#active_deadline_seconds StatefulSetV1#active_deadline_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#active_deadline_seconds | StatefulSetV1#active_deadline_seconds}
 
 ---
 
@@ -1708,7 +1710,7 @@ public readonly affinity: StatefulSetV1SpecTemplateSpecAffinity;
 
 affinity block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#affinity StatefulSetV1#affinity}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#affinity | StatefulSetV1#affinity}
 
 ---
 
@@ -1722,7 +1724,7 @@ public readonly automountServiceAccountToken: boolean | IResolvable;
 
 AutomountServiceAccountToken indicates whether a service account token should be automatically mounted.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#automount_service_account_token StatefulSetV1#automount_service_account_token}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#automount_service_account_token | StatefulSetV1#automount_service_account_token}
 
 ---
 
@@ -1736,7 +1738,7 @@ public readonly container: IResolvable | StatefulSetV1SpecTemplateSpecContainer[
 
 container block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#container StatefulSetV1#container}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#container | StatefulSetV1#container}
 
 ---
 
@@ -1750,7 +1752,7 @@ public readonly dnsConfig: StatefulSetV1SpecTemplateSpecDnsConfig;
 
 dns_config block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#dns_config StatefulSetV1#dns_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#dns_config | StatefulSetV1#dns_config}
 
 ---
 
@@ -1766,7 +1768,7 @@ Set DNS policy for containers within the pod.
 
 Valid values are 'ClusterFirstWithHostNet', 'ClusterFirst', 'Default' or 'None'. DNS parameters given in DNSConfig will be merged with the policy selected with DNSPolicy. To have DNS options set along with hostNetwork, you have to specify DNS policy explicitly to 'ClusterFirstWithHostNet'. Defaults to 'ClusterFirst'. More info: https://kubernetes.io/docs/concepts/services-networking/dns-pod-service/#pod-s-dns-policy
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#dns_policy StatefulSetV1#dns_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#dns_policy | StatefulSetV1#dns_policy}
 
 ---
 
@@ -1780,7 +1782,7 @@ public readonly enableServiceLinks: boolean | IResolvable;
 
 Enables generating environment variables for service discovery. Defaults to true.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#enable_service_links StatefulSetV1#enable_service_links}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#enable_service_links | StatefulSetV1#enable_service_links}
 
 ---
 
@@ -1794,7 +1796,7 @@ public readonly hostAliases: IResolvable | StatefulSetV1SpecTemplateSpecHostAlia
 
 host_aliases block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#host_aliases StatefulSetV1#host_aliases}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#host_aliases | StatefulSetV1#host_aliases}
 
 ---
 
@@ -1808,7 +1810,7 @@ public readonly hostIpc: boolean | IResolvable;
 
 Use the host's ipc namespace. Optional: Defaults to false.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#host_ipc StatefulSetV1#host_ipc}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#host_ipc | StatefulSetV1#host_ipc}
 
 ---
 
@@ -1822,7 +1824,7 @@ public readonly hostname: string;
 
 Specifies the hostname of the Pod If not specified, the pod's hostname will be set to a system-defined value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#hostname StatefulSetV1#hostname}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#hostname | StatefulSetV1#hostname}
 
 ---
 
@@ -1838,7 +1840,7 @@ Host networking requested for this pod.
 
 Use the host's network namespace. If this option is set, the ports that will be used must be specified.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#host_network StatefulSetV1#host_network}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#host_network | StatefulSetV1#host_network}
 
 ---
 
@@ -1852,7 +1854,7 @@ public readonly hostPid: boolean | IResolvable;
 
 Use the host's pid namespace.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#host_pid StatefulSetV1#host_pid}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#host_pid | StatefulSetV1#host_pid}
 
 ---
 
@@ -1866,7 +1868,7 @@ public readonly imagePullSecrets: IResolvable | StatefulSetV1SpecTemplateSpecIma
 
 image_pull_secrets block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#image_pull_secrets StatefulSetV1#image_pull_secrets}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#image_pull_secrets | StatefulSetV1#image_pull_secrets}
 
 ---
 
@@ -1880,7 +1882,7 @@ public readonly initContainer: IResolvable | StatefulSetV1SpecTemplateSpecInitCo
 
 init_container block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#init_container StatefulSetV1#init_container}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#init_container | StatefulSetV1#init_container}
 
 ---
 
@@ -1896,7 +1898,7 @@ NodeName is a request to schedule this pod onto a specific node.
 
 If it is non-empty, the scheduler simply schedules this pod onto that node, assuming that it fits resource requirements.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#node_name StatefulSetV1#node_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#node_name | StatefulSetV1#node_name}
 
 ---
 
@@ -1912,7 +1914,7 @@ NodeSelector is a selector which must be true for the pod to fit on a node.
 
 Selector which must match a node's labels for the pod to be scheduled on that node. More info: https://kubernetes.io/docs/concepts/configuration/assign-pod-node/.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#node_selector StatefulSetV1#node_selector}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#node_selector | StatefulSetV1#node_selector}
 
 ---
 
@@ -1926,7 +1928,7 @@ public readonly os: StatefulSetV1SpecTemplateSpecOs;
 
 os block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#os StatefulSetV1#os}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#os | StatefulSetV1#os}
 
 ---
 
@@ -1942,7 +1944,7 @@ If specified, indicates the pod's priority.
 
 "system-node-critical" and "system-cluster-critical" are two special keywords which indicate the highest priorities with the former being the highest priority. Any other name must be defined by creating a PriorityClass object with that name. If not specified, the pod priority will be default or zero if there is no default.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#priority_class_name StatefulSetV1#priority_class_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#priority_class_name | StatefulSetV1#priority_class_name}
 
 ---
 
@@ -1956,7 +1958,7 @@ public readonly readinessGate: IResolvable | StatefulSetV1SpecTemplateSpecReadin
 
 readiness_gate block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#readiness_gate StatefulSetV1#readiness_gate}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#readiness_gate | StatefulSetV1#readiness_gate}
 
 ---
 
@@ -1970,7 +1972,7 @@ public readonly restartPolicy: string;
 
 Restart policy for all containers within the pod. One of Always, OnFailure, Never. More info: https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/#restart-policy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#restart_policy StatefulSetV1#restart_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#restart_policy | StatefulSetV1#restart_policy}
 
 ---
 
@@ -1986,7 +1988,7 @@ RuntimeClassName is a feature for selecting the container runtime configuration.
 
 The container runtime configuration is used to run a Pod's containers. More info: https://kubernetes.io/docs/concepts/containers/runtime-class
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#runtime_class_name StatefulSetV1#runtime_class_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#runtime_class_name | StatefulSetV1#runtime_class_name}
 
 ---
 
@@ -2002,7 +2004,7 @@ If specified, the pod will be dispatched by specified scheduler.
 
 If not specified, the pod will be dispatched by default scheduler.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#scheduler_name StatefulSetV1#scheduler_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#scheduler_name | StatefulSetV1#scheduler_name}
 
 ---
 
@@ -2016,7 +2018,7 @@ public readonly securityContext: StatefulSetV1SpecTemplateSpecSecurityContext;
 
 security_context block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#security_context StatefulSetV1#security_context}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#security_context | StatefulSetV1#security_context}
 
 ---
 
@@ -2030,7 +2032,7 @@ public readonly serviceAccountName: string;
 
 ServiceAccountName is the name of the ServiceAccount to use to run this pod. More info: http://releases.k8s.io/HEAD/docs/design/service_accounts.md.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#service_account_name StatefulSetV1#service_account_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#service_account_name | StatefulSetV1#service_account_name}
 
 ---
 
@@ -2046,7 +2048,7 @@ Share a single process namespace between all of the containers in a pod.
 
 When this is set containers will be able to view and signal processes from other containers in the same pod, and the first process in each container will not be assigned PID 1. HostPID and ShareProcessNamespace cannot both be set. Optional: Defaults to false.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#share_process_namespace StatefulSetV1#share_process_namespace}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#share_process_namespace | StatefulSetV1#share_process_namespace}
 
 ---
 
@@ -2060,7 +2062,7 @@ public readonly subdomain: string;
 
 If specified, the fully qualified Pod hostname will be "...svc.". If not specified, the pod will not have a domainname at all..
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#subdomain StatefulSetV1#subdomain}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#subdomain | StatefulSetV1#subdomain}
 
 ---
 
@@ -2076,7 +2078,7 @@ Optional duration in seconds the pod needs to terminate gracefully.
 
 May be decreased in delete request. Value must be non-negative integer. The value zero indicates delete immediately. If this value is nil, the default grace period will be used instead. The grace period is the duration in seconds after the processes running in the pod are sent a termination signal and the time when the processes are forcibly halted with a kill signal. Set this value longer than the expected cleanup time for your process.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#termination_grace_period_seconds StatefulSetV1#termination_grace_period_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#termination_grace_period_seconds | StatefulSetV1#termination_grace_period_seconds}
 
 ---
 
@@ -2090,7 +2092,7 @@ public readonly toleration: IResolvable | StatefulSetV1SpecTemplateSpecToleratio
 
 toleration block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#toleration StatefulSetV1#toleration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#toleration | StatefulSetV1#toleration}
 
 ---
 
@@ -2104,7 +2106,7 @@ public readonly topologySpreadConstraint: IResolvable | StatefulSetV1SpecTemplat
 
 topology_spread_constraint block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#topology_spread_constraint StatefulSetV1#topology_spread_constraint}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#topology_spread_constraint | StatefulSetV1#topology_spread_constraint}
 
 ---
 
@@ -2118,7 +2120,7 @@ public readonly volume: IResolvable | StatefulSetV1SpecTemplateSpecVolume[];
 
 volume block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#volume StatefulSetV1#volume}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#volume | StatefulSetV1#volume}
 
 ---
 
@@ -2152,7 +2154,7 @@ public readonly nodeAffinity: StatefulSetV1SpecTemplateSpecAffinityNodeAffinity;
 
 node_affinity block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#node_affinity StatefulSetV1#node_affinity}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#node_affinity | StatefulSetV1#node_affinity}
 
 ---
 
@@ -2166,7 +2168,7 @@ public readonly podAffinity: StatefulSetV1SpecTemplateSpecAffinityPodAffinity;
 
 pod_affinity block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#pod_affinity StatefulSetV1#pod_affinity}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#pod_affinity | StatefulSetV1#pod_affinity}
 
 ---
 
@@ -2180,7 +2182,7 @@ public readonly podAntiAffinity: StatefulSetV1SpecTemplateSpecAffinityPodAntiAff
 
 pod_anti_affinity block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#pod_anti_affinity StatefulSetV1#pod_anti_affinity}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#pod_anti_affinity | StatefulSetV1#pod_anti_affinity}
 
 ---
 
@@ -2213,7 +2215,7 @@ public readonly preferredDuringSchedulingIgnoredDuringExecution: IResolvable | S
 
 preferred_during_scheduling_ignored_during_execution block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#preferred_during_scheduling_ignored_during_execution StatefulSetV1#preferred_during_scheduling_ignored_during_execution}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#preferred_during_scheduling_ignored_during_execution | StatefulSetV1#preferred_during_scheduling_ignored_during_execution}
 
 ---
 
@@ -2227,7 +2229,7 @@ public readonly requiredDuringSchedulingIgnoredDuringExecution: StatefulSetV1Spe
 
 required_during_scheduling_ignored_during_execution block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#required_during_scheduling_ignored_during_execution StatefulSetV1#required_during_scheduling_ignored_during_execution}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#required_during_scheduling_ignored_during_execution | StatefulSetV1#required_during_scheduling_ignored_during_execution}
 
 ---
 
@@ -2260,7 +2262,7 @@ public readonly preference: StatefulSetV1SpecTemplateSpecAffinityNodeAffinityPre
 
 preference block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#preference StatefulSetV1#preference}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#preference | StatefulSetV1#preference}
 
 ---
 
@@ -2274,7 +2276,7 @@ public readonly weight: number;
 
 weight is in the range 1-100.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#weight StatefulSetV1#weight}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#weight | StatefulSetV1#weight}
 
 ---
 
@@ -2307,7 +2309,7 @@ public readonly matchExpressions: IResolvable | StatefulSetV1SpecTemplateSpecAff
 
 match_expressions block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#match_expressions StatefulSetV1#match_expressions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#match_expressions | StatefulSetV1#match_expressions}
 
 ---
 
@@ -2321,7 +2323,7 @@ public readonly matchFields: IResolvable | StatefulSetV1SpecTemplateSpecAffinity
 
 match_fields block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#match_fields StatefulSetV1#match_fields}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#match_fields | StatefulSetV1#match_fields}
 
 ---
 
@@ -2355,7 +2357,7 @@ public readonly key: string;
 
 The label key that the selector applies to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#key StatefulSetV1#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#key | StatefulSetV1#key}
 
 ---
 
@@ -2371,7 +2373,7 @@ Operator represents a key's relationship to a set of values.
 
 Valid operators are In, NotIn, Exists, DoesNotExist. Gt, and Lt.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#operator StatefulSetV1#operator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#operator | StatefulSetV1#operator}
 
 ---
 
@@ -2387,7 +2389,7 @@ Values is an array of string values.
 
 If the operator is In or NotIn, the values array must be non-empty. If the operator is Exists or DoesNotExist, the values array must be empty. If the operator is Gt or Lt, the values array must have a single element, which will be interpreted as an integer. This array is replaced during a strategic merge patch.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#values StatefulSetV1#values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#values | StatefulSetV1#values}
 
 ---
 
@@ -2421,7 +2423,7 @@ public readonly key: string;
 
 The label key that the selector applies to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#key StatefulSetV1#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#key | StatefulSetV1#key}
 
 ---
 
@@ -2435,7 +2437,7 @@ public readonly operator: string;
 
 A key's relationship to a set of values. Valid operators ard `In`, `NotIn`, `Exists`, `DoesNotExist`, `Gt`, and `Lt`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#operator StatefulSetV1#operator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#operator | StatefulSetV1#operator}
 
 ---
 
@@ -2451,7 +2453,7 @@ An array of string values.
 
 If the operator is `In` or `NotIn`, the values array must be non-empty. If the operator is `Exists` or `DoesNotExist`, the values array must be empty. This array is replaced during a strategic merge patch.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#values StatefulSetV1#values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#values | StatefulSetV1#values}
 
 ---
 
@@ -2483,7 +2485,7 @@ public readonly nodeSelectorTerm: IResolvable | StatefulSetV1SpecTemplateSpecAff
 
 node_selector_term block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#node_selector_term StatefulSetV1#node_selector_term}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#node_selector_term | StatefulSetV1#node_selector_term}
 
 ---
 
@@ -2516,7 +2518,7 @@ public readonly matchExpressions: IResolvable | StatefulSetV1SpecTemplateSpecAff
 
 match_expressions block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#match_expressions StatefulSetV1#match_expressions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#match_expressions | StatefulSetV1#match_expressions}
 
 ---
 
@@ -2530,7 +2532,7 @@ public readonly matchFields: IResolvable | StatefulSetV1SpecTemplateSpecAffinity
 
 match_fields block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#match_fields StatefulSetV1#match_fields}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#match_fields | StatefulSetV1#match_fields}
 
 ---
 
@@ -2564,7 +2566,7 @@ public readonly key: string;
 
 The label key that the selector applies to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#key StatefulSetV1#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#key | StatefulSetV1#key}
 
 ---
 
@@ -2580,7 +2582,7 @@ Operator represents a key's relationship to a set of values.
 
 Valid operators are In, NotIn, Exists, DoesNotExist. Gt, and Lt.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#operator StatefulSetV1#operator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#operator | StatefulSetV1#operator}
 
 ---
 
@@ -2596,7 +2598,7 @@ Values is an array of string values.
 
 If the operator is In or NotIn, the values array must be non-empty. If the operator is Exists or DoesNotExist, the values array must be empty. If the operator is Gt or Lt, the values array must have a single element, which will be interpreted as an integer. This array is replaced during a strategic merge patch.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#values StatefulSetV1#values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#values | StatefulSetV1#values}
 
 ---
 
@@ -2630,7 +2632,7 @@ public readonly key: string;
 
 The label key that the selector applies to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#key StatefulSetV1#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#key | StatefulSetV1#key}
 
 ---
 
@@ -2644,7 +2646,7 @@ public readonly operator: string;
 
 A key's relationship to a set of values. Valid operators ard `In`, `NotIn`, `Exists`, `DoesNotExist`, `Gt`, and `Lt`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#operator StatefulSetV1#operator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#operator | StatefulSetV1#operator}
 
 ---
 
@@ -2660,7 +2662,7 @@ An array of string values.
 
 If the operator is `In` or `NotIn`, the values array must be non-empty. If the operator is `Exists` or `DoesNotExist`, the values array must be empty. This array is replaced during a strategic merge patch.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#values StatefulSetV1#values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#values | StatefulSetV1#values}
 
 ---
 
@@ -2693,7 +2695,7 @@ public readonly preferredDuringSchedulingIgnoredDuringExecution: IResolvable | S
 
 preferred_during_scheduling_ignored_during_execution block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#preferred_during_scheduling_ignored_during_execution StatefulSetV1#preferred_during_scheduling_ignored_during_execution}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#preferred_during_scheduling_ignored_during_execution | StatefulSetV1#preferred_during_scheduling_ignored_during_execution}
 
 ---
 
@@ -2707,7 +2709,7 @@ public readonly requiredDuringSchedulingIgnoredDuringExecution: IResolvable | St
 
 required_during_scheduling_ignored_during_execution block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#required_during_scheduling_ignored_during_execution StatefulSetV1#required_during_scheduling_ignored_during_execution}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#required_during_scheduling_ignored_during_execution | StatefulSetV1#required_during_scheduling_ignored_during_execution}
 
 ---
 
@@ -2740,7 +2742,7 @@ public readonly podAffinityTerm: StatefulSetV1SpecTemplateSpecAffinityPodAffinit
 
 pod_affinity_term block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#pod_affinity_term StatefulSetV1#pod_affinity_term}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#pod_affinity_term | StatefulSetV1#pod_affinity_term}
 
 ---
 
@@ -2754,7 +2756,7 @@ public readonly weight: number;
 
 weight associated with matching the corresponding podAffinityTerm, in the range 1-100.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#weight StatefulSetV1#weight}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#weight | StatefulSetV1#weight}
 
 ---
 
@@ -2789,7 +2791,7 @@ public readonly topologyKey: string;
 
 empty topology key is interpreted by the scheduler as 'all topologies'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#topology_key StatefulSetV1#topology_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#topology_key | StatefulSetV1#topology_key}
 
 ---
 
@@ -2803,7 +2805,7 @@ public readonly labelSelector: IResolvable | StatefulSetV1SpecTemplateSpecAffini
 
 label_selector block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#label_selector StatefulSetV1#label_selector}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#label_selector | StatefulSetV1#label_selector}
 
 ---
 
@@ -2817,7 +2819,7 @@ public readonly namespaces: string[];
 
 namespaces specifies which namespaces the labelSelector applies to (matches against); null or empty list means 'this pod's namespace'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#namespaces StatefulSetV1#namespaces}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#namespaces | StatefulSetV1#namespaces}
 
 ---
 
@@ -2831,7 +2833,7 @@ public readonly namespaceSelector: IResolvable | StatefulSetV1SpecTemplateSpecAf
 
 namespace_selector block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#namespace_selector StatefulSetV1#namespace_selector}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#namespace_selector | StatefulSetV1#namespace_selector}
 
 ---
 
@@ -2864,7 +2866,7 @@ public readonly matchExpressions: IResolvable | StatefulSetV1SpecTemplateSpecAff
 
 match_expressions block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#match_expressions StatefulSetV1#match_expressions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#match_expressions | StatefulSetV1#match_expressions}
 
 ---
 
@@ -2880,7 +2882,7 @@ A map of {key,value} pairs.
 
 A single {key,value} in the matchLabels map is equivalent to an element of `match_expressions`, whose key field is "key", the operator is "In", and the values array contains only "value". The requirements are ANDed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#match_labels StatefulSetV1#match_labels}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#match_labels | StatefulSetV1#match_labels}
 
 ---
 
@@ -2914,7 +2916,7 @@ public readonly key: string;
 
 The label key that the selector applies to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#key StatefulSetV1#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#key | StatefulSetV1#key}
 
 ---
 
@@ -2928,7 +2930,7 @@ public readonly operator: string;
 
 A key's relationship to a set of values. Valid operators ard `In`, `NotIn`, `Exists` and `DoesNotExist`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#operator StatefulSetV1#operator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#operator | StatefulSetV1#operator}
 
 ---
 
@@ -2944,7 +2946,7 @@ An array of string values.
 
 If the operator is `In` or `NotIn`, the values array must be non-empty. If the operator is `Exists` or `DoesNotExist`, the values array must be empty. This array is replaced during a strategic merge patch.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#values StatefulSetV1#values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#values | StatefulSetV1#values}
 
 ---
 
@@ -2977,7 +2979,7 @@ public readonly matchExpressions: IResolvable | StatefulSetV1SpecTemplateSpecAff
 
 match_expressions block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#match_expressions StatefulSetV1#match_expressions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#match_expressions | StatefulSetV1#match_expressions}
 
 ---
 
@@ -2993,7 +2995,7 @@ A map of {key,value} pairs.
 
 A single {key,value} in the matchLabels map is equivalent to an element of `match_expressions`, whose key field is "key", the operator is "In", and the values array contains only "value". The requirements are ANDed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#match_labels StatefulSetV1#match_labels}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#match_labels | StatefulSetV1#match_labels}
 
 ---
 
@@ -3027,7 +3029,7 @@ public readonly key: string;
 
 The label key that the selector applies to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#key StatefulSetV1#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#key | StatefulSetV1#key}
 
 ---
 
@@ -3041,7 +3043,7 @@ public readonly operator: string;
 
 A key's relationship to a set of values. Valid operators ard `In`, `NotIn`, `Exists` and `DoesNotExist`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#operator StatefulSetV1#operator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#operator | StatefulSetV1#operator}
 
 ---
 
@@ -3057,7 +3059,7 @@ An array of string values.
 
 If the operator is `In` or `NotIn`, the values array must be non-empty. If the operator is `Exists` or `DoesNotExist`, the values array must be empty. This array is replaced during a strategic merge patch.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#values StatefulSetV1#values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#values | StatefulSetV1#values}
 
 ---
 
@@ -3092,7 +3094,7 @@ public readonly topologyKey: string;
 
 empty topology key is interpreted by the scheduler as 'all topologies'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#topology_key StatefulSetV1#topology_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#topology_key | StatefulSetV1#topology_key}
 
 ---
 
@@ -3106,7 +3108,7 @@ public readonly labelSelector: IResolvable | StatefulSetV1SpecTemplateSpecAffini
 
 label_selector block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#label_selector StatefulSetV1#label_selector}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#label_selector | StatefulSetV1#label_selector}
 
 ---
 
@@ -3120,7 +3122,7 @@ public readonly namespaces: string[];
 
 namespaces specifies which namespaces the labelSelector applies to (matches against); null or empty list means 'this pod's namespace'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#namespaces StatefulSetV1#namespaces}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#namespaces | StatefulSetV1#namespaces}
 
 ---
 
@@ -3134,7 +3136,7 @@ public readonly namespaceSelector: IResolvable | StatefulSetV1SpecTemplateSpecAf
 
 namespace_selector block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#namespace_selector StatefulSetV1#namespace_selector}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#namespace_selector | StatefulSetV1#namespace_selector}
 
 ---
 
@@ -3167,7 +3169,7 @@ public readonly matchExpressions: IResolvable | StatefulSetV1SpecTemplateSpecAff
 
 match_expressions block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#match_expressions StatefulSetV1#match_expressions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#match_expressions | StatefulSetV1#match_expressions}
 
 ---
 
@@ -3183,7 +3185,7 @@ A map of {key,value} pairs.
 
 A single {key,value} in the matchLabels map is equivalent to an element of `match_expressions`, whose key field is "key", the operator is "In", and the values array contains only "value". The requirements are ANDed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#match_labels StatefulSetV1#match_labels}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#match_labels | StatefulSetV1#match_labels}
 
 ---
 
@@ -3217,7 +3219,7 @@ public readonly key: string;
 
 The label key that the selector applies to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#key StatefulSetV1#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#key | StatefulSetV1#key}
 
 ---
 
@@ -3231,7 +3233,7 @@ public readonly operator: string;
 
 A key's relationship to a set of values. Valid operators ard `In`, `NotIn`, `Exists` and `DoesNotExist`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#operator StatefulSetV1#operator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#operator | StatefulSetV1#operator}
 
 ---
 
@@ -3247,7 +3249,7 @@ An array of string values.
 
 If the operator is `In` or `NotIn`, the values array must be non-empty. If the operator is `Exists` or `DoesNotExist`, the values array must be empty. This array is replaced during a strategic merge patch.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#values StatefulSetV1#values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#values | StatefulSetV1#values}
 
 ---
 
@@ -3280,7 +3282,7 @@ public readonly matchExpressions: IResolvable | StatefulSetV1SpecTemplateSpecAff
 
 match_expressions block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#match_expressions StatefulSetV1#match_expressions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#match_expressions | StatefulSetV1#match_expressions}
 
 ---
 
@@ -3296,7 +3298,7 @@ A map of {key,value} pairs.
 
 A single {key,value} in the matchLabels map is equivalent to an element of `match_expressions`, whose key field is "key", the operator is "In", and the values array contains only "value". The requirements are ANDed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#match_labels StatefulSetV1#match_labels}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#match_labels | StatefulSetV1#match_labels}
 
 ---
 
@@ -3330,7 +3332,7 @@ public readonly key: string;
 
 The label key that the selector applies to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#key StatefulSetV1#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#key | StatefulSetV1#key}
 
 ---
 
@@ -3344,7 +3346,7 @@ public readonly operator: string;
 
 A key's relationship to a set of values. Valid operators ard `In`, `NotIn`, `Exists` and `DoesNotExist`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#operator StatefulSetV1#operator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#operator | StatefulSetV1#operator}
 
 ---
 
@@ -3360,7 +3362,7 @@ An array of string values.
 
 If the operator is `In` or `NotIn`, the values array must be non-empty. If the operator is `Exists` or `DoesNotExist`, the values array must be empty. This array is replaced during a strategic merge patch.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#values StatefulSetV1#values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#values | StatefulSetV1#values}
 
 ---
 
@@ -3393,7 +3395,7 @@ public readonly preferredDuringSchedulingIgnoredDuringExecution: IResolvable | S
 
 preferred_during_scheduling_ignored_during_execution block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#preferred_during_scheduling_ignored_during_execution StatefulSetV1#preferred_during_scheduling_ignored_during_execution}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#preferred_during_scheduling_ignored_during_execution | StatefulSetV1#preferred_during_scheduling_ignored_during_execution}
 
 ---
 
@@ -3407,7 +3409,7 @@ public readonly requiredDuringSchedulingIgnoredDuringExecution: IResolvable | St
 
 required_during_scheduling_ignored_during_execution block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#required_during_scheduling_ignored_during_execution StatefulSetV1#required_during_scheduling_ignored_during_execution}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#required_during_scheduling_ignored_during_execution | StatefulSetV1#required_during_scheduling_ignored_during_execution}
 
 ---
 
@@ -3440,7 +3442,7 @@ public readonly podAffinityTerm: StatefulSetV1SpecTemplateSpecAffinityPodAntiAff
 
 pod_affinity_term block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#pod_affinity_term StatefulSetV1#pod_affinity_term}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#pod_affinity_term | StatefulSetV1#pod_affinity_term}
 
 ---
 
@@ -3454,7 +3456,7 @@ public readonly weight: number;
 
 weight associated with matching the corresponding podAffinityTerm, in the range 1-100.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#weight StatefulSetV1#weight}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#weight | StatefulSetV1#weight}
 
 ---
 
@@ -3489,7 +3491,7 @@ public readonly topologyKey: string;
 
 empty topology key is interpreted by the scheduler as 'all topologies'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#topology_key StatefulSetV1#topology_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#topology_key | StatefulSetV1#topology_key}
 
 ---
 
@@ -3503,7 +3505,7 @@ public readonly labelSelector: IResolvable | StatefulSetV1SpecTemplateSpecAffini
 
 label_selector block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#label_selector StatefulSetV1#label_selector}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#label_selector | StatefulSetV1#label_selector}
 
 ---
 
@@ -3517,7 +3519,7 @@ public readonly namespaces: string[];
 
 namespaces specifies which namespaces the labelSelector applies to (matches against); null or empty list means 'this pod's namespace'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#namespaces StatefulSetV1#namespaces}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#namespaces | StatefulSetV1#namespaces}
 
 ---
 
@@ -3531,7 +3533,7 @@ public readonly namespaceSelector: IResolvable | StatefulSetV1SpecTemplateSpecAf
 
 namespace_selector block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#namespace_selector StatefulSetV1#namespace_selector}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#namespace_selector | StatefulSetV1#namespace_selector}
 
 ---
 
@@ -3564,7 +3566,7 @@ public readonly matchExpressions: IResolvable | StatefulSetV1SpecTemplateSpecAff
 
 match_expressions block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#match_expressions StatefulSetV1#match_expressions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#match_expressions | StatefulSetV1#match_expressions}
 
 ---
 
@@ -3580,7 +3582,7 @@ A map of {key,value} pairs.
 
 A single {key,value} in the matchLabels map is equivalent to an element of `match_expressions`, whose key field is "key", the operator is "In", and the values array contains only "value". The requirements are ANDed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#match_labels StatefulSetV1#match_labels}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#match_labels | StatefulSetV1#match_labels}
 
 ---
 
@@ -3614,7 +3616,7 @@ public readonly key: string;
 
 The label key that the selector applies to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#key StatefulSetV1#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#key | StatefulSetV1#key}
 
 ---
 
@@ -3628,7 +3630,7 @@ public readonly operator: string;
 
 A key's relationship to a set of values. Valid operators ard `In`, `NotIn`, `Exists` and `DoesNotExist`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#operator StatefulSetV1#operator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#operator | StatefulSetV1#operator}
 
 ---
 
@@ -3644,7 +3646,7 @@ An array of string values.
 
 If the operator is `In` or `NotIn`, the values array must be non-empty. If the operator is `Exists` or `DoesNotExist`, the values array must be empty. This array is replaced during a strategic merge patch.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#values StatefulSetV1#values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#values | StatefulSetV1#values}
 
 ---
 
@@ -3677,7 +3679,7 @@ public readonly matchExpressions: IResolvable | StatefulSetV1SpecTemplateSpecAff
 
 match_expressions block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#match_expressions StatefulSetV1#match_expressions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#match_expressions | StatefulSetV1#match_expressions}
 
 ---
 
@@ -3693,7 +3695,7 @@ A map of {key,value} pairs.
 
 A single {key,value} in the matchLabels map is equivalent to an element of `match_expressions`, whose key field is "key", the operator is "In", and the values array contains only "value". The requirements are ANDed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#match_labels StatefulSetV1#match_labels}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#match_labels | StatefulSetV1#match_labels}
 
 ---
 
@@ -3727,7 +3729,7 @@ public readonly key: string;
 
 The label key that the selector applies to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#key StatefulSetV1#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#key | StatefulSetV1#key}
 
 ---
 
@@ -3741,7 +3743,7 @@ public readonly operator: string;
 
 A key's relationship to a set of values. Valid operators ard `In`, `NotIn`, `Exists` and `DoesNotExist`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#operator StatefulSetV1#operator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#operator | StatefulSetV1#operator}
 
 ---
 
@@ -3757,7 +3759,7 @@ An array of string values.
 
 If the operator is `In` or `NotIn`, the values array must be non-empty. If the operator is `Exists` or `DoesNotExist`, the values array must be empty. This array is replaced during a strategic merge patch.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#values StatefulSetV1#values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#values | StatefulSetV1#values}
 
 ---
 
@@ -3792,7 +3794,7 @@ public readonly topologyKey: string;
 
 empty topology key is interpreted by the scheduler as 'all topologies'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#topology_key StatefulSetV1#topology_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#topology_key | StatefulSetV1#topology_key}
 
 ---
 
@@ -3806,7 +3808,7 @@ public readonly labelSelector: IResolvable | StatefulSetV1SpecTemplateSpecAffini
 
 label_selector block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#label_selector StatefulSetV1#label_selector}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#label_selector | StatefulSetV1#label_selector}
 
 ---
 
@@ -3820,7 +3822,7 @@ public readonly namespaces: string[];
 
 namespaces specifies which namespaces the labelSelector applies to (matches against); null or empty list means 'this pod's namespace'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#namespaces StatefulSetV1#namespaces}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#namespaces | StatefulSetV1#namespaces}
 
 ---
 
@@ -3834,7 +3836,7 @@ public readonly namespaceSelector: IResolvable | StatefulSetV1SpecTemplateSpecAf
 
 namespace_selector block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#namespace_selector StatefulSetV1#namespace_selector}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#namespace_selector | StatefulSetV1#namespace_selector}
 
 ---
 
@@ -3867,7 +3869,7 @@ public readonly matchExpressions: IResolvable | StatefulSetV1SpecTemplateSpecAff
 
 match_expressions block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#match_expressions StatefulSetV1#match_expressions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#match_expressions | StatefulSetV1#match_expressions}
 
 ---
 
@@ -3883,7 +3885,7 @@ A map of {key,value} pairs.
 
 A single {key,value} in the matchLabels map is equivalent to an element of `match_expressions`, whose key field is "key", the operator is "In", and the values array contains only "value". The requirements are ANDed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#match_labels StatefulSetV1#match_labels}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#match_labels | StatefulSetV1#match_labels}
 
 ---
 
@@ -3917,7 +3919,7 @@ public readonly key: string;
 
 The label key that the selector applies to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#key StatefulSetV1#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#key | StatefulSetV1#key}
 
 ---
 
@@ -3931,7 +3933,7 @@ public readonly operator: string;
 
 A key's relationship to a set of values. Valid operators ard `In`, `NotIn`, `Exists` and `DoesNotExist`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#operator StatefulSetV1#operator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#operator | StatefulSetV1#operator}
 
 ---
 
@@ -3947,7 +3949,7 @@ An array of string values.
 
 If the operator is `In` or `NotIn`, the values array must be non-empty. If the operator is `Exists` or `DoesNotExist`, the values array must be empty. This array is replaced during a strategic merge patch.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#values StatefulSetV1#values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#values | StatefulSetV1#values}
 
 ---
 
@@ -3980,7 +3982,7 @@ public readonly matchExpressions: IResolvable | StatefulSetV1SpecTemplateSpecAff
 
 match_expressions block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#match_expressions StatefulSetV1#match_expressions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#match_expressions | StatefulSetV1#match_expressions}
 
 ---
 
@@ -3996,7 +3998,7 @@ A map of {key,value} pairs.
 
 A single {key,value} in the matchLabels map is equivalent to an element of `match_expressions`, whose key field is "key", the operator is "In", and the values array contains only "value". The requirements are ANDed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#match_labels StatefulSetV1#match_labels}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#match_labels | StatefulSetV1#match_labels}
 
 ---
 
@@ -4030,7 +4032,7 @@ public readonly key: string;
 
 The label key that the selector applies to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#key StatefulSetV1#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#key | StatefulSetV1#key}
 
 ---
 
@@ -4044,7 +4046,7 @@ public readonly operator: string;
 
 A key's relationship to a set of values. Valid operators ard `In`, `NotIn`, `Exists` and `DoesNotExist`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#operator StatefulSetV1#operator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#operator | StatefulSetV1#operator}
 
 ---
 
@@ -4060,7 +4062,7 @@ An array of string values.
 
 If the operator is `In` or `NotIn`, the values array must be non-empty. If the operator is `Exists` or `DoesNotExist`, the values array must be empty. This array is replaced during a strategic merge patch.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#values StatefulSetV1#values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#values | StatefulSetV1#values}
 
 ---
 
@@ -4116,7 +4118,7 @@ Name of the container specified as a DNS_LABEL.
 
 Each container in a pod must have a unique name (DNS_LABEL). Cannot be updated.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#name StatefulSetV1#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#name | StatefulSetV1#name}
 
 ---
 
@@ -4132,7 +4134,7 @@ Arguments to the entrypoint.
 
 The docker image's CMD is used if this is not provided. Variable references $(VAR_NAME) are expanded using the container's environment. If a variable cannot be resolved, the reference in the input string will be unchanged. The $(VAR_NAME) syntax can be escaped with a double $$, ie: $$(VAR_NAME). Escaped references will never be expanded, regardless of whether the variable exists or not. Cannot be updated. More info: https://kubernetes.io/docs/tasks/inject-data-application/define-command-argument-container/#running-a-command-in-a-shell
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#args StatefulSetV1#args}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#args | StatefulSetV1#args}
 
 ---
 
@@ -4148,7 +4150,7 @@ Entrypoint array.
 
 Not executed within a shell. The docker image's ENTRYPOINT is used if this is not provided. Variable references $(VAR_NAME) are expanded using the container's environment. If a variable cannot be resolved, the reference in the input string will be unchanged. The $(VAR_NAME) syntax can be escaped with a double $$, ie: $$(VAR_NAME). Escaped references will never be expanded, regardless of whether the variable exists or not. Cannot be updated. More info: https://kubernetes.io/docs/tasks/inject-data-application/define-command-argument-container/#running-a-command-in-a-shell
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#command StatefulSetV1#command}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#command | StatefulSetV1#command}
 
 ---
 
@@ -4162,7 +4164,7 @@ public readonly env: IResolvable | StatefulSetV1SpecTemplateSpecContainerEnv[];
 
 env block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#env StatefulSetV1#env}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#env | StatefulSetV1#env}
 
 ---
 
@@ -4176,7 +4178,7 @@ public readonly envFrom: IResolvable | StatefulSetV1SpecTemplateSpecContainerEnv
 
 env_from block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#env_from StatefulSetV1#env_from}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#env_from | StatefulSetV1#env_from}
 
 ---
 
@@ -4190,7 +4192,7 @@ public readonly image: string;
 
 Docker image name. More info: https://kubernetes.io/docs/concepts/containers/images/.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#image StatefulSetV1#image}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#image | StatefulSetV1#image}
 
 ---
 
@@ -4206,7 +4208,7 @@ Image pull policy.
 
 One of Always, Never, IfNotPresent. Defaults to Always if :latest tag is specified, or IfNotPresent otherwise. Cannot be updated. More info: https://kubernetes.io/docs/concepts/containers/images/#updating-images
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#image_pull_policy StatefulSetV1#image_pull_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#image_pull_policy | StatefulSetV1#image_pull_policy}
 
 ---
 
@@ -4220,7 +4222,7 @@ public readonly lifecycle: StatefulSetV1SpecTemplateSpecContainerLifecycle;
 
 lifecycle block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#lifecycle StatefulSetV1#lifecycle}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#lifecycle | StatefulSetV1#lifecycle}
 
 ---
 
@@ -4234,7 +4236,7 @@ public readonly livenessProbe: StatefulSetV1SpecTemplateSpecContainerLivenessPro
 
 liveness_probe block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#liveness_probe StatefulSetV1#liveness_probe}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#liveness_probe | StatefulSetV1#liveness_probe}
 
 ---
 
@@ -4248,7 +4250,7 @@ public readonly port: IResolvable | StatefulSetV1SpecTemplateSpecContainerPort[]
 
 port block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#port StatefulSetV1#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#port | StatefulSetV1#port}
 
 ---
 
@@ -4262,7 +4264,7 @@ public readonly readinessProbe: StatefulSetV1SpecTemplateSpecContainerReadinessP
 
 readiness_probe block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#readiness_probe StatefulSetV1#readiness_probe}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#readiness_probe | StatefulSetV1#readiness_probe}
 
 ---
 
@@ -4276,7 +4278,7 @@ public readonly resources: StatefulSetV1SpecTemplateSpecContainerResources;
 
 resources block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#resources StatefulSetV1#resources}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#resources | StatefulSetV1#resources}
 
 ---
 
@@ -4290,7 +4292,7 @@ public readonly restartPolicy: string;
 
 Restart policy for designating init container as a sidecar. Can only be `Always`. More info: https://kubernetes.io/docs/concepts/workloads/pods/sidecar-containers/#pod-sidecar-containers.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#restart_policy StatefulSetV1#restart_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#restart_policy | StatefulSetV1#restart_policy}
 
 ---
 
@@ -4304,7 +4306,7 @@ public readonly securityContext: StatefulSetV1SpecTemplateSpecContainerSecurityC
 
 security_context block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#security_context StatefulSetV1#security_context}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#security_context | StatefulSetV1#security_context}
 
 ---
 
@@ -4318,7 +4320,7 @@ public readonly startupProbe: StatefulSetV1SpecTemplateSpecContainerStartupProbe
 
 startup_probe block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#startup_probe StatefulSetV1#startup_probe}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#startup_probe | StatefulSetV1#startup_probe}
 
 ---
 
@@ -4334,7 +4336,7 @@ Whether this container should allocate a buffer for stdin in the container runti
 
 If this is not set, reads from stdin in the container will always result in EOF. 
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#stdin StatefulSetV1#stdin}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#stdin | StatefulSetV1#stdin}
 
 ---
 
@@ -4350,7 +4352,7 @@ Whether the container runtime should close the stdin channel after it has been o
 
 When stdin is true the stdin stream will remain open across multiple attach sessions. If stdinOnce is set to true, stdin is opened on container start, is empty until the first client attaches to stdin, and then remains open and accepts data until the client disconnects, at which time stdin is closed and remains closed until the container is restarted. If this flag is false, a container processes that reads from stdin will never receive an EOF.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#stdin_once StatefulSetV1#stdin_once}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#stdin_once | StatefulSetV1#stdin_once}
 
 ---
 
@@ -4366,7 +4368,7 @@ Optional: Path at which the file to which the container's termination message wi
 
 Message written is intended to be brief final status, such as an assertion failure message. Defaults to /dev/termination-log. Cannot be updated.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#termination_message_path StatefulSetV1#termination_message_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#termination_message_path | StatefulSetV1#termination_message_path}
 
 ---
 
@@ -4382,7 +4384,7 @@ Optional: Indicate how the termination message should be populated.
 
 File will use the contents of terminationMessagePath to populate the container status message on both success and failure. FallbackToLogsOnError will use the last chunk of container log output if the termination message file is empty and the container exited with an error. The log output is limited to 2048 bytes or 80 lines, whichever is smaller. Defaults to File. Cannot be updated.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#termination_message_policy StatefulSetV1#termination_message_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#termination_message_policy | StatefulSetV1#termination_message_policy}
 
 ---
 
@@ -4396,7 +4398,7 @@ public readonly tty: boolean | IResolvable;
 
 Whether this container should allocate a TTY for itself.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#tty StatefulSetV1#tty}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#tty | StatefulSetV1#tty}
 
 ---
 
@@ -4410,7 +4412,7 @@ public readonly volumeDevice: IResolvable | StatefulSetV1SpecTemplateSpecContain
 
 volume_device block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#volume_device StatefulSetV1#volume_device}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#volume_device | StatefulSetV1#volume_device}
 
 ---
 
@@ -4424,7 +4426,7 @@ public readonly volumeMount: IResolvable | StatefulSetV1SpecTemplateSpecContaine
 
 volume_mount block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#volume_mount StatefulSetV1#volume_mount}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#volume_mount | StatefulSetV1#volume_mount}
 
 ---
 
@@ -4440,7 +4442,7 @@ Container's working directory.
 
 If not specified, the container runtime's default will be used, which might be configured in the container image. Cannot be updated.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#working_dir StatefulSetV1#working_dir}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#working_dir | StatefulSetV1#working_dir}
 
 ---
 
@@ -4474,7 +4476,7 @@ public readonly name: string;
 
 Name of the environment variable. Must be a C_IDENTIFIER.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#name StatefulSetV1#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#name | StatefulSetV1#name}
 
 ---
 
@@ -4490,7 +4492,7 @@ Variable references $(VAR_NAME) are expanded using the previous defined environm
 
 If a variable cannot be resolved, the reference in the input string will be unchanged. The $(VAR_NAME) syntax can be escaped with a double $$, ie: $$(VAR_NAME). Escaped references will never be expanded, regardless of whether the variable exists or not. Defaults to "".
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#value StatefulSetV1#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#value | StatefulSetV1#value}
 
 ---
 
@@ -4504,7 +4506,7 @@ public readonly valueFrom: StatefulSetV1SpecTemplateSpecContainerEnvValueFrom;
 
 value_from block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#value_from StatefulSetV1#value_from}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#value_from | StatefulSetV1#value_from}
 
 ---
 
@@ -4538,7 +4540,7 @@ public readonly configMapRef: StatefulSetV1SpecTemplateSpecContainerEnvFromConfi
 
 config_map_ref block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#config_map_ref StatefulSetV1#config_map_ref}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#config_map_ref | StatefulSetV1#config_map_ref}
 
 ---
 
@@ -4552,7 +4554,7 @@ public readonly prefix: string;
 
 An optional identifer to prepend to each key in the ConfigMap. Must be a C_IDENTIFIER.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#prefix StatefulSetV1#prefix}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#prefix | StatefulSetV1#prefix}
 
 ---
 
@@ -4566,7 +4568,7 @@ public readonly secretRef: StatefulSetV1SpecTemplateSpecContainerEnvFromSecretRe
 
 secret_ref block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#secret_ref StatefulSetV1#secret_ref}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#secret_ref | StatefulSetV1#secret_ref}
 
 ---
 
@@ -4599,7 +4601,7 @@ public readonly name: string;
 
 Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#name StatefulSetV1#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#name | StatefulSetV1#name}
 
 ---
 
@@ -4613,7 +4615,7 @@ public readonly optional: boolean | IResolvable;
 
 Specify whether the ConfigMap must be defined.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#optional StatefulSetV1#optional}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#optional | StatefulSetV1#optional}
 
 ---
 
@@ -4646,7 +4648,7 @@ public readonly name: string;
 
 Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#name StatefulSetV1#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#name | StatefulSetV1#name}
 
 ---
 
@@ -4660,7 +4662,7 @@ public readonly optional: boolean | IResolvable;
 
 Specify whether the Secret must be defined.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#optional StatefulSetV1#optional}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#optional | StatefulSetV1#optional}
 
 ---
 
@@ -4695,7 +4697,7 @@ public readonly configMapKeyRef: StatefulSetV1SpecTemplateSpecContainerEnvValueF
 
 config_map_key_ref block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#config_map_key_ref StatefulSetV1#config_map_key_ref}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#config_map_key_ref | StatefulSetV1#config_map_key_ref}
 
 ---
 
@@ -4709,7 +4711,7 @@ public readonly fieldRef: StatefulSetV1SpecTemplateSpecContainerEnvValueFromFiel
 
 field_ref block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#field_ref StatefulSetV1#field_ref}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#field_ref | StatefulSetV1#field_ref}
 
 ---
 
@@ -4723,7 +4725,7 @@ public readonly resourceFieldRef: StatefulSetV1SpecTemplateSpecContainerEnvValue
 
 resource_field_ref block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#resource_field_ref StatefulSetV1#resource_field_ref}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#resource_field_ref | StatefulSetV1#resource_field_ref}
 
 ---
 
@@ -4737,7 +4739,7 @@ public readonly secretKeyRef: StatefulSetV1SpecTemplateSpecContainerEnvValueFrom
 
 secret_key_ref block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#secret_key_ref StatefulSetV1#secret_key_ref}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#secret_key_ref | StatefulSetV1#secret_key_ref}
 
 ---
 
@@ -4771,7 +4773,7 @@ public readonly key: string;
 
 The key to select.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#key StatefulSetV1#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#key | StatefulSetV1#key}
 
 ---
 
@@ -4785,7 +4787,7 @@ public readonly name: string;
 
 Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#name StatefulSetV1#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#name | StatefulSetV1#name}
 
 ---
 
@@ -4799,7 +4801,7 @@ public readonly optional: boolean | IResolvable;
 
 Specify whether the ConfigMap or its key must be defined.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#optional StatefulSetV1#optional}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#optional | StatefulSetV1#optional}
 
 ---
 
@@ -4832,7 +4834,7 @@ public readonly apiVersion: string;
 
 Version of the schema the FieldPath is written in terms of, defaults to "v1".
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#api_version StatefulSetV1#api_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#api_version | StatefulSetV1#api_version}
 
 ---
 
@@ -4846,7 +4848,7 @@ public readonly fieldPath: string;
 
 Path of the field to select in the specified API version.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#field_path StatefulSetV1#field_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#field_path | StatefulSetV1#field_path}
 
 ---
 
@@ -4865,8 +4867,8 @@ const statefulSetV1SpecTemplateSpecContainerEnvValueFromResourceFieldRef: statef
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
 | <code><a href="#@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerEnvValueFromResourceFieldRef.property.resource">resource</a></code> | <code>string</code> | Resource to select. |
-| <code><a href="#@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerEnvValueFromResourceFieldRef.property.containerName">containerName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#container_name StatefulSetV1#container_name}. |
-| <code><a href="#@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerEnvValueFromResourceFieldRef.property.divisor">divisor</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#divisor StatefulSetV1#divisor}. |
+| <code><a href="#@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerEnvValueFromResourceFieldRef.property.containerName">containerName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#container_name \| StatefulSetV1#container_name}. |
+| <code><a href="#@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerEnvValueFromResourceFieldRef.property.divisor">divisor</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#divisor \| StatefulSetV1#divisor}. |
 
 ---
 
@@ -4880,7 +4882,7 @@ public readonly resource: string;
 
 Resource to select.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#resource StatefulSetV1#resource}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#resource | StatefulSetV1#resource}
 
 ---
 
@@ -4892,7 +4894,7 @@ public readonly containerName: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#container_name StatefulSetV1#container_name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#container_name | StatefulSetV1#container_name}.
 
 ---
 
@@ -4904,7 +4906,7 @@ public readonly divisor: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#divisor StatefulSetV1#divisor}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#divisor | StatefulSetV1#divisor}.
 
 ---
 
@@ -4938,7 +4940,7 @@ public readonly key: string;
 
 The key of the secret to select from. Must be a valid secret key.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#key StatefulSetV1#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#key | StatefulSetV1#key}
 
 ---
 
@@ -4952,7 +4954,7 @@ public readonly name: string;
 
 Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#name StatefulSetV1#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#name | StatefulSetV1#name}
 
 ---
 
@@ -4966,7 +4968,7 @@ public readonly optional: boolean | IResolvable;
 
 Specify whether the Secret or its key must be defined.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#optional StatefulSetV1#optional}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#optional | StatefulSetV1#optional}
 
 ---
 
@@ -4999,7 +5001,7 @@ public readonly postStart: IResolvable | StatefulSetV1SpecTemplateSpecContainerL
 
 post_start block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#post_start StatefulSetV1#post_start}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#post_start | StatefulSetV1#post_start}
 
 ---
 
@@ -5013,7 +5015,7 @@ public readonly preStop: IResolvable | StatefulSetV1SpecTemplateSpecContainerLif
 
 pre_stop block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#pre_stop StatefulSetV1#pre_stop}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#pre_stop | StatefulSetV1#pre_stop}
 
 ---
 
@@ -5047,7 +5049,7 @@ public readonly exec: StatefulSetV1SpecTemplateSpecContainerLifecyclePostStartEx
 
 exec block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#exec StatefulSetV1#exec}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#exec | StatefulSetV1#exec}
 
 ---
 
@@ -5061,7 +5063,7 @@ public readonly httpGet: StatefulSetV1SpecTemplateSpecContainerLifecyclePostStar
 
 http_get block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#http_get StatefulSetV1#http_get}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#http_get | StatefulSetV1#http_get}
 
 ---
 
@@ -5075,7 +5077,7 @@ public readonly tcpSocket: IResolvable | StatefulSetV1SpecTemplateSpecContainerL
 
 tcp_socket block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#tcp_socket StatefulSetV1#tcp_socket}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#tcp_socket | StatefulSetV1#tcp_socket}
 
 ---
 
@@ -5109,7 +5111,7 @@ Command is the command line to execute inside the container, the working directo
 
 The command is simply exec'd, it is not run inside a shell, so traditional shell instructions. To use a shell, you need to explicitly call out to that shell. Exit status of 0 is treated as live/healthy and non-zero is unhealthy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#command StatefulSetV1#command}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#command | StatefulSetV1#command}
 
 ---
 
@@ -5145,7 +5147,7 @@ public readonly host: string;
 
 Host name to connect to, defaults to the pod IP. You probably want to set "Host" in httpHeaders instead.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#host StatefulSetV1#host}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#host | StatefulSetV1#host}
 
 ---
 
@@ -5159,7 +5161,7 @@ public readonly httpHeader: IResolvable | StatefulSetV1SpecTemplateSpecContainer
 
 http_header block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#http_header StatefulSetV1#http_header}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#http_header | StatefulSetV1#http_header}
 
 ---
 
@@ -5173,7 +5175,7 @@ public readonly path: string;
 
 Path to access on the HTTP server.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#path StatefulSetV1#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#path | StatefulSetV1#path}
 
 ---
 
@@ -5189,7 +5191,7 @@ Name or number of the port to access on the container.
 
 Number must be in the range 1 to 65535. Name must be an IANA_SVC_NAME.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#port StatefulSetV1#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#port | StatefulSetV1#port}
 
 ---
 
@@ -5203,7 +5205,7 @@ public readonly scheme: string;
 
 Scheme to use for connecting to the host.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#scheme StatefulSetV1#scheme}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#scheme | StatefulSetV1#scheme}
 
 ---
 
@@ -5236,7 +5238,7 @@ public readonly name: string;
 
 The header field name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#name StatefulSetV1#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#name | StatefulSetV1#name}
 
 ---
 
@@ -5250,7 +5252,7 @@ public readonly value: string;
 
 The header field value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#value StatefulSetV1#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#value | StatefulSetV1#value}
 
 ---
 
@@ -5284,7 +5286,7 @@ Number or name of the port to access on the container.
 
 Number must be in the range 1 to 65535. Name must be an IANA_SVC_NAME.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#port StatefulSetV1#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#port | StatefulSetV1#port}
 
 ---
 
@@ -5318,7 +5320,7 @@ public readonly exec: StatefulSetV1SpecTemplateSpecContainerLifecyclePreStopExec
 
 exec block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#exec StatefulSetV1#exec}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#exec | StatefulSetV1#exec}
 
 ---
 
@@ -5332,7 +5334,7 @@ public readonly httpGet: StatefulSetV1SpecTemplateSpecContainerLifecyclePreStopH
 
 http_get block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#http_get StatefulSetV1#http_get}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#http_get | StatefulSetV1#http_get}
 
 ---
 
@@ -5346,7 +5348,7 @@ public readonly tcpSocket: IResolvable | StatefulSetV1SpecTemplateSpecContainerL
 
 tcp_socket block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#tcp_socket StatefulSetV1#tcp_socket}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#tcp_socket | StatefulSetV1#tcp_socket}
 
 ---
 
@@ -5380,7 +5382,7 @@ Command is the command line to execute inside the container, the working directo
 
 The command is simply exec'd, it is not run inside a shell, so traditional shell instructions. To use a shell, you need to explicitly call out to that shell. Exit status of 0 is treated as live/healthy and non-zero is unhealthy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#command StatefulSetV1#command}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#command | StatefulSetV1#command}
 
 ---
 
@@ -5416,7 +5418,7 @@ public readonly host: string;
 
 Host name to connect to, defaults to the pod IP. You probably want to set "Host" in httpHeaders instead.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#host StatefulSetV1#host}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#host | StatefulSetV1#host}
 
 ---
 
@@ -5430,7 +5432,7 @@ public readonly httpHeader: IResolvable | StatefulSetV1SpecTemplateSpecContainer
 
 http_header block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#http_header StatefulSetV1#http_header}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#http_header | StatefulSetV1#http_header}
 
 ---
 
@@ -5444,7 +5446,7 @@ public readonly path: string;
 
 Path to access on the HTTP server.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#path StatefulSetV1#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#path | StatefulSetV1#path}
 
 ---
 
@@ -5460,7 +5462,7 @@ Name or number of the port to access on the container.
 
 Number must be in the range 1 to 65535. Name must be an IANA_SVC_NAME.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#port StatefulSetV1#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#port | StatefulSetV1#port}
 
 ---
 
@@ -5474,7 +5476,7 @@ public readonly scheme: string;
 
 Scheme to use for connecting to the host.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#scheme StatefulSetV1#scheme}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#scheme | StatefulSetV1#scheme}
 
 ---
 
@@ -5507,7 +5509,7 @@ public readonly name: string;
 
 The header field name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#name StatefulSetV1#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#name | StatefulSetV1#name}
 
 ---
 
@@ -5521,7 +5523,7 @@ public readonly value: string;
 
 The header field value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#value StatefulSetV1#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#value | StatefulSetV1#value}
 
 ---
 
@@ -5555,7 +5557,7 @@ Number or name of the port to access on the container.
 
 Number must be in the range 1 to 65535. Name must be an IANA_SVC_NAME.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#port StatefulSetV1#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#port | StatefulSetV1#port}
 
 ---
 
@@ -5595,7 +5597,7 @@ public readonly exec: StatefulSetV1SpecTemplateSpecContainerLivenessProbeExec;
 
 exec block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#exec StatefulSetV1#exec}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#exec | StatefulSetV1#exec}
 
 ---
 
@@ -5609,7 +5611,7 @@ public readonly failureThreshold: number;
 
 Minimum consecutive failures for the probe to be considered failed after having succeeded.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#failure_threshold StatefulSetV1#failure_threshold}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#failure_threshold | StatefulSetV1#failure_threshold}
 
 ---
 
@@ -5623,7 +5625,7 @@ public readonly grpc: IResolvable | StatefulSetV1SpecTemplateSpecContainerLivene
 
 grpc block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#grpc StatefulSetV1#grpc}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#grpc | StatefulSetV1#grpc}
 
 ---
 
@@ -5637,7 +5639,7 @@ public readonly httpGet: StatefulSetV1SpecTemplateSpecContainerLivenessProbeHttp
 
 http_get block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#http_get StatefulSetV1#http_get}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#http_get | StatefulSetV1#http_get}
 
 ---
 
@@ -5651,7 +5653,7 @@ public readonly initialDelaySeconds: number;
 
 Number of seconds after the container has started before liveness probes are initiated. More info: https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/#container-probes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#initial_delay_seconds StatefulSetV1#initial_delay_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#initial_delay_seconds | StatefulSetV1#initial_delay_seconds}
 
 ---
 
@@ -5665,7 +5667,7 @@ public readonly periodSeconds: number;
 
 How often (in seconds) to perform the probe.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#period_seconds StatefulSetV1#period_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#period_seconds | StatefulSetV1#period_seconds}
 
 ---
 
@@ -5679,7 +5681,7 @@ public readonly successThreshold: number;
 
 Minimum consecutive successes for the probe to be considered successful after having failed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#success_threshold StatefulSetV1#success_threshold}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#success_threshold | StatefulSetV1#success_threshold}
 
 ---
 
@@ -5693,7 +5695,7 @@ public readonly tcpSocket: IResolvable | StatefulSetV1SpecTemplateSpecContainerL
 
 tcp_socket block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#tcp_socket StatefulSetV1#tcp_socket}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#tcp_socket | StatefulSetV1#tcp_socket}
 
 ---
 
@@ -5707,7 +5709,7 @@ public readonly timeoutSeconds: number;
 
 Number of seconds after which the probe times out. More info: https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/#container-probes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#timeout_seconds StatefulSetV1#timeout_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#timeout_seconds | StatefulSetV1#timeout_seconds}
 
 ---
 
@@ -5741,7 +5743,7 @@ Command is the command line to execute inside the container, the working directo
 
 The command is simply exec'd, it is not run inside a shell, so traditional shell instructions. To use a shell, you need to explicitly call out to that shell. Exit status of 0 is treated as live/healthy and non-zero is unhealthy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#command StatefulSetV1#command}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#command | StatefulSetV1#command}
 
 ---
 
@@ -5774,7 +5776,7 @@ public readonly port: number;
 
 Number of the port to access on the container. Number must be in the range 1 to 65535.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#port StatefulSetV1#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#port | StatefulSetV1#port}
 
 ---
 
@@ -5788,7 +5790,7 @@ public readonly service: string;
 
 Name of the service to place in the gRPC HealthCheckRequest (see https://github.com/grpc/grpc/blob/master/doc/health-checking.md). If this is not specified, the default behavior is defined by gRPC.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#service StatefulSetV1#service}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#service | StatefulSetV1#service}
 
 ---
 
@@ -5824,7 +5826,7 @@ public readonly host: string;
 
 Host name to connect to, defaults to the pod IP. You probably want to set "Host" in httpHeaders instead.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#host StatefulSetV1#host}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#host | StatefulSetV1#host}
 
 ---
 
@@ -5838,7 +5840,7 @@ public readonly httpHeader: IResolvable | StatefulSetV1SpecTemplateSpecContainer
 
 http_header block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#http_header StatefulSetV1#http_header}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#http_header | StatefulSetV1#http_header}
 
 ---
 
@@ -5852,7 +5854,7 @@ public readonly path: string;
 
 Path to access on the HTTP server.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#path StatefulSetV1#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#path | StatefulSetV1#path}
 
 ---
 
@@ -5868,7 +5870,7 @@ Name or number of the port to access on the container.
 
 Number must be in the range 1 to 65535. Name must be an IANA_SVC_NAME.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#port StatefulSetV1#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#port | StatefulSetV1#port}
 
 ---
 
@@ -5882,7 +5884,7 @@ public readonly scheme: string;
 
 Scheme to use for connecting to the host.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#scheme StatefulSetV1#scheme}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#scheme | StatefulSetV1#scheme}
 
 ---
 
@@ -5915,7 +5917,7 @@ public readonly name: string;
 
 The header field name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#name StatefulSetV1#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#name | StatefulSetV1#name}
 
 ---
 
@@ -5929,7 +5931,7 @@ public readonly value: string;
 
 The header field value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#value StatefulSetV1#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#value | StatefulSetV1#value}
 
 ---
 
@@ -5963,7 +5965,7 @@ Number or name of the port to access on the container.
 
 Number must be in the range 1 to 65535. Name must be an IANA_SVC_NAME.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#port StatefulSetV1#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#port | StatefulSetV1#port}
 
 ---
 
@@ -6001,7 +6003,7 @@ Number of port to expose on the pod's IP address.
 
 This must be a valid port number, 0 < x < 65536.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#container_port StatefulSetV1#container_port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#container_port | StatefulSetV1#container_port}
 
 ---
 
@@ -6015,7 +6017,7 @@ public readonly hostIp: string;
 
 What host IP to bind the external port to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#host_ip StatefulSetV1#host_ip}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#host_ip | StatefulSetV1#host_ip}
 
 ---
 
@@ -6031,7 +6033,7 @@ Number of port to expose on the host.
 
 If specified, this must be a valid port number, 0 < x < 65536. If HostNetwork is specified, this must match ContainerPort. Most containers do not need this.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#host_port StatefulSetV1#host_port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#host_port | StatefulSetV1#host_port}
 
 ---
 
@@ -6047,7 +6049,7 @@ If specified, this must be an IANA_SVC_NAME and unique within the pod.
 
 Each named port in a pod must have a unique name. Name for the port that can be referred to by services
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#name StatefulSetV1#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#name | StatefulSetV1#name}
 
 ---
 
@@ -6061,7 +6063,7 @@ public readonly protocol: string;
 
 Protocol for port. Must be UDP or TCP. Defaults to "TCP".
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#protocol StatefulSetV1#protocol}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#protocol | StatefulSetV1#protocol}
 
 ---
 
@@ -6101,7 +6103,7 @@ public readonly exec: StatefulSetV1SpecTemplateSpecContainerReadinessProbeExec;
 
 exec block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#exec StatefulSetV1#exec}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#exec | StatefulSetV1#exec}
 
 ---
 
@@ -6115,7 +6117,7 @@ public readonly failureThreshold: number;
 
 Minimum consecutive failures for the probe to be considered failed after having succeeded.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#failure_threshold StatefulSetV1#failure_threshold}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#failure_threshold | StatefulSetV1#failure_threshold}
 
 ---
 
@@ -6129,7 +6131,7 @@ public readonly grpc: IResolvable | StatefulSetV1SpecTemplateSpecContainerReadin
 
 grpc block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#grpc StatefulSetV1#grpc}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#grpc | StatefulSetV1#grpc}
 
 ---
 
@@ -6143,7 +6145,7 @@ public readonly httpGet: StatefulSetV1SpecTemplateSpecContainerReadinessProbeHtt
 
 http_get block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#http_get StatefulSetV1#http_get}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#http_get | StatefulSetV1#http_get}
 
 ---
 
@@ -6157,7 +6159,7 @@ public readonly initialDelaySeconds: number;
 
 Number of seconds after the container has started before liveness probes are initiated. More info: https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/#container-probes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#initial_delay_seconds StatefulSetV1#initial_delay_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#initial_delay_seconds | StatefulSetV1#initial_delay_seconds}
 
 ---
 
@@ -6171,7 +6173,7 @@ public readonly periodSeconds: number;
 
 How often (in seconds) to perform the probe.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#period_seconds StatefulSetV1#period_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#period_seconds | StatefulSetV1#period_seconds}
 
 ---
 
@@ -6185,7 +6187,7 @@ public readonly successThreshold: number;
 
 Minimum consecutive successes for the probe to be considered successful after having failed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#success_threshold StatefulSetV1#success_threshold}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#success_threshold | StatefulSetV1#success_threshold}
 
 ---
 
@@ -6199,7 +6201,7 @@ public readonly tcpSocket: IResolvable | StatefulSetV1SpecTemplateSpecContainerR
 
 tcp_socket block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#tcp_socket StatefulSetV1#tcp_socket}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#tcp_socket | StatefulSetV1#tcp_socket}
 
 ---
 
@@ -6213,7 +6215,7 @@ public readonly timeoutSeconds: number;
 
 Number of seconds after which the probe times out. More info: https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/#container-probes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#timeout_seconds StatefulSetV1#timeout_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#timeout_seconds | StatefulSetV1#timeout_seconds}
 
 ---
 
@@ -6247,7 +6249,7 @@ Command is the command line to execute inside the container, the working directo
 
 The command is simply exec'd, it is not run inside a shell, so traditional shell instructions. To use a shell, you need to explicitly call out to that shell. Exit status of 0 is treated as live/healthy and non-zero is unhealthy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#command StatefulSetV1#command}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#command | StatefulSetV1#command}
 
 ---
 
@@ -6280,7 +6282,7 @@ public readonly port: number;
 
 Number of the port to access on the container. Number must be in the range 1 to 65535.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#port StatefulSetV1#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#port | StatefulSetV1#port}
 
 ---
 
@@ -6294,7 +6296,7 @@ public readonly service: string;
 
 Name of the service to place in the gRPC HealthCheckRequest (see https://github.com/grpc/grpc/blob/master/doc/health-checking.md). If this is not specified, the default behavior is defined by gRPC.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#service StatefulSetV1#service}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#service | StatefulSetV1#service}
 
 ---
 
@@ -6330,7 +6332,7 @@ public readonly host: string;
 
 Host name to connect to, defaults to the pod IP. You probably want to set "Host" in httpHeaders instead.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#host StatefulSetV1#host}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#host | StatefulSetV1#host}
 
 ---
 
@@ -6344,7 +6346,7 @@ public readonly httpHeader: IResolvable | StatefulSetV1SpecTemplateSpecContainer
 
 http_header block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#http_header StatefulSetV1#http_header}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#http_header | StatefulSetV1#http_header}
 
 ---
 
@@ -6358,7 +6360,7 @@ public readonly path: string;
 
 Path to access on the HTTP server.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#path StatefulSetV1#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#path | StatefulSetV1#path}
 
 ---
 
@@ -6374,7 +6376,7 @@ Name or number of the port to access on the container.
 
 Number must be in the range 1 to 65535. Name must be an IANA_SVC_NAME.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#port StatefulSetV1#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#port | StatefulSetV1#port}
 
 ---
 
@@ -6388,7 +6390,7 @@ public readonly scheme: string;
 
 Scheme to use for connecting to the host.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#scheme StatefulSetV1#scheme}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#scheme | StatefulSetV1#scheme}
 
 ---
 
@@ -6421,7 +6423,7 @@ public readonly name: string;
 
 The header field name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#name StatefulSetV1#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#name | StatefulSetV1#name}
 
 ---
 
@@ -6435,7 +6437,7 @@ public readonly value: string;
 
 The header field value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#value StatefulSetV1#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#value | StatefulSetV1#value}
 
 ---
 
@@ -6469,7 +6471,7 @@ Number or name of the port to access on the container.
 
 Number must be in the range 1 to 65535. Name must be an IANA_SVC_NAME.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#port StatefulSetV1#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#port | StatefulSetV1#port}
 
 ---
 
@@ -6502,7 +6504,7 @@ public readonly limits: {[ key: string ]: string};
 
 Describes the maximum amount of compute resources allowed. More info: https://kubernetes.io/docs/concepts/configuration/manage-resources-containers/.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#limits StatefulSetV1#limits}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#limits | StatefulSetV1#limits}
 
 ---
 
@@ -6518,7 +6520,7 @@ Requests describes the minimum amount of compute resources required.
 
 If Requests is omitted for a container, it defaults to Limits if that is explicitly specified, otherwise to an implementation-defined value. More info: https://kubernetes.io/docs/concepts/configuration/manage-compute-resources-container/
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#requests StatefulSetV1#requests}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#requests | StatefulSetV1#requests}
 
 ---
 
@@ -6560,7 +6562,7 @@ AllowPrivilegeEscalation controls whether a process can gain more privileges tha
 
 This bool directly controls if the no_new_privs flag will be set on the container process. AllowPrivilegeEscalation is true always when the container is: 1) run as Privileged 2) has CAP_SYS_ADMIN
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#allow_privilege_escalation StatefulSetV1#allow_privilege_escalation}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#allow_privilege_escalation | StatefulSetV1#allow_privilege_escalation}
 
 ---
 
@@ -6574,7 +6576,7 @@ public readonly capabilities: StatefulSetV1SpecTemplateSpecContainerSecurityCont
 
 capabilities block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#capabilities StatefulSetV1#capabilities}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#capabilities | StatefulSetV1#capabilities}
 
 ---
 
@@ -6590,7 +6592,7 @@ Run container in privileged mode.
 
 Processes in privileged containers are essentially equivalent to root on the host. Defaults to false.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#privileged StatefulSetV1#privileged}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#privileged | StatefulSetV1#privileged}
 
 ---
 
@@ -6604,7 +6606,7 @@ public readonly readOnlyRootFilesystem: boolean | IResolvable;
 
 Whether this container has a read-only root filesystem. Default is false.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#read_only_root_filesystem StatefulSetV1#read_only_root_filesystem}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#read_only_root_filesystem | StatefulSetV1#read_only_root_filesystem}
 
 ---
 
@@ -6620,7 +6622,7 @@ The GID to run the entrypoint of the container process.
 
 Uses runtime default if unset. May also be set in PodSecurityContext. If set in both SecurityContext and PodSecurityContext, the value specified in SecurityContext takes precedence.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#run_as_group StatefulSetV1#run_as_group}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#run_as_group | StatefulSetV1#run_as_group}
 
 ---
 
@@ -6636,7 +6638,7 @@ Indicates that the container must run as a non-root user.
 
 If true, the Kubelet will validate the image at runtime to ensure that it does not run as UID 0 (root) and fail to start the container if it does. If unset or false, no such validation will be performed. May also be set in PodSecurityContext. If set in both SecurityContext and PodSecurityContext, the value specified in SecurityContext takes precedence.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#run_as_non_root StatefulSetV1#run_as_non_root}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#run_as_non_root | StatefulSetV1#run_as_non_root}
 
 ---
 
@@ -6652,7 +6654,7 @@ The UID to run the entrypoint of the container process.
 
 Defaults to user specified in image metadata if unspecified. May also be set in PodSecurityContext. If set in both SecurityContext and PodSecurityContext, the value specified in SecurityContext takes precedence.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#run_as_user StatefulSetV1#run_as_user}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#run_as_user | StatefulSetV1#run_as_user}
 
 ---
 
@@ -6666,7 +6668,7 @@ public readonly seccompProfile: StatefulSetV1SpecTemplateSpecContainerSecurityCo
 
 seccomp_profile block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#seccomp_profile StatefulSetV1#seccomp_profile}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#seccomp_profile | StatefulSetV1#seccomp_profile}
 
 ---
 
@@ -6680,7 +6682,7 @@ public readonly seLinuxOptions: StatefulSetV1SpecTemplateSpecContainerSecurityCo
 
 se_linux_options block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#se_linux_options StatefulSetV1#se_linux_options}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#se_linux_options | StatefulSetV1#se_linux_options}
 
 ---
 
@@ -6713,7 +6715,7 @@ public readonly add: string[];
 
 Added capabilities.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#add StatefulSetV1#add}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#add | StatefulSetV1#add}
 
 ---
 
@@ -6727,7 +6729,7 @@ public readonly drop: string[];
 
 Removed capabilities.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#drop StatefulSetV1#drop}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#drop | StatefulSetV1#drop}
 
 ---
 
@@ -6762,7 +6764,7 @@ Localhost Profile indicates a profile defined in a file on the node should be us
 
 The profile must be preconfigured on the node to work.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#localhost_profile StatefulSetV1#localhost_profile}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#localhost_profile | StatefulSetV1#localhost_profile}
 
 ---
 
@@ -6776,7 +6778,7 @@ public readonly type: string;
 
 Type indicates which kind of seccomp profile will be applied. Valid options are: Localhost, RuntimeDefault, Unconfined.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#type StatefulSetV1#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#type | StatefulSetV1#type}
 
 ---
 
@@ -6811,7 +6813,7 @@ public readonly level: string;
 
 Level is SELinux level label that applies to the container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#level StatefulSetV1#level}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#level | StatefulSetV1#level}
 
 ---
 
@@ -6825,7 +6827,7 @@ public readonly role: string;
 
 Role is a SELinux role label that applies to the container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#role StatefulSetV1#role}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#role | StatefulSetV1#role}
 
 ---
 
@@ -6839,7 +6841,7 @@ public readonly type: string;
 
 Type is a SELinux type label that applies to the container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#type StatefulSetV1#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#type | StatefulSetV1#type}
 
 ---
 
@@ -6853,7 +6855,7 @@ public readonly user: string;
 
 User is a SELinux user label that applies to the container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#user StatefulSetV1#user}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#user | StatefulSetV1#user}
 
 ---
 
@@ -6893,7 +6895,7 @@ public readonly exec: StatefulSetV1SpecTemplateSpecContainerStartupProbeExec;
 
 exec block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#exec StatefulSetV1#exec}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#exec | StatefulSetV1#exec}
 
 ---
 
@@ -6907,7 +6909,7 @@ public readonly failureThreshold: number;
 
 Minimum consecutive failures for the probe to be considered failed after having succeeded.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#failure_threshold StatefulSetV1#failure_threshold}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#failure_threshold | StatefulSetV1#failure_threshold}
 
 ---
 
@@ -6921,7 +6923,7 @@ public readonly grpc: IResolvable | StatefulSetV1SpecTemplateSpecContainerStartu
 
 grpc block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#grpc StatefulSetV1#grpc}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#grpc | StatefulSetV1#grpc}
 
 ---
 
@@ -6935,7 +6937,7 @@ public readonly httpGet: StatefulSetV1SpecTemplateSpecContainerStartupProbeHttpG
 
 http_get block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#http_get StatefulSetV1#http_get}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#http_get | StatefulSetV1#http_get}
 
 ---
 
@@ -6949,7 +6951,7 @@ public readonly initialDelaySeconds: number;
 
 Number of seconds after the container has started before liveness probes are initiated. More info: https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/#container-probes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#initial_delay_seconds StatefulSetV1#initial_delay_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#initial_delay_seconds | StatefulSetV1#initial_delay_seconds}
 
 ---
 
@@ -6963,7 +6965,7 @@ public readonly periodSeconds: number;
 
 How often (in seconds) to perform the probe.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#period_seconds StatefulSetV1#period_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#period_seconds | StatefulSetV1#period_seconds}
 
 ---
 
@@ -6977,7 +6979,7 @@ public readonly successThreshold: number;
 
 Minimum consecutive successes for the probe to be considered successful after having failed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#success_threshold StatefulSetV1#success_threshold}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#success_threshold | StatefulSetV1#success_threshold}
 
 ---
 
@@ -6991,7 +6993,7 @@ public readonly tcpSocket: IResolvable | StatefulSetV1SpecTemplateSpecContainerS
 
 tcp_socket block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#tcp_socket StatefulSetV1#tcp_socket}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#tcp_socket | StatefulSetV1#tcp_socket}
 
 ---
 
@@ -7005,7 +7007,7 @@ public readonly timeoutSeconds: number;
 
 Number of seconds after which the probe times out. More info: https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/#container-probes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#timeout_seconds StatefulSetV1#timeout_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#timeout_seconds | StatefulSetV1#timeout_seconds}
 
 ---
 
@@ -7039,7 +7041,7 @@ Command is the command line to execute inside the container, the working directo
 
 The command is simply exec'd, it is not run inside a shell, so traditional shell instructions. To use a shell, you need to explicitly call out to that shell. Exit status of 0 is treated as live/healthy and non-zero is unhealthy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#command StatefulSetV1#command}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#command | StatefulSetV1#command}
 
 ---
 
@@ -7072,7 +7074,7 @@ public readonly port: number;
 
 Number of the port to access on the container. Number must be in the range 1 to 65535.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#port StatefulSetV1#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#port | StatefulSetV1#port}
 
 ---
 
@@ -7086,7 +7088,7 @@ public readonly service: string;
 
 Name of the service to place in the gRPC HealthCheckRequest (see https://github.com/grpc/grpc/blob/master/doc/health-checking.md). If this is not specified, the default behavior is defined by gRPC.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#service StatefulSetV1#service}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#service | StatefulSetV1#service}
 
 ---
 
@@ -7122,7 +7124,7 @@ public readonly host: string;
 
 Host name to connect to, defaults to the pod IP. You probably want to set "Host" in httpHeaders instead.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#host StatefulSetV1#host}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#host | StatefulSetV1#host}
 
 ---
 
@@ -7136,7 +7138,7 @@ public readonly httpHeader: IResolvable | StatefulSetV1SpecTemplateSpecContainer
 
 http_header block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#http_header StatefulSetV1#http_header}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#http_header | StatefulSetV1#http_header}
 
 ---
 
@@ -7150,7 +7152,7 @@ public readonly path: string;
 
 Path to access on the HTTP server.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#path StatefulSetV1#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#path | StatefulSetV1#path}
 
 ---
 
@@ -7166,7 +7168,7 @@ Name or number of the port to access on the container.
 
 Number must be in the range 1 to 65535. Name must be an IANA_SVC_NAME.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#port StatefulSetV1#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#port | StatefulSetV1#port}
 
 ---
 
@@ -7180,7 +7182,7 @@ public readonly scheme: string;
 
 Scheme to use for connecting to the host.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#scheme StatefulSetV1#scheme}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#scheme | StatefulSetV1#scheme}
 
 ---
 
@@ -7213,7 +7215,7 @@ public readonly name: string;
 
 The header field name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#name StatefulSetV1#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#name | StatefulSetV1#name}
 
 ---
 
@@ -7227,7 +7229,7 @@ public readonly value: string;
 
 The header field value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#value StatefulSetV1#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#value | StatefulSetV1#value}
 
 ---
 
@@ -7261,7 +7263,7 @@ Number or name of the port to access on the container.
 
 Number must be in the range 1 to 65535. Name must be an IANA_SVC_NAME.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#port StatefulSetV1#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#port | StatefulSetV1#port}
 
 ---
 
@@ -7294,7 +7296,7 @@ public readonly devicePath: string;
 
 Path within the container at which the volume device should be attached. For example '/dev/xvda'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#device_path StatefulSetV1#device_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#device_path | StatefulSetV1#device_path}
 
 ---
 
@@ -7308,7 +7310,7 @@ public readonly name: string;
 
 This must match the Name of a PersistentVolumeClaim.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#name StatefulSetV1#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#name | StatefulSetV1#name}
 
 ---
 
@@ -7345,7 +7347,7 @@ public readonly mountPath: string;
 
 Path within the container at which the volume should be mounted. Must not contain ':'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#mount_path StatefulSetV1#mount_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#mount_path | StatefulSetV1#mount_path}
 
 ---
 
@@ -7359,7 +7361,7 @@ public readonly name: string;
 
 This must match the Name of a Volume.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#name StatefulSetV1#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#name | StatefulSetV1#name}
 
 ---
 
@@ -7375,7 +7377,7 @@ Mount propagation mode.
 
 mount_propagation determines how mounts are propagated from the host to container and the other way around. Valid values are None (default), HostToContainer and Bidirectional.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#mount_propagation StatefulSetV1#mount_propagation}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#mount_propagation | StatefulSetV1#mount_propagation}
 
 ---
 
@@ -7389,7 +7391,7 @@ public readonly readOnly: boolean | IResolvable;
 
 Mounted read-only if true, read-write otherwise (false or unspecified). Defaults to false.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#read_only StatefulSetV1#read_only}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#read_only | StatefulSetV1#read_only}
 
 ---
 
@@ -7403,7 +7405,7 @@ public readonly subPath: string;
 
 Path within the volume from which the container's volume should be mounted. Defaults to "" (volume's root).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#sub_path StatefulSetV1#sub_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#sub_path | StatefulSetV1#sub_path}
 
 ---
 
@@ -7417,7 +7419,7 @@ public readonly subPathExpr: string;
 
 Dynamic path within the volume from which the container's volume should be mounted. Defaults to "" (volume's root).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#sub_path_expr StatefulSetV1#sub_path_expr}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#sub_path_expr | StatefulSetV1#sub_path_expr}
 
 ---
 
@@ -7453,7 +7455,7 @@ A list of DNS name server IP addresses.
 
 This will be appended to the base nameservers generated from DNSPolicy. Duplicated nameservers will be removed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#nameservers StatefulSetV1#nameservers}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#nameservers | StatefulSetV1#nameservers}
 
 ---
 
@@ -7467,7 +7469,7 @@ public readonly option: IResolvable | StatefulSetV1SpecTemplateSpecDnsConfigOpti
 
 option block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#option StatefulSetV1#option}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#option | StatefulSetV1#option}
 
 ---
 
@@ -7483,7 +7485,7 @@ A list of DNS search domains for host-name lookup.
 
 This will be appended to the base search paths generated from DNSPolicy. Duplicated search paths will be removed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#searches StatefulSetV1#searches}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#searches | StatefulSetV1#searches}
 
 ---
 
@@ -7516,7 +7518,7 @@ public readonly name: string;
 
 Name of the option.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#name StatefulSetV1#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#name | StatefulSetV1#name}
 
 ---
 
@@ -7530,7 +7532,7 @@ public readonly value: string;
 
 Value of the option. Optional: Defaults to empty.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#value StatefulSetV1#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#value | StatefulSetV1#value}
 
 ---
 
@@ -7563,7 +7565,7 @@ public readonly hostnames: string[];
 
 Hostnames for the IP address.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#hostnames StatefulSetV1#hostnames}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#hostnames | StatefulSetV1#hostnames}
 
 ---
 
@@ -7577,7 +7579,7 @@ public readonly ip: string;
 
 IP address of the host file entry.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#ip StatefulSetV1#ip}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#ip | StatefulSetV1#ip}
 
 ---
 
@@ -7609,7 +7611,7 @@ public readonly name: string;
 
 Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#name StatefulSetV1#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#name | StatefulSetV1#name}
 
 ---
 
@@ -7665,7 +7667,7 @@ Name of the container specified as a DNS_LABEL.
 
 Each container in a pod must have a unique name (DNS_LABEL). Cannot be updated.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#name StatefulSetV1#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#name | StatefulSetV1#name}
 
 ---
 
@@ -7681,7 +7683,7 @@ Arguments to the entrypoint.
 
 The docker image's CMD is used if this is not provided. Variable references $(VAR_NAME) are expanded using the container's environment. If a variable cannot be resolved, the reference in the input string will be unchanged. The $(VAR_NAME) syntax can be escaped with a double $$, ie: $$(VAR_NAME). Escaped references will never be expanded, regardless of whether the variable exists or not. Cannot be updated. More info: https://kubernetes.io/docs/tasks/inject-data-application/define-command-argument-container/#running-a-command-in-a-shell
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#args StatefulSetV1#args}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#args | StatefulSetV1#args}
 
 ---
 
@@ -7697,7 +7699,7 @@ Entrypoint array.
 
 Not executed within a shell. The docker image's ENTRYPOINT is used if this is not provided. Variable references $(VAR_NAME) are expanded using the container's environment. If a variable cannot be resolved, the reference in the input string will be unchanged. The $(VAR_NAME) syntax can be escaped with a double $$, ie: $$(VAR_NAME). Escaped references will never be expanded, regardless of whether the variable exists or not. Cannot be updated. More info: https://kubernetes.io/docs/tasks/inject-data-application/define-command-argument-container/#running-a-command-in-a-shell
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#command StatefulSetV1#command}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#command | StatefulSetV1#command}
 
 ---
 
@@ -7711,7 +7713,7 @@ public readonly env: IResolvable | StatefulSetV1SpecTemplateSpecInitContainerEnv
 
 env block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#env StatefulSetV1#env}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#env | StatefulSetV1#env}
 
 ---
 
@@ -7725,7 +7727,7 @@ public readonly envFrom: IResolvable | StatefulSetV1SpecTemplateSpecInitContaine
 
 env_from block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#env_from StatefulSetV1#env_from}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#env_from | StatefulSetV1#env_from}
 
 ---
 
@@ -7739,7 +7741,7 @@ public readonly image: string;
 
 Docker image name. More info: https://kubernetes.io/docs/concepts/containers/images/.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#image StatefulSetV1#image}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#image | StatefulSetV1#image}
 
 ---
 
@@ -7755,7 +7757,7 @@ Image pull policy.
 
 One of Always, Never, IfNotPresent. Defaults to Always if :latest tag is specified, or IfNotPresent otherwise. Cannot be updated. More info: https://kubernetes.io/docs/concepts/containers/images/#updating-images
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#image_pull_policy StatefulSetV1#image_pull_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#image_pull_policy | StatefulSetV1#image_pull_policy}
 
 ---
 
@@ -7769,7 +7771,7 @@ public readonly lifecycle: StatefulSetV1SpecTemplateSpecInitContainerLifecycle;
 
 lifecycle block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#lifecycle StatefulSetV1#lifecycle}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#lifecycle | StatefulSetV1#lifecycle}
 
 ---
 
@@ -7783,7 +7785,7 @@ public readonly livenessProbe: StatefulSetV1SpecTemplateSpecInitContainerLivenes
 
 liveness_probe block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#liveness_probe StatefulSetV1#liveness_probe}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#liveness_probe | StatefulSetV1#liveness_probe}
 
 ---
 
@@ -7797,7 +7799,7 @@ public readonly port: IResolvable | StatefulSetV1SpecTemplateSpecInitContainerPo
 
 port block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#port StatefulSetV1#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#port | StatefulSetV1#port}
 
 ---
 
@@ -7811,7 +7813,7 @@ public readonly readinessProbe: StatefulSetV1SpecTemplateSpecInitContainerReadin
 
 readiness_probe block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#readiness_probe StatefulSetV1#readiness_probe}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#readiness_probe | StatefulSetV1#readiness_probe}
 
 ---
 
@@ -7825,7 +7827,7 @@ public readonly resources: StatefulSetV1SpecTemplateSpecInitContainerResources;
 
 resources block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#resources StatefulSetV1#resources}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#resources | StatefulSetV1#resources}
 
 ---
 
@@ -7839,7 +7841,7 @@ public readonly restartPolicy: string;
 
 Restart policy for designating init container as a sidecar. Can only be `Always`. More info: https://kubernetes.io/docs/concepts/workloads/pods/sidecar-containers/#pod-sidecar-containers.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#restart_policy StatefulSetV1#restart_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#restart_policy | StatefulSetV1#restart_policy}
 
 ---
 
@@ -7853,7 +7855,7 @@ public readonly securityContext: StatefulSetV1SpecTemplateSpecInitContainerSecur
 
 security_context block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#security_context StatefulSetV1#security_context}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#security_context | StatefulSetV1#security_context}
 
 ---
 
@@ -7867,7 +7869,7 @@ public readonly startupProbe: StatefulSetV1SpecTemplateSpecInitContainerStartupP
 
 startup_probe block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#startup_probe StatefulSetV1#startup_probe}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#startup_probe | StatefulSetV1#startup_probe}
 
 ---
 
@@ -7883,7 +7885,7 @@ Whether this container should allocate a buffer for stdin in the container runti
 
 If this is not set, reads from stdin in the container will always result in EOF. 
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#stdin StatefulSetV1#stdin}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#stdin | StatefulSetV1#stdin}
 
 ---
 
@@ -7899,7 +7901,7 @@ Whether the container runtime should close the stdin channel after it has been o
 
 When stdin is true the stdin stream will remain open across multiple attach sessions. If stdinOnce is set to true, stdin is opened on container start, is empty until the first client attaches to stdin, and then remains open and accepts data until the client disconnects, at which time stdin is closed and remains closed until the container is restarted. If this flag is false, a container processes that reads from stdin will never receive an EOF.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#stdin_once StatefulSetV1#stdin_once}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#stdin_once | StatefulSetV1#stdin_once}
 
 ---
 
@@ -7915,7 +7917,7 @@ Optional: Path at which the file to which the container's termination message wi
 
 Message written is intended to be brief final status, such as an assertion failure message. Defaults to /dev/termination-log. Cannot be updated.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#termination_message_path StatefulSetV1#termination_message_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#termination_message_path | StatefulSetV1#termination_message_path}
 
 ---
 
@@ -7931,7 +7933,7 @@ Optional: Indicate how the termination message should be populated.
 
 File will use the contents of terminationMessagePath to populate the container status message on both success and failure. FallbackToLogsOnError will use the last chunk of container log output if the termination message file is empty and the container exited with an error. The log output is limited to 2048 bytes or 80 lines, whichever is smaller. Defaults to File. Cannot be updated.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#termination_message_policy StatefulSetV1#termination_message_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#termination_message_policy | StatefulSetV1#termination_message_policy}
 
 ---
 
@@ -7945,7 +7947,7 @@ public readonly tty: boolean | IResolvable;
 
 Whether this container should allocate a TTY for itself.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#tty StatefulSetV1#tty}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#tty | StatefulSetV1#tty}
 
 ---
 
@@ -7959,7 +7961,7 @@ public readonly volumeDevice: IResolvable | StatefulSetV1SpecTemplateSpecInitCon
 
 volume_device block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#volume_device StatefulSetV1#volume_device}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#volume_device | StatefulSetV1#volume_device}
 
 ---
 
@@ -7973,7 +7975,7 @@ public readonly volumeMount: IResolvable | StatefulSetV1SpecTemplateSpecInitCont
 
 volume_mount block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#volume_mount StatefulSetV1#volume_mount}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#volume_mount | StatefulSetV1#volume_mount}
 
 ---
 
@@ -7989,7 +7991,7 @@ Container's working directory.
 
 If not specified, the container runtime's default will be used, which might be configured in the container image. Cannot be updated.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#working_dir StatefulSetV1#working_dir}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#working_dir | StatefulSetV1#working_dir}
 
 ---
 
@@ -8023,7 +8025,7 @@ public readonly name: string;
 
 Name of the environment variable. Must be a C_IDENTIFIER.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#name StatefulSetV1#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#name | StatefulSetV1#name}
 
 ---
 
@@ -8039,7 +8041,7 @@ Variable references $(VAR_NAME) are expanded using the previous defined environm
 
 If a variable cannot be resolved, the reference in the input string will be unchanged. The $(VAR_NAME) syntax can be escaped with a double $$, ie: $$(VAR_NAME). Escaped references will never be expanded, regardless of whether the variable exists or not. Defaults to "".
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#value StatefulSetV1#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#value | StatefulSetV1#value}
 
 ---
 
@@ -8053,7 +8055,7 @@ public readonly valueFrom: StatefulSetV1SpecTemplateSpecInitContainerEnvValueFro
 
 value_from block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#value_from StatefulSetV1#value_from}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#value_from | StatefulSetV1#value_from}
 
 ---
 
@@ -8087,7 +8089,7 @@ public readonly configMapRef: StatefulSetV1SpecTemplateSpecInitContainerEnvFromC
 
 config_map_ref block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#config_map_ref StatefulSetV1#config_map_ref}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#config_map_ref | StatefulSetV1#config_map_ref}
 
 ---
 
@@ -8101,7 +8103,7 @@ public readonly prefix: string;
 
 An optional identifer to prepend to each key in the ConfigMap. Must be a C_IDENTIFIER.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#prefix StatefulSetV1#prefix}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#prefix | StatefulSetV1#prefix}
 
 ---
 
@@ -8115,7 +8117,7 @@ public readonly secretRef: StatefulSetV1SpecTemplateSpecInitContainerEnvFromSecr
 
 secret_ref block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#secret_ref StatefulSetV1#secret_ref}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#secret_ref | StatefulSetV1#secret_ref}
 
 ---
 
@@ -8148,7 +8150,7 @@ public readonly name: string;
 
 Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#name StatefulSetV1#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#name | StatefulSetV1#name}
 
 ---
 
@@ -8162,7 +8164,7 @@ public readonly optional: boolean | IResolvable;
 
 Specify whether the ConfigMap must be defined.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#optional StatefulSetV1#optional}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#optional | StatefulSetV1#optional}
 
 ---
 
@@ -8195,7 +8197,7 @@ public readonly name: string;
 
 Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#name StatefulSetV1#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#name | StatefulSetV1#name}
 
 ---
 
@@ -8209,7 +8211,7 @@ public readonly optional: boolean | IResolvable;
 
 Specify whether the Secret must be defined.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#optional StatefulSetV1#optional}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#optional | StatefulSetV1#optional}
 
 ---
 
@@ -8244,7 +8246,7 @@ public readonly configMapKeyRef: StatefulSetV1SpecTemplateSpecInitContainerEnvVa
 
 config_map_key_ref block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#config_map_key_ref StatefulSetV1#config_map_key_ref}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#config_map_key_ref | StatefulSetV1#config_map_key_ref}
 
 ---
 
@@ -8258,7 +8260,7 @@ public readonly fieldRef: StatefulSetV1SpecTemplateSpecInitContainerEnvValueFrom
 
 field_ref block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#field_ref StatefulSetV1#field_ref}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#field_ref | StatefulSetV1#field_ref}
 
 ---
 
@@ -8272,7 +8274,7 @@ public readonly resourceFieldRef: StatefulSetV1SpecTemplateSpecInitContainerEnvV
 
 resource_field_ref block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#resource_field_ref StatefulSetV1#resource_field_ref}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#resource_field_ref | StatefulSetV1#resource_field_ref}
 
 ---
 
@@ -8286,7 +8288,7 @@ public readonly secretKeyRef: StatefulSetV1SpecTemplateSpecInitContainerEnvValue
 
 secret_key_ref block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#secret_key_ref StatefulSetV1#secret_key_ref}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#secret_key_ref | StatefulSetV1#secret_key_ref}
 
 ---
 
@@ -8320,7 +8322,7 @@ public readonly key: string;
 
 The key to select.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#key StatefulSetV1#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#key | StatefulSetV1#key}
 
 ---
 
@@ -8334,7 +8336,7 @@ public readonly name: string;
 
 Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#name StatefulSetV1#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#name | StatefulSetV1#name}
 
 ---
 
@@ -8348,7 +8350,7 @@ public readonly optional: boolean | IResolvable;
 
 Specify whether the ConfigMap or its key must be defined.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#optional StatefulSetV1#optional}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#optional | StatefulSetV1#optional}
 
 ---
 
@@ -8381,7 +8383,7 @@ public readonly apiVersion: string;
 
 Version of the schema the FieldPath is written in terms of, defaults to "v1".
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#api_version StatefulSetV1#api_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#api_version | StatefulSetV1#api_version}
 
 ---
 
@@ -8395,7 +8397,7 @@ public readonly fieldPath: string;
 
 Path of the field to select in the specified API version.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#field_path StatefulSetV1#field_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#field_path | StatefulSetV1#field_path}
 
 ---
 
@@ -8414,8 +8416,8 @@ const statefulSetV1SpecTemplateSpecInitContainerEnvValueFromResourceFieldRef: st
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
 | <code><a href="#@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerEnvValueFromResourceFieldRef.property.resource">resource</a></code> | <code>string</code> | Resource to select. |
-| <code><a href="#@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerEnvValueFromResourceFieldRef.property.containerName">containerName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#container_name StatefulSetV1#container_name}. |
-| <code><a href="#@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerEnvValueFromResourceFieldRef.property.divisor">divisor</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#divisor StatefulSetV1#divisor}. |
+| <code><a href="#@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerEnvValueFromResourceFieldRef.property.containerName">containerName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#container_name \| StatefulSetV1#container_name}. |
+| <code><a href="#@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerEnvValueFromResourceFieldRef.property.divisor">divisor</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#divisor \| StatefulSetV1#divisor}. |
 
 ---
 
@@ -8429,7 +8431,7 @@ public readonly resource: string;
 
 Resource to select.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#resource StatefulSetV1#resource}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#resource | StatefulSetV1#resource}
 
 ---
 
@@ -8441,7 +8443,7 @@ public readonly containerName: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#container_name StatefulSetV1#container_name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#container_name | StatefulSetV1#container_name}.
 
 ---
 
@@ -8453,7 +8455,7 @@ public readonly divisor: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#divisor StatefulSetV1#divisor}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#divisor | StatefulSetV1#divisor}.
 
 ---
 
@@ -8487,7 +8489,7 @@ public readonly key: string;
 
 The key of the secret to select from. Must be a valid secret key.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#key StatefulSetV1#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#key | StatefulSetV1#key}
 
 ---
 
@@ -8501,7 +8503,7 @@ public readonly name: string;
 
 Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#name StatefulSetV1#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#name | StatefulSetV1#name}
 
 ---
 
@@ -8515,7 +8517,7 @@ public readonly optional: boolean | IResolvable;
 
 Specify whether the Secret or its key must be defined.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#optional StatefulSetV1#optional}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#optional | StatefulSetV1#optional}
 
 ---
 
@@ -8548,7 +8550,7 @@ public readonly postStart: IResolvable | StatefulSetV1SpecTemplateSpecInitContai
 
 post_start block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#post_start StatefulSetV1#post_start}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#post_start | StatefulSetV1#post_start}
 
 ---
 
@@ -8562,7 +8564,7 @@ public readonly preStop: IResolvable | StatefulSetV1SpecTemplateSpecInitContaine
 
 pre_stop block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#pre_stop StatefulSetV1#pre_stop}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#pre_stop | StatefulSetV1#pre_stop}
 
 ---
 
@@ -8596,7 +8598,7 @@ public readonly exec: StatefulSetV1SpecTemplateSpecInitContainerLifecyclePostSta
 
 exec block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#exec StatefulSetV1#exec}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#exec | StatefulSetV1#exec}
 
 ---
 
@@ -8610,7 +8612,7 @@ public readonly httpGet: StatefulSetV1SpecTemplateSpecInitContainerLifecyclePost
 
 http_get block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#http_get StatefulSetV1#http_get}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#http_get | StatefulSetV1#http_get}
 
 ---
 
@@ -8624,7 +8626,7 @@ public readonly tcpSocket: IResolvable | StatefulSetV1SpecTemplateSpecInitContai
 
 tcp_socket block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#tcp_socket StatefulSetV1#tcp_socket}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#tcp_socket | StatefulSetV1#tcp_socket}
 
 ---
 
@@ -8658,7 +8660,7 @@ Command is the command line to execute inside the container, the working directo
 
 The command is simply exec'd, it is not run inside a shell, so traditional shell instructions. To use a shell, you need to explicitly call out to that shell. Exit status of 0 is treated as live/healthy and non-zero is unhealthy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#command StatefulSetV1#command}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#command | StatefulSetV1#command}
 
 ---
 
@@ -8694,7 +8696,7 @@ public readonly host: string;
 
 Host name to connect to, defaults to the pod IP. You probably want to set "Host" in httpHeaders instead.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#host StatefulSetV1#host}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#host | StatefulSetV1#host}
 
 ---
 
@@ -8708,7 +8710,7 @@ public readonly httpHeader: IResolvable | StatefulSetV1SpecTemplateSpecInitConta
 
 http_header block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#http_header StatefulSetV1#http_header}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#http_header | StatefulSetV1#http_header}
 
 ---
 
@@ -8722,7 +8724,7 @@ public readonly path: string;
 
 Path to access on the HTTP server.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#path StatefulSetV1#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#path | StatefulSetV1#path}
 
 ---
 
@@ -8738,7 +8740,7 @@ Name or number of the port to access on the container.
 
 Number must be in the range 1 to 65535. Name must be an IANA_SVC_NAME.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#port StatefulSetV1#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#port | StatefulSetV1#port}
 
 ---
 
@@ -8752,7 +8754,7 @@ public readonly scheme: string;
 
 Scheme to use for connecting to the host.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#scheme StatefulSetV1#scheme}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#scheme | StatefulSetV1#scheme}
 
 ---
 
@@ -8785,7 +8787,7 @@ public readonly name: string;
 
 The header field name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#name StatefulSetV1#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#name | StatefulSetV1#name}
 
 ---
 
@@ -8799,7 +8801,7 @@ public readonly value: string;
 
 The header field value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#value StatefulSetV1#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#value | StatefulSetV1#value}
 
 ---
 
@@ -8833,7 +8835,7 @@ Number or name of the port to access on the container.
 
 Number must be in the range 1 to 65535. Name must be an IANA_SVC_NAME.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#port StatefulSetV1#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#port | StatefulSetV1#port}
 
 ---
 
@@ -8867,7 +8869,7 @@ public readonly exec: StatefulSetV1SpecTemplateSpecInitContainerLifecyclePreStop
 
 exec block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#exec StatefulSetV1#exec}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#exec | StatefulSetV1#exec}
 
 ---
 
@@ -8881,7 +8883,7 @@ public readonly httpGet: StatefulSetV1SpecTemplateSpecInitContainerLifecyclePreS
 
 http_get block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#http_get StatefulSetV1#http_get}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#http_get | StatefulSetV1#http_get}
 
 ---
 
@@ -8895,7 +8897,7 @@ public readonly tcpSocket: IResolvable | StatefulSetV1SpecTemplateSpecInitContai
 
 tcp_socket block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#tcp_socket StatefulSetV1#tcp_socket}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#tcp_socket | StatefulSetV1#tcp_socket}
 
 ---
 
@@ -8929,7 +8931,7 @@ Command is the command line to execute inside the container, the working directo
 
 The command is simply exec'd, it is not run inside a shell, so traditional shell instructions. To use a shell, you need to explicitly call out to that shell. Exit status of 0 is treated as live/healthy and non-zero is unhealthy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#command StatefulSetV1#command}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#command | StatefulSetV1#command}
 
 ---
 
@@ -8965,7 +8967,7 @@ public readonly host: string;
 
 Host name to connect to, defaults to the pod IP. You probably want to set "Host" in httpHeaders instead.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#host StatefulSetV1#host}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#host | StatefulSetV1#host}
 
 ---
 
@@ -8979,7 +8981,7 @@ public readonly httpHeader: IResolvable | StatefulSetV1SpecTemplateSpecInitConta
 
 http_header block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#http_header StatefulSetV1#http_header}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#http_header | StatefulSetV1#http_header}
 
 ---
 
@@ -8993,7 +8995,7 @@ public readonly path: string;
 
 Path to access on the HTTP server.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#path StatefulSetV1#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#path | StatefulSetV1#path}
 
 ---
 
@@ -9009,7 +9011,7 @@ Name or number of the port to access on the container.
 
 Number must be in the range 1 to 65535. Name must be an IANA_SVC_NAME.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#port StatefulSetV1#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#port | StatefulSetV1#port}
 
 ---
 
@@ -9023,7 +9025,7 @@ public readonly scheme: string;
 
 Scheme to use for connecting to the host.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#scheme StatefulSetV1#scheme}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#scheme | StatefulSetV1#scheme}
 
 ---
 
@@ -9056,7 +9058,7 @@ public readonly name: string;
 
 The header field name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#name StatefulSetV1#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#name | StatefulSetV1#name}
 
 ---
 
@@ -9070,7 +9072,7 @@ public readonly value: string;
 
 The header field value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#value StatefulSetV1#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#value | StatefulSetV1#value}
 
 ---
 
@@ -9104,7 +9106,7 @@ Number or name of the port to access on the container.
 
 Number must be in the range 1 to 65535. Name must be an IANA_SVC_NAME.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#port StatefulSetV1#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#port | StatefulSetV1#port}
 
 ---
 
@@ -9144,7 +9146,7 @@ public readonly exec: StatefulSetV1SpecTemplateSpecInitContainerLivenessProbeExe
 
 exec block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#exec StatefulSetV1#exec}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#exec | StatefulSetV1#exec}
 
 ---
 
@@ -9158,7 +9160,7 @@ public readonly failureThreshold: number;
 
 Minimum consecutive failures for the probe to be considered failed after having succeeded.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#failure_threshold StatefulSetV1#failure_threshold}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#failure_threshold | StatefulSetV1#failure_threshold}
 
 ---
 
@@ -9172,7 +9174,7 @@ public readonly grpc: IResolvable | StatefulSetV1SpecTemplateSpecInitContainerLi
 
 grpc block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#grpc StatefulSetV1#grpc}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#grpc | StatefulSetV1#grpc}
 
 ---
 
@@ -9186,7 +9188,7 @@ public readonly httpGet: StatefulSetV1SpecTemplateSpecInitContainerLivenessProbe
 
 http_get block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#http_get StatefulSetV1#http_get}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#http_get | StatefulSetV1#http_get}
 
 ---
 
@@ -9200,7 +9202,7 @@ public readonly initialDelaySeconds: number;
 
 Number of seconds after the container has started before liveness probes are initiated. More info: https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/#container-probes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#initial_delay_seconds StatefulSetV1#initial_delay_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#initial_delay_seconds | StatefulSetV1#initial_delay_seconds}
 
 ---
 
@@ -9214,7 +9216,7 @@ public readonly periodSeconds: number;
 
 How often (in seconds) to perform the probe.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#period_seconds StatefulSetV1#period_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#period_seconds | StatefulSetV1#period_seconds}
 
 ---
 
@@ -9228,7 +9230,7 @@ public readonly successThreshold: number;
 
 Minimum consecutive successes for the probe to be considered successful after having failed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#success_threshold StatefulSetV1#success_threshold}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#success_threshold | StatefulSetV1#success_threshold}
 
 ---
 
@@ -9242,7 +9244,7 @@ public readonly tcpSocket: IResolvable | StatefulSetV1SpecTemplateSpecInitContai
 
 tcp_socket block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#tcp_socket StatefulSetV1#tcp_socket}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#tcp_socket | StatefulSetV1#tcp_socket}
 
 ---
 
@@ -9256,7 +9258,7 @@ public readonly timeoutSeconds: number;
 
 Number of seconds after which the probe times out. More info: https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/#container-probes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#timeout_seconds StatefulSetV1#timeout_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#timeout_seconds | StatefulSetV1#timeout_seconds}
 
 ---
 
@@ -9290,7 +9292,7 @@ Command is the command line to execute inside the container, the working directo
 
 The command is simply exec'd, it is not run inside a shell, so traditional shell instructions. To use a shell, you need to explicitly call out to that shell. Exit status of 0 is treated as live/healthy and non-zero is unhealthy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#command StatefulSetV1#command}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#command | StatefulSetV1#command}
 
 ---
 
@@ -9323,7 +9325,7 @@ public readonly port: number;
 
 Number of the port to access on the container. Number must be in the range 1 to 65535.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#port StatefulSetV1#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#port | StatefulSetV1#port}
 
 ---
 
@@ -9337,7 +9339,7 @@ public readonly service: string;
 
 Name of the service to place in the gRPC HealthCheckRequest (see https://github.com/grpc/grpc/blob/master/doc/health-checking.md). If this is not specified, the default behavior is defined by gRPC.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#service StatefulSetV1#service}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#service | StatefulSetV1#service}
 
 ---
 
@@ -9373,7 +9375,7 @@ public readonly host: string;
 
 Host name to connect to, defaults to the pod IP. You probably want to set "Host" in httpHeaders instead.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#host StatefulSetV1#host}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#host | StatefulSetV1#host}
 
 ---
 
@@ -9387,7 +9389,7 @@ public readonly httpHeader: IResolvable | StatefulSetV1SpecTemplateSpecInitConta
 
 http_header block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#http_header StatefulSetV1#http_header}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#http_header | StatefulSetV1#http_header}
 
 ---
 
@@ -9401,7 +9403,7 @@ public readonly path: string;
 
 Path to access on the HTTP server.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#path StatefulSetV1#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#path | StatefulSetV1#path}
 
 ---
 
@@ -9417,7 +9419,7 @@ Name or number of the port to access on the container.
 
 Number must be in the range 1 to 65535. Name must be an IANA_SVC_NAME.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#port StatefulSetV1#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#port | StatefulSetV1#port}
 
 ---
 
@@ -9431,7 +9433,7 @@ public readonly scheme: string;
 
 Scheme to use for connecting to the host.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#scheme StatefulSetV1#scheme}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#scheme | StatefulSetV1#scheme}
 
 ---
 
@@ -9464,7 +9466,7 @@ public readonly name: string;
 
 The header field name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#name StatefulSetV1#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#name | StatefulSetV1#name}
 
 ---
 
@@ -9478,7 +9480,7 @@ public readonly value: string;
 
 The header field value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#value StatefulSetV1#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#value | StatefulSetV1#value}
 
 ---
 
@@ -9512,7 +9514,7 @@ Number or name of the port to access on the container.
 
 Number must be in the range 1 to 65535. Name must be an IANA_SVC_NAME.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#port StatefulSetV1#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#port | StatefulSetV1#port}
 
 ---
 
@@ -9550,7 +9552,7 @@ Number of port to expose on the pod's IP address.
 
 This must be a valid port number, 0 < x < 65536.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#container_port StatefulSetV1#container_port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#container_port | StatefulSetV1#container_port}
 
 ---
 
@@ -9564,7 +9566,7 @@ public readonly hostIp: string;
 
 What host IP to bind the external port to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#host_ip StatefulSetV1#host_ip}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#host_ip | StatefulSetV1#host_ip}
 
 ---
 
@@ -9580,7 +9582,7 @@ Number of port to expose on the host.
 
 If specified, this must be a valid port number, 0 < x < 65536. If HostNetwork is specified, this must match ContainerPort. Most containers do not need this.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#host_port StatefulSetV1#host_port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#host_port | StatefulSetV1#host_port}
 
 ---
 
@@ -9596,7 +9598,7 @@ If specified, this must be an IANA_SVC_NAME and unique within the pod.
 
 Each named port in a pod must have a unique name. Name for the port that can be referred to by services
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#name StatefulSetV1#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#name | StatefulSetV1#name}
 
 ---
 
@@ -9610,7 +9612,7 @@ public readonly protocol: string;
 
 Protocol for port. Must be UDP or TCP. Defaults to "TCP".
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#protocol StatefulSetV1#protocol}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#protocol | StatefulSetV1#protocol}
 
 ---
 
@@ -9650,7 +9652,7 @@ public readonly exec: StatefulSetV1SpecTemplateSpecInitContainerReadinessProbeEx
 
 exec block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#exec StatefulSetV1#exec}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#exec | StatefulSetV1#exec}
 
 ---
 
@@ -9664,7 +9666,7 @@ public readonly failureThreshold: number;
 
 Minimum consecutive failures for the probe to be considered failed after having succeeded.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#failure_threshold StatefulSetV1#failure_threshold}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#failure_threshold | StatefulSetV1#failure_threshold}
 
 ---
 
@@ -9678,7 +9680,7 @@ public readonly grpc: IResolvable | StatefulSetV1SpecTemplateSpecInitContainerRe
 
 grpc block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#grpc StatefulSetV1#grpc}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#grpc | StatefulSetV1#grpc}
 
 ---
 
@@ -9692,7 +9694,7 @@ public readonly httpGet: StatefulSetV1SpecTemplateSpecInitContainerReadinessProb
 
 http_get block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#http_get StatefulSetV1#http_get}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#http_get | StatefulSetV1#http_get}
 
 ---
 
@@ -9706,7 +9708,7 @@ public readonly initialDelaySeconds: number;
 
 Number of seconds after the container has started before liveness probes are initiated. More info: https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/#container-probes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#initial_delay_seconds StatefulSetV1#initial_delay_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#initial_delay_seconds | StatefulSetV1#initial_delay_seconds}
 
 ---
 
@@ -9720,7 +9722,7 @@ public readonly periodSeconds: number;
 
 How often (in seconds) to perform the probe.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#period_seconds StatefulSetV1#period_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#period_seconds | StatefulSetV1#period_seconds}
 
 ---
 
@@ -9734,7 +9736,7 @@ public readonly successThreshold: number;
 
 Minimum consecutive successes for the probe to be considered successful after having failed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#success_threshold StatefulSetV1#success_threshold}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#success_threshold | StatefulSetV1#success_threshold}
 
 ---
 
@@ -9748,7 +9750,7 @@ public readonly tcpSocket: IResolvable | StatefulSetV1SpecTemplateSpecInitContai
 
 tcp_socket block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#tcp_socket StatefulSetV1#tcp_socket}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#tcp_socket | StatefulSetV1#tcp_socket}
 
 ---
 
@@ -9762,7 +9764,7 @@ public readonly timeoutSeconds: number;
 
 Number of seconds after which the probe times out. More info: https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/#container-probes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#timeout_seconds StatefulSetV1#timeout_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#timeout_seconds | StatefulSetV1#timeout_seconds}
 
 ---
 
@@ -9796,7 +9798,7 @@ Command is the command line to execute inside the container, the working directo
 
 The command is simply exec'd, it is not run inside a shell, so traditional shell instructions. To use a shell, you need to explicitly call out to that shell. Exit status of 0 is treated as live/healthy and non-zero is unhealthy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#command StatefulSetV1#command}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#command | StatefulSetV1#command}
 
 ---
 
@@ -9829,7 +9831,7 @@ public readonly port: number;
 
 Number of the port to access on the container. Number must be in the range 1 to 65535.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#port StatefulSetV1#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#port | StatefulSetV1#port}
 
 ---
 
@@ -9843,7 +9845,7 @@ public readonly service: string;
 
 Name of the service to place in the gRPC HealthCheckRequest (see https://github.com/grpc/grpc/blob/master/doc/health-checking.md). If this is not specified, the default behavior is defined by gRPC.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#service StatefulSetV1#service}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#service | StatefulSetV1#service}
 
 ---
 
@@ -9879,7 +9881,7 @@ public readonly host: string;
 
 Host name to connect to, defaults to the pod IP. You probably want to set "Host" in httpHeaders instead.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#host StatefulSetV1#host}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#host | StatefulSetV1#host}
 
 ---
 
@@ -9893,7 +9895,7 @@ public readonly httpHeader: IResolvable | StatefulSetV1SpecTemplateSpecInitConta
 
 http_header block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#http_header StatefulSetV1#http_header}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#http_header | StatefulSetV1#http_header}
 
 ---
 
@@ -9907,7 +9909,7 @@ public readonly path: string;
 
 Path to access on the HTTP server.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#path StatefulSetV1#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#path | StatefulSetV1#path}
 
 ---
 
@@ -9923,7 +9925,7 @@ Name or number of the port to access on the container.
 
 Number must be in the range 1 to 65535. Name must be an IANA_SVC_NAME.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#port StatefulSetV1#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#port | StatefulSetV1#port}
 
 ---
 
@@ -9937,7 +9939,7 @@ public readonly scheme: string;
 
 Scheme to use for connecting to the host.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#scheme StatefulSetV1#scheme}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#scheme | StatefulSetV1#scheme}
 
 ---
 
@@ -9970,7 +9972,7 @@ public readonly name: string;
 
 The header field name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#name StatefulSetV1#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#name | StatefulSetV1#name}
 
 ---
 
@@ -9984,7 +9986,7 @@ public readonly value: string;
 
 The header field value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#value StatefulSetV1#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#value | StatefulSetV1#value}
 
 ---
 
@@ -10018,7 +10020,7 @@ Number or name of the port to access on the container.
 
 Number must be in the range 1 to 65535. Name must be an IANA_SVC_NAME.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#port StatefulSetV1#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#port | StatefulSetV1#port}
 
 ---
 
@@ -10051,7 +10053,7 @@ public readonly limits: {[ key: string ]: string};
 
 Describes the maximum amount of compute resources allowed. More info: https://kubernetes.io/docs/concepts/configuration/manage-resources-containers/.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#limits StatefulSetV1#limits}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#limits | StatefulSetV1#limits}
 
 ---
 
@@ -10067,7 +10069,7 @@ Requests describes the minimum amount of compute resources required.
 
 If Requests is omitted for a container, it defaults to Limits if that is explicitly specified, otherwise to an implementation-defined value. More info: https://kubernetes.io/docs/concepts/configuration/manage-compute-resources-container/
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#requests StatefulSetV1#requests}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#requests | StatefulSetV1#requests}
 
 ---
 
@@ -10109,7 +10111,7 @@ AllowPrivilegeEscalation controls whether a process can gain more privileges tha
 
 This bool directly controls if the no_new_privs flag will be set on the container process. AllowPrivilegeEscalation is true always when the container is: 1) run as Privileged 2) has CAP_SYS_ADMIN
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#allow_privilege_escalation StatefulSetV1#allow_privilege_escalation}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#allow_privilege_escalation | StatefulSetV1#allow_privilege_escalation}
 
 ---
 
@@ -10123,7 +10125,7 @@ public readonly capabilities: StatefulSetV1SpecTemplateSpecInitContainerSecurity
 
 capabilities block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#capabilities StatefulSetV1#capabilities}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#capabilities | StatefulSetV1#capabilities}
 
 ---
 
@@ -10139,7 +10141,7 @@ Run container in privileged mode.
 
 Processes in privileged containers are essentially equivalent to root on the host. Defaults to false.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#privileged StatefulSetV1#privileged}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#privileged | StatefulSetV1#privileged}
 
 ---
 
@@ -10153,7 +10155,7 @@ public readonly readOnlyRootFilesystem: boolean | IResolvable;
 
 Whether this container has a read-only root filesystem. Default is false.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#read_only_root_filesystem StatefulSetV1#read_only_root_filesystem}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#read_only_root_filesystem | StatefulSetV1#read_only_root_filesystem}
 
 ---
 
@@ -10169,7 +10171,7 @@ The GID to run the entrypoint of the container process.
 
 Uses runtime default if unset. May also be set in PodSecurityContext. If set in both SecurityContext and PodSecurityContext, the value specified in SecurityContext takes precedence.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#run_as_group StatefulSetV1#run_as_group}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#run_as_group | StatefulSetV1#run_as_group}
 
 ---
 
@@ -10185,7 +10187,7 @@ Indicates that the container must run as a non-root user.
 
 If true, the Kubelet will validate the image at runtime to ensure that it does not run as UID 0 (root) and fail to start the container if it does. If unset or false, no such validation will be performed. May also be set in PodSecurityContext. If set in both SecurityContext and PodSecurityContext, the value specified in SecurityContext takes precedence.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#run_as_non_root StatefulSetV1#run_as_non_root}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#run_as_non_root | StatefulSetV1#run_as_non_root}
 
 ---
 
@@ -10201,7 +10203,7 @@ The UID to run the entrypoint of the container process.
 
 Defaults to user specified in image metadata if unspecified. May also be set in PodSecurityContext. If set in both SecurityContext and PodSecurityContext, the value specified in SecurityContext takes precedence.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#run_as_user StatefulSetV1#run_as_user}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#run_as_user | StatefulSetV1#run_as_user}
 
 ---
 
@@ -10215,7 +10217,7 @@ public readonly seccompProfile: StatefulSetV1SpecTemplateSpecInitContainerSecuri
 
 seccomp_profile block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#seccomp_profile StatefulSetV1#seccomp_profile}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#seccomp_profile | StatefulSetV1#seccomp_profile}
 
 ---
 
@@ -10229,7 +10231,7 @@ public readonly seLinuxOptions: StatefulSetV1SpecTemplateSpecInitContainerSecuri
 
 se_linux_options block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#se_linux_options StatefulSetV1#se_linux_options}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#se_linux_options | StatefulSetV1#se_linux_options}
 
 ---
 
@@ -10262,7 +10264,7 @@ public readonly add: string[];
 
 Added capabilities.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#add StatefulSetV1#add}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#add | StatefulSetV1#add}
 
 ---
 
@@ -10276,7 +10278,7 @@ public readonly drop: string[];
 
 Removed capabilities.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#drop StatefulSetV1#drop}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#drop | StatefulSetV1#drop}
 
 ---
 
@@ -10311,7 +10313,7 @@ Localhost Profile indicates a profile defined in a file on the node should be us
 
 The profile must be preconfigured on the node to work.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#localhost_profile StatefulSetV1#localhost_profile}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#localhost_profile | StatefulSetV1#localhost_profile}
 
 ---
 
@@ -10325,7 +10327,7 @@ public readonly type: string;
 
 Type indicates which kind of seccomp profile will be applied. Valid options are: Localhost, RuntimeDefault, Unconfined.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#type StatefulSetV1#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#type | StatefulSetV1#type}
 
 ---
 
@@ -10360,7 +10362,7 @@ public readonly level: string;
 
 Level is SELinux level label that applies to the container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#level StatefulSetV1#level}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#level | StatefulSetV1#level}
 
 ---
 
@@ -10374,7 +10376,7 @@ public readonly role: string;
 
 Role is a SELinux role label that applies to the container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#role StatefulSetV1#role}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#role | StatefulSetV1#role}
 
 ---
 
@@ -10388,7 +10390,7 @@ public readonly type: string;
 
 Type is a SELinux type label that applies to the container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#type StatefulSetV1#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#type | StatefulSetV1#type}
 
 ---
 
@@ -10402,7 +10404,7 @@ public readonly user: string;
 
 User is a SELinux user label that applies to the container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#user StatefulSetV1#user}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#user | StatefulSetV1#user}
 
 ---
 
@@ -10442,7 +10444,7 @@ public readonly exec: StatefulSetV1SpecTemplateSpecInitContainerStartupProbeExec
 
 exec block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#exec StatefulSetV1#exec}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#exec | StatefulSetV1#exec}
 
 ---
 
@@ -10456,7 +10458,7 @@ public readonly failureThreshold: number;
 
 Minimum consecutive failures for the probe to be considered failed after having succeeded.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#failure_threshold StatefulSetV1#failure_threshold}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#failure_threshold | StatefulSetV1#failure_threshold}
 
 ---
 
@@ -10470,7 +10472,7 @@ public readonly grpc: IResolvable | StatefulSetV1SpecTemplateSpecInitContainerSt
 
 grpc block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#grpc StatefulSetV1#grpc}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#grpc | StatefulSetV1#grpc}
 
 ---
 
@@ -10484,7 +10486,7 @@ public readonly httpGet: StatefulSetV1SpecTemplateSpecInitContainerStartupProbeH
 
 http_get block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#http_get StatefulSetV1#http_get}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#http_get | StatefulSetV1#http_get}
 
 ---
 
@@ -10498,7 +10500,7 @@ public readonly initialDelaySeconds: number;
 
 Number of seconds after the container has started before liveness probes are initiated. More info: https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/#container-probes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#initial_delay_seconds StatefulSetV1#initial_delay_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#initial_delay_seconds | StatefulSetV1#initial_delay_seconds}
 
 ---
 
@@ -10512,7 +10514,7 @@ public readonly periodSeconds: number;
 
 How often (in seconds) to perform the probe.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#period_seconds StatefulSetV1#period_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#period_seconds | StatefulSetV1#period_seconds}
 
 ---
 
@@ -10526,7 +10528,7 @@ public readonly successThreshold: number;
 
 Minimum consecutive successes for the probe to be considered successful after having failed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#success_threshold StatefulSetV1#success_threshold}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#success_threshold | StatefulSetV1#success_threshold}
 
 ---
 
@@ -10540,7 +10542,7 @@ public readonly tcpSocket: IResolvable | StatefulSetV1SpecTemplateSpecInitContai
 
 tcp_socket block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#tcp_socket StatefulSetV1#tcp_socket}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#tcp_socket | StatefulSetV1#tcp_socket}
 
 ---
 
@@ -10554,7 +10556,7 @@ public readonly timeoutSeconds: number;
 
 Number of seconds after which the probe times out. More info: https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/#container-probes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#timeout_seconds StatefulSetV1#timeout_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#timeout_seconds | StatefulSetV1#timeout_seconds}
 
 ---
 
@@ -10588,7 +10590,7 @@ Command is the command line to execute inside the container, the working directo
 
 The command is simply exec'd, it is not run inside a shell, so traditional shell instructions. To use a shell, you need to explicitly call out to that shell. Exit status of 0 is treated as live/healthy and non-zero is unhealthy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#command StatefulSetV1#command}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#command | StatefulSetV1#command}
 
 ---
 
@@ -10621,7 +10623,7 @@ public readonly port: number;
 
 Number of the port to access on the container. Number must be in the range 1 to 65535.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#port StatefulSetV1#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#port | StatefulSetV1#port}
 
 ---
 
@@ -10635,7 +10637,7 @@ public readonly service: string;
 
 Name of the service to place in the gRPC HealthCheckRequest (see https://github.com/grpc/grpc/blob/master/doc/health-checking.md). If this is not specified, the default behavior is defined by gRPC.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#service StatefulSetV1#service}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#service | StatefulSetV1#service}
 
 ---
 
@@ -10671,7 +10673,7 @@ public readonly host: string;
 
 Host name to connect to, defaults to the pod IP. You probably want to set "Host" in httpHeaders instead.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#host StatefulSetV1#host}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#host | StatefulSetV1#host}
 
 ---
 
@@ -10685,7 +10687,7 @@ public readonly httpHeader: IResolvable | StatefulSetV1SpecTemplateSpecInitConta
 
 http_header block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#http_header StatefulSetV1#http_header}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#http_header | StatefulSetV1#http_header}
 
 ---
 
@@ -10699,7 +10701,7 @@ public readonly path: string;
 
 Path to access on the HTTP server.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#path StatefulSetV1#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#path | StatefulSetV1#path}
 
 ---
 
@@ -10715,7 +10717,7 @@ Name or number of the port to access on the container.
 
 Number must be in the range 1 to 65535. Name must be an IANA_SVC_NAME.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#port StatefulSetV1#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#port | StatefulSetV1#port}
 
 ---
 
@@ -10729,7 +10731,7 @@ public readonly scheme: string;
 
 Scheme to use for connecting to the host.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#scheme StatefulSetV1#scheme}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#scheme | StatefulSetV1#scheme}
 
 ---
 
@@ -10762,7 +10764,7 @@ public readonly name: string;
 
 The header field name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#name StatefulSetV1#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#name | StatefulSetV1#name}
 
 ---
 
@@ -10776,7 +10778,7 @@ public readonly value: string;
 
 The header field value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#value StatefulSetV1#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#value | StatefulSetV1#value}
 
 ---
 
@@ -10810,7 +10812,7 @@ Number or name of the port to access on the container.
 
 Number must be in the range 1 to 65535. Name must be an IANA_SVC_NAME.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#port StatefulSetV1#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#port | StatefulSetV1#port}
 
 ---
 
@@ -10843,7 +10845,7 @@ public readonly devicePath: string;
 
 Path within the container at which the volume device should be attached. For example '/dev/xvda'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#device_path StatefulSetV1#device_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#device_path | StatefulSetV1#device_path}
 
 ---
 
@@ -10857,7 +10859,7 @@ public readonly name: string;
 
 This must match the Name of a PersistentVolumeClaim.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#name StatefulSetV1#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#name | StatefulSetV1#name}
 
 ---
 
@@ -10894,7 +10896,7 @@ public readonly mountPath: string;
 
 Path within the container at which the volume should be mounted. Must not contain ':'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#mount_path StatefulSetV1#mount_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#mount_path | StatefulSetV1#mount_path}
 
 ---
 
@@ -10908,7 +10910,7 @@ public readonly name: string;
 
 This must match the Name of a Volume.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#name StatefulSetV1#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#name | StatefulSetV1#name}
 
 ---
 
@@ -10924,7 +10926,7 @@ Mount propagation mode.
 
 mount_propagation determines how mounts are propagated from the host to container and the other way around. Valid values are None (default), HostToContainer and Bidirectional.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#mount_propagation StatefulSetV1#mount_propagation}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#mount_propagation | StatefulSetV1#mount_propagation}
 
 ---
 
@@ -10938,7 +10940,7 @@ public readonly readOnly: boolean | IResolvable;
 
 Mounted read-only if true, read-write otherwise (false or unspecified). Defaults to false.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#read_only StatefulSetV1#read_only}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#read_only | StatefulSetV1#read_only}
 
 ---
 
@@ -10952,7 +10954,7 @@ public readonly subPath: string;
 
 Path within the volume from which the container's volume should be mounted. Defaults to "" (volume's root).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#sub_path StatefulSetV1#sub_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#sub_path | StatefulSetV1#sub_path}
 
 ---
 
@@ -10966,7 +10968,7 @@ public readonly subPathExpr: string;
 
 Dynamic path within the volume from which the container's volume should be mounted. Defaults to "" (volume's root).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#sub_path_expr StatefulSetV1#sub_path_expr}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#sub_path_expr | StatefulSetV1#sub_path_expr}
 
 ---
 
@@ -10998,7 +11000,7 @@ public readonly name: string;
 
 Name is the name of the operating system. The currently supported values are linux and windows.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#name StatefulSetV1#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#name | StatefulSetV1#name}
 
 ---
 
@@ -11030,7 +11032,7 @@ public readonly conditionType: string;
 
 refers to a condition in the pod's condition list with matching type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#condition_type StatefulSetV1#condition_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#condition_type | StatefulSetV1#condition_type}
 
 ---
 
@@ -11073,7 +11075,7 @@ A special supplemental group that applies to all containers in a pod.
 
 Some volume types allow the Kubelet to change the ownership of that volume to be owned by the pod: 1. The owning GID will be the FSGroup 2. The setgid bit is set (new files created in the volume will be owned by FSGroup) 3. The permission bits are OR'd with rw-rw---- If unset, the Kubelet will not modify the ownership and permissions of any volume.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#fs_group StatefulSetV1#fs_group}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#fs_group | StatefulSetV1#fs_group}
 
 ---
 
@@ -11089,7 +11091,7 @@ fsGroupChangePolicy defines behavior of changing ownership and permission of the
 
 This field will only apply to volume types which support fsGroup based ownership(and permissions). It will have no effect on ephemeral volume types such as: secret, configmaps and emptydir.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#fs_group_change_policy StatefulSetV1#fs_group_change_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#fs_group_change_policy | StatefulSetV1#fs_group_change_policy}
 
 ---
 
@@ -11105,7 +11107,7 @@ The GID to run the entrypoint of the container process.
 
 Uses runtime default if unset. May also be set in SecurityContext. If set in both SecurityContext and PodSecurityContext, the value specified in SecurityContext takes precedence for that container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#run_as_group StatefulSetV1#run_as_group}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#run_as_group | StatefulSetV1#run_as_group}
 
 ---
 
@@ -11121,7 +11123,7 @@ Indicates that the container must run as a non-root user.
 
 If true, the Kubelet will validate the image at runtime to ensure that it does not run as UID 0 (root) and fail to start the container if it does. If unset or false, no such validation will be performed. May also be set in SecurityContext. If set in both SecurityContext and PodSecurityContext, the value specified in SecurityContext takes precedence.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#run_as_non_root StatefulSetV1#run_as_non_root}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#run_as_non_root | StatefulSetV1#run_as_non_root}
 
 ---
 
@@ -11137,7 +11139,7 @@ The UID to run the entrypoint of the container process.
 
 Defaults to user specified in image metadata if unspecified. May also be set in SecurityContext. If set in both SecurityContext and PodSecurityContext, the value specified in SecurityContext takes precedence for that container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#run_as_user StatefulSetV1#run_as_user}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#run_as_user | StatefulSetV1#run_as_user}
 
 ---
 
@@ -11151,7 +11153,7 @@ public readonly seccompProfile: StatefulSetV1SpecTemplateSpecSecurityContextSecc
 
 seccomp_profile block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#seccomp_profile StatefulSetV1#seccomp_profile}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#seccomp_profile | StatefulSetV1#seccomp_profile}
 
 ---
 
@@ -11165,7 +11167,7 @@ public readonly seLinuxOptions: StatefulSetV1SpecTemplateSpecSecurityContextSeLi
 
 se_linux_options block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#se_linux_options StatefulSetV1#se_linux_options}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#se_linux_options | StatefulSetV1#se_linux_options}
 
 ---
 
@@ -11181,7 +11183,7 @@ A list of groups applied to the first process run in each container, in addition
 
 If unspecified, no groups will be added to any container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#supplemental_groups StatefulSetV1#supplemental_groups}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#supplemental_groups | StatefulSetV1#supplemental_groups}
 
 ---
 
@@ -11195,7 +11197,7 @@ public readonly sysctl: IResolvable | StatefulSetV1SpecTemplateSpecSecurityConte
 
 sysctl block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#sysctl StatefulSetV1#sysctl}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#sysctl | StatefulSetV1#sysctl}
 
 ---
 
@@ -11209,7 +11211,7 @@ public readonly windowsOptions: StatefulSetV1SpecTemplateSpecSecurityContextWind
 
 windows_options block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#windows_options StatefulSetV1#windows_options}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#windows_options | StatefulSetV1#windows_options}
 
 ---
 
@@ -11244,7 +11246,7 @@ Localhost Profile indicates a profile defined in a file on the node should be us
 
 The profile must be preconfigured on the node to work.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#localhost_profile StatefulSetV1#localhost_profile}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#localhost_profile | StatefulSetV1#localhost_profile}
 
 ---
 
@@ -11258,7 +11260,7 @@ public readonly type: string;
 
 Type indicates which kind of seccomp profile will be applied. Valid options are: Localhost, RuntimeDefault, Unconfined.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#type StatefulSetV1#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#type | StatefulSetV1#type}
 
 ---
 
@@ -11293,7 +11295,7 @@ public readonly level: string;
 
 Level is SELinux level label that applies to the container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#level StatefulSetV1#level}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#level | StatefulSetV1#level}
 
 ---
 
@@ -11307,7 +11309,7 @@ public readonly role: string;
 
 Role is a SELinux role label that applies to the container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#role StatefulSetV1#role}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#role | StatefulSetV1#role}
 
 ---
 
@@ -11321,7 +11323,7 @@ public readonly type: string;
 
 Type is a SELinux type label that applies to the container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#type StatefulSetV1#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#type | StatefulSetV1#type}
 
 ---
 
@@ -11335,7 +11337,7 @@ public readonly user: string;
 
 User is a SELinux user label that applies to the container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#user StatefulSetV1#user}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#user | StatefulSetV1#user}
 
 ---
 
@@ -11368,7 +11370,7 @@ public readonly name: string;
 
 Name of a property to set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#name StatefulSetV1#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#name | StatefulSetV1#name}
 
 ---
 
@@ -11382,7 +11384,7 @@ public readonly value: string;
 
 Value of a property to set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#value StatefulSetV1#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#value | StatefulSetV1#value}
 
 ---
 
@@ -11417,7 +11419,7 @@ public readonly gmsaCredentialSpec: string;
 
 GMSACredentialSpec is where the GMSA admission webhook inlines the contents of the GMSA credential spec named by the GMSACredentialSpecName field.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#gmsa_credential_spec StatefulSetV1#gmsa_credential_spec}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#gmsa_credential_spec | StatefulSetV1#gmsa_credential_spec}
 
 ---
 
@@ -11431,7 +11433,7 @@ public readonly gmsaCredentialSpecName: string;
 
 GMSACredentialSpecName is the name of the GMSA credential spec to use.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#gmsa_credential_spec_name StatefulSetV1#gmsa_credential_spec_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#gmsa_credential_spec_name | StatefulSetV1#gmsa_credential_spec_name}
 
 ---
 
@@ -11445,7 +11447,7 @@ public readonly hostProcess: boolean | IResolvable;
 
 HostProcess determines if a container should be run as a 'Host Process' container. Default value is false.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#host_process StatefulSetV1#host_process}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#host_process | StatefulSetV1#host_process}
 
 ---
 
@@ -11461,7 +11463,7 @@ The UserName in Windows to run the entrypoint of the container process.
 
 Defaults to the user specified in image metadata if unspecified. May also be set in PodSecurityContext. If set in both SecurityContext and PodSecurityContext, the value specified in SecurityContext takes precedence.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#run_as_username StatefulSetV1#run_as_username}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#run_as_username | StatefulSetV1#run_as_username}
 
 ---
 
@@ -11499,7 +11501,7 @@ Effect indicates the taint effect to match.
 
 Empty means match all taint effects. When specified, allowed values are NoSchedule, PreferNoSchedule and NoExecute.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#effect StatefulSetV1#effect}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#effect | StatefulSetV1#effect}
 
 ---
 
@@ -11515,7 +11517,7 @@ Key is the taint key that the toleration applies to.
 
 Empty means match all taint keys. If the key is empty, operator must be Exists; this combination means to match all values and all keys.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#key StatefulSetV1#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#key | StatefulSetV1#key}
 
 ---
 
@@ -11531,7 +11533,7 @@ Operator represents a key's relationship to the value.
 
 Valid operators are Exists and Equal. Defaults to Equal. Exists is equivalent to wildcard for value, so that a pod can tolerate all taints of a particular category.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#operator StatefulSetV1#operator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#operator | StatefulSetV1#operator}
 
 ---
 
@@ -11547,7 +11549,7 @@ TolerationSeconds represents the period of time the toleration (which must be of
 
 By default, it is not set, which means tolerate the taint forever (do not evict). Zero and negative values will be treated as 0 (evict immediately) by the system.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#toleration_seconds StatefulSetV1#toleration_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#toleration_seconds | StatefulSetV1#toleration_seconds}
 
 ---
 
@@ -11563,7 +11565,7 @@ Value is the taint value the toleration matches to.
 
 If the operator is Exists, the value should be empty, otherwise just a regular string.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#value StatefulSetV1#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#value | StatefulSetV1#value}
 
 ---
 
@@ -11602,7 +11604,7 @@ public readonly labelSelector: IResolvable | StatefulSetV1SpecTemplateSpecTopolo
 
 label_selector block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#label_selector StatefulSetV1#label_selector}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#label_selector | StatefulSetV1#label_selector}
 
 ---
 
@@ -11616,7 +11618,7 @@ public readonly matchLabelKeys: string[];
 
 is a set of pod label keys to select the pods over which spreading will be calculated.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#match_label_keys StatefulSetV1#match_label_keys}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#match_label_keys | StatefulSetV1#match_label_keys}
 
 ---
 
@@ -11630,7 +11632,7 @@ public readonly maxSkew: number;
 
 describes the degree to which pods may be unevenly distributed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#max_skew StatefulSetV1#max_skew}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#max_skew | StatefulSetV1#max_skew}
 
 ---
 
@@ -11644,7 +11646,7 @@ public readonly minDomains: number;
 
 indicates a minimum number of eligible domains.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#min_domains StatefulSetV1#min_domains}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#min_domains | StatefulSetV1#min_domains}
 
 ---
 
@@ -11658,7 +11660,7 @@ public readonly nodeAffinityPolicy: string;
 
 indicates how we will treat Pod's nodeAffinity/nodeSelector when calculating pod topology spread skew.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#node_affinity_policy StatefulSetV1#node_affinity_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#node_affinity_policy | StatefulSetV1#node_affinity_policy}
 
 ---
 
@@ -11672,7 +11674,7 @@ public readonly nodeTaintsPolicy: string;
 
 indicates how we will treat node taints when calculating pod topology spread skew.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#node_taints_policy StatefulSetV1#node_taints_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#node_taints_policy | StatefulSetV1#node_taints_policy}
 
 ---
 
@@ -11688,7 +11690,7 @@ the key of node labels.
 
 Nodes that have a label with this key and identical values are considered to be in the same topology.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#topology_key StatefulSetV1#topology_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#topology_key | StatefulSetV1#topology_key}
 
 ---
 
@@ -11702,7 +11704,7 @@ public readonly whenUnsatisfiable: string;
 
 indicates how to deal with a pod if it doesn't satisfy the spread constraint.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#when_unsatisfiable StatefulSetV1#when_unsatisfiable}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#when_unsatisfiable | StatefulSetV1#when_unsatisfiable}
 
 ---
 
@@ -11735,7 +11737,7 @@ public readonly matchExpressions: IResolvable | StatefulSetV1SpecTemplateSpecTop
 
 match_expressions block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#match_expressions StatefulSetV1#match_expressions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#match_expressions | StatefulSetV1#match_expressions}
 
 ---
 
@@ -11751,7 +11753,7 @@ A map of {key,value} pairs.
 
 A single {key,value} in the matchLabels map is equivalent to an element of `match_expressions`, whose key field is "key", the operator is "In", and the values array contains only "value". The requirements are ANDed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#match_labels StatefulSetV1#match_labels}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#match_labels | StatefulSetV1#match_labels}
 
 ---
 
@@ -11785,7 +11787,7 @@ public readonly key: string;
 
 The label key that the selector applies to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#key StatefulSetV1#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#key | StatefulSetV1#key}
 
 ---
 
@@ -11799,7 +11801,7 @@ public readonly operator: string;
 
 A key's relationship to a set of values. Valid operators ard `In`, `NotIn`, `Exists` and `DoesNotExist`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#operator StatefulSetV1#operator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#operator | StatefulSetV1#operator}
 
 ---
 
@@ -11815,7 +11817,7 @@ An array of string values.
 
 If the operator is `In` or `NotIn`, the values array must be non-empty. If the operator is `Exists` or `DoesNotExist`, the values array must be empty. This array is replaced during a strategic merge patch.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#values StatefulSetV1#values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#values | StatefulSetV1#values}
 
 ---
 
@@ -11874,7 +11876,7 @@ public readonly awsElasticBlockStore: StatefulSetV1SpecTemplateSpecVolumeAwsElas
 
 aws_elastic_block_store block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#aws_elastic_block_store StatefulSetV1#aws_elastic_block_store}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#aws_elastic_block_store | StatefulSetV1#aws_elastic_block_store}
 
 ---
 
@@ -11888,7 +11890,7 @@ public readonly azureDisk: StatefulSetV1SpecTemplateSpecVolumeAzureDisk;
 
 azure_disk block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#azure_disk StatefulSetV1#azure_disk}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#azure_disk | StatefulSetV1#azure_disk}
 
 ---
 
@@ -11902,7 +11904,7 @@ public readonly azureFile: StatefulSetV1SpecTemplateSpecVolumeAzureFile;
 
 azure_file block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#azure_file StatefulSetV1#azure_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#azure_file | StatefulSetV1#azure_file}
 
 ---
 
@@ -11916,7 +11918,7 @@ public readonly cephFs: StatefulSetV1SpecTemplateSpecVolumeCephFs;
 
 ceph_fs block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#ceph_fs StatefulSetV1#ceph_fs}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#ceph_fs | StatefulSetV1#ceph_fs}
 
 ---
 
@@ -11930,7 +11932,7 @@ public readonly cinder: StatefulSetV1SpecTemplateSpecVolumeCinder;
 
 cinder block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#cinder StatefulSetV1#cinder}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#cinder | StatefulSetV1#cinder}
 
 ---
 
@@ -11944,7 +11946,7 @@ public readonly configMap: StatefulSetV1SpecTemplateSpecVolumeConfigMap;
 
 config_map block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#config_map StatefulSetV1#config_map}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#config_map | StatefulSetV1#config_map}
 
 ---
 
@@ -11958,7 +11960,7 @@ public readonly csi: StatefulSetV1SpecTemplateSpecVolumeCsi;
 
 csi block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#csi StatefulSetV1#csi}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#csi | StatefulSetV1#csi}
 
 ---
 
@@ -11972,7 +11974,7 @@ public readonly downwardApi: StatefulSetV1SpecTemplateSpecVolumeDownwardApi;
 
 downward_api block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#downward_api StatefulSetV1#downward_api}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#downward_api | StatefulSetV1#downward_api}
 
 ---
 
@@ -11986,7 +11988,7 @@ public readonly emptyDir: StatefulSetV1SpecTemplateSpecVolumeEmptyDir;
 
 empty_dir block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#empty_dir StatefulSetV1#empty_dir}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#empty_dir | StatefulSetV1#empty_dir}
 
 ---
 
@@ -12000,7 +12002,7 @@ public readonly ephemeral: StatefulSetV1SpecTemplateSpecVolumeEphemeral;
 
 ephemeral block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#ephemeral StatefulSetV1#ephemeral}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#ephemeral | StatefulSetV1#ephemeral}
 
 ---
 
@@ -12014,7 +12016,7 @@ public readonly fc: StatefulSetV1SpecTemplateSpecVolumeFc;
 
 fc block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#fc StatefulSetV1#fc}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#fc | StatefulSetV1#fc}
 
 ---
 
@@ -12028,7 +12030,7 @@ public readonly flexVolume: StatefulSetV1SpecTemplateSpecVolumeFlexVolume;
 
 flex_volume block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#flex_volume StatefulSetV1#flex_volume}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#flex_volume | StatefulSetV1#flex_volume}
 
 ---
 
@@ -12042,7 +12044,7 @@ public readonly flocker: StatefulSetV1SpecTemplateSpecVolumeFlocker;
 
 flocker block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#flocker StatefulSetV1#flocker}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#flocker | StatefulSetV1#flocker}
 
 ---
 
@@ -12056,7 +12058,7 @@ public readonly gcePersistentDisk: StatefulSetV1SpecTemplateSpecVolumeGcePersist
 
 gce_persistent_disk block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#gce_persistent_disk StatefulSetV1#gce_persistent_disk}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#gce_persistent_disk | StatefulSetV1#gce_persistent_disk}
 
 ---
 
@@ -12070,7 +12072,7 @@ public readonly gitRepo: StatefulSetV1SpecTemplateSpecVolumeGitRepo;
 
 git_repo block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#git_repo StatefulSetV1#git_repo}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#git_repo | StatefulSetV1#git_repo}
 
 ---
 
@@ -12084,7 +12086,7 @@ public readonly glusterfs: StatefulSetV1SpecTemplateSpecVolumeGlusterfs;
 
 glusterfs block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#glusterfs StatefulSetV1#glusterfs}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#glusterfs | StatefulSetV1#glusterfs}
 
 ---
 
@@ -12098,7 +12100,7 @@ public readonly hostPath: StatefulSetV1SpecTemplateSpecVolumeHostPath;
 
 host_path block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#host_path StatefulSetV1#host_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#host_path | StatefulSetV1#host_path}
 
 ---
 
@@ -12112,7 +12114,7 @@ public readonly iscsi: StatefulSetV1SpecTemplateSpecVolumeIscsi;
 
 iscsi block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#iscsi StatefulSetV1#iscsi}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#iscsi | StatefulSetV1#iscsi}
 
 ---
 
@@ -12126,7 +12128,7 @@ public readonly local: StatefulSetV1SpecTemplateSpecVolumeLocal;
 
 local block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#local StatefulSetV1#local}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#local | StatefulSetV1#local}
 
 ---
 
@@ -12140,7 +12142,7 @@ public readonly name: string;
 
 Volume's name. Must be a DNS_LABEL and unique within the pod. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#name StatefulSetV1#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#name | StatefulSetV1#name}
 
 ---
 
@@ -12154,7 +12156,7 @@ public readonly nfs: StatefulSetV1SpecTemplateSpecVolumeNfs;
 
 nfs block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#nfs StatefulSetV1#nfs}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#nfs | StatefulSetV1#nfs}
 
 ---
 
@@ -12168,7 +12170,7 @@ public readonly persistentVolumeClaim: StatefulSetV1SpecTemplateSpecVolumePersis
 
 persistent_volume_claim block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#persistent_volume_claim StatefulSetV1#persistent_volume_claim}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#persistent_volume_claim | StatefulSetV1#persistent_volume_claim}
 
 ---
 
@@ -12182,7 +12184,7 @@ public readonly photonPersistentDisk: StatefulSetV1SpecTemplateSpecVolumePhotonP
 
 photon_persistent_disk block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#photon_persistent_disk StatefulSetV1#photon_persistent_disk}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#photon_persistent_disk | StatefulSetV1#photon_persistent_disk}
 
 ---
 
@@ -12196,7 +12198,7 @@ public readonly projected: IResolvable | StatefulSetV1SpecTemplateSpecVolumeProj
 
 projected block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#projected StatefulSetV1#projected}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#projected | StatefulSetV1#projected}
 
 ---
 
@@ -12210,7 +12212,7 @@ public readonly quobyte: StatefulSetV1SpecTemplateSpecVolumeQuobyte;
 
 quobyte block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#quobyte StatefulSetV1#quobyte}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#quobyte | StatefulSetV1#quobyte}
 
 ---
 
@@ -12224,7 +12226,7 @@ public readonly rbd: StatefulSetV1SpecTemplateSpecVolumeRbd;
 
 rbd block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#rbd StatefulSetV1#rbd}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#rbd | StatefulSetV1#rbd}
 
 ---
 
@@ -12238,7 +12240,7 @@ public readonly secret: StatefulSetV1SpecTemplateSpecVolumeSecret;
 
 secret block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#secret StatefulSetV1#secret}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#secret | StatefulSetV1#secret}
 
 ---
 
@@ -12252,7 +12254,7 @@ public readonly vsphereVolume: StatefulSetV1SpecTemplateSpecVolumeVsphereVolume;
 
 vsphere_volume block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#vsphere_volume StatefulSetV1#vsphere_volume}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#vsphere_volume | StatefulSetV1#vsphere_volume}
 
 ---
 
@@ -12287,7 +12289,7 @@ public readonly volumeId: string;
 
 Unique ID of the persistent disk resource in AWS (Amazon EBS volume). More info: https://kubernetes.io/docs/concepts/storage/volumes#awselasticblockstore.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#volume_id StatefulSetV1#volume_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#volume_id | StatefulSetV1#volume_id}
 
 ---
 
@@ -12303,7 +12305,7 @@ Filesystem type of the volume that you want to mount.
 
 Tip: Ensure that the filesystem type is supported by the host operating system. Examples: "ext4", "xfs", "ntfs". Implicitly inferred to be "ext4" if unspecified. More info: https://kubernetes.io/docs/concepts/storage/volumes#awselasticblockstore
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#fs_type StatefulSetV1#fs_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#fs_type | StatefulSetV1#fs_type}
 
 ---
 
@@ -12319,7 +12321,7 @@ The partition in the volume that you want to mount.
 
 If omitted, the default is to mount by volume name. Examples: For volume /dev/sda1, you specify the partition as "1". Similarly, the volume partition for /dev/sda is "0" (or you can leave the property empty).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#partition StatefulSetV1#partition}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#partition | StatefulSetV1#partition}
 
 ---
 
@@ -12333,7 +12335,7 @@ public readonly readOnly: boolean | IResolvable;
 
 Whether to set the read-only property in VolumeMounts to "true". If omitted, the default is "false". More info: https://kubernetes.io/docs/concepts/storage/volumes#awselasticblockstore.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#read_only StatefulSetV1#read_only}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#read_only | StatefulSetV1#read_only}
 
 ---
 
@@ -12370,7 +12372,7 @@ public readonly cachingMode: string;
 
 Host Caching mode: None, Read Only, Read Write.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#caching_mode StatefulSetV1#caching_mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#caching_mode | StatefulSetV1#caching_mode}
 
 ---
 
@@ -12384,7 +12386,7 @@ public readonly dataDiskUri: string;
 
 The URI the data disk in the blob storage.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#data_disk_uri StatefulSetV1#data_disk_uri}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#data_disk_uri | StatefulSetV1#data_disk_uri}
 
 ---
 
@@ -12398,7 +12400,7 @@ public readonly diskName: string;
 
 The Name of the data disk in the blob storage.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#disk_name StatefulSetV1#disk_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#disk_name | StatefulSetV1#disk_name}
 
 ---
 
@@ -12414,7 +12416,7 @@ Filesystem type to mount.
 
 Must be a filesystem type supported by the host operating system. Ex. "ext4", "xfs", "ntfs". Implicitly inferred to be "ext4" if unspecified.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#fs_type StatefulSetV1#fs_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#fs_type | StatefulSetV1#fs_type}
 
 ---
 
@@ -12428,7 +12430,7 @@ public readonly kind: string;
 
 The type for the data disk. Expected values: Shared, Dedicated, Managed. Defaults to Shared.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#kind StatefulSetV1#kind}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#kind | StatefulSetV1#kind}
 
 ---
 
@@ -12442,7 +12444,7 @@ public readonly readOnly: boolean | IResolvable;
 
 Whether to force the read-only setting in VolumeMounts. Defaults to false (read/write).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#read_only StatefulSetV1#read_only}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#read_only | StatefulSetV1#read_only}
 
 ---
 
@@ -12477,7 +12479,7 @@ public readonly secretName: string;
 
 The name of secret that contains Azure Storage Account Name and Key.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#secret_name StatefulSetV1#secret_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#secret_name | StatefulSetV1#secret_name}
 
 ---
 
@@ -12491,7 +12493,7 @@ public readonly shareName: string;
 
 Share Name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#share_name StatefulSetV1#share_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#share_name | StatefulSetV1#share_name}
 
 ---
 
@@ -12505,7 +12507,7 @@ public readonly readOnly: boolean | IResolvable;
 
 Whether to force the read-only setting in VolumeMounts. Defaults to false (read/write).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#read_only StatefulSetV1#read_only}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#read_only | StatefulSetV1#read_only}
 
 ---
 
@@ -12521,7 +12523,7 @@ The namespace of the secret that contains Azure Storage Account Name and Key.
 
 For Kubernetes up to 1.18.x the default is the same as the Pod. For Kubernetes 1.19.x and later the default is "default" namespace.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#secret_namespace StatefulSetV1#secret_namespace}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#secret_namespace | StatefulSetV1#secret_namespace}
 
 ---
 
@@ -12558,7 +12560,7 @@ public readonly monitors: string[];
 
 Monitors is a collection of Ceph monitors. More info: https://examples.k8s.io/volumes/cephfs/README.md#how-to-use-it.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#monitors StatefulSetV1#monitors}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#monitors | StatefulSetV1#monitors}
 
 ---
 
@@ -12572,7 +12574,7 @@ public readonly path: string;
 
 Used as the mounted root, rather than the full Ceph tree, default is /.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#path StatefulSetV1#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#path | StatefulSetV1#path}
 
 ---
 
@@ -12586,7 +12588,7 @@ public readonly readOnly: boolean | IResolvable;
 
 Whether to force the read-only setting in VolumeMounts. Defaults to `false` (read/write). More info: https://examples.k8s.io/volumes/cephfs/README.md#how-to-use-it.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#read_only StatefulSetV1#read_only}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#read_only | StatefulSetV1#read_only}
 
 ---
 
@@ -12600,7 +12602,7 @@ public readonly secretFile: string;
 
 The path to key ring for User, default is `/etc/ceph/user.secret`. More info: https://examples.k8s.io/volumes/cephfs/README.md#how-to-use-it.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#secret_file StatefulSetV1#secret_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#secret_file | StatefulSetV1#secret_file}
 
 ---
 
@@ -12614,7 +12616,7 @@ public readonly secretRef: StatefulSetV1SpecTemplateSpecVolumeCephFsSecretRef;
 
 secret_ref block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#secret_ref StatefulSetV1#secret_ref}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#secret_ref | StatefulSetV1#secret_ref}
 
 ---
 
@@ -12628,7 +12630,7 @@ public readonly user: string;
 
 User is the rados user name, default is admin. More info: https://examples.k8s.io/volumes/cephfs/README.md#how-to-use-it.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#user StatefulSetV1#user}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#user | StatefulSetV1#user}
 
 ---
 
@@ -12661,7 +12663,7 @@ public readonly name: string;
 
 Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#name StatefulSetV1#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#name | StatefulSetV1#name}
 
 ---
 
@@ -12675,7 +12677,7 @@ public readonly namespace: string;
 
 Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#namespace StatefulSetV1#namespace}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#namespace | StatefulSetV1#namespace}
 
 ---
 
@@ -12709,7 +12711,7 @@ public readonly volumeId: string;
 
 Volume ID used to identify the volume in Cinder. More info: https://examples.k8s.io/mysql-cinder-pd/README.md.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#volume_id StatefulSetV1#volume_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#volume_id | StatefulSetV1#volume_id}
 
 ---
 
@@ -12725,7 +12727,7 @@ Filesystem type to mount.
 
 Must be a filesystem type supported by the host operating system. Examples: "ext4", "xfs", "ntfs". Implicitly inferred to be "ext4" if unspecified. More info: https://examples.k8s.io/mysql-cinder-pd/README.md
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#fs_type StatefulSetV1#fs_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#fs_type | StatefulSetV1#fs_type}
 
 ---
 
@@ -12739,7 +12741,7 @@ public readonly readOnly: boolean | IResolvable;
 
 Whether to force the read-only setting in VolumeMounts. Defaults to false (read/write). More info: https://examples.k8s.io/mysql-cinder-pd/README.md.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#read_only StatefulSetV1#read_only}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#read_only | StatefulSetV1#read_only}
 
 ---
 
@@ -12776,7 +12778,7 @@ Optional: mode bits to use on created files by default.
 
 Must be a value between 0 and 0777. Defaults to 0644. Directories within the path are not affected by this setting. This might be in conflict with other options that affect the file mode, like fsGroup, and the result can be other mode bits set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#default_mode StatefulSetV1#default_mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#default_mode | StatefulSetV1#default_mode}
 
 ---
 
@@ -12790,7 +12792,7 @@ public readonly items: IResolvable | StatefulSetV1SpecTemplateSpecVolumeConfigMa
 
 items block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#items StatefulSetV1#items}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#items | StatefulSetV1#items}
 
 ---
 
@@ -12804,7 +12806,7 @@ public readonly name: string;
 
 Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#name StatefulSetV1#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#name | StatefulSetV1#name}
 
 ---
 
@@ -12818,7 +12820,7 @@ public readonly optional: boolean | IResolvable;
 
 Optional: Specify whether the ConfigMap or its keys must be defined.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#optional StatefulSetV1#optional}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#optional | StatefulSetV1#optional}
 
 ---
 
@@ -12852,7 +12854,7 @@ public readonly key: string;
 
 The key to project.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#key StatefulSetV1#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#key | StatefulSetV1#key}
 
 ---
 
@@ -12868,7 +12870,7 @@ Optional: mode bits to use on this file, must be a value between 0 and 0777.
 
 If not specified, the volume defaultMode will be used. This might be in conflict with other options that affect the file mode, like fsGroup, and the result can be other mode bits set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#mode StatefulSetV1#mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#mode | StatefulSetV1#mode}
 
 ---
 
@@ -12884,7 +12886,7 @@ The relative path of the file to map the key to.
 
 May not be an absolute path. May not contain the path element '..'. May not start with the string '..'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#path StatefulSetV1#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#path | StatefulSetV1#path}
 
 ---
 
@@ -12920,7 +12922,7 @@ public readonly driver: string;
 
 the name of the volume driver to use. More info: https://kubernetes.io/docs/concepts/storage/volumes/#csi.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#driver StatefulSetV1#driver}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#driver | StatefulSetV1#driver}
 
 ---
 
@@ -12936,7 +12938,7 @@ Filesystem type to mount.
 
 Must be a filesystem type supported by the host operating system. Ex. "ext4", "xfs", "ntfs". Implicitly inferred to be "ext4" if unspecified.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#fs_type StatefulSetV1#fs_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#fs_type | StatefulSetV1#fs_type}
 
 ---
 
@@ -12950,7 +12952,7 @@ public readonly nodePublishSecretRef: StatefulSetV1SpecTemplateSpecVolumeCsiNode
 
 node_publish_secret_ref block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#node_publish_secret_ref StatefulSetV1#node_publish_secret_ref}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#node_publish_secret_ref | StatefulSetV1#node_publish_secret_ref}
 
 ---
 
@@ -12964,7 +12966,7 @@ public readonly readOnly: boolean | IResolvable;
 
 Whether to set the read-only property in VolumeMounts to "true". If omitted, the default is "false". More info: https://kubernetes.io/docs/concepts/storage/volumes#csi.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#read_only StatefulSetV1#read_only}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#read_only | StatefulSetV1#read_only}
 
 ---
 
@@ -12978,7 +12980,7 @@ public readonly volumeAttributes: {[ key: string ]: string};
 
 Attributes of the volume to publish.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#volume_attributes StatefulSetV1#volume_attributes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#volume_attributes | StatefulSetV1#volume_attributes}
 
 ---
 
@@ -13010,7 +13012,7 @@ public readonly name: string;
 
 Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#name StatefulSetV1#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#name | StatefulSetV1#name}
 
 ---
 
@@ -13045,7 +13047,7 @@ Optional: mode bits to use on created files by default.
 
 Must be a value between 0 and 0777. Defaults to 0644. Directories within the path are not affected by this setting. This might be in conflict with other options that affect the file mode, like fsGroup, and the result can be other mode bits set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#default_mode StatefulSetV1#default_mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#default_mode | StatefulSetV1#default_mode}
 
 ---
 
@@ -13059,7 +13061,7 @@ public readonly items: IResolvable | StatefulSetV1SpecTemplateSpecVolumeDownward
 
 items block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#items StatefulSetV1#items}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#items | StatefulSetV1#items}
 
 ---
 
@@ -13094,7 +13096,7 @@ public readonly fieldRef: StatefulSetV1SpecTemplateSpecVolumeDownwardApiItemsFie
 
 field_ref block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#field_ref StatefulSetV1#field_ref}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#field_ref | StatefulSetV1#field_ref}
 
 ---
 
@@ -13110,7 +13112,7 @@ Path is the relative path name of the file to be created.
 
 Must not be absolute or contain the '..' path. Must be utf-8 encoded. The first item of the relative path must not start with '..'
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#path StatefulSetV1#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#path | StatefulSetV1#path}
 
 ---
 
@@ -13126,7 +13128,7 @@ Optional: mode bits to use on this file, must be a value between 0 and 0777.
 
 If not specified, the volume defaultMode will be used. This might be in conflict with other options that affect the file mode, like fsGroup, and the result can be other mode bits set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#mode StatefulSetV1#mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#mode | StatefulSetV1#mode}
 
 ---
 
@@ -13140,7 +13142,7 @@ public readonly resourceFieldRef: StatefulSetV1SpecTemplateSpecVolumeDownwardApi
 
 resource_field_ref block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#resource_field_ref StatefulSetV1#resource_field_ref}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#resource_field_ref | StatefulSetV1#resource_field_ref}
 
 ---
 
@@ -13173,7 +13175,7 @@ public readonly apiVersion: string;
 
 Version of the schema the FieldPath is written in terms of, defaults to "v1".
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#api_version StatefulSetV1#api_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#api_version | StatefulSetV1#api_version}
 
 ---
 
@@ -13187,7 +13189,7 @@ public readonly fieldPath: string;
 
 Path of the field to select in the specified API version.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#field_path StatefulSetV1#field_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#field_path | StatefulSetV1#field_path}
 
 ---
 
@@ -13205,9 +13207,9 @@ const statefulSetV1SpecTemplateSpecVolumeDownwardApiItemsResourceFieldRef: state
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecVolumeDownwardApiItemsResourceFieldRef.property.containerName">containerName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#container_name StatefulSetV1#container_name}. |
+| <code><a href="#@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecVolumeDownwardApiItemsResourceFieldRef.property.containerName">containerName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#container_name \| StatefulSetV1#container_name}. |
 | <code><a href="#@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecVolumeDownwardApiItemsResourceFieldRef.property.resource">resource</a></code> | <code>string</code> | Resource to select. |
-| <code><a href="#@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecVolumeDownwardApiItemsResourceFieldRef.property.divisor">divisor</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#divisor StatefulSetV1#divisor}. |
+| <code><a href="#@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecVolumeDownwardApiItemsResourceFieldRef.property.divisor">divisor</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#divisor \| StatefulSetV1#divisor}. |
 
 ---
 
@@ -13219,7 +13221,7 @@ public readonly containerName: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#container_name StatefulSetV1#container_name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#container_name | StatefulSetV1#container_name}.
 
 ---
 
@@ -13233,7 +13235,7 @@ public readonly resource: string;
 
 Resource to select.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#resource StatefulSetV1#resource}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#resource | StatefulSetV1#resource}
 
 ---
 
@@ -13245,7 +13247,7 @@ public readonly divisor: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#divisor StatefulSetV1#divisor}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#divisor | StatefulSetV1#divisor}.
 
 ---
 
@@ -13280,7 +13282,7 @@ What type of storage medium should back this directory.
 
 The default is "" which means to use the node's default medium. Must be one of ["" "Memory" "HugePages" "HugePages-2Mi" "HugePages-1Gi"]. More info: https://kubernetes.io/docs/concepts/storage/volumes#emptydir
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#medium StatefulSetV1#medium}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#medium | StatefulSetV1#medium}
 
 ---
 
@@ -13294,7 +13296,7 @@ public readonly sizeLimit: string;
 
 Total amount of local storage required for this EmptyDir volume.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#size_limit StatefulSetV1#size_limit}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#size_limit | StatefulSetV1#size_limit}
 
 ---
 
@@ -13326,7 +13328,7 @@ public readonly volumeClaimTemplate: StatefulSetV1SpecTemplateSpecVolumeEphemera
 
 volume_claim_template block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#volume_claim_template StatefulSetV1#volume_claim_template}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#volume_claim_template | StatefulSetV1#volume_claim_template}
 
 ---
 
@@ -13359,7 +13361,7 @@ public readonly spec: StatefulSetV1SpecTemplateSpecVolumeEphemeralVolumeClaimTem
 
 spec block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#spec StatefulSetV1#spec}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#spec | StatefulSetV1#spec}
 
 ---
 
@@ -13373,7 +13375,7 @@ public readonly metadata: StatefulSetV1SpecTemplateSpecVolumeEphemeralVolumeClai
 
 metadata block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#metadata StatefulSetV1#metadata}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#metadata | StatefulSetV1#metadata}
 
 ---
 
@@ -13408,7 +13410,7 @@ An unstructured key value map stored with the persistent volume claim that may b
 
 More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/annotations/
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#annotations StatefulSetV1#annotations}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#annotations | StatefulSetV1#annotations}
 
 ---
 
@@ -13424,7 +13426,7 @@ Map of string keys and values that can be used to organize and categorize (scope
 
 May match selectors of replication controllers and services. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/labels/
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#labels StatefulSetV1#labels}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#labels | StatefulSetV1#labels}
 
 ---
 
@@ -13461,7 +13463,7 @@ public readonly accessModes: string[];
 
 A set of the desired access modes the volume should have. More info: https://kubernetes.io/docs/concepts/storage/persistent-volumes#access-modes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#access_modes StatefulSetV1#access_modes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#access_modes | StatefulSetV1#access_modes}
 
 ---
 
@@ -13475,7 +13477,7 @@ public readonly resources: StatefulSetV1SpecTemplateSpecVolumeEphemeralVolumeCla
 
 resources block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#resources StatefulSetV1#resources}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#resources | StatefulSetV1#resources}
 
 ---
 
@@ -13489,7 +13491,7 @@ public readonly selector: StatefulSetV1SpecTemplateSpecVolumeEphemeralVolumeClai
 
 selector block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#selector StatefulSetV1#selector}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#selector | StatefulSetV1#selector}
 
 ---
 
@@ -13503,7 +13505,7 @@ public readonly storageClassName: string;
 
 Name of the storage class requested by the claim.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#storage_class_name StatefulSetV1#storage_class_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#storage_class_name | StatefulSetV1#storage_class_name}
 
 ---
 
@@ -13517,7 +13519,7 @@ public readonly volumeMode: string;
 
 Defines what type of volume is required by the claim.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#volume_mode StatefulSetV1#volume_mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#volume_mode | StatefulSetV1#volume_mode}
 
 ---
 
@@ -13531,7 +13533,7 @@ public readonly volumeName: string;
 
 The binding reference to the PersistentVolume backing this claim.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#volume_name StatefulSetV1#volume_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#volume_name | StatefulSetV1#volume_name}
 
 ---
 
@@ -13564,7 +13566,7 @@ public readonly limits: {[ key: string ]: string};
 
 Map describing the maximum amount of compute resources allowed. More info: https://kubernetes.io/docs/concepts/configuration/manage-resources-containers/.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#limits StatefulSetV1#limits}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#limits | StatefulSetV1#limits}
 
 ---
 
@@ -13580,7 +13582,7 @@ Map describing the minimum amount of compute resources required.
 
 If this is omitted for a container, it defaults to `limits` if that is explicitly specified, otherwise to an implementation-defined value. More info: https://kubernetes.io/docs/concepts/configuration/manage-resources-containers/
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#requests StatefulSetV1#requests}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#requests | StatefulSetV1#requests}
 
 ---
 
@@ -13613,7 +13615,7 @@ public readonly matchExpressions: IResolvable | StatefulSetV1SpecTemplateSpecVol
 
 match_expressions block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#match_expressions StatefulSetV1#match_expressions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#match_expressions | StatefulSetV1#match_expressions}
 
 ---
 
@@ -13629,7 +13631,7 @@ A map of {key,value} pairs.
 
 A single {key,value} in the matchLabels map is equivalent to an element of `match_expressions`, whose key field is "key", the operator is "In", and the values array contains only "value". The requirements are ANDed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#match_labels StatefulSetV1#match_labels}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#match_labels | StatefulSetV1#match_labels}
 
 ---
 
@@ -13663,7 +13665,7 @@ public readonly key: string;
 
 The label key that the selector applies to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#key StatefulSetV1#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#key | StatefulSetV1#key}
 
 ---
 
@@ -13677,7 +13679,7 @@ public readonly operator: string;
 
 A key's relationship to a set of values. Valid operators ard `In`, `NotIn`, `Exists` and `DoesNotExist`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#operator StatefulSetV1#operator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#operator | StatefulSetV1#operator}
 
 ---
 
@@ -13693,7 +13695,7 @@ An array of string values.
 
 If the operator is `In` or `NotIn`, the values array must be non-empty. If the operator is `Exists` or `DoesNotExist`, the values array must be empty. This array is replaced during a strategic merge patch.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#values StatefulSetV1#values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#values | StatefulSetV1#values}
 
 ---
 
@@ -13728,7 +13730,7 @@ public readonly lun: number;
 
 FC target lun number.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#lun StatefulSetV1#lun}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#lun | StatefulSetV1#lun}
 
 ---
 
@@ -13742,7 +13744,7 @@ public readonly targetWwNs: string[];
 
 FC target worldwide names (WWNs).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#target_ww_ns StatefulSetV1#target_ww_ns}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#target_ww_ns | StatefulSetV1#target_ww_ns}
 
 ---
 
@@ -13758,7 +13760,7 @@ Filesystem type to mount.
 
 Must be a filesystem type supported by the host operating system. Ex. "ext4", "xfs", "ntfs". Implicitly inferred to be "ext4" if unspecified.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#fs_type StatefulSetV1#fs_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#fs_type | StatefulSetV1#fs_type}
 
 ---
 
@@ -13772,7 +13774,7 @@ public readonly readOnly: boolean | IResolvable;
 
 Whether to force the read-only setting in VolumeMounts. Defaults to false (read/write).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#read_only StatefulSetV1#read_only}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#read_only | StatefulSetV1#read_only}
 
 ---
 
@@ -13808,7 +13810,7 @@ public readonly driver: string;
 
 Driver is the name of the driver to use for this volume.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#driver StatefulSetV1#driver}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#driver | StatefulSetV1#driver}
 
 ---
 
@@ -13824,7 +13826,7 @@ Filesystem type to mount.
 
 Must be a filesystem type supported by the host operating system. Ex. "ext4", "xfs", "ntfs". The default filesystem depends on FlexVolume script.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#fs_type StatefulSetV1#fs_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#fs_type | StatefulSetV1#fs_type}
 
 ---
 
@@ -13838,7 +13840,7 @@ public readonly options: {[ key: string ]: string};
 
 Extra command options if any.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#options StatefulSetV1#options}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#options | StatefulSetV1#options}
 
 ---
 
@@ -13852,7 +13854,7 @@ public readonly readOnly: boolean | IResolvable;
 
 Whether to force the ReadOnly setting in VolumeMounts. Defaults to false (read/write).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#read_only StatefulSetV1#read_only}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#read_only | StatefulSetV1#read_only}
 
 ---
 
@@ -13866,7 +13868,7 @@ public readonly secretRef: StatefulSetV1SpecTemplateSpecVolumeFlexVolumeSecretRe
 
 secret_ref block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#secret_ref StatefulSetV1#secret_ref}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#secret_ref | StatefulSetV1#secret_ref}
 
 ---
 
@@ -13899,7 +13901,7 @@ public readonly name: string;
 
 Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#name StatefulSetV1#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#name | StatefulSetV1#name}
 
 ---
 
@@ -13913,7 +13915,7 @@ public readonly namespace: string;
 
 Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#namespace StatefulSetV1#namespace}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#namespace | StatefulSetV1#namespace}
 
 ---
 
@@ -13946,7 +13948,7 @@ public readonly datasetName: string;
 
 Name of the dataset stored as metadata -> name on the dataset for Flocker should be considered as deprecated.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#dataset_name StatefulSetV1#dataset_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#dataset_name | StatefulSetV1#dataset_name}
 
 ---
 
@@ -13960,7 +13962,7 @@ public readonly datasetUuid: string;
 
 UUID of the dataset. This is unique identifier of a Flocker dataset.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#dataset_uuid StatefulSetV1#dataset_uuid}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#dataset_uuid | StatefulSetV1#dataset_uuid}
 
 ---
 
@@ -13995,7 +13997,7 @@ public readonly pdName: string;
 
 Unique name of the PD resource in GCE. Used to identify the disk in GCE. More info: https://kubernetes.io/docs/concepts/storage/volumes#gcepersistentdisk.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#pd_name StatefulSetV1#pd_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#pd_name | StatefulSetV1#pd_name}
 
 ---
 
@@ -14011,7 +14013,7 @@ Filesystem type of the volume that you want to mount.
 
 Tip: Ensure that the filesystem type is supported by the host operating system. Examples: "ext4", "xfs", "ntfs". Implicitly inferred to be "ext4" if unspecified. More info: https://kubernetes.io/docs/concepts/storage/volumes#gcepersistentdisk
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#fs_type StatefulSetV1#fs_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#fs_type | StatefulSetV1#fs_type}
 
 ---
 
@@ -14027,7 +14029,7 @@ The partition in the volume that you want to mount.
 
 If omitted, the default is to mount by volume name. Examples: For volume /dev/sda1, you specify the partition as "1". Similarly, the volume partition for /dev/sda is "0" (or you can leave the property empty). More info: https://kubernetes.io/docs/concepts/storage/volumes#gcepersistentdisk
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#partition StatefulSetV1#partition}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#partition | StatefulSetV1#partition}
 
 ---
 
@@ -14041,7 +14043,7 @@ public readonly readOnly: boolean | IResolvable;
 
 Whether to force the ReadOnly setting in VolumeMounts. Defaults to false. More info: https://kubernetes.io/docs/concepts/storage/volumes#gcepersistentdisk.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#read_only StatefulSetV1#read_only}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#read_only | StatefulSetV1#read_only}
 
 ---
 
@@ -14077,7 +14079,7 @@ Target directory name.
 
 Must not contain or start with '..'. If '.' is supplied, the volume directory will be the git repository. Otherwise, if specified, the volume will contain the git repository in the subdirectory with the given name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#directory StatefulSetV1#directory}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#directory | StatefulSetV1#directory}
 
 ---
 
@@ -14091,7 +14093,7 @@ public readonly repository: string;
 
 Repository URL.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#repository StatefulSetV1#repository}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#repository | StatefulSetV1#repository}
 
 ---
 
@@ -14105,7 +14107,7 @@ public readonly revision: string;
 
 Commit hash for the specified revision.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#revision StatefulSetV1#revision}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#revision | StatefulSetV1#revision}
 
 ---
 
@@ -14139,7 +14141,7 @@ public readonly endpointsName: string;
 
 The endpoint name that details Glusterfs topology. More info: https://examples.k8s.io/volumes/glusterfs/README.md#create-a-pod.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#endpoints_name StatefulSetV1#endpoints_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#endpoints_name | StatefulSetV1#endpoints_name}
 
 ---
 
@@ -14153,7 +14155,7 @@ public readonly path: string;
 
 The Glusterfs volume path. More info: https://examples.k8s.io/volumes/glusterfs/README.md#create-a-pod.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#path StatefulSetV1#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#path | StatefulSetV1#path}
 
 ---
 
@@ -14167,7 +14169,7 @@ public readonly readOnly: boolean | IResolvable;
 
 Whether to force the Glusterfs volume to be mounted with read-only permissions. Defaults to false. More info: https://examples.k8s.io/volumes/glusterfs/README.md#create-a-pod.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#read_only StatefulSetV1#read_only}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#read_only | StatefulSetV1#read_only}
 
 ---
 
@@ -14200,7 +14202,7 @@ public readonly path: string;
 
 Path of the directory on the host. More info: https://kubernetes.io/docs/concepts/storage/volumes#hostpath.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#path StatefulSetV1#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#path | StatefulSetV1#path}
 
 ---
 
@@ -14214,7 +14216,7 @@ public readonly type: string;
 
 Type for HostPath volume. Allowed values are "" (default), DirectoryOrCreate, Directory, FileOrCreate, File, Socket, CharDevice and BlockDevice.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#type StatefulSetV1#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#type | StatefulSetV1#type}
 
 ---
 
@@ -14251,7 +14253,7 @@ public readonly iqn: string;
 
 Target iSCSI Qualified Name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#iqn StatefulSetV1#iqn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#iqn | StatefulSetV1#iqn}
 
 ---
 
@@ -14267,7 +14269,7 @@ iSCSI target portal.
 
 The portal is either an IP or ip_addr:port if the port is other than default (typically TCP ports 860 and 3260).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#target_portal StatefulSetV1#target_portal}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#target_portal | StatefulSetV1#target_portal}
 
 ---
 
@@ -14283,7 +14285,7 @@ Filesystem type of the volume that you want to mount.
 
 Tip: Ensure that the filesystem type is supported by the host operating system. Examples: "ext4", "xfs", "ntfs". Implicitly inferred to be "ext4" if unspecified. More info: https://kubernetes.io/docs/concepts/storage/volumes#iscsi
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#fs_type StatefulSetV1#fs_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#fs_type | StatefulSetV1#fs_type}
 
 ---
 
@@ -14297,7 +14299,7 @@ public readonly iscsiInterface: string;
 
 iSCSI interface name that uses an iSCSI transport. Defaults to 'default' (tcp).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#iscsi_interface StatefulSetV1#iscsi_interface}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#iscsi_interface | StatefulSetV1#iscsi_interface}
 
 ---
 
@@ -14311,7 +14313,7 @@ public readonly lun: number;
 
 iSCSI target lun number.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#lun StatefulSetV1#lun}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#lun | StatefulSetV1#lun}
 
 ---
 
@@ -14325,7 +14327,7 @@ public readonly readOnly: boolean | IResolvable;
 
 Whether to force the read-only setting in VolumeMounts. Defaults to false.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#read_only StatefulSetV1#read_only}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#read_only | StatefulSetV1#read_only}
 
 ---
 
@@ -14357,7 +14359,7 @@ public readonly path: string;
 
 Path of the directory on the host. More info: https://kubernetes.io/docs/concepts/storage/volumes#local.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#path StatefulSetV1#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#path | StatefulSetV1#path}
 
 ---
 
@@ -14391,7 +14393,7 @@ public readonly path: string;
 
 Path that is exported by the NFS server. More info: https://kubernetes.io/docs/concepts/storage/volumes#nfs.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#path StatefulSetV1#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#path | StatefulSetV1#path}
 
 ---
 
@@ -14405,7 +14407,7 @@ public readonly server: string;
 
 Server is the hostname or IP address of the NFS server. More info: https://kubernetes.io/docs/concepts/storage/volumes#nfs.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#server StatefulSetV1#server}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#server | StatefulSetV1#server}
 
 ---
 
@@ -14419,7 +14421,7 @@ public readonly readOnly: boolean | IResolvable;
 
 Whether to force the NFS export to be mounted with read-only permissions. Defaults to false. More info: https://kubernetes.io/docs/concepts/storage/volumes#nfs.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#read_only StatefulSetV1#read_only}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#read_only | StatefulSetV1#read_only}
 
 ---
 
@@ -14452,7 +14454,7 @@ public readonly claimName: string;
 
 ClaimName is the name of a PersistentVolumeClaim in the same.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#claim_name StatefulSetV1#claim_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#claim_name | StatefulSetV1#claim_name}
 
 ---
 
@@ -14466,7 +14468,7 @@ public readonly readOnly: boolean | IResolvable;
 
 Will force the ReadOnly setting in VolumeMounts.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#read_only StatefulSetV1#read_only}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#read_only | StatefulSetV1#read_only}
 
 ---
 
@@ -14499,7 +14501,7 @@ public readonly pdId: string;
 
 ID that identifies Photon Controller persistent disk.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#pd_id StatefulSetV1#pd_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#pd_id | StatefulSetV1#pd_id}
 
 ---
 
@@ -14515,7 +14517,7 @@ Filesystem type to mount.
 
 Must be a filesystem type supported by the host operating system. Ex. "ext4", "xfs", "ntfs". Implicitly inferred to be "ext4" if unspecified.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#fs_type StatefulSetV1#fs_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#fs_type | StatefulSetV1#fs_type}
 
 ---
 
@@ -14548,7 +14550,7 @@ public readonly sources: IResolvable | StatefulSetV1SpecTemplateSpecVolumeProjec
 
 sources block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#sources StatefulSetV1#sources}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#sources | StatefulSetV1#sources}
 
 ---
 
@@ -14564,7 +14566,7 @@ Optional: mode bits to use on created files by default.
 
 Must be a value between 0 and 0777. Defaults to 0644. Directories within the path are not affected by this setting. This might be in conflict with other options that affect the file mode, like fsGroup, and the result can be other mode bits set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#default_mode StatefulSetV1#default_mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#default_mode | StatefulSetV1#default_mode}
 
 ---
 
@@ -14599,7 +14601,7 @@ public readonly configMap: IResolvable | StatefulSetV1SpecTemplateSpecVolumeProj
 
 config_map block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#config_map StatefulSetV1#config_map}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#config_map | StatefulSetV1#config_map}
 
 ---
 
@@ -14613,7 +14615,7 @@ public readonly downwardApi: StatefulSetV1SpecTemplateSpecVolumeProjectedSources
 
 downward_api block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#downward_api StatefulSetV1#downward_api}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#downward_api | StatefulSetV1#downward_api}
 
 ---
 
@@ -14627,7 +14629,7 @@ public readonly secret: IResolvable | StatefulSetV1SpecTemplateSpecVolumeProject
 
 secret block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#secret StatefulSetV1#secret}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#secret | StatefulSetV1#secret}
 
 ---
 
@@ -14641,7 +14643,7 @@ public readonly serviceAccountToken: StatefulSetV1SpecTemplateSpecVolumeProjecte
 
 service_account_token block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#service_account_token StatefulSetV1#service_account_token}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#service_account_token | StatefulSetV1#service_account_token}
 
 ---
 
@@ -14675,7 +14677,7 @@ public readonly items: IResolvable | StatefulSetV1SpecTemplateSpecVolumeProjecte
 
 items block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#items StatefulSetV1#items}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#items | StatefulSetV1#items}
 
 ---
 
@@ -14689,7 +14691,7 @@ public readonly name: string;
 
 Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#name StatefulSetV1#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#name | StatefulSetV1#name}
 
 ---
 
@@ -14703,7 +14705,7 @@ public readonly optional: boolean | IResolvable;
 
 Optional: Specify whether the ConfigMap or it's keys must be defined.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#optional StatefulSetV1#optional}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#optional | StatefulSetV1#optional}
 
 ---
 
@@ -14737,7 +14739,7 @@ public readonly key: string;
 
 The key to project.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#key StatefulSetV1#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#key | StatefulSetV1#key}
 
 ---
 
@@ -14753,7 +14755,7 @@ Optional: mode bits to use on this file, must be a value between 0 and 0777.
 
 If not specified, the volume defaultMode will be used. This might be in conflict with other options that affect the file mode, like fsGroup, and the result can be other mode bits set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#mode StatefulSetV1#mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#mode | StatefulSetV1#mode}
 
 ---
 
@@ -14769,7 +14771,7 @@ The relative path of the file to map the key to.
 
 May not be an absolute path. May not contain the path element '..'. May not start with the string '..'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#path StatefulSetV1#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#path | StatefulSetV1#path}
 
 ---
 
@@ -14801,7 +14803,7 @@ public readonly items: IResolvable | StatefulSetV1SpecTemplateSpecVolumeProjecte
 
 items block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#items StatefulSetV1#items}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#items | StatefulSetV1#items}
 
 ---
 
@@ -14838,7 +14840,7 @@ Path is the relative path name of the file to be created.
 
 Must not be absolute or contain the '..' path. Must be utf-8 encoded. The first item of the relative path must not start with '..'
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#path StatefulSetV1#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#path | StatefulSetV1#path}
 
 ---
 
@@ -14852,7 +14854,7 @@ public readonly fieldRef: StatefulSetV1SpecTemplateSpecVolumeProjectedSourcesDow
 
 field_ref block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#field_ref StatefulSetV1#field_ref}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#field_ref | StatefulSetV1#field_ref}
 
 ---
 
@@ -14868,7 +14870,7 @@ Mode bits to use on this file, must be a value between 0 and 0777.
 
 If not specified, the volume defaultMode will be used. This might be in conflict with other options that affect the file mode, like fsGroup, and the result can be other mode bits set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#mode StatefulSetV1#mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#mode | StatefulSetV1#mode}
 
 ---
 
@@ -14882,7 +14884,7 @@ public readonly resourceFieldRef: StatefulSetV1SpecTemplateSpecVolumeProjectedSo
 
 resource_field_ref block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#resource_field_ref StatefulSetV1#resource_field_ref}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#resource_field_ref | StatefulSetV1#resource_field_ref}
 
 ---
 
@@ -14915,7 +14917,7 @@ public readonly apiVersion: string;
 
 Version of the schema the FieldPath is written in terms of, defaults to 'v1'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#api_version StatefulSetV1#api_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#api_version | StatefulSetV1#api_version}
 
 ---
 
@@ -14929,7 +14931,7 @@ public readonly fieldPath: string;
 
 Path of the field to select in the specified API version.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#field_path StatefulSetV1#field_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#field_path | StatefulSetV1#field_path}
 
 ---
 
@@ -14947,9 +14949,9 @@ const statefulSetV1SpecTemplateSpecVolumeProjectedSourcesDownwardApiItemsResourc
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecVolumeProjectedSourcesDownwardApiItemsResourceFieldRef.property.containerName">containerName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#container_name StatefulSetV1#container_name}. |
+| <code><a href="#@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecVolumeProjectedSourcesDownwardApiItemsResourceFieldRef.property.containerName">containerName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#container_name \| StatefulSetV1#container_name}. |
 | <code><a href="#@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecVolumeProjectedSourcesDownwardApiItemsResourceFieldRef.property.resource">resource</a></code> | <code>string</code> | Resource to select. |
-| <code><a href="#@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecVolumeProjectedSourcesDownwardApiItemsResourceFieldRef.property.divisor">divisor</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#divisor StatefulSetV1#divisor}. |
+| <code><a href="#@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecVolumeProjectedSourcesDownwardApiItemsResourceFieldRef.property.divisor">divisor</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#divisor \| StatefulSetV1#divisor}. |
 
 ---
 
@@ -14961,7 +14963,7 @@ public readonly containerName: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#container_name StatefulSetV1#container_name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#container_name | StatefulSetV1#container_name}.
 
 ---
 
@@ -14975,7 +14977,7 @@ public readonly resource: string;
 
 Resource to select.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#resource StatefulSetV1#resource}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#resource | StatefulSetV1#resource}
 
 ---
 
@@ -14987,7 +14989,7 @@ public readonly divisor: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#divisor StatefulSetV1#divisor}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#divisor | StatefulSetV1#divisor}.
 
 ---
 
@@ -15021,7 +15023,7 @@ public readonly items: IResolvable | StatefulSetV1SpecTemplateSpecVolumeProjecte
 
 items block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#items StatefulSetV1#items}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#items | StatefulSetV1#items}
 
 ---
 
@@ -15035,7 +15037,7 @@ public readonly name: string;
 
 Name of the secret in the pod's namespace to use. More info: https://kubernetes.io/docs/concepts/storage/volumes#secrets.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#name StatefulSetV1#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#name | StatefulSetV1#name}
 
 ---
 
@@ -15049,7 +15051,7 @@ public readonly optional: boolean | IResolvable;
 
 Optional: Specify whether the Secret or it's keys must be defined.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#optional StatefulSetV1#optional}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#optional | StatefulSetV1#optional}
 
 ---
 
@@ -15083,7 +15085,7 @@ public readonly key: string;
 
 The key to project.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#key StatefulSetV1#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#key | StatefulSetV1#key}
 
 ---
 
@@ -15099,7 +15101,7 @@ Optional: mode bits to use on this file, must be a value between 0 and 0777.
 
 If not specified, the volume defaultMode will be used. This might be in conflict with other options that affect the file mode, like fsGroup, and the result can be other mode bits set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#mode StatefulSetV1#mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#mode | StatefulSetV1#mode}
 
 ---
 
@@ -15115,7 +15117,7 @@ The relative path of the file to map the key to.
 
 May not be an absolute path. May not contain the path element '..'. May not start with the string '..'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#path StatefulSetV1#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#path | StatefulSetV1#path}
 
 ---
 
@@ -15149,7 +15151,7 @@ public readonly path: string;
 
 Path specifies a relative path to the mount point of the projected volume.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#path StatefulSetV1#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#path | StatefulSetV1#path}
 
 ---
 
@@ -15163,7 +15165,7 @@ public readonly audience: string;
 
 Audience is the intended audience of the token.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#audience StatefulSetV1#audience}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#audience | StatefulSetV1#audience}
 
 ---
 
@@ -15179,7 +15181,7 @@ ExpirationSeconds is the expected duration of validity of the service account to
 
 It defaults to 1 hour and must be at least 10 minutes (600 seconds).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#expiration_seconds StatefulSetV1#expiration_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#expiration_seconds | StatefulSetV1#expiration_seconds}
 
 ---
 
@@ -15215,7 +15217,7 @@ public readonly registry: string;
 
 Registry represents a single or multiple Quobyte Registry services specified as a string as host:port pair (multiple entries are separated with commas) which acts as the central registry for volumes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#registry StatefulSetV1#registry}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#registry | StatefulSetV1#registry}
 
 ---
 
@@ -15229,7 +15231,7 @@ public readonly volume: string;
 
 Volume is a string that references an already created Quobyte volume by name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#volume StatefulSetV1#volume}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#volume | StatefulSetV1#volume}
 
 ---
 
@@ -15243,7 +15245,7 @@ public readonly group: string;
 
 Group to map volume access to Default is no group.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#group StatefulSetV1#group}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#group | StatefulSetV1#group}
 
 ---
 
@@ -15257,7 +15259,7 @@ public readonly readOnly: boolean | IResolvable;
 
 Whether to force the Quobyte volume to be mounted with read-only permissions. Defaults to false.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#read_only StatefulSetV1#read_only}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#read_only | StatefulSetV1#read_only}
 
 ---
 
@@ -15271,7 +15273,7 @@ public readonly user: string;
 
 User to map volume access to Defaults to serivceaccount user.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#user StatefulSetV1#user}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#user | StatefulSetV1#user}
 
 ---
 
@@ -15310,7 +15312,7 @@ public readonly cephMonitors: string[];
 
 A collection of Ceph monitors. More info: https://examples.k8s.io/volumes/rbd/README.md#how-to-use-it.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#ceph_monitors StatefulSetV1#ceph_monitors}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#ceph_monitors | StatefulSetV1#ceph_monitors}
 
 ---
 
@@ -15324,7 +15326,7 @@ public readonly rbdImage: string;
 
 The rados image name. More info: https://examples.k8s.io/volumes/rbd/README.md#how-to-use-it.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#rbd_image StatefulSetV1#rbd_image}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#rbd_image | StatefulSetV1#rbd_image}
 
 ---
 
@@ -15340,7 +15342,7 @@ Filesystem type of the volume that you want to mount.
 
 Tip: Ensure that the filesystem type is supported by the host operating system. Examples: "ext4", "xfs", "ntfs". Implicitly inferred to be "ext4" if unspecified. More info: https://kubernetes.io/docs/concepts/storage/volumes#rbd
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#fs_type StatefulSetV1#fs_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#fs_type | StatefulSetV1#fs_type}
 
 ---
 
@@ -15354,7 +15356,7 @@ public readonly keyring: string;
 
 Keyring is the path to key ring for RBDUser. Default is /etc/ceph/keyring. More info: https://examples.k8s.io/volumes/rbd/README.md#how-to-use-it.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#keyring StatefulSetV1#keyring}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#keyring | StatefulSetV1#keyring}
 
 ---
 
@@ -15368,7 +15370,7 @@ public readonly radosUser: string;
 
 The rados user name. Default is admin. More info: https://examples.k8s.io/volumes/rbd/README.md#how-to-use-it.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#rados_user StatefulSetV1#rados_user}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#rados_user | StatefulSetV1#rados_user}
 
 ---
 
@@ -15382,7 +15384,7 @@ public readonly rbdPool: string;
 
 The rados pool name. Default is rbd. More info: https://examples.k8s.io/volumes/rbd/README.md#how-to-use-it.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#rbd_pool StatefulSetV1#rbd_pool}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#rbd_pool | StatefulSetV1#rbd_pool}
 
 ---
 
@@ -15396,7 +15398,7 @@ public readonly readOnly: boolean | IResolvable;
 
 Whether to force the read-only setting in VolumeMounts. Defaults to false. More info: https://examples.k8s.io/volumes/rbd/README.md#how-to-use-it.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#read_only StatefulSetV1#read_only}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#read_only | StatefulSetV1#read_only}
 
 ---
 
@@ -15410,7 +15412,7 @@ public readonly secretRef: StatefulSetV1SpecTemplateSpecVolumeRbdSecretRef;
 
 secret_ref block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#secret_ref StatefulSetV1#secret_ref}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#secret_ref | StatefulSetV1#secret_ref}
 
 ---
 
@@ -15443,7 +15445,7 @@ public readonly name: string;
 
 Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#name StatefulSetV1#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#name | StatefulSetV1#name}
 
 ---
 
@@ -15457,7 +15459,7 @@ public readonly namespace: string;
 
 Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#namespace StatefulSetV1#namespace}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#namespace | StatefulSetV1#namespace}
 
 ---
 
@@ -15494,7 +15496,7 @@ Optional: mode bits to use on created files by default.
 
 Must be a value between 0 and 0777. Defaults to 0644. Directories within the path are not affected by this setting. This might be in conflict with other options that affect the file mode, like fsGroup, and the result can be other mode bits set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#default_mode StatefulSetV1#default_mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#default_mode | StatefulSetV1#default_mode}
 
 ---
 
@@ -15508,7 +15510,7 @@ public readonly items: IResolvable | StatefulSetV1SpecTemplateSpecVolumeSecretIt
 
 items block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#items StatefulSetV1#items}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#items | StatefulSetV1#items}
 
 ---
 
@@ -15522,7 +15524,7 @@ public readonly optional: boolean | IResolvable;
 
 Optional: Specify whether the Secret or its keys must be defined.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#optional StatefulSetV1#optional}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#optional | StatefulSetV1#optional}
 
 ---
 
@@ -15536,7 +15538,7 @@ public readonly secretName: string;
 
 Name of the secret in the pod's namespace to use. More info: https://kubernetes.io/docs/concepts/storage/volumes#secrets.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#secret_name StatefulSetV1#secret_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#secret_name | StatefulSetV1#secret_name}
 
 ---
 
@@ -15570,7 +15572,7 @@ public readonly key: string;
 
 The key to project.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#key StatefulSetV1#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#key | StatefulSetV1#key}
 
 ---
 
@@ -15586,7 +15588,7 @@ Optional: mode bits to use on this file, must be a value between 0 and 0777.
 
 If not specified, the volume defaultMode will be used. This might be in conflict with other options that affect the file mode, like fsGroup, and the result can be other mode bits set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#mode StatefulSetV1#mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#mode | StatefulSetV1#mode}
 
 ---
 
@@ -15602,7 +15604,7 @@ The relative path of the file to map the key to.
 
 May not be an absolute path. May not contain the path element '..'. May not start with the string '..'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#path StatefulSetV1#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#path | StatefulSetV1#path}
 
 ---
 
@@ -15635,7 +15637,7 @@ public readonly volumePath: string;
 
 Path that identifies vSphere volume vmdk.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#volume_path StatefulSetV1#volume_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#volume_path | StatefulSetV1#volume_path}
 
 ---
 
@@ -15651,7 +15653,7 @@ Filesystem type to mount.
 
 Must be a filesystem type supported by the host operating system. Ex. "ext4", "xfs", "ntfs". Implicitly inferred to be "ext4" if unspecified.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#fs_type StatefulSetV1#fs_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#fs_type | StatefulSetV1#fs_type}
 
 ---
 
@@ -15684,7 +15686,7 @@ public readonly rollingUpdate: IResolvable | StatefulSetV1SpecUpdateStrategyRoll
 
 rolling_update block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#rolling_update StatefulSetV1#rolling_update}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#rolling_update | StatefulSetV1#rolling_update}
 
 ---
 
@@ -15698,7 +15700,7 @@ public readonly type: string;
 
 Indicates the type of the StatefulSet update strategy. Default is RollingUpdate.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#type StatefulSetV1#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#type | StatefulSetV1#type}
 
 ---
 
@@ -15730,7 +15732,7 @@ public readonly partition: number;
 
 Indicates the ordinal at which the StatefulSet should be partitioned. Default value is 0.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#partition StatefulSetV1#partition}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#partition | StatefulSetV1#partition}
 
 ---
 
@@ -15763,7 +15765,7 @@ public readonly metadata: StatefulSetV1SpecVolumeClaimTemplateMetadata;
 
 metadata block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#metadata StatefulSetV1#metadata}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#metadata | StatefulSetV1#metadata}
 
 ---
 
@@ -15777,7 +15779,7 @@ public readonly spec: StatefulSetV1SpecVolumeClaimTemplateSpec;
 
 spec block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#spec StatefulSetV1#spec}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#spec | StatefulSetV1#spec}
 
 ---
 
@@ -15815,7 +15817,7 @@ An unstructured key value map stored with the persistent volume claim that may b
 
 More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/annotations/
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#annotations StatefulSetV1#annotations}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#annotations | StatefulSetV1#annotations}
 
 ---
 
@@ -15831,7 +15833,7 @@ Prefix, used by the server, to generate a unique name ONLY IF the `name` field h
 
 This value will also be combined with a unique suffix. More info: https://github.com/kubernetes/community/blob/master/contributors/devel/sig-architecture/api-conventions.md#idempotency
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#generate_name StatefulSetV1#generate_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#generate_name | StatefulSetV1#generate_name}
 
 ---
 
@@ -15847,7 +15849,7 @@ Map of string keys and values that can be used to organize and categorize (scope
 
 May match selectors of replication controllers and services. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/labels/
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#labels StatefulSetV1#labels}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#labels | StatefulSetV1#labels}
 
 ---
 
@@ -15861,7 +15863,7 @@ public readonly name: string;
 
 Name of the persistent volume claim, must be unique. Cannot be updated. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#name StatefulSetV1#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#name | StatefulSetV1#name}
 
 ---
 
@@ -15875,7 +15877,7 @@ public readonly namespace: string;
 
 Namespace defines the space within which name of the persistent volume claim must be unique.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#namespace StatefulSetV1#namespace}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#namespace | StatefulSetV1#namespace}
 
 ---
 
@@ -15912,7 +15914,7 @@ public readonly accessModes: string[];
 
 A set of the desired access modes the volume should have. More info: https://kubernetes.io/docs/concepts/storage/persistent-volumes#access-modes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#access_modes StatefulSetV1#access_modes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#access_modes | StatefulSetV1#access_modes}
 
 ---
 
@@ -15926,7 +15928,7 @@ public readonly resources: StatefulSetV1SpecVolumeClaimTemplateSpecResources;
 
 resources block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#resources StatefulSetV1#resources}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#resources | StatefulSetV1#resources}
 
 ---
 
@@ -15940,7 +15942,7 @@ public readonly selector: StatefulSetV1SpecVolumeClaimTemplateSpecSelector;
 
 selector block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#selector StatefulSetV1#selector}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#selector | StatefulSetV1#selector}
 
 ---
 
@@ -15954,7 +15956,7 @@ public readonly storageClassName: string;
 
 Name of the storage class requested by the claim.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#storage_class_name StatefulSetV1#storage_class_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#storage_class_name | StatefulSetV1#storage_class_name}
 
 ---
 
@@ -15968,7 +15970,7 @@ public readonly volumeMode: string;
 
 Defines what type of volume is required by the claim.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#volume_mode StatefulSetV1#volume_mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#volume_mode | StatefulSetV1#volume_mode}
 
 ---
 
@@ -15982,7 +15984,7 @@ public readonly volumeName: string;
 
 The binding reference to the PersistentVolume backing this claim.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#volume_name StatefulSetV1#volume_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#volume_name | StatefulSetV1#volume_name}
 
 ---
 
@@ -16015,7 +16017,7 @@ public readonly limits: {[ key: string ]: string};
 
 Map describing the maximum amount of compute resources allowed. More info: https://kubernetes.io/docs/concepts/configuration/manage-resources-containers/.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#limits StatefulSetV1#limits}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#limits | StatefulSetV1#limits}
 
 ---
 
@@ -16031,7 +16033,7 @@ Map describing the minimum amount of compute resources required.
 
 If this is omitted for a container, it defaults to `limits` if that is explicitly specified, otherwise to an implementation-defined value. More info: https://kubernetes.io/docs/concepts/configuration/manage-resources-containers/
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#requests StatefulSetV1#requests}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#requests | StatefulSetV1#requests}
 
 ---
 
@@ -16064,7 +16066,7 @@ public readonly matchExpressions: IResolvable | StatefulSetV1SpecVolumeClaimTemp
 
 match_expressions block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#match_expressions StatefulSetV1#match_expressions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#match_expressions | StatefulSetV1#match_expressions}
 
 ---
 
@@ -16080,7 +16082,7 @@ A map of {key,value} pairs.
 
 A single {key,value} in the matchLabels map is equivalent to an element of `match_expressions`, whose key field is "key", the operator is "In", and the values array contains only "value". The requirements are ANDed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#match_labels StatefulSetV1#match_labels}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#match_labels | StatefulSetV1#match_labels}
 
 ---
 
@@ -16114,7 +16116,7 @@ public readonly key: string;
 
 The label key that the selector applies to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#key StatefulSetV1#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#key | StatefulSetV1#key}
 
 ---
 
@@ -16128,7 +16130,7 @@ public readonly operator: string;
 
 A key's relationship to a set of values. Valid operators ard `In`, `NotIn`, `Exists` and `DoesNotExist`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#operator StatefulSetV1#operator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#operator | StatefulSetV1#operator}
 
 ---
 
@@ -16144,7 +16146,7 @@ An array of string values.
 
 If the operator is `In` or `NotIn`, the values array must be non-empty. If the operator is `Exists` or `DoesNotExist`, the values array must be empty. This array is replaced during a strategic merge patch.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#values StatefulSetV1#values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#values | StatefulSetV1#values}
 
 ---
 
@@ -16162,10 +16164,10 @@ const statefulSetV1Timeouts: statefulSetV1.StatefulSetV1Timeouts = { ... }
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1Timeouts.property.create">create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#create StatefulSetV1#create}. |
-| <code><a href="#@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1Timeouts.property.delete">delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#delete StatefulSetV1#delete}. |
-| <code><a href="#@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1Timeouts.property.read">read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#read StatefulSetV1#read}. |
-| <code><a href="#@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1Timeouts.property.update">update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#update StatefulSetV1#update}. |
+| <code><a href="#@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1Timeouts.property.create">create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#create \| StatefulSetV1#create}. |
+| <code><a href="#@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1Timeouts.property.delete">delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#delete \| StatefulSetV1#delete}. |
+| <code><a href="#@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1Timeouts.property.read">read</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#read \| StatefulSetV1#read}. |
+| <code><a href="#@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1Timeouts.property.update">update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#update \| StatefulSetV1#update}. |
 
 ---
 
@@ -16177,7 +16179,7 @@ public readonly create: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#create StatefulSetV1#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#create | StatefulSetV1#create}.
 
 ---
 
@@ -16189,7 +16191,7 @@ public readonly delete: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#delete StatefulSetV1#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#delete | StatefulSetV1#delete}.
 
 ---
 
@@ -16201,7 +16203,7 @@ public readonly read: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#read StatefulSetV1#read}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#read | StatefulSetV1#read}.
 
 ---
 
@@ -16213,13 +16215,15 @@ public readonly update: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#update StatefulSetV1#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/stateful_set_v1#update | StatefulSetV1#update}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### StatefulSetV1MetadataOutputReference <a name="StatefulSetV1MetadataOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1MetadataOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1MetadataOutputReference.Initializer"></a>
 
@@ -16647,6 +16651,8 @@ public readonly internalValue: StatefulSetV1Metadata;
 
 
 ### StatefulSetV1SpecOutputReference <a name="StatefulSetV1SpecOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecOutputReference.Initializer"></a>
 
@@ -17231,6 +17237,8 @@ public readonly internalValue: StatefulSetV1Spec;
 
 ### StatefulSetV1SpecPersistentVolumeClaimRetentionPolicyList <a name="StatefulSetV1SpecPersistentVolumeClaimRetentionPolicyList" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecPersistentVolumeClaimRetentionPolicyList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecPersistentVolumeClaimRetentionPolicyList.Initializer"></a>
 
 ```typescript
@@ -17390,6 +17398,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecPersistentVolumeCl
 
 
 ### StatefulSetV1SpecPersistentVolumeClaimRetentionPolicyOutputReference <a name="StatefulSetV1SpecPersistentVolumeClaimRetentionPolicyOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecPersistentVolumeClaimRetentionPolicyOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecPersistentVolumeClaimRetentionPolicyOutputReference.Initializer"></a>
 
@@ -17716,6 +17726,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecPersistentVolumeCl
 
 ### StatefulSetV1SpecSelectorMatchExpressionsList <a name="StatefulSetV1SpecSelectorMatchExpressionsList" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecSelectorMatchExpressionsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecSelectorMatchExpressionsList.Initializer"></a>
 
 ```typescript
@@ -17875,6 +17887,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecSelectorMatchExpre
 
 
 ### StatefulSetV1SpecSelectorMatchExpressionsOutputReference <a name="StatefulSetV1SpecSelectorMatchExpressionsOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecSelectorMatchExpressionsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecSelectorMatchExpressionsOutputReference.Initializer"></a>
 
@@ -18230,6 +18244,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecSelectorMatchExpre
 
 ### StatefulSetV1SpecSelectorOutputReference <a name="StatefulSetV1SpecSelectorOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecSelectorOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecSelectorOutputReference.Initializer"></a>
 
 ```typescript
@@ -18549,6 +18565,8 @@ public readonly internalValue: StatefulSetV1SpecSelector;
 
 
 ### StatefulSetV1SpecTemplateMetadataOutputReference <a name="StatefulSetV1SpecTemplateMetadataOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateMetadataOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateMetadataOutputReference.Initializer"></a>
 
@@ -18977,6 +18995,8 @@ public readonly internalValue: StatefulSetV1SpecTemplateMetadata;
 
 ### StatefulSetV1SpecTemplateOutputReference <a name="StatefulSetV1SpecTemplateOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateOutputReference.Initializer"></a>
 
 ```typescript
@@ -19302,6 +19322,8 @@ public readonly internalValue: StatefulSetV1SpecTemplate;
 
 
 ### StatefulSetV1SpecTemplateSpecAffinityNodeAffinityOutputReference <a name="StatefulSetV1SpecTemplateSpecAffinityNodeAffinityOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecAffinityNodeAffinityOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecAffinityNodeAffinityOutputReference.Initializer"></a>
 
@@ -19636,6 +19658,8 @@ public readonly internalValue: StatefulSetV1SpecTemplateSpecAffinityNodeAffinity
 
 ### StatefulSetV1SpecTemplateSpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionList <a name="StatefulSetV1SpecTemplateSpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionList" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionList.Initializer"></a>
 
 ```typescript
@@ -19795,6 +19819,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecAffini
 
 
 ### StatefulSetV1SpecTemplateSpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionOutputReference <a name="StatefulSetV1SpecTemplateSpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionOutputReference.Initializer"></a>
 
@@ -20120,6 +20146,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecAffini
 
 ### StatefulSetV1SpecTemplateSpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceMatchExpressionsList <a name="StatefulSetV1SpecTemplateSpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceMatchExpressionsList" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceMatchExpressionsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceMatchExpressionsList.Initializer"></a>
 
 ```typescript
@@ -20279,6 +20307,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecAffini
 
 
 ### StatefulSetV1SpecTemplateSpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceMatchExpressionsOutputReference <a name="StatefulSetV1SpecTemplateSpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceMatchExpressionsOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceMatchExpressionsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceMatchExpressionsOutputReference.Initializer"></a>
 
@@ -20634,6 +20664,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecAffini
 
 ### StatefulSetV1SpecTemplateSpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceMatchFieldsList <a name="StatefulSetV1SpecTemplateSpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceMatchFieldsList" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceMatchFieldsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceMatchFieldsList.Initializer"></a>
 
 ```typescript
@@ -20793,6 +20825,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecAffini
 
 
 ### StatefulSetV1SpecTemplateSpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceMatchFieldsOutputReference <a name="StatefulSetV1SpecTemplateSpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceMatchFieldsOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceMatchFieldsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceMatchFieldsOutputReference.Initializer"></a>
 
@@ -21134,6 +21168,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecAffini
 
 ### StatefulSetV1SpecTemplateSpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceOutputReference <a name="StatefulSetV1SpecTemplateSpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceOutputReference.Initializer"></a>
 
 ```typescript
@@ -21467,6 +21503,8 @@ public readonly internalValue: StatefulSetV1SpecTemplateSpecAffinityNodeAffinity
 
 ### StatefulSetV1SpecTemplateSpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermList <a name="StatefulSetV1SpecTemplateSpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermList" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermList.Initializer"></a>
 
 ```typescript
@@ -21627,6 +21665,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecAffini
 
 ### StatefulSetV1SpecTemplateSpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermMatchExpressionsList <a name="StatefulSetV1SpecTemplateSpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermMatchExpressionsList" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermMatchExpressionsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermMatchExpressionsList.Initializer"></a>
 
 ```typescript
@@ -21786,6 +21826,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecAffini
 
 
 ### StatefulSetV1SpecTemplateSpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermMatchExpressionsOutputReference <a name="StatefulSetV1SpecTemplateSpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermMatchExpressionsOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermMatchExpressionsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermMatchExpressionsOutputReference.Initializer"></a>
 
@@ -22141,6 +22183,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecAffini
 
 ### StatefulSetV1SpecTemplateSpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermMatchFieldsList <a name="StatefulSetV1SpecTemplateSpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermMatchFieldsList" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermMatchFieldsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermMatchFieldsList.Initializer"></a>
 
 ```typescript
@@ -22300,6 +22344,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecAffini
 
 
 ### StatefulSetV1SpecTemplateSpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermMatchFieldsOutputReference <a name="StatefulSetV1SpecTemplateSpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermMatchFieldsOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermMatchFieldsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermMatchFieldsOutputReference.Initializer"></a>
 
@@ -22640,6 +22686,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecAffini
 
 
 ### StatefulSetV1SpecTemplateSpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermOutputReference <a name="StatefulSetV1SpecTemplateSpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermOutputReference.Initializer"></a>
 
@@ -22992,6 +23040,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecAffini
 
 ### StatefulSetV1SpecTemplateSpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionOutputReference <a name="StatefulSetV1SpecTemplateSpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionOutputReference.Initializer"></a>
 
 ```typescript
@@ -23282,6 +23332,8 @@ public readonly internalValue: StatefulSetV1SpecTemplateSpecAffinityNodeAffinity
 
 
 ### StatefulSetV1SpecTemplateSpecAffinityOutputReference <a name="StatefulSetV1SpecTemplateSpecAffinityOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecAffinityOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecAffinityOutputReference.Initializer"></a>
 
@@ -23658,6 +23710,8 @@ public readonly internalValue: StatefulSetV1SpecTemplateSpecAffinity;
 
 ### StatefulSetV1SpecTemplateSpecAffinityPodAffinityOutputReference <a name="StatefulSetV1SpecTemplateSpecAffinityPodAffinityOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecAffinityPodAffinityOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecAffinityPodAffinityOutputReference.Initializer"></a>
 
 ```typescript
@@ -23991,6 +24045,8 @@ public readonly internalValue: StatefulSetV1SpecTemplateSpecAffinityPodAffinity;
 
 ### StatefulSetV1SpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionList <a name="StatefulSetV1SpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionList" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionList.Initializer"></a>
 
 ```typescript
@@ -24150,6 +24206,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecAffini
 
 
 ### StatefulSetV1SpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionOutputReference <a name="StatefulSetV1SpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionOutputReference.Initializer"></a>
 
@@ -24475,6 +24533,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecAffini
 
 ### StatefulSetV1SpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorList <a name="StatefulSetV1SpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorList" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorList.Initializer"></a>
 
 ```typescript
@@ -24635,6 +24695,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecAffini
 
 ### StatefulSetV1SpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorMatchExpressionsList <a name="StatefulSetV1SpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorMatchExpressionsList" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorMatchExpressionsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorMatchExpressionsList.Initializer"></a>
 
 ```typescript
@@ -24794,6 +24856,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecAffini
 
 
 ### StatefulSetV1SpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorMatchExpressionsOutputReference <a name="StatefulSetV1SpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorMatchExpressionsOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorMatchExpressionsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorMatchExpressionsOutputReference.Initializer"></a>
 
@@ -25149,6 +25213,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecAffini
 
 ### StatefulSetV1SpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorOutputReference <a name="StatefulSetV1SpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorOutputReference.Initializer"></a>
 
 ```typescript
@@ -25487,6 +25553,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecAffini
 
 ### StatefulSetV1SpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorList <a name="StatefulSetV1SpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorList" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorList.Initializer"></a>
 
 ```typescript
@@ -25647,6 +25715,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecAffini
 
 ### StatefulSetV1SpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorMatchExpressionsList <a name="StatefulSetV1SpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorMatchExpressionsList" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorMatchExpressionsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorMatchExpressionsList.Initializer"></a>
 
 ```typescript
@@ -25806,6 +25876,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecAffini
 
 
 ### StatefulSetV1SpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorMatchExpressionsOutputReference <a name="StatefulSetV1SpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorMatchExpressionsOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorMatchExpressionsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorMatchExpressionsOutputReference.Initializer"></a>
 
@@ -26161,6 +26233,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecAffini
 
 ### StatefulSetV1SpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorOutputReference <a name="StatefulSetV1SpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorOutputReference.Initializer"></a>
 
 ```typescript
@@ -26498,6 +26572,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecAffini
 
 
 ### StatefulSetV1SpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermOutputReference <a name="StatefulSetV1SpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermOutputReference.Initializer"></a>
 
@@ -26883,6 +26959,8 @@ public readonly internalValue: StatefulSetV1SpecTemplateSpecAffinityPodAffinityP
 
 ### StatefulSetV1SpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorList <a name="StatefulSetV1SpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorList" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorList.Initializer"></a>
 
 ```typescript
@@ -27043,6 +27121,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecAffini
 
 ### StatefulSetV1SpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorMatchExpressionsList <a name="StatefulSetV1SpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorMatchExpressionsList" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorMatchExpressionsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorMatchExpressionsList.Initializer"></a>
 
 ```typescript
@@ -27202,6 +27282,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecAffini
 
 
 ### StatefulSetV1SpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorMatchExpressionsOutputReference <a name="StatefulSetV1SpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorMatchExpressionsOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorMatchExpressionsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorMatchExpressionsOutputReference.Initializer"></a>
 
@@ -27557,6 +27639,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecAffini
 
 ### StatefulSetV1SpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorOutputReference <a name="StatefulSetV1SpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorOutputReference.Initializer"></a>
 
 ```typescript
@@ -27895,6 +27979,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecAffini
 
 ### StatefulSetV1SpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionList <a name="StatefulSetV1SpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionList" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionList.Initializer"></a>
 
 ```typescript
@@ -28054,6 +28140,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecAffini
 
 
 ### StatefulSetV1SpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorList <a name="StatefulSetV1SpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorList" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorList.Initializer"></a>
 
@@ -28215,6 +28303,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecAffini
 
 ### StatefulSetV1SpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorMatchExpressionsList <a name="StatefulSetV1SpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorMatchExpressionsList" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorMatchExpressionsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorMatchExpressionsList.Initializer"></a>
 
 ```typescript
@@ -28374,6 +28464,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecAffini
 
 
 ### StatefulSetV1SpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorMatchExpressionsOutputReference <a name="StatefulSetV1SpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorMatchExpressionsOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorMatchExpressionsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorMatchExpressionsOutputReference.Initializer"></a>
 
@@ -28729,6 +28821,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecAffini
 
 ### StatefulSetV1SpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorOutputReference <a name="StatefulSetV1SpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorOutputReference.Initializer"></a>
 
 ```typescript
@@ -29066,6 +29160,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecAffini
 
 
 ### StatefulSetV1SpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionOutputReference <a name="StatefulSetV1SpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionOutputReference.Initializer"></a>
 
@@ -29469,6 +29565,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecAffini
 
 ### StatefulSetV1SpecTemplateSpecAffinityPodAntiAffinityOutputReference <a name="StatefulSetV1SpecTemplateSpecAffinityPodAntiAffinityOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecAffinityPodAntiAffinityOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecAffinityPodAntiAffinityOutputReference.Initializer"></a>
 
 ```typescript
@@ -29802,6 +29900,8 @@ public readonly internalValue: StatefulSetV1SpecTemplateSpecAffinityPodAntiAffin
 
 ### StatefulSetV1SpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionList <a name="StatefulSetV1SpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionList" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionList.Initializer"></a>
 
 ```typescript
@@ -29961,6 +30061,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecAffini
 
 
 ### StatefulSetV1SpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionOutputReference <a name="StatefulSetV1SpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionOutputReference.Initializer"></a>
 
@@ -30286,6 +30388,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecAffini
 
 ### StatefulSetV1SpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorList <a name="StatefulSetV1SpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorList" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorList.Initializer"></a>
 
 ```typescript
@@ -30446,6 +30550,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecAffini
 
 ### StatefulSetV1SpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorMatchExpressionsList <a name="StatefulSetV1SpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorMatchExpressionsList" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorMatchExpressionsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorMatchExpressionsList.Initializer"></a>
 
 ```typescript
@@ -30605,6 +30711,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecAffini
 
 
 ### StatefulSetV1SpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorMatchExpressionsOutputReference <a name="StatefulSetV1SpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorMatchExpressionsOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorMatchExpressionsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorMatchExpressionsOutputReference.Initializer"></a>
 
@@ -30960,6 +31068,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecAffini
 
 ### StatefulSetV1SpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorOutputReference <a name="StatefulSetV1SpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorOutputReference.Initializer"></a>
 
 ```typescript
@@ -31298,6 +31408,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecAffini
 
 ### StatefulSetV1SpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorList <a name="StatefulSetV1SpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorList" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorList.Initializer"></a>
 
 ```typescript
@@ -31458,6 +31570,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecAffini
 
 ### StatefulSetV1SpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorMatchExpressionsList <a name="StatefulSetV1SpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorMatchExpressionsList" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorMatchExpressionsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorMatchExpressionsList.Initializer"></a>
 
 ```typescript
@@ -31617,6 +31731,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecAffini
 
 
 ### StatefulSetV1SpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorMatchExpressionsOutputReference <a name="StatefulSetV1SpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorMatchExpressionsOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorMatchExpressionsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorMatchExpressionsOutputReference.Initializer"></a>
 
@@ -31972,6 +32088,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecAffini
 
 ### StatefulSetV1SpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorOutputReference <a name="StatefulSetV1SpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorOutputReference.Initializer"></a>
 
 ```typescript
@@ -32309,6 +32427,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecAffini
 
 
 ### StatefulSetV1SpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermOutputReference <a name="StatefulSetV1SpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermOutputReference.Initializer"></a>
 
@@ -32694,6 +32814,8 @@ public readonly internalValue: StatefulSetV1SpecTemplateSpecAffinityPodAntiAffin
 
 ### StatefulSetV1SpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorList <a name="StatefulSetV1SpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorList" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorList.Initializer"></a>
 
 ```typescript
@@ -32854,6 +32976,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecAffini
 
 ### StatefulSetV1SpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorMatchExpressionsList <a name="StatefulSetV1SpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorMatchExpressionsList" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorMatchExpressionsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorMatchExpressionsList.Initializer"></a>
 
 ```typescript
@@ -33013,6 +33137,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecAffini
 
 
 ### StatefulSetV1SpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorMatchExpressionsOutputReference <a name="StatefulSetV1SpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorMatchExpressionsOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorMatchExpressionsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorMatchExpressionsOutputReference.Initializer"></a>
 
@@ -33368,6 +33494,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecAffini
 
 ### StatefulSetV1SpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorOutputReference <a name="StatefulSetV1SpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorOutputReference.Initializer"></a>
 
 ```typescript
@@ -33706,6 +33834,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecAffini
 
 ### StatefulSetV1SpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionList <a name="StatefulSetV1SpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionList" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionList.Initializer"></a>
 
 ```typescript
@@ -33865,6 +33995,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecAffini
 
 
 ### StatefulSetV1SpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorList <a name="StatefulSetV1SpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorList" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorList.Initializer"></a>
 
@@ -34026,6 +34158,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecAffini
 
 ### StatefulSetV1SpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorMatchExpressionsList <a name="StatefulSetV1SpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorMatchExpressionsList" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorMatchExpressionsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorMatchExpressionsList.Initializer"></a>
 
 ```typescript
@@ -34185,6 +34319,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecAffini
 
 
 ### StatefulSetV1SpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorMatchExpressionsOutputReference <a name="StatefulSetV1SpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorMatchExpressionsOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorMatchExpressionsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorMatchExpressionsOutputReference.Initializer"></a>
 
@@ -34540,6 +34676,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecAffini
 
 ### StatefulSetV1SpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorOutputReference <a name="StatefulSetV1SpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorOutputReference.Initializer"></a>
 
 ```typescript
@@ -34877,6 +35015,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecAffini
 
 
 ### StatefulSetV1SpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionOutputReference <a name="StatefulSetV1SpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionOutputReference.Initializer"></a>
 
@@ -35280,6 +35420,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecAffini
 
 ### StatefulSetV1SpecTemplateSpecContainerEnvFromConfigMapRefOutputReference <a name="StatefulSetV1SpecTemplateSpecContainerEnvFromConfigMapRefOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerEnvFromConfigMapRefOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerEnvFromConfigMapRefOutputReference.Initializer"></a>
 
 ```typescript
@@ -35580,6 +35722,8 @@ public readonly internalValue: StatefulSetV1SpecTemplateSpecContainerEnvFromConf
 
 ### StatefulSetV1SpecTemplateSpecContainerEnvFromList <a name="StatefulSetV1SpecTemplateSpecContainerEnvFromList" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerEnvFromList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerEnvFromList.Initializer"></a>
 
 ```typescript
@@ -35739,6 +35883,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecContai
 
 
 ### StatefulSetV1SpecTemplateSpecContainerEnvFromOutputReference <a name="StatefulSetV1SpecTemplateSpecContainerEnvFromOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerEnvFromOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerEnvFromOutputReference.Initializer"></a>
 
@@ -36120,6 +36266,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecContai
 
 ### StatefulSetV1SpecTemplateSpecContainerEnvFromSecretRefOutputReference <a name="StatefulSetV1SpecTemplateSpecContainerEnvFromSecretRefOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerEnvFromSecretRefOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerEnvFromSecretRefOutputReference.Initializer"></a>
 
 ```typescript
@@ -36420,6 +36568,8 @@ public readonly internalValue: StatefulSetV1SpecTemplateSpecContainerEnvFromSecr
 
 ### StatefulSetV1SpecTemplateSpecContainerEnvList <a name="StatefulSetV1SpecTemplateSpecContainerEnvList" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerEnvList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerEnvList.Initializer"></a>
 
 ```typescript
@@ -36579,6 +36729,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecContai
 
 
 ### StatefulSetV1SpecTemplateSpecContainerEnvOutputReference <a name="StatefulSetV1SpecTemplateSpecContainerEnvOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerEnvOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerEnvOutputReference.Initializer"></a>
 
@@ -36940,6 +37092,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecContai
 
 ### StatefulSetV1SpecTemplateSpecContainerEnvValueFromConfigMapKeyRefOutputReference <a name="StatefulSetV1SpecTemplateSpecContainerEnvValueFromConfigMapKeyRefOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerEnvValueFromConfigMapKeyRefOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerEnvValueFromConfigMapKeyRefOutputReference.Initializer"></a>
 
 ```typescript
@@ -37276,6 +37430,8 @@ public readonly internalValue: StatefulSetV1SpecTemplateSpecContainerEnvValueFro
 
 ### StatefulSetV1SpecTemplateSpecContainerEnvValueFromFieldRefOutputReference <a name="StatefulSetV1SpecTemplateSpecContainerEnvValueFromFieldRefOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerEnvValueFromFieldRefOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerEnvValueFromFieldRefOutputReference.Initializer"></a>
 
 ```typescript
@@ -37582,6 +37738,8 @@ public readonly internalValue: StatefulSetV1SpecTemplateSpecContainerEnvValueFro
 
 
 ### StatefulSetV1SpecTemplateSpecContainerEnvValueFromOutputReference <a name="StatefulSetV1SpecTemplateSpecContainerEnvValueFromOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerEnvValueFromOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerEnvValueFromOutputReference.Initializer"></a>
 
@@ -38000,6 +38158,8 @@ public readonly internalValue: StatefulSetV1SpecTemplateSpecContainerEnvValueFro
 
 ### StatefulSetV1SpecTemplateSpecContainerEnvValueFromResourceFieldRefOutputReference <a name="StatefulSetV1SpecTemplateSpecContainerEnvValueFromResourceFieldRefOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerEnvValueFromResourceFieldRefOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerEnvValueFromResourceFieldRefOutputReference.Initializer"></a>
 
 ```typescript
@@ -38328,6 +38488,8 @@ public readonly internalValue: StatefulSetV1SpecTemplateSpecContainerEnvValueFro
 
 
 ### StatefulSetV1SpecTemplateSpecContainerEnvValueFromSecretKeyRefOutputReference <a name="StatefulSetV1SpecTemplateSpecContainerEnvValueFromSecretKeyRefOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerEnvValueFromSecretKeyRefOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerEnvValueFromSecretKeyRefOutputReference.Initializer"></a>
 
@@ -38665,6 +38827,8 @@ public readonly internalValue: StatefulSetV1SpecTemplateSpecContainerEnvValueFro
 
 ### StatefulSetV1SpecTemplateSpecContainerLifecycleOutputReference <a name="StatefulSetV1SpecTemplateSpecContainerLifecycleOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerLifecycleOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerLifecycleOutputReference.Initializer"></a>
 
 ```typescript
@@ -38998,6 +39162,8 @@ public readonly internalValue: StatefulSetV1SpecTemplateSpecContainerLifecycle;
 
 ### StatefulSetV1SpecTemplateSpecContainerLifecyclePostStartExecOutputReference <a name="StatefulSetV1SpecTemplateSpecContainerLifecyclePostStartExecOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerLifecyclePostStartExecOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerLifecyclePostStartExecOutputReference.Initializer"></a>
 
 ```typescript
@@ -39276,6 +39442,8 @@ public readonly internalValue: StatefulSetV1SpecTemplateSpecContainerLifecyclePo
 
 ### StatefulSetV1SpecTemplateSpecContainerLifecyclePostStartHttpGetHttpHeaderList <a name="StatefulSetV1SpecTemplateSpecContainerLifecyclePostStartHttpGetHttpHeaderList" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerLifecyclePostStartHttpGetHttpHeaderList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerLifecyclePostStartHttpGetHttpHeaderList.Initializer"></a>
 
 ```typescript
@@ -39435,6 +39603,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecContai
 
 
 ### StatefulSetV1SpecTemplateSpecContainerLifecyclePostStartHttpGetHttpHeaderOutputReference <a name="StatefulSetV1SpecTemplateSpecContainerLifecyclePostStartHttpGetHttpHeaderOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerLifecyclePostStartHttpGetHttpHeaderOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerLifecyclePostStartHttpGetHttpHeaderOutputReference.Initializer"></a>
 
@@ -39760,6 +39930,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecContai
 
 
 ### StatefulSetV1SpecTemplateSpecContainerLifecyclePostStartHttpGetOutputReference <a name="StatefulSetV1SpecTemplateSpecContainerLifecyclePostStartHttpGetOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerLifecyclePostStartHttpGetOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerLifecyclePostStartHttpGetOutputReference.Initializer"></a>
 
@@ -40168,6 +40340,8 @@ public readonly internalValue: StatefulSetV1SpecTemplateSpecContainerLifecyclePo
 
 ### StatefulSetV1SpecTemplateSpecContainerLifecyclePostStartList <a name="StatefulSetV1SpecTemplateSpecContainerLifecyclePostStartList" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerLifecyclePostStartList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerLifecyclePostStartList.Initializer"></a>
 
 ```typescript
@@ -40327,6 +40501,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecContai
 
 
 ### StatefulSetV1SpecTemplateSpecContainerLifecyclePostStartOutputReference <a name="StatefulSetV1SpecTemplateSpecContainerLifecyclePostStartOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerLifecyclePostStartOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerLifecyclePostStartOutputReference.Initializer"></a>
 
@@ -40721,6 +40897,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecContai
 
 ### StatefulSetV1SpecTemplateSpecContainerLifecyclePostStartTcpSocketList <a name="StatefulSetV1SpecTemplateSpecContainerLifecyclePostStartTcpSocketList" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerLifecyclePostStartTcpSocketList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerLifecyclePostStartTcpSocketList.Initializer"></a>
 
 ```typescript
@@ -40880,6 +41058,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecContai
 
 
 ### StatefulSetV1SpecTemplateSpecContainerLifecyclePostStartTcpSocketOutputReference <a name="StatefulSetV1SpecTemplateSpecContainerLifecyclePostStartTcpSocketOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerLifecyclePostStartTcpSocketOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerLifecyclePostStartTcpSocketOutputReference.Initializer"></a>
 
@@ -41170,6 +41350,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecContai
 
 ### StatefulSetV1SpecTemplateSpecContainerLifecyclePreStopExecOutputReference <a name="StatefulSetV1SpecTemplateSpecContainerLifecyclePreStopExecOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerLifecyclePreStopExecOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerLifecyclePreStopExecOutputReference.Initializer"></a>
 
 ```typescript
@@ -41448,6 +41630,8 @@ public readonly internalValue: StatefulSetV1SpecTemplateSpecContainerLifecyclePr
 
 ### StatefulSetV1SpecTemplateSpecContainerLifecyclePreStopHttpGetHttpHeaderList <a name="StatefulSetV1SpecTemplateSpecContainerLifecyclePreStopHttpGetHttpHeaderList" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerLifecyclePreStopHttpGetHttpHeaderList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerLifecyclePreStopHttpGetHttpHeaderList.Initializer"></a>
 
 ```typescript
@@ -41607,6 +41791,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecContai
 
 
 ### StatefulSetV1SpecTemplateSpecContainerLifecyclePreStopHttpGetHttpHeaderOutputReference <a name="StatefulSetV1SpecTemplateSpecContainerLifecyclePreStopHttpGetHttpHeaderOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerLifecyclePreStopHttpGetHttpHeaderOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerLifecyclePreStopHttpGetHttpHeaderOutputReference.Initializer"></a>
 
@@ -41932,6 +42118,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecContai
 
 
 ### StatefulSetV1SpecTemplateSpecContainerLifecyclePreStopHttpGetOutputReference <a name="StatefulSetV1SpecTemplateSpecContainerLifecyclePreStopHttpGetOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerLifecyclePreStopHttpGetOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerLifecyclePreStopHttpGetOutputReference.Initializer"></a>
 
@@ -42340,6 +42528,8 @@ public readonly internalValue: StatefulSetV1SpecTemplateSpecContainerLifecyclePr
 
 ### StatefulSetV1SpecTemplateSpecContainerLifecyclePreStopList <a name="StatefulSetV1SpecTemplateSpecContainerLifecyclePreStopList" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerLifecyclePreStopList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerLifecyclePreStopList.Initializer"></a>
 
 ```typescript
@@ -42499,6 +42689,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecContai
 
 
 ### StatefulSetV1SpecTemplateSpecContainerLifecyclePreStopOutputReference <a name="StatefulSetV1SpecTemplateSpecContainerLifecyclePreStopOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerLifecyclePreStopOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerLifecyclePreStopOutputReference.Initializer"></a>
 
@@ -42893,6 +43085,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecContai
 
 ### StatefulSetV1SpecTemplateSpecContainerLifecyclePreStopTcpSocketList <a name="StatefulSetV1SpecTemplateSpecContainerLifecyclePreStopTcpSocketList" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerLifecyclePreStopTcpSocketList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerLifecyclePreStopTcpSocketList.Initializer"></a>
 
 ```typescript
@@ -43052,6 +43246,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecContai
 
 
 ### StatefulSetV1SpecTemplateSpecContainerLifecyclePreStopTcpSocketOutputReference <a name="StatefulSetV1SpecTemplateSpecContainerLifecyclePreStopTcpSocketOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerLifecyclePreStopTcpSocketOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerLifecyclePreStopTcpSocketOutputReference.Initializer"></a>
 
@@ -43342,6 +43538,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecContai
 
 ### StatefulSetV1SpecTemplateSpecContainerList <a name="StatefulSetV1SpecTemplateSpecContainerList" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerList.Initializer"></a>
 
 ```typescript
@@ -43501,6 +43699,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecContai
 
 
 ### StatefulSetV1SpecTemplateSpecContainerLivenessProbeExecOutputReference <a name="StatefulSetV1SpecTemplateSpecContainerLivenessProbeExecOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerLivenessProbeExecOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerLivenessProbeExecOutputReference.Initializer"></a>
 
@@ -43780,6 +43980,8 @@ public readonly internalValue: StatefulSetV1SpecTemplateSpecContainerLivenessPro
 
 ### StatefulSetV1SpecTemplateSpecContainerLivenessProbeGrpcList <a name="StatefulSetV1SpecTemplateSpecContainerLivenessProbeGrpcList" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerLivenessProbeGrpcList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerLivenessProbeGrpcList.Initializer"></a>
 
 ```typescript
@@ -43939,6 +44141,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecContai
 
 
 ### StatefulSetV1SpecTemplateSpecContainerLivenessProbeGrpcOutputReference <a name="StatefulSetV1SpecTemplateSpecContainerLivenessProbeGrpcOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerLivenessProbeGrpcOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerLivenessProbeGrpcOutputReference.Initializer"></a>
 
@@ -44258,6 +44462,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecContai
 
 ### StatefulSetV1SpecTemplateSpecContainerLivenessProbeHttpGetHttpHeaderList <a name="StatefulSetV1SpecTemplateSpecContainerLivenessProbeHttpGetHttpHeaderList" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerLivenessProbeHttpGetHttpHeaderList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerLivenessProbeHttpGetHttpHeaderList.Initializer"></a>
 
 ```typescript
@@ -44417,6 +44623,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecContai
 
 
 ### StatefulSetV1SpecTemplateSpecContainerLivenessProbeHttpGetHttpHeaderOutputReference <a name="StatefulSetV1SpecTemplateSpecContainerLivenessProbeHttpGetHttpHeaderOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerLivenessProbeHttpGetHttpHeaderOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerLivenessProbeHttpGetHttpHeaderOutputReference.Initializer"></a>
 
@@ -44742,6 +44950,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecContai
 
 
 ### StatefulSetV1SpecTemplateSpecContainerLivenessProbeHttpGetOutputReference <a name="StatefulSetV1SpecTemplateSpecContainerLivenessProbeHttpGetOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerLivenessProbeHttpGetOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerLivenessProbeHttpGetOutputReference.Initializer"></a>
 
@@ -45149,6 +45359,8 @@ public readonly internalValue: StatefulSetV1SpecTemplateSpecContainerLivenessPro
 
 
 ### StatefulSetV1SpecTemplateSpecContainerLivenessProbeOutputReference <a name="StatefulSetV1SpecTemplateSpecContainerLivenessProbeOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerLivenessProbeOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerLivenessProbeOutputReference.Initializer"></a>
 
@@ -45712,6 +45924,8 @@ public readonly internalValue: StatefulSetV1SpecTemplateSpecContainerLivenessPro
 
 ### StatefulSetV1SpecTemplateSpecContainerLivenessProbeTcpSocketList <a name="StatefulSetV1SpecTemplateSpecContainerLivenessProbeTcpSocketList" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerLivenessProbeTcpSocketList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerLivenessProbeTcpSocketList.Initializer"></a>
 
 ```typescript
@@ -45871,6 +46085,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecContai
 
 
 ### StatefulSetV1SpecTemplateSpecContainerLivenessProbeTcpSocketOutputReference <a name="StatefulSetV1SpecTemplateSpecContainerLivenessProbeTcpSocketOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerLivenessProbeTcpSocketOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerLivenessProbeTcpSocketOutputReference.Initializer"></a>
 
@@ -46160,6 +46376,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecContai
 
 
 ### StatefulSetV1SpecTemplateSpecContainerOutputReference <a name="StatefulSetV1SpecTemplateSpecContainerOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerOutputReference.Initializer"></a>
 
@@ -47231,6 +47449,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecContai
 
 ### StatefulSetV1SpecTemplateSpecContainerPortList <a name="StatefulSetV1SpecTemplateSpecContainerPortList" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerPortList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerPortList.Initializer"></a>
 
 ```typescript
@@ -47390,6 +47610,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecContai
 
 
 ### StatefulSetV1SpecTemplateSpecContainerPortOutputReference <a name="StatefulSetV1SpecTemplateSpecContainerPortOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerPortOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerPortOutputReference.Initializer"></a>
 
@@ -47796,6 +48018,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecContai
 
 ### StatefulSetV1SpecTemplateSpecContainerReadinessProbeExecOutputReference <a name="StatefulSetV1SpecTemplateSpecContainerReadinessProbeExecOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerReadinessProbeExecOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerReadinessProbeExecOutputReference.Initializer"></a>
 
 ```typescript
@@ -48074,6 +48298,8 @@ public readonly internalValue: StatefulSetV1SpecTemplateSpecContainerReadinessPr
 
 ### StatefulSetV1SpecTemplateSpecContainerReadinessProbeGrpcList <a name="StatefulSetV1SpecTemplateSpecContainerReadinessProbeGrpcList" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerReadinessProbeGrpcList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerReadinessProbeGrpcList.Initializer"></a>
 
 ```typescript
@@ -48233,6 +48459,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecContai
 
 
 ### StatefulSetV1SpecTemplateSpecContainerReadinessProbeGrpcOutputReference <a name="StatefulSetV1SpecTemplateSpecContainerReadinessProbeGrpcOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerReadinessProbeGrpcOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerReadinessProbeGrpcOutputReference.Initializer"></a>
 
@@ -48552,6 +48780,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecContai
 
 ### StatefulSetV1SpecTemplateSpecContainerReadinessProbeHttpGetHttpHeaderList <a name="StatefulSetV1SpecTemplateSpecContainerReadinessProbeHttpGetHttpHeaderList" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerReadinessProbeHttpGetHttpHeaderList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerReadinessProbeHttpGetHttpHeaderList.Initializer"></a>
 
 ```typescript
@@ -48711,6 +48941,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecContai
 
 
 ### StatefulSetV1SpecTemplateSpecContainerReadinessProbeHttpGetHttpHeaderOutputReference <a name="StatefulSetV1SpecTemplateSpecContainerReadinessProbeHttpGetHttpHeaderOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerReadinessProbeHttpGetHttpHeaderOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerReadinessProbeHttpGetHttpHeaderOutputReference.Initializer"></a>
 
@@ -49036,6 +49268,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecContai
 
 
 ### StatefulSetV1SpecTemplateSpecContainerReadinessProbeHttpGetOutputReference <a name="StatefulSetV1SpecTemplateSpecContainerReadinessProbeHttpGetOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerReadinessProbeHttpGetOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerReadinessProbeHttpGetOutputReference.Initializer"></a>
 
@@ -49443,6 +49677,8 @@ public readonly internalValue: StatefulSetV1SpecTemplateSpecContainerReadinessPr
 
 
 ### StatefulSetV1SpecTemplateSpecContainerReadinessProbeOutputReference <a name="StatefulSetV1SpecTemplateSpecContainerReadinessProbeOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerReadinessProbeOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerReadinessProbeOutputReference.Initializer"></a>
 
@@ -50006,6 +50242,8 @@ public readonly internalValue: StatefulSetV1SpecTemplateSpecContainerReadinessPr
 
 ### StatefulSetV1SpecTemplateSpecContainerReadinessProbeTcpSocketList <a name="StatefulSetV1SpecTemplateSpecContainerReadinessProbeTcpSocketList" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerReadinessProbeTcpSocketList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerReadinessProbeTcpSocketList.Initializer"></a>
 
 ```typescript
@@ -50165,6 +50403,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecContai
 
 
 ### StatefulSetV1SpecTemplateSpecContainerReadinessProbeTcpSocketOutputReference <a name="StatefulSetV1SpecTemplateSpecContainerReadinessProbeTcpSocketOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerReadinessProbeTcpSocketOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerReadinessProbeTcpSocketOutputReference.Initializer"></a>
 
@@ -50454,6 +50694,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecContai
 
 
 ### StatefulSetV1SpecTemplateSpecContainerResourcesOutputReference <a name="StatefulSetV1SpecTemplateSpecContainerResourcesOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerResourcesOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerResourcesOutputReference.Initializer"></a>
 
@@ -50762,6 +51004,8 @@ public readonly internalValue: StatefulSetV1SpecTemplateSpecContainerResources;
 
 ### StatefulSetV1SpecTemplateSpecContainerSecurityContextCapabilitiesOutputReference <a name="StatefulSetV1SpecTemplateSpecContainerSecurityContextCapabilitiesOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerSecurityContextCapabilitiesOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerSecurityContextCapabilitiesOutputReference.Initializer"></a>
 
 ```typescript
@@ -51068,6 +51312,8 @@ public readonly internalValue: StatefulSetV1SpecTemplateSpecContainerSecurityCon
 
 
 ### StatefulSetV1SpecTemplateSpecContainerSecurityContextOutputReference <a name="StatefulSetV1SpecTemplateSpecContainerSecurityContextOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerSecurityContextOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerSecurityContextOutputReference.Initializer"></a>
 
@@ -51618,6 +51864,8 @@ public readonly internalValue: StatefulSetV1SpecTemplateSpecContainerSecurityCon
 
 ### StatefulSetV1SpecTemplateSpecContainerSecurityContextSeccompProfileOutputReference <a name="StatefulSetV1SpecTemplateSpecContainerSecurityContextSeccompProfileOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerSecurityContextSeccompProfileOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerSecurityContextSeccompProfileOutputReference.Initializer"></a>
 
 ```typescript
@@ -51924,6 +52172,8 @@ public readonly internalValue: StatefulSetV1SpecTemplateSpecContainerSecurityCon
 
 
 ### StatefulSetV1SpecTemplateSpecContainerSecurityContextSeLinuxOptionsOutputReference <a name="StatefulSetV1SpecTemplateSpecContainerSecurityContextSeLinuxOptionsOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerSecurityContextSeLinuxOptionsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerSecurityContextSeLinuxOptionsOutputReference.Initializer"></a>
 
@@ -52290,6 +52540,8 @@ public readonly internalValue: StatefulSetV1SpecTemplateSpecContainerSecurityCon
 
 ### StatefulSetV1SpecTemplateSpecContainerStartupProbeExecOutputReference <a name="StatefulSetV1SpecTemplateSpecContainerStartupProbeExecOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerStartupProbeExecOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerStartupProbeExecOutputReference.Initializer"></a>
 
 ```typescript
@@ -52568,6 +52820,8 @@ public readonly internalValue: StatefulSetV1SpecTemplateSpecContainerStartupProb
 
 ### StatefulSetV1SpecTemplateSpecContainerStartupProbeGrpcList <a name="StatefulSetV1SpecTemplateSpecContainerStartupProbeGrpcList" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerStartupProbeGrpcList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerStartupProbeGrpcList.Initializer"></a>
 
 ```typescript
@@ -52727,6 +52981,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecContai
 
 
 ### StatefulSetV1SpecTemplateSpecContainerStartupProbeGrpcOutputReference <a name="StatefulSetV1SpecTemplateSpecContainerStartupProbeGrpcOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerStartupProbeGrpcOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerStartupProbeGrpcOutputReference.Initializer"></a>
 
@@ -53046,6 +53302,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecContai
 
 ### StatefulSetV1SpecTemplateSpecContainerStartupProbeHttpGetHttpHeaderList <a name="StatefulSetV1SpecTemplateSpecContainerStartupProbeHttpGetHttpHeaderList" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerStartupProbeHttpGetHttpHeaderList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerStartupProbeHttpGetHttpHeaderList.Initializer"></a>
 
 ```typescript
@@ -53205,6 +53463,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecContai
 
 
 ### StatefulSetV1SpecTemplateSpecContainerStartupProbeHttpGetHttpHeaderOutputReference <a name="StatefulSetV1SpecTemplateSpecContainerStartupProbeHttpGetHttpHeaderOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerStartupProbeHttpGetHttpHeaderOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerStartupProbeHttpGetHttpHeaderOutputReference.Initializer"></a>
 
@@ -53530,6 +53790,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecContai
 
 
 ### StatefulSetV1SpecTemplateSpecContainerStartupProbeHttpGetOutputReference <a name="StatefulSetV1SpecTemplateSpecContainerStartupProbeHttpGetOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerStartupProbeHttpGetOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerStartupProbeHttpGetOutputReference.Initializer"></a>
 
@@ -53937,6 +54199,8 @@ public readonly internalValue: StatefulSetV1SpecTemplateSpecContainerStartupProb
 
 
 ### StatefulSetV1SpecTemplateSpecContainerStartupProbeOutputReference <a name="StatefulSetV1SpecTemplateSpecContainerStartupProbeOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerStartupProbeOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerStartupProbeOutputReference.Initializer"></a>
 
@@ -54500,6 +54764,8 @@ public readonly internalValue: StatefulSetV1SpecTemplateSpecContainerStartupProb
 
 ### StatefulSetV1SpecTemplateSpecContainerStartupProbeTcpSocketList <a name="StatefulSetV1SpecTemplateSpecContainerStartupProbeTcpSocketList" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerStartupProbeTcpSocketList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerStartupProbeTcpSocketList.Initializer"></a>
 
 ```typescript
@@ -54659,6 +54925,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecContai
 
 
 ### StatefulSetV1SpecTemplateSpecContainerStartupProbeTcpSocketOutputReference <a name="StatefulSetV1SpecTemplateSpecContainerStartupProbeTcpSocketOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerStartupProbeTcpSocketOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerStartupProbeTcpSocketOutputReference.Initializer"></a>
 
@@ -54949,6 +55217,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecContai
 
 ### StatefulSetV1SpecTemplateSpecContainerVolumeDeviceList <a name="StatefulSetV1SpecTemplateSpecContainerVolumeDeviceList" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerVolumeDeviceList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerVolumeDeviceList.Initializer"></a>
 
 ```typescript
@@ -55108,6 +55378,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecContai
 
 
 ### StatefulSetV1SpecTemplateSpecContainerVolumeDeviceOutputReference <a name="StatefulSetV1SpecTemplateSpecContainerVolumeDeviceOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerVolumeDeviceOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerVolumeDeviceOutputReference.Initializer"></a>
 
@@ -55420,6 +55692,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecContai
 
 ### StatefulSetV1SpecTemplateSpecContainerVolumeMountList <a name="StatefulSetV1SpecTemplateSpecContainerVolumeMountList" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerVolumeMountList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerVolumeMountList.Initializer"></a>
 
 ```typescript
@@ -55579,6 +55853,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecContai
 
 
 ### StatefulSetV1SpecTemplateSpecContainerVolumeMountOutputReference <a name="StatefulSetV1SpecTemplateSpecContainerVolumeMountOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerVolumeMountOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecContainerVolumeMountOutputReference.Initializer"></a>
 
@@ -56007,6 +56283,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecContai
 
 ### StatefulSetV1SpecTemplateSpecDnsConfigOptionList <a name="StatefulSetV1SpecTemplateSpecDnsConfigOptionList" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecDnsConfigOptionList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecDnsConfigOptionList.Initializer"></a>
 
 ```typescript
@@ -56166,6 +56444,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecDnsCon
 
 
 ### StatefulSetV1SpecTemplateSpecDnsConfigOptionOutputReference <a name="StatefulSetV1SpecTemplateSpecDnsConfigOptionOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecDnsConfigOptionOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecDnsConfigOptionOutputReference.Initializer"></a>
 
@@ -56484,6 +56764,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecDnsCon
 
 
 ### StatefulSetV1SpecTemplateSpecDnsConfigOutputReference <a name="StatefulSetV1SpecTemplateSpecDnsConfigOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecDnsConfigOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecDnsConfigOutputReference.Initializer"></a>
 
@@ -56834,6 +57116,8 @@ public readonly internalValue: StatefulSetV1SpecTemplateSpecDnsConfig;
 
 ### StatefulSetV1SpecTemplateSpecHostAliasesList <a name="StatefulSetV1SpecTemplateSpecHostAliasesList" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecHostAliasesList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecHostAliasesList.Initializer"></a>
 
 ```typescript
@@ -56993,6 +57277,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecHostAl
 
 
 ### StatefulSetV1SpecTemplateSpecHostAliasesOutputReference <a name="StatefulSetV1SpecTemplateSpecHostAliasesOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecHostAliasesOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecHostAliasesOutputReference.Initializer"></a>
 
@@ -57305,6 +57591,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecHostAl
 
 ### StatefulSetV1SpecTemplateSpecImagePullSecretsList <a name="StatefulSetV1SpecTemplateSpecImagePullSecretsList" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecImagePullSecretsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecImagePullSecretsList.Initializer"></a>
 
 ```typescript
@@ -57464,6 +57752,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecImageP
 
 
 ### StatefulSetV1SpecTemplateSpecImagePullSecretsOutputReference <a name="StatefulSetV1SpecTemplateSpecImagePullSecretsOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecImagePullSecretsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecImagePullSecretsOutputReference.Initializer"></a>
 
@@ -57753,6 +58043,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecImageP
 
 
 ### StatefulSetV1SpecTemplateSpecInitContainerEnvFromConfigMapRefOutputReference <a name="StatefulSetV1SpecTemplateSpecInitContainerEnvFromConfigMapRefOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerEnvFromConfigMapRefOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerEnvFromConfigMapRefOutputReference.Initializer"></a>
 
@@ -58054,6 +58346,8 @@ public readonly internalValue: StatefulSetV1SpecTemplateSpecInitContainerEnvFrom
 
 ### StatefulSetV1SpecTemplateSpecInitContainerEnvFromList <a name="StatefulSetV1SpecTemplateSpecInitContainerEnvFromList" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerEnvFromList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerEnvFromList.Initializer"></a>
 
 ```typescript
@@ -58213,6 +58507,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecInitCo
 
 
 ### StatefulSetV1SpecTemplateSpecInitContainerEnvFromOutputReference <a name="StatefulSetV1SpecTemplateSpecInitContainerEnvFromOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerEnvFromOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerEnvFromOutputReference.Initializer"></a>
 
@@ -58594,6 +58890,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecInitCo
 
 ### StatefulSetV1SpecTemplateSpecInitContainerEnvFromSecretRefOutputReference <a name="StatefulSetV1SpecTemplateSpecInitContainerEnvFromSecretRefOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerEnvFromSecretRefOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerEnvFromSecretRefOutputReference.Initializer"></a>
 
 ```typescript
@@ -58894,6 +59192,8 @@ public readonly internalValue: StatefulSetV1SpecTemplateSpecInitContainerEnvFrom
 
 ### StatefulSetV1SpecTemplateSpecInitContainerEnvList <a name="StatefulSetV1SpecTemplateSpecInitContainerEnvList" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerEnvList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerEnvList.Initializer"></a>
 
 ```typescript
@@ -59053,6 +59353,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecInitCo
 
 
 ### StatefulSetV1SpecTemplateSpecInitContainerEnvOutputReference <a name="StatefulSetV1SpecTemplateSpecInitContainerEnvOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerEnvOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerEnvOutputReference.Initializer"></a>
 
@@ -59414,6 +59716,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecInitCo
 
 ### StatefulSetV1SpecTemplateSpecInitContainerEnvValueFromConfigMapKeyRefOutputReference <a name="StatefulSetV1SpecTemplateSpecInitContainerEnvValueFromConfigMapKeyRefOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerEnvValueFromConfigMapKeyRefOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerEnvValueFromConfigMapKeyRefOutputReference.Initializer"></a>
 
 ```typescript
@@ -59750,6 +60054,8 @@ public readonly internalValue: StatefulSetV1SpecTemplateSpecInitContainerEnvValu
 
 ### StatefulSetV1SpecTemplateSpecInitContainerEnvValueFromFieldRefOutputReference <a name="StatefulSetV1SpecTemplateSpecInitContainerEnvValueFromFieldRefOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerEnvValueFromFieldRefOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerEnvValueFromFieldRefOutputReference.Initializer"></a>
 
 ```typescript
@@ -60056,6 +60362,8 @@ public readonly internalValue: StatefulSetV1SpecTemplateSpecInitContainerEnvValu
 
 
 ### StatefulSetV1SpecTemplateSpecInitContainerEnvValueFromOutputReference <a name="StatefulSetV1SpecTemplateSpecInitContainerEnvValueFromOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerEnvValueFromOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerEnvValueFromOutputReference.Initializer"></a>
 
@@ -60474,6 +60782,8 @@ public readonly internalValue: StatefulSetV1SpecTemplateSpecInitContainerEnvValu
 
 ### StatefulSetV1SpecTemplateSpecInitContainerEnvValueFromResourceFieldRefOutputReference <a name="StatefulSetV1SpecTemplateSpecInitContainerEnvValueFromResourceFieldRefOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerEnvValueFromResourceFieldRefOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerEnvValueFromResourceFieldRefOutputReference.Initializer"></a>
 
 ```typescript
@@ -60802,6 +61112,8 @@ public readonly internalValue: StatefulSetV1SpecTemplateSpecInitContainerEnvValu
 
 
 ### StatefulSetV1SpecTemplateSpecInitContainerEnvValueFromSecretKeyRefOutputReference <a name="StatefulSetV1SpecTemplateSpecInitContainerEnvValueFromSecretKeyRefOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerEnvValueFromSecretKeyRefOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerEnvValueFromSecretKeyRefOutputReference.Initializer"></a>
 
@@ -61139,6 +61451,8 @@ public readonly internalValue: StatefulSetV1SpecTemplateSpecInitContainerEnvValu
 
 ### StatefulSetV1SpecTemplateSpecInitContainerLifecycleOutputReference <a name="StatefulSetV1SpecTemplateSpecInitContainerLifecycleOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerLifecycleOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerLifecycleOutputReference.Initializer"></a>
 
 ```typescript
@@ -61472,6 +61786,8 @@ public readonly internalValue: StatefulSetV1SpecTemplateSpecInitContainerLifecyc
 
 ### StatefulSetV1SpecTemplateSpecInitContainerLifecyclePostStartExecOutputReference <a name="StatefulSetV1SpecTemplateSpecInitContainerLifecyclePostStartExecOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerLifecyclePostStartExecOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerLifecyclePostStartExecOutputReference.Initializer"></a>
 
 ```typescript
@@ -61750,6 +62066,8 @@ public readonly internalValue: StatefulSetV1SpecTemplateSpecInitContainerLifecyc
 
 ### StatefulSetV1SpecTemplateSpecInitContainerLifecyclePostStartHttpGetHttpHeaderList <a name="StatefulSetV1SpecTemplateSpecInitContainerLifecyclePostStartHttpGetHttpHeaderList" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerLifecyclePostStartHttpGetHttpHeaderList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerLifecyclePostStartHttpGetHttpHeaderList.Initializer"></a>
 
 ```typescript
@@ -61909,6 +62227,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecInitCo
 
 
 ### StatefulSetV1SpecTemplateSpecInitContainerLifecyclePostStartHttpGetHttpHeaderOutputReference <a name="StatefulSetV1SpecTemplateSpecInitContainerLifecyclePostStartHttpGetHttpHeaderOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerLifecyclePostStartHttpGetHttpHeaderOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerLifecyclePostStartHttpGetHttpHeaderOutputReference.Initializer"></a>
 
@@ -62234,6 +62554,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecInitCo
 
 
 ### StatefulSetV1SpecTemplateSpecInitContainerLifecyclePostStartHttpGetOutputReference <a name="StatefulSetV1SpecTemplateSpecInitContainerLifecyclePostStartHttpGetOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerLifecyclePostStartHttpGetOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerLifecyclePostStartHttpGetOutputReference.Initializer"></a>
 
@@ -62642,6 +62964,8 @@ public readonly internalValue: StatefulSetV1SpecTemplateSpecInitContainerLifecyc
 
 ### StatefulSetV1SpecTemplateSpecInitContainerLifecyclePostStartList <a name="StatefulSetV1SpecTemplateSpecInitContainerLifecyclePostStartList" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerLifecyclePostStartList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerLifecyclePostStartList.Initializer"></a>
 
 ```typescript
@@ -62801,6 +63125,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecInitCo
 
 
 ### StatefulSetV1SpecTemplateSpecInitContainerLifecyclePostStartOutputReference <a name="StatefulSetV1SpecTemplateSpecInitContainerLifecyclePostStartOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerLifecyclePostStartOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerLifecyclePostStartOutputReference.Initializer"></a>
 
@@ -63195,6 +63521,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecInitCo
 
 ### StatefulSetV1SpecTemplateSpecInitContainerLifecyclePostStartTcpSocketList <a name="StatefulSetV1SpecTemplateSpecInitContainerLifecyclePostStartTcpSocketList" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerLifecyclePostStartTcpSocketList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerLifecyclePostStartTcpSocketList.Initializer"></a>
 
 ```typescript
@@ -63354,6 +63682,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecInitCo
 
 
 ### StatefulSetV1SpecTemplateSpecInitContainerLifecyclePostStartTcpSocketOutputReference <a name="StatefulSetV1SpecTemplateSpecInitContainerLifecyclePostStartTcpSocketOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerLifecyclePostStartTcpSocketOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerLifecyclePostStartTcpSocketOutputReference.Initializer"></a>
 
@@ -63644,6 +63974,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecInitCo
 
 ### StatefulSetV1SpecTemplateSpecInitContainerLifecyclePreStopExecOutputReference <a name="StatefulSetV1SpecTemplateSpecInitContainerLifecyclePreStopExecOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerLifecyclePreStopExecOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerLifecyclePreStopExecOutputReference.Initializer"></a>
 
 ```typescript
@@ -63922,6 +64254,8 @@ public readonly internalValue: StatefulSetV1SpecTemplateSpecInitContainerLifecyc
 
 ### StatefulSetV1SpecTemplateSpecInitContainerLifecyclePreStopHttpGetHttpHeaderList <a name="StatefulSetV1SpecTemplateSpecInitContainerLifecyclePreStopHttpGetHttpHeaderList" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerLifecyclePreStopHttpGetHttpHeaderList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerLifecyclePreStopHttpGetHttpHeaderList.Initializer"></a>
 
 ```typescript
@@ -64081,6 +64415,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecInitCo
 
 
 ### StatefulSetV1SpecTemplateSpecInitContainerLifecyclePreStopHttpGetHttpHeaderOutputReference <a name="StatefulSetV1SpecTemplateSpecInitContainerLifecyclePreStopHttpGetHttpHeaderOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerLifecyclePreStopHttpGetHttpHeaderOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerLifecyclePreStopHttpGetHttpHeaderOutputReference.Initializer"></a>
 
@@ -64406,6 +64742,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecInitCo
 
 
 ### StatefulSetV1SpecTemplateSpecInitContainerLifecyclePreStopHttpGetOutputReference <a name="StatefulSetV1SpecTemplateSpecInitContainerLifecyclePreStopHttpGetOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerLifecyclePreStopHttpGetOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerLifecyclePreStopHttpGetOutputReference.Initializer"></a>
 
@@ -64814,6 +65152,8 @@ public readonly internalValue: StatefulSetV1SpecTemplateSpecInitContainerLifecyc
 
 ### StatefulSetV1SpecTemplateSpecInitContainerLifecyclePreStopList <a name="StatefulSetV1SpecTemplateSpecInitContainerLifecyclePreStopList" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerLifecyclePreStopList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerLifecyclePreStopList.Initializer"></a>
 
 ```typescript
@@ -64973,6 +65313,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecInitCo
 
 
 ### StatefulSetV1SpecTemplateSpecInitContainerLifecyclePreStopOutputReference <a name="StatefulSetV1SpecTemplateSpecInitContainerLifecyclePreStopOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerLifecyclePreStopOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerLifecyclePreStopOutputReference.Initializer"></a>
 
@@ -65367,6 +65709,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecInitCo
 
 ### StatefulSetV1SpecTemplateSpecInitContainerLifecyclePreStopTcpSocketList <a name="StatefulSetV1SpecTemplateSpecInitContainerLifecyclePreStopTcpSocketList" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerLifecyclePreStopTcpSocketList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerLifecyclePreStopTcpSocketList.Initializer"></a>
 
 ```typescript
@@ -65526,6 +65870,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecInitCo
 
 
 ### StatefulSetV1SpecTemplateSpecInitContainerLifecyclePreStopTcpSocketOutputReference <a name="StatefulSetV1SpecTemplateSpecInitContainerLifecyclePreStopTcpSocketOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerLifecyclePreStopTcpSocketOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerLifecyclePreStopTcpSocketOutputReference.Initializer"></a>
 
@@ -65816,6 +66162,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecInitCo
 
 ### StatefulSetV1SpecTemplateSpecInitContainerList <a name="StatefulSetV1SpecTemplateSpecInitContainerList" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerList.Initializer"></a>
 
 ```typescript
@@ -65975,6 +66323,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecInitCo
 
 
 ### StatefulSetV1SpecTemplateSpecInitContainerLivenessProbeExecOutputReference <a name="StatefulSetV1SpecTemplateSpecInitContainerLivenessProbeExecOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerLivenessProbeExecOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerLivenessProbeExecOutputReference.Initializer"></a>
 
@@ -66254,6 +66604,8 @@ public readonly internalValue: StatefulSetV1SpecTemplateSpecInitContainerLivenes
 
 ### StatefulSetV1SpecTemplateSpecInitContainerLivenessProbeGrpcList <a name="StatefulSetV1SpecTemplateSpecInitContainerLivenessProbeGrpcList" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerLivenessProbeGrpcList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerLivenessProbeGrpcList.Initializer"></a>
 
 ```typescript
@@ -66413,6 +66765,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecInitCo
 
 
 ### StatefulSetV1SpecTemplateSpecInitContainerLivenessProbeGrpcOutputReference <a name="StatefulSetV1SpecTemplateSpecInitContainerLivenessProbeGrpcOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerLivenessProbeGrpcOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerLivenessProbeGrpcOutputReference.Initializer"></a>
 
@@ -66732,6 +67086,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecInitCo
 
 ### StatefulSetV1SpecTemplateSpecInitContainerLivenessProbeHttpGetHttpHeaderList <a name="StatefulSetV1SpecTemplateSpecInitContainerLivenessProbeHttpGetHttpHeaderList" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerLivenessProbeHttpGetHttpHeaderList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerLivenessProbeHttpGetHttpHeaderList.Initializer"></a>
 
 ```typescript
@@ -66891,6 +67247,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecInitCo
 
 
 ### StatefulSetV1SpecTemplateSpecInitContainerLivenessProbeHttpGetHttpHeaderOutputReference <a name="StatefulSetV1SpecTemplateSpecInitContainerLivenessProbeHttpGetHttpHeaderOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerLivenessProbeHttpGetHttpHeaderOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerLivenessProbeHttpGetHttpHeaderOutputReference.Initializer"></a>
 
@@ -67216,6 +67574,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecInitCo
 
 
 ### StatefulSetV1SpecTemplateSpecInitContainerLivenessProbeHttpGetOutputReference <a name="StatefulSetV1SpecTemplateSpecInitContainerLivenessProbeHttpGetOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerLivenessProbeHttpGetOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerLivenessProbeHttpGetOutputReference.Initializer"></a>
 
@@ -67623,6 +67983,8 @@ public readonly internalValue: StatefulSetV1SpecTemplateSpecInitContainerLivenes
 
 
 ### StatefulSetV1SpecTemplateSpecInitContainerLivenessProbeOutputReference <a name="StatefulSetV1SpecTemplateSpecInitContainerLivenessProbeOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerLivenessProbeOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerLivenessProbeOutputReference.Initializer"></a>
 
@@ -68186,6 +68548,8 @@ public readonly internalValue: StatefulSetV1SpecTemplateSpecInitContainerLivenes
 
 ### StatefulSetV1SpecTemplateSpecInitContainerLivenessProbeTcpSocketList <a name="StatefulSetV1SpecTemplateSpecInitContainerLivenessProbeTcpSocketList" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerLivenessProbeTcpSocketList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerLivenessProbeTcpSocketList.Initializer"></a>
 
 ```typescript
@@ -68345,6 +68709,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecInitCo
 
 
 ### StatefulSetV1SpecTemplateSpecInitContainerLivenessProbeTcpSocketOutputReference <a name="StatefulSetV1SpecTemplateSpecInitContainerLivenessProbeTcpSocketOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerLivenessProbeTcpSocketOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerLivenessProbeTcpSocketOutputReference.Initializer"></a>
 
@@ -68634,6 +69000,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecInitCo
 
 
 ### StatefulSetV1SpecTemplateSpecInitContainerOutputReference <a name="StatefulSetV1SpecTemplateSpecInitContainerOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerOutputReference.Initializer"></a>
 
@@ -69705,6 +70073,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecInitCo
 
 ### StatefulSetV1SpecTemplateSpecInitContainerPortList <a name="StatefulSetV1SpecTemplateSpecInitContainerPortList" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerPortList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerPortList.Initializer"></a>
 
 ```typescript
@@ -69864,6 +70234,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecInitCo
 
 
 ### StatefulSetV1SpecTemplateSpecInitContainerPortOutputReference <a name="StatefulSetV1SpecTemplateSpecInitContainerPortOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerPortOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerPortOutputReference.Initializer"></a>
 
@@ -70270,6 +70642,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecInitCo
 
 ### StatefulSetV1SpecTemplateSpecInitContainerReadinessProbeExecOutputReference <a name="StatefulSetV1SpecTemplateSpecInitContainerReadinessProbeExecOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerReadinessProbeExecOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerReadinessProbeExecOutputReference.Initializer"></a>
 
 ```typescript
@@ -70548,6 +70922,8 @@ public readonly internalValue: StatefulSetV1SpecTemplateSpecInitContainerReadine
 
 ### StatefulSetV1SpecTemplateSpecInitContainerReadinessProbeGrpcList <a name="StatefulSetV1SpecTemplateSpecInitContainerReadinessProbeGrpcList" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerReadinessProbeGrpcList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerReadinessProbeGrpcList.Initializer"></a>
 
 ```typescript
@@ -70707,6 +71083,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecInitCo
 
 
 ### StatefulSetV1SpecTemplateSpecInitContainerReadinessProbeGrpcOutputReference <a name="StatefulSetV1SpecTemplateSpecInitContainerReadinessProbeGrpcOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerReadinessProbeGrpcOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerReadinessProbeGrpcOutputReference.Initializer"></a>
 
@@ -71026,6 +71404,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecInitCo
 
 ### StatefulSetV1SpecTemplateSpecInitContainerReadinessProbeHttpGetHttpHeaderList <a name="StatefulSetV1SpecTemplateSpecInitContainerReadinessProbeHttpGetHttpHeaderList" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerReadinessProbeHttpGetHttpHeaderList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerReadinessProbeHttpGetHttpHeaderList.Initializer"></a>
 
 ```typescript
@@ -71185,6 +71565,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecInitCo
 
 
 ### StatefulSetV1SpecTemplateSpecInitContainerReadinessProbeHttpGetHttpHeaderOutputReference <a name="StatefulSetV1SpecTemplateSpecInitContainerReadinessProbeHttpGetHttpHeaderOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerReadinessProbeHttpGetHttpHeaderOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerReadinessProbeHttpGetHttpHeaderOutputReference.Initializer"></a>
 
@@ -71510,6 +71892,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecInitCo
 
 
 ### StatefulSetV1SpecTemplateSpecInitContainerReadinessProbeHttpGetOutputReference <a name="StatefulSetV1SpecTemplateSpecInitContainerReadinessProbeHttpGetOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerReadinessProbeHttpGetOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerReadinessProbeHttpGetOutputReference.Initializer"></a>
 
@@ -71917,6 +72301,8 @@ public readonly internalValue: StatefulSetV1SpecTemplateSpecInitContainerReadine
 
 
 ### StatefulSetV1SpecTemplateSpecInitContainerReadinessProbeOutputReference <a name="StatefulSetV1SpecTemplateSpecInitContainerReadinessProbeOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerReadinessProbeOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerReadinessProbeOutputReference.Initializer"></a>
 
@@ -72480,6 +72866,8 @@ public readonly internalValue: StatefulSetV1SpecTemplateSpecInitContainerReadine
 
 ### StatefulSetV1SpecTemplateSpecInitContainerReadinessProbeTcpSocketList <a name="StatefulSetV1SpecTemplateSpecInitContainerReadinessProbeTcpSocketList" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerReadinessProbeTcpSocketList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerReadinessProbeTcpSocketList.Initializer"></a>
 
 ```typescript
@@ -72639,6 +73027,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecInitCo
 
 
 ### StatefulSetV1SpecTemplateSpecInitContainerReadinessProbeTcpSocketOutputReference <a name="StatefulSetV1SpecTemplateSpecInitContainerReadinessProbeTcpSocketOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerReadinessProbeTcpSocketOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerReadinessProbeTcpSocketOutputReference.Initializer"></a>
 
@@ -72928,6 +73318,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecInitCo
 
 
 ### StatefulSetV1SpecTemplateSpecInitContainerResourcesOutputReference <a name="StatefulSetV1SpecTemplateSpecInitContainerResourcesOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerResourcesOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerResourcesOutputReference.Initializer"></a>
 
@@ -73236,6 +73628,8 @@ public readonly internalValue: StatefulSetV1SpecTemplateSpecInitContainerResourc
 
 ### StatefulSetV1SpecTemplateSpecInitContainerSecurityContextCapabilitiesOutputReference <a name="StatefulSetV1SpecTemplateSpecInitContainerSecurityContextCapabilitiesOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerSecurityContextCapabilitiesOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerSecurityContextCapabilitiesOutputReference.Initializer"></a>
 
 ```typescript
@@ -73542,6 +73936,8 @@ public readonly internalValue: StatefulSetV1SpecTemplateSpecInitContainerSecurit
 
 
 ### StatefulSetV1SpecTemplateSpecInitContainerSecurityContextOutputReference <a name="StatefulSetV1SpecTemplateSpecInitContainerSecurityContextOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerSecurityContextOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerSecurityContextOutputReference.Initializer"></a>
 
@@ -74092,6 +74488,8 @@ public readonly internalValue: StatefulSetV1SpecTemplateSpecInitContainerSecurit
 
 ### StatefulSetV1SpecTemplateSpecInitContainerSecurityContextSeccompProfileOutputReference <a name="StatefulSetV1SpecTemplateSpecInitContainerSecurityContextSeccompProfileOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerSecurityContextSeccompProfileOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerSecurityContextSeccompProfileOutputReference.Initializer"></a>
 
 ```typescript
@@ -74398,6 +74796,8 @@ public readonly internalValue: StatefulSetV1SpecTemplateSpecInitContainerSecurit
 
 
 ### StatefulSetV1SpecTemplateSpecInitContainerSecurityContextSeLinuxOptionsOutputReference <a name="StatefulSetV1SpecTemplateSpecInitContainerSecurityContextSeLinuxOptionsOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerSecurityContextSeLinuxOptionsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerSecurityContextSeLinuxOptionsOutputReference.Initializer"></a>
 
@@ -74764,6 +75164,8 @@ public readonly internalValue: StatefulSetV1SpecTemplateSpecInitContainerSecurit
 
 ### StatefulSetV1SpecTemplateSpecInitContainerStartupProbeExecOutputReference <a name="StatefulSetV1SpecTemplateSpecInitContainerStartupProbeExecOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerStartupProbeExecOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerStartupProbeExecOutputReference.Initializer"></a>
 
 ```typescript
@@ -75042,6 +75444,8 @@ public readonly internalValue: StatefulSetV1SpecTemplateSpecInitContainerStartup
 
 ### StatefulSetV1SpecTemplateSpecInitContainerStartupProbeGrpcList <a name="StatefulSetV1SpecTemplateSpecInitContainerStartupProbeGrpcList" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerStartupProbeGrpcList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerStartupProbeGrpcList.Initializer"></a>
 
 ```typescript
@@ -75201,6 +75605,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecInitCo
 
 
 ### StatefulSetV1SpecTemplateSpecInitContainerStartupProbeGrpcOutputReference <a name="StatefulSetV1SpecTemplateSpecInitContainerStartupProbeGrpcOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerStartupProbeGrpcOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerStartupProbeGrpcOutputReference.Initializer"></a>
 
@@ -75520,6 +75926,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecInitCo
 
 ### StatefulSetV1SpecTemplateSpecInitContainerStartupProbeHttpGetHttpHeaderList <a name="StatefulSetV1SpecTemplateSpecInitContainerStartupProbeHttpGetHttpHeaderList" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerStartupProbeHttpGetHttpHeaderList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerStartupProbeHttpGetHttpHeaderList.Initializer"></a>
 
 ```typescript
@@ -75679,6 +76087,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecInitCo
 
 
 ### StatefulSetV1SpecTemplateSpecInitContainerStartupProbeHttpGetHttpHeaderOutputReference <a name="StatefulSetV1SpecTemplateSpecInitContainerStartupProbeHttpGetHttpHeaderOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerStartupProbeHttpGetHttpHeaderOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerStartupProbeHttpGetHttpHeaderOutputReference.Initializer"></a>
 
@@ -76004,6 +76414,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecInitCo
 
 
 ### StatefulSetV1SpecTemplateSpecInitContainerStartupProbeHttpGetOutputReference <a name="StatefulSetV1SpecTemplateSpecInitContainerStartupProbeHttpGetOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerStartupProbeHttpGetOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerStartupProbeHttpGetOutputReference.Initializer"></a>
 
@@ -76411,6 +76823,8 @@ public readonly internalValue: StatefulSetV1SpecTemplateSpecInitContainerStartup
 
 
 ### StatefulSetV1SpecTemplateSpecInitContainerStartupProbeOutputReference <a name="StatefulSetV1SpecTemplateSpecInitContainerStartupProbeOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerStartupProbeOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerStartupProbeOutputReference.Initializer"></a>
 
@@ -76974,6 +77388,8 @@ public readonly internalValue: StatefulSetV1SpecTemplateSpecInitContainerStartup
 
 ### StatefulSetV1SpecTemplateSpecInitContainerStartupProbeTcpSocketList <a name="StatefulSetV1SpecTemplateSpecInitContainerStartupProbeTcpSocketList" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerStartupProbeTcpSocketList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerStartupProbeTcpSocketList.Initializer"></a>
 
 ```typescript
@@ -77133,6 +77549,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecInitCo
 
 
 ### StatefulSetV1SpecTemplateSpecInitContainerStartupProbeTcpSocketOutputReference <a name="StatefulSetV1SpecTemplateSpecInitContainerStartupProbeTcpSocketOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerStartupProbeTcpSocketOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerStartupProbeTcpSocketOutputReference.Initializer"></a>
 
@@ -77423,6 +77841,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecInitCo
 
 ### StatefulSetV1SpecTemplateSpecInitContainerVolumeDeviceList <a name="StatefulSetV1SpecTemplateSpecInitContainerVolumeDeviceList" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerVolumeDeviceList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerVolumeDeviceList.Initializer"></a>
 
 ```typescript
@@ -77582,6 +78002,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecInitCo
 
 
 ### StatefulSetV1SpecTemplateSpecInitContainerVolumeDeviceOutputReference <a name="StatefulSetV1SpecTemplateSpecInitContainerVolumeDeviceOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerVolumeDeviceOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerVolumeDeviceOutputReference.Initializer"></a>
 
@@ -77894,6 +78316,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecInitCo
 
 ### StatefulSetV1SpecTemplateSpecInitContainerVolumeMountList <a name="StatefulSetV1SpecTemplateSpecInitContainerVolumeMountList" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerVolumeMountList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerVolumeMountList.Initializer"></a>
 
 ```typescript
@@ -78053,6 +78477,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecInitCo
 
 
 ### StatefulSetV1SpecTemplateSpecInitContainerVolumeMountOutputReference <a name="StatefulSetV1SpecTemplateSpecInitContainerVolumeMountOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerVolumeMountOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecInitContainerVolumeMountOutputReference.Initializer"></a>
 
@@ -78481,6 +78907,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecInitCo
 
 ### StatefulSetV1SpecTemplateSpecOsOutputReference <a name="StatefulSetV1SpecTemplateSpecOsOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecOsOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecOsOutputReference.Initializer"></a>
 
 ```typescript
@@ -78751,6 +79179,8 @@ public readonly internalValue: StatefulSetV1SpecTemplateSpecOs;
 
 
 ### StatefulSetV1SpecTemplateSpecOutputReference <a name="StatefulSetV1SpecTemplateSpecOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecOutputReference.Initializer"></a>
 
@@ -80027,6 +80457,8 @@ public readonly internalValue: StatefulSetV1SpecTemplateSpec;
 
 ### StatefulSetV1SpecTemplateSpecReadinessGateList <a name="StatefulSetV1SpecTemplateSpecReadinessGateList" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecReadinessGateList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecReadinessGateList.Initializer"></a>
 
 ```typescript
@@ -80186,6 +80618,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecReadin
 
 
 ### StatefulSetV1SpecTemplateSpecReadinessGateOutputReference <a name="StatefulSetV1SpecTemplateSpecReadinessGateOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecReadinessGateOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecReadinessGateOutputReference.Initializer"></a>
 
@@ -80475,6 +80909,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecReadin
 
 
 ### StatefulSetV1SpecTemplateSpecSecurityContextOutputReference <a name="StatefulSetV1SpecTemplateSpecSecurityContextOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecSecurityContextOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecSecurityContextOutputReference.Initializer"></a>
 
@@ -81067,6 +81503,8 @@ public readonly internalValue: StatefulSetV1SpecTemplateSpecSecurityContext;
 
 ### StatefulSetV1SpecTemplateSpecSecurityContextSeccompProfileOutputReference <a name="StatefulSetV1SpecTemplateSpecSecurityContextSeccompProfileOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecSecurityContextSeccompProfileOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecSecurityContextSeccompProfileOutputReference.Initializer"></a>
 
 ```typescript
@@ -81373,6 +81811,8 @@ public readonly internalValue: StatefulSetV1SpecTemplateSpecSecurityContextSecco
 
 
 ### StatefulSetV1SpecTemplateSpecSecurityContextSeLinuxOptionsOutputReference <a name="StatefulSetV1SpecTemplateSpecSecurityContextSeLinuxOptionsOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecSecurityContextSeLinuxOptionsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecSecurityContextSeLinuxOptionsOutputReference.Initializer"></a>
 
@@ -81739,6 +82179,8 @@ public readonly internalValue: StatefulSetV1SpecTemplateSpecSecurityContextSeLin
 
 ### StatefulSetV1SpecTemplateSpecSecurityContextSysctlList <a name="StatefulSetV1SpecTemplateSpecSecurityContextSysctlList" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecSecurityContextSysctlList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecSecurityContextSysctlList.Initializer"></a>
 
 ```typescript
@@ -81898,6 +82340,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecSecuri
 
 
 ### StatefulSetV1SpecTemplateSpecSecurityContextSysctlOutputReference <a name="StatefulSetV1SpecTemplateSpecSecurityContextSysctlOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecSecurityContextSysctlOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecSecurityContextSysctlOutputReference.Initializer"></a>
 
@@ -82209,6 +82653,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecSecuri
 
 
 ### StatefulSetV1SpecTemplateSpecSecurityContextWindowsOptionsOutputReference <a name="StatefulSetV1SpecTemplateSpecSecurityContextWindowsOptionsOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecSecurityContextWindowsOptionsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecSecurityContextWindowsOptionsOutputReference.Initializer"></a>
 
@@ -82575,6 +83021,8 @@ public readonly internalValue: StatefulSetV1SpecTemplateSpecSecurityContextWindo
 
 ### StatefulSetV1SpecTemplateSpecTolerationList <a name="StatefulSetV1SpecTemplateSpecTolerationList" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecTolerationList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecTolerationList.Initializer"></a>
 
 ```typescript
@@ -82734,6 +83182,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecTolera
 
 
 ### StatefulSetV1SpecTemplateSpecTolerationOutputReference <a name="StatefulSetV1SpecTemplateSpecTolerationOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecTolerationOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecTolerationOutputReference.Initializer"></a>
 
@@ -83147,6 +83597,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecTolera
 
 ### StatefulSetV1SpecTemplateSpecTopologySpreadConstraintLabelSelectorList <a name="StatefulSetV1SpecTemplateSpecTopologySpreadConstraintLabelSelectorList" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecTopologySpreadConstraintLabelSelectorList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecTopologySpreadConstraintLabelSelectorList.Initializer"></a>
 
 ```typescript
@@ -83307,6 +83759,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecTopolo
 
 ### StatefulSetV1SpecTemplateSpecTopologySpreadConstraintLabelSelectorMatchExpressionsList <a name="StatefulSetV1SpecTemplateSpecTopologySpreadConstraintLabelSelectorMatchExpressionsList" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecTopologySpreadConstraintLabelSelectorMatchExpressionsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecTopologySpreadConstraintLabelSelectorMatchExpressionsList.Initializer"></a>
 
 ```typescript
@@ -83466,6 +83920,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecTopolo
 
 
 ### StatefulSetV1SpecTemplateSpecTopologySpreadConstraintLabelSelectorMatchExpressionsOutputReference <a name="StatefulSetV1SpecTemplateSpecTopologySpreadConstraintLabelSelectorMatchExpressionsOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecTopologySpreadConstraintLabelSelectorMatchExpressionsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecTopologySpreadConstraintLabelSelectorMatchExpressionsOutputReference.Initializer"></a>
 
@@ -83821,6 +84277,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecTopolo
 
 ### StatefulSetV1SpecTemplateSpecTopologySpreadConstraintLabelSelectorOutputReference <a name="StatefulSetV1SpecTemplateSpecTopologySpreadConstraintLabelSelectorOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecTopologySpreadConstraintLabelSelectorOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecTopologySpreadConstraintLabelSelectorOutputReference.Initializer"></a>
 
 ```typescript
@@ -84159,6 +84617,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecTopolo
 
 ### StatefulSetV1SpecTemplateSpecTopologySpreadConstraintList <a name="StatefulSetV1SpecTemplateSpecTopologySpreadConstraintList" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecTopologySpreadConstraintList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecTopologySpreadConstraintList.Initializer"></a>
 
 ```typescript
@@ -84318,6 +84778,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecTopolo
 
 
 ### StatefulSetV1SpecTemplateSpecTopologySpreadConstraintOutputReference <a name="StatefulSetV1SpecTemplateSpecTopologySpreadConstraintOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecTopologySpreadConstraintOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecTopologySpreadConstraintOutputReference.Initializer"></a>
 
@@ -84831,6 +85293,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecTopolo
 
 ### StatefulSetV1SpecTemplateSpecVolumeAwsElasticBlockStoreOutputReference <a name="StatefulSetV1SpecTemplateSpecVolumeAwsElasticBlockStoreOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecVolumeAwsElasticBlockStoreOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecVolumeAwsElasticBlockStoreOutputReference.Initializer"></a>
 
 ```typescript
@@ -85188,6 +85652,8 @@ public readonly internalValue: StatefulSetV1SpecTemplateSpecVolumeAwsElasticBloc
 
 
 ### StatefulSetV1SpecTemplateSpecVolumeAzureDiskOutputReference <a name="StatefulSetV1SpecTemplateSpecVolumeAzureDiskOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecVolumeAzureDiskOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecVolumeAzureDiskOutputReference.Initializer"></a>
 
@@ -85591,6 +86057,8 @@ public readonly internalValue: StatefulSetV1SpecTemplateSpecVolumeAzureDisk;
 
 ### StatefulSetV1SpecTemplateSpecVolumeAzureFileOutputReference <a name="StatefulSetV1SpecTemplateSpecVolumeAzureFileOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecVolumeAzureFileOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecVolumeAzureFileOutputReference.Initializer"></a>
 
 ```typescript
@@ -85941,6 +86409,8 @@ public readonly internalValue: StatefulSetV1SpecTemplateSpecVolumeAzureFile;
 
 
 ### StatefulSetV1SpecTemplateSpecVolumeCephFsOutputReference <a name="StatefulSetV1SpecTemplateSpecVolumeCephFsOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecVolumeCephFsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecVolumeCephFsOutputReference.Initializer"></a>
 
@@ -86371,6 +86841,8 @@ public readonly internalValue: StatefulSetV1SpecTemplateSpecVolumeCephFs;
 
 ### StatefulSetV1SpecTemplateSpecVolumeCephFsSecretRefOutputReference <a name="StatefulSetV1SpecTemplateSpecVolumeCephFsSecretRefOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecVolumeCephFsSecretRefOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecVolumeCephFsSecretRefOutputReference.Initializer"></a>
 
 ```typescript
@@ -86677,6 +87149,8 @@ public readonly internalValue: StatefulSetV1SpecTemplateSpecVolumeCephFsSecretRe
 
 
 ### StatefulSetV1SpecTemplateSpecVolumeCinderOutputReference <a name="StatefulSetV1SpecTemplateSpecVolumeCinderOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecVolumeCinderOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecVolumeCinderOutputReference.Initializer"></a>
 
@@ -87007,6 +87481,8 @@ public readonly internalValue: StatefulSetV1SpecTemplateSpecVolumeCinder;
 
 ### StatefulSetV1SpecTemplateSpecVolumeConfigMapItemsList <a name="StatefulSetV1SpecTemplateSpecVolumeConfigMapItemsList" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecVolumeConfigMapItemsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecVolumeConfigMapItemsList.Initializer"></a>
 
 ```typescript
@@ -87166,6 +87642,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecVolume
 
 
 ### StatefulSetV1SpecTemplateSpecVolumeConfigMapItemsOutputReference <a name="StatefulSetV1SpecTemplateSpecVolumeConfigMapItemsOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecVolumeConfigMapItemsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecVolumeConfigMapItemsOutputReference.Initializer"></a>
 
@@ -87520,6 +87998,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecVolume
 
 
 ### StatefulSetV1SpecTemplateSpecVolumeConfigMapOutputReference <a name="StatefulSetV1SpecTemplateSpecVolumeConfigMapOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecVolumeConfigMapOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecVolumeConfigMapOutputReference.Initializer"></a>
 
@@ -87899,6 +88379,8 @@ public readonly internalValue: StatefulSetV1SpecTemplateSpecVolumeConfigMap;
 
 ### StatefulSetV1SpecTemplateSpecVolumeCsiNodePublishSecretRefOutputReference <a name="StatefulSetV1SpecTemplateSpecVolumeCsiNodePublishSecretRefOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecVolumeCsiNodePublishSecretRefOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecVolumeCsiNodePublishSecretRefOutputReference.Initializer"></a>
 
 ```typescript
@@ -88176,6 +88658,8 @@ public readonly internalValue: StatefulSetV1SpecTemplateSpecVolumeCsiNodePublish
 
 
 ### StatefulSetV1SpecTemplateSpecVolumeCsiOutputReference <a name="StatefulSetV1SpecTemplateSpecVolumeCsiOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecVolumeCsiOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecVolumeCsiOutputReference.Initializer"></a>
 
@@ -88577,6 +89061,8 @@ public readonly internalValue: StatefulSetV1SpecTemplateSpecVolumeCsi;
 
 ### StatefulSetV1SpecTemplateSpecVolumeDownwardApiItemsFieldRefOutputReference <a name="StatefulSetV1SpecTemplateSpecVolumeDownwardApiItemsFieldRefOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecVolumeDownwardApiItemsFieldRefOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecVolumeDownwardApiItemsFieldRefOutputReference.Initializer"></a>
 
 ```typescript
@@ -88884,6 +89370,8 @@ public readonly internalValue: StatefulSetV1SpecTemplateSpecVolumeDownwardApiIte
 
 ### StatefulSetV1SpecTemplateSpecVolumeDownwardApiItemsList <a name="StatefulSetV1SpecTemplateSpecVolumeDownwardApiItemsList" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecVolumeDownwardApiItemsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecVolumeDownwardApiItemsList.Initializer"></a>
 
 ```typescript
@@ -89043,6 +89531,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecVolume
 
 
 ### StatefulSetV1SpecTemplateSpecVolumeDownwardApiItemsOutputReference <a name="StatefulSetV1SpecTemplateSpecVolumeDownwardApiItemsOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecVolumeDownwardApiItemsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecVolumeDownwardApiItemsOutputReference.Initializer"></a>
 
@@ -89439,6 +89929,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecVolume
 
 ### StatefulSetV1SpecTemplateSpecVolumeDownwardApiItemsResourceFieldRefOutputReference <a name="StatefulSetV1SpecTemplateSpecVolumeDownwardApiItemsResourceFieldRefOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecVolumeDownwardApiItemsResourceFieldRefOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecVolumeDownwardApiItemsResourceFieldRefOutputReference.Initializer"></a>
 
 ```typescript
@@ -89761,6 +90253,8 @@ public readonly internalValue: StatefulSetV1SpecTemplateSpecVolumeDownwardApiIte
 
 ### StatefulSetV1SpecTemplateSpecVolumeDownwardApiOutputReference <a name="StatefulSetV1SpecTemplateSpecVolumeDownwardApiOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecVolumeDownwardApiOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecVolumeDownwardApiOutputReference.Initializer"></a>
 
 ```typescript
@@ -90081,6 +90575,8 @@ public readonly internalValue: StatefulSetV1SpecTemplateSpecVolumeDownwardApi;
 
 ### StatefulSetV1SpecTemplateSpecVolumeEmptyDirOutputReference <a name="StatefulSetV1SpecTemplateSpecVolumeEmptyDirOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecVolumeEmptyDirOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecVolumeEmptyDirOutputReference.Initializer"></a>
 
 ```typescript
@@ -90388,6 +90884,8 @@ public readonly internalValue: StatefulSetV1SpecTemplateSpecVolumeEmptyDir;
 
 ### StatefulSetV1SpecTemplateSpecVolumeEphemeralOutputReference <a name="StatefulSetV1SpecTemplateSpecVolumeEphemeralOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecVolumeEphemeralOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecVolumeEphemeralOutputReference.Initializer"></a>
 
 ```typescript
@@ -90671,6 +91169,8 @@ public readonly internalValue: StatefulSetV1SpecTemplateSpecVolumeEphemeral;
 
 
 ### StatefulSetV1SpecTemplateSpecVolumeEphemeralVolumeClaimTemplateMetadataOutputReference <a name="StatefulSetV1SpecTemplateSpecVolumeEphemeralVolumeClaimTemplateMetadataOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecVolumeEphemeralVolumeClaimTemplateMetadataOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecVolumeEphemeralVolumeClaimTemplateMetadataOutputReference.Initializer"></a>
 
@@ -90978,6 +91478,8 @@ public readonly internalValue: StatefulSetV1SpecTemplateSpecVolumeEphemeralVolum
 
 
 ### StatefulSetV1SpecTemplateSpecVolumeEphemeralVolumeClaimTemplateOutputReference <a name="StatefulSetV1SpecTemplateSpecVolumeEphemeralVolumeClaimTemplateOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecVolumeEphemeralVolumeClaimTemplateOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecVolumeEphemeralVolumeClaimTemplateOutputReference.Initializer"></a>
 
@@ -91304,6 +91806,8 @@ public readonly internalValue: StatefulSetV1SpecTemplateSpecVolumeEphemeralVolum
 
 
 ### StatefulSetV1SpecTemplateSpecVolumeEphemeralVolumeClaimTemplateSpecOutputReference <a name="StatefulSetV1SpecTemplateSpecVolumeEphemeralVolumeClaimTemplateSpecOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecVolumeEphemeralVolumeClaimTemplateSpecOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecVolumeEphemeralVolumeClaimTemplateSpecOutputReference.Initializer"></a>
 
@@ -91740,6 +92244,8 @@ public readonly internalValue: StatefulSetV1SpecTemplateSpecVolumeEphemeralVolum
 
 ### StatefulSetV1SpecTemplateSpecVolumeEphemeralVolumeClaimTemplateSpecResourcesOutputReference <a name="StatefulSetV1SpecTemplateSpecVolumeEphemeralVolumeClaimTemplateSpecResourcesOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecVolumeEphemeralVolumeClaimTemplateSpecResourcesOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecVolumeEphemeralVolumeClaimTemplateSpecResourcesOutputReference.Initializer"></a>
 
 ```typescript
@@ -92047,6 +92553,8 @@ public readonly internalValue: StatefulSetV1SpecTemplateSpecVolumeEphemeralVolum
 
 ### StatefulSetV1SpecTemplateSpecVolumeEphemeralVolumeClaimTemplateSpecSelectorMatchExpressionsList <a name="StatefulSetV1SpecTemplateSpecVolumeEphemeralVolumeClaimTemplateSpecSelectorMatchExpressionsList" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecVolumeEphemeralVolumeClaimTemplateSpecSelectorMatchExpressionsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecVolumeEphemeralVolumeClaimTemplateSpecSelectorMatchExpressionsList.Initializer"></a>
 
 ```typescript
@@ -92206,6 +92714,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecVolume
 
 
 ### StatefulSetV1SpecTemplateSpecVolumeEphemeralVolumeClaimTemplateSpecSelectorMatchExpressionsOutputReference <a name="StatefulSetV1SpecTemplateSpecVolumeEphemeralVolumeClaimTemplateSpecSelectorMatchExpressionsOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecVolumeEphemeralVolumeClaimTemplateSpecSelectorMatchExpressionsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecVolumeEphemeralVolumeClaimTemplateSpecSelectorMatchExpressionsOutputReference.Initializer"></a>
 
@@ -92561,6 +93071,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecVolume
 
 ### StatefulSetV1SpecTemplateSpecVolumeEphemeralVolumeClaimTemplateSpecSelectorOutputReference <a name="StatefulSetV1SpecTemplateSpecVolumeEphemeralVolumeClaimTemplateSpecSelectorOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecVolumeEphemeralVolumeClaimTemplateSpecSelectorOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecVolumeEphemeralVolumeClaimTemplateSpecSelectorOutputReference.Initializer"></a>
 
 ```typescript
@@ -92880,6 +93392,8 @@ public readonly internalValue: StatefulSetV1SpecTemplateSpecVolumeEphemeralVolum
 
 
 ### StatefulSetV1SpecTemplateSpecVolumeFcOutputReference <a name="StatefulSetV1SpecTemplateSpecVolumeFcOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecVolumeFcOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecVolumeFcOutputReference.Initializer"></a>
 
@@ -93231,6 +93745,8 @@ public readonly internalValue: StatefulSetV1SpecTemplateSpecVolumeFc;
 
 
 ### StatefulSetV1SpecTemplateSpecVolumeFlexVolumeOutputReference <a name="StatefulSetV1SpecTemplateSpecVolumeFlexVolumeOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecVolumeFlexVolumeOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecVolumeFlexVolumeOutputReference.Initializer"></a>
 
@@ -93632,6 +94148,8 @@ public readonly internalValue: StatefulSetV1SpecTemplateSpecVolumeFlexVolume;
 
 ### StatefulSetV1SpecTemplateSpecVolumeFlexVolumeSecretRefOutputReference <a name="StatefulSetV1SpecTemplateSpecVolumeFlexVolumeSecretRefOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecVolumeFlexVolumeSecretRefOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecVolumeFlexVolumeSecretRefOutputReference.Initializer"></a>
 
 ```typescript
@@ -93939,6 +94457,8 @@ public readonly internalValue: StatefulSetV1SpecTemplateSpecVolumeFlexVolumeSecr
 
 ### StatefulSetV1SpecTemplateSpecVolumeFlockerOutputReference <a name="StatefulSetV1SpecTemplateSpecVolumeFlockerOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecVolumeFlockerOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecVolumeFlockerOutputReference.Initializer"></a>
 
 ```typescript
@@ -94245,6 +94765,8 @@ public readonly internalValue: StatefulSetV1SpecTemplateSpecVolumeFlocker;
 
 
 ### StatefulSetV1SpecTemplateSpecVolumeGcePersistentDiskOutputReference <a name="StatefulSetV1SpecTemplateSpecVolumeGcePersistentDiskOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecVolumeGcePersistentDiskOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecVolumeGcePersistentDiskOutputReference.Initializer"></a>
 
@@ -94604,6 +95126,8 @@ public readonly internalValue: StatefulSetV1SpecTemplateSpecVolumeGcePersistentD
 
 ### StatefulSetV1SpecTemplateSpecVolumeGitRepoOutputReference <a name="StatefulSetV1SpecTemplateSpecVolumeGitRepoOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecVolumeGitRepoOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecVolumeGitRepoOutputReference.Initializer"></a>
 
 ```typescript
@@ -94940,6 +95464,8 @@ public readonly internalValue: StatefulSetV1SpecTemplateSpecVolumeGitRepo;
 
 ### StatefulSetV1SpecTemplateSpecVolumeGlusterfsOutputReference <a name="StatefulSetV1SpecTemplateSpecVolumeGlusterfsOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecVolumeGlusterfsOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecVolumeGlusterfsOutputReference.Initializer"></a>
 
 ```typescript
@@ -95262,6 +95788,8 @@ public readonly internalValue: StatefulSetV1SpecTemplateSpecVolumeGlusterfs;
 
 ### StatefulSetV1SpecTemplateSpecVolumeHostPathOutputReference <a name="StatefulSetV1SpecTemplateSpecVolumeHostPathOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecVolumeHostPathOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecVolumeHostPathOutputReference.Initializer"></a>
 
 ```typescript
@@ -95568,6 +96096,8 @@ public readonly internalValue: StatefulSetV1SpecTemplateSpecVolumeHostPath;
 
 
 ### StatefulSetV1SpecTemplateSpecVolumeIscsiOutputReference <a name="StatefulSetV1SpecTemplateSpecVolumeIscsiOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecVolumeIscsiOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecVolumeIscsiOutputReference.Initializer"></a>
 
@@ -95978,6 +96508,8 @@ public readonly internalValue: StatefulSetV1SpecTemplateSpecVolumeIscsi;
 
 ### StatefulSetV1SpecTemplateSpecVolumeList <a name="StatefulSetV1SpecTemplateSpecVolumeList" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecVolumeList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecVolumeList.Initializer"></a>
 
 ```typescript
@@ -96137,6 +96669,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecVolume
 
 
 ### StatefulSetV1SpecTemplateSpecVolumeLocalOutputReference <a name="StatefulSetV1SpecTemplateSpecVolumeLocalOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecVolumeLocalOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecVolumeLocalOutputReference.Initializer"></a>
 
@@ -96415,6 +96949,8 @@ public readonly internalValue: StatefulSetV1SpecTemplateSpecVolumeLocal;
 
 
 ### StatefulSetV1SpecTemplateSpecVolumeNfsOutputReference <a name="StatefulSetV1SpecTemplateSpecVolumeNfsOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecVolumeNfsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecVolumeNfsOutputReference.Initializer"></a>
 
@@ -96737,6 +97273,8 @@ public readonly internalValue: StatefulSetV1SpecTemplateSpecVolumeNfs;
 
 
 ### StatefulSetV1SpecTemplateSpecVolumeOutputReference <a name="StatefulSetV1SpecTemplateSpecVolumeOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecVolumeOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecVolumeOutputReference.Initializer"></a>
 
@@ -98168,6 +98706,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecVolume
 
 ### StatefulSetV1SpecTemplateSpecVolumePersistentVolumeClaimOutputReference <a name="StatefulSetV1SpecTemplateSpecVolumePersistentVolumeClaimOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecVolumePersistentVolumeClaimOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecVolumePersistentVolumeClaimOutputReference.Initializer"></a>
 
 ```typescript
@@ -98475,6 +99015,8 @@ public readonly internalValue: StatefulSetV1SpecTemplateSpecVolumePersistentVolu
 
 ### StatefulSetV1SpecTemplateSpecVolumePhotonPersistentDiskOutputReference <a name="StatefulSetV1SpecTemplateSpecVolumePhotonPersistentDiskOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecVolumePhotonPersistentDiskOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecVolumePhotonPersistentDiskOutputReference.Initializer"></a>
 
 ```typescript
@@ -98775,6 +99317,8 @@ public readonly internalValue: StatefulSetV1SpecTemplateSpecVolumePhotonPersiste
 
 ### StatefulSetV1SpecTemplateSpecVolumeProjectedList <a name="StatefulSetV1SpecTemplateSpecVolumeProjectedList" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecVolumeProjectedList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecVolumeProjectedList.Initializer"></a>
 
 ```typescript
@@ -98934,6 +99478,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecVolume
 
 
 ### StatefulSetV1SpecTemplateSpecVolumeProjectedOutputReference <a name="StatefulSetV1SpecTemplateSpecVolumeProjectedOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecVolumeProjectedOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecVolumeProjectedOutputReference.Initializer"></a>
 
@@ -99266,6 +99812,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecVolume
 
 ### StatefulSetV1SpecTemplateSpecVolumeProjectedSourcesConfigMapItemsList <a name="StatefulSetV1SpecTemplateSpecVolumeProjectedSourcesConfigMapItemsList" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecVolumeProjectedSourcesConfigMapItemsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecVolumeProjectedSourcesConfigMapItemsList.Initializer"></a>
 
 ```typescript
@@ -99425,6 +99973,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecVolume
 
 
 ### StatefulSetV1SpecTemplateSpecVolumeProjectedSourcesConfigMapItemsOutputReference <a name="StatefulSetV1SpecTemplateSpecVolumeProjectedSourcesConfigMapItemsOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecVolumeProjectedSourcesConfigMapItemsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecVolumeProjectedSourcesConfigMapItemsOutputReference.Initializer"></a>
 
@@ -99780,6 +100330,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecVolume
 
 ### StatefulSetV1SpecTemplateSpecVolumeProjectedSourcesConfigMapList <a name="StatefulSetV1SpecTemplateSpecVolumeProjectedSourcesConfigMapList" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecVolumeProjectedSourcesConfigMapList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecVolumeProjectedSourcesConfigMapList.Initializer"></a>
 
 ```typescript
@@ -99939,6 +100491,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecVolume
 
 
 ### StatefulSetV1SpecTemplateSpecVolumeProjectedSourcesConfigMapOutputReference <a name="StatefulSetV1SpecTemplateSpecVolumeProjectedSourcesConfigMapOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecVolumeProjectedSourcesConfigMapOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecVolumeProjectedSourcesConfigMapOutputReference.Initializer"></a>
 
@@ -100307,6 +100861,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecVolume
 
 ### StatefulSetV1SpecTemplateSpecVolumeProjectedSourcesDownwardApiItemsFieldRefOutputReference <a name="StatefulSetV1SpecTemplateSpecVolumeProjectedSourcesDownwardApiItemsFieldRefOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecVolumeProjectedSourcesDownwardApiItemsFieldRefOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecVolumeProjectedSourcesDownwardApiItemsFieldRefOutputReference.Initializer"></a>
 
 ```typescript
@@ -100614,6 +101170,8 @@ public readonly internalValue: StatefulSetV1SpecTemplateSpecVolumeProjectedSourc
 
 ### StatefulSetV1SpecTemplateSpecVolumeProjectedSourcesDownwardApiItemsList <a name="StatefulSetV1SpecTemplateSpecVolumeProjectedSourcesDownwardApiItemsList" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecVolumeProjectedSourcesDownwardApiItemsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecVolumeProjectedSourcesDownwardApiItemsList.Initializer"></a>
 
 ```typescript
@@ -100773,6 +101331,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecVolume
 
 
 ### StatefulSetV1SpecTemplateSpecVolumeProjectedSourcesDownwardApiItemsOutputReference <a name="StatefulSetV1SpecTemplateSpecVolumeProjectedSourcesDownwardApiItemsOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecVolumeProjectedSourcesDownwardApiItemsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecVolumeProjectedSourcesDownwardApiItemsOutputReference.Initializer"></a>
 
@@ -101176,6 +101736,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecVolume
 
 ### StatefulSetV1SpecTemplateSpecVolumeProjectedSourcesDownwardApiItemsResourceFieldRefOutputReference <a name="StatefulSetV1SpecTemplateSpecVolumeProjectedSourcesDownwardApiItemsResourceFieldRefOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecVolumeProjectedSourcesDownwardApiItemsResourceFieldRefOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecVolumeProjectedSourcesDownwardApiItemsResourceFieldRefOutputReference.Initializer"></a>
 
 ```typescript
@@ -101498,6 +102060,8 @@ public readonly internalValue: StatefulSetV1SpecTemplateSpecVolumeProjectedSourc
 
 ### StatefulSetV1SpecTemplateSpecVolumeProjectedSourcesDownwardApiOutputReference <a name="StatefulSetV1SpecTemplateSpecVolumeProjectedSourcesDownwardApiOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecVolumeProjectedSourcesDownwardApiOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecVolumeProjectedSourcesDownwardApiOutputReference.Initializer"></a>
 
 ```typescript
@@ -101789,6 +102353,8 @@ public readonly internalValue: StatefulSetV1SpecTemplateSpecVolumeProjectedSourc
 
 ### StatefulSetV1SpecTemplateSpecVolumeProjectedSourcesList <a name="StatefulSetV1SpecTemplateSpecVolumeProjectedSourcesList" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecVolumeProjectedSourcesList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecVolumeProjectedSourcesList.Initializer"></a>
 
 ```typescript
@@ -101948,6 +102514,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecVolume
 
 
 ### StatefulSetV1SpecTemplateSpecVolumeProjectedSourcesOutputReference <a name="StatefulSetV1SpecTemplateSpecVolumeProjectedSourcesOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecVolumeProjectedSourcesOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecVolumeProjectedSourcesOutputReference.Initializer"></a>
 
@@ -102384,6 +102952,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecVolume
 
 ### StatefulSetV1SpecTemplateSpecVolumeProjectedSourcesSecretItemsList <a name="StatefulSetV1SpecTemplateSpecVolumeProjectedSourcesSecretItemsList" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecVolumeProjectedSourcesSecretItemsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecVolumeProjectedSourcesSecretItemsList.Initializer"></a>
 
 ```typescript
@@ -102543,6 +103113,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecVolume
 
 
 ### StatefulSetV1SpecTemplateSpecVolumeProjectedSourcesSecretItemsOutputReference <a name="StatefulSetV1SpecTemplateSpecVolumeProjectedSourcesSecretItemsOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecVolumeProjectedSourcesSecretItemsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecVolumeProjectedSourcesSecretItemsOutputReference.Initializer"></a>
 
@@ -102898,6 +103470,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecVolume
 
 ### StatefulSetV1SpecTemplateSpecVolumeProjectedSourcesSecretList <a name="StatefulSetV1SpecTemplateSpecVolumeProjectedSourcesSecretList" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecVolumeProjectedSourcesSecretList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecVolumeProjectedSourcesSecretList.Initializer"></a>
 
 ```typescript
@@ -103057,6 +103631,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecVolume
 
 
 ### StatefulSetV1SpecTemplateSpecVolumeProjectedSourcesSecretOutputReference <a name="StatefulSetV1SpecTemplateSpecVolumeProjectedSourcesSecretOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecVolumeProjectedSourcesSecretOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecVolumeProjectedSourcesSecretOutputReference.Initializer"></a>
 
@@ -103425,6 +104001,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecVolume
 
 ### StatefulSetV1SpecTemplateSpecVolumeProjectedSourcesServiceAccountTokenOutputReference <a name="StatefulSetV1SpecTemplateSpecVolumeProjectedSourcesServiceAccountTokenOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecVolumeProjectedSourcesServiceAccountTokenOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecVolumeProjectedSourcesServiceAccountTokenOutputReference.Initializer"></a>
 
 ```typescript
@@ -103753,6 +104331,8 @@ public readonly internalValue: StatefulSetV1SpecTemplateSpecVolumeProjectedSourc
 
 
 ### StatefulSetV1SpecTemplateSpecVolumeQuobyteOutputReference <a name="StatefulSetV1SpecTemplateSpecVolumeQuobyteOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecVolumeQuobyteOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecVolumeQuobyteOutputReference.Initializer"></a>
 
@@ -104133,6 +104713,8 @@ public readonly internalValue: StatefulSetV1SpecTemplateSpecVolumeQuobyte;
 
 
 ### StatefulSetV1SpecTemplateSpecVolumeRbdOutputReference <a name="StatefulSetV1SpecTemplateSpecVolumeRbdOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecVolumeRbdOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecVolumeRbdOutputReference.Initializer"></a>
 
@@ -104614,6 +105196,8 @@ public readonly internalValue: StatefulSetV1SpecTemplateSpecVolumeRbd;
 
 ### StatefulSetV1SpecTemplateSpecVolumeRbdSecretRefOutputReference <a name="StatefulSetV1SpecTemplateSpecVolumeRbdSecretRefOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecVolumeRbdSecretRefOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecVolumeRbdSecretRefOutputReference.Initializer"></a>
 
 ```typescript
@@ -104921,6 +105505,8 @@ public readonly internalValue: StatefulSetV1SpecTemplateSpecVolumeRbdSecretRef;
 
 ### StatefulSetV1SpecTemplateSpecVolumeSecretItemsList <a name="StatefulSetV1SpecTemplateSpecVolumeSecretItemsList" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecVolumeSecretItemsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecVolumeSecretItemsList.Initializer"></a>
 
 ```typescript
@@ -105080,6 +105666,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecVolume
 
 
 ### StatefulSetV1SpecTemplateSpecVolumeSecretItemsOutputReference <a name="StatefulSetV1SpecTemplateSpecVolumeSecretItemsOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecVolumeSecretItemsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecVolumeSecretItemsOutputReference.Initializer"></a>
 
@@ -105434,6 +106022,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecTemplateSpecVolume
 
 
 ### StatefulSetV1SpecTemplateSpecVolumeSecretOutputReference <a name="StatefulSetV1SpecTemplateSpecVolumeSecretOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecVolumeSecretOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecVolumeSecretOutputReference.Initializer"></a>
 
@@ -105813,6 +106403,8 @@ public readonly internalValue: StatefulSetV1SpecTemplateSpecVolumeSecret;
 
 ### StatefulSetV1SpecTemplateSpecVolumeVsphereVolumeOutputReference <a name="StatefulSetV1SpecTemplateSpecVolumeVsphereVolumeOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecVolumeVsphereVolumeOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecTemplateSpecVolumeVsphereVolumeOutputReference.Initializer"></a>
 
 ```typescript
@@ -106113,6 +106705,8 @@ public readonly internalValue: StatefulSetV1SpecTemplateSpecVolumeVsphereVolume;
 
 ### StatefulSetV1SpecUpdateStrategyList <a name="StatefulSetV1SpecUpdateStrategyList" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecUpdateStrategyList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecUpdateStrategyList.Initializer"></a>
 
 ```typescript
@@ -106272,6 +106866,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecUpdateStrategy[];
 
 
 ### StatefulSetV1SpecUpdateStrategyOutputReference <a name="StatefulSetV1SpecUpdateStrategyOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecUpdateStrategyOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecUpdateStrategyOutputReference.Initializer"></a>
 
@@ -106611,6 +107207,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecUpdateStrategy;
 
 ### StatefulSetV1SpecUpdateStrategyRollingUpdateList <a name="StatefulSetV1SpecUpdateStrategyRollingUpdateList" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecUpdateStrategyRollingUpdateList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecUpdateStrategyRollingUpdateList.Initializer"></a>
 
 ```typescript
@@ -106770,6 +107368,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecUpdateStrategyRoll
 
 
 ### StatefulSetV1SpecUpdateStrategyRollingUpdateOutputReference <a name="StatefulSetV1SpecUpdateStrategyRollingUpdateOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecUpdateStrategyRollingUpdateOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecUpdateStrategyRollingUpdateOutputReference.Initializer"></a>
 
@@ -107067,6 +107667,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecUpdateStrategyRoll
 
 ### StatefulSetV1SpecVolumeClaimTemplateList <a name="StatefulSetV1SpecVolumeClaimTemplateList" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecVolumeClaimTemplateList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecVolumeClaimTemplateList.Initializer"></a>
 
 ```typescript
@@ -107226,6 +107828,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecVolumeClaimTemplat
 
 
 ### StatefulSetV1SpecVolumeClaimTemplateMetadataOutputReference <a name="StatefulSetV1SpecVolumeClaimTemplateMetadataOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecVolumeClaimTemplateMetadataOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecVolumeClaimTemplateMetadataOutputReference.Initializer"></a>
 
@@ -107654,6 +108258,8 @@ public readonly internalValue: StatefulSetV1SpecVolumeClaimTemplateMetadata;
 
 ### StatefulSetV1SpecVolumeClaimTemplateOutputReference <a name="StatefulSetV1SpecVolumeClaimTemplateOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecVolumeClaimTemplateOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecVolumeClaimTemplateOutputReference.Initializer"></a>
 
 ```typescript
@@ -107990,6 +108596,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecVolumeClaimTemplat
 
 
 ### StatefulSetV1SpecVolumeClaimTemplateSpecOutputReference <a name="StatefulSetV1SpecVolumeClaimTemplateSpecOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecVolumeClaimTemplateSpecOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecVolumeClaimTemplateSpecOutputReference.Initializer"></a>
 
@@ -108426,6 +109034,8 @@ public readonly internalValue: StatefulSetV1SpecVolumeClaimTemplateSpec;
 
 ### StatefulSetV1SpecVolumeClaimTemplateSpecResourcesOutputReference <a name="StatefulSetV1SpecVolumeClaimTemplateSpecResourcesOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecVolumeClaimTemplateSpecResourcesOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecVolumeClaimTemplateSpecResourcesOutputReference.Initializer"></a>
 
 ```typescript
@@ -108733,6 +109343,8 @@ public readonly internalValue: StatefulSetV1SpecVolumeClaimTemplateSpecResources
 
 ### StatefulSetV1SpecVolumeClaimTemplateSpecSelectorMatchExpressionsList <a name="StatefulSetV1SpecVolumeClaimTemplateSpecSelectorMatchExpressionsList" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecVolumeClaimTemplateSpecSelectorMatchExpressionsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecVolumeClaimTemplateSpecSelectorMatchExpressionsList.Initializer"></a>
 
 ```typescript
@@ -108892,6 +109504,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecVolumeClaimTemplat
 
 
 ### StatefulSetV1SpecVolumeClaimTemplateSpecSelectorMatchExpressionsOutputReference <a name="StatefulSetV1SpecVolumeClaimTemplateSpecSelectorMatchExpressionsOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecVolumeClaimTemplateSpecSelectorMatchExpressionsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecVolumeClaimTemplateSpecSelectorMatchExpressionsOutputReference.Initializer"></a>
 
@@ -109247,6 +109861,8 @@ public readonly internalValue: IResolvable | StatefulSetV1SpecVolumeClaimTemplat
 
 ### StatefulSetV1SpecVolumeClaimTemplateSpecSelectorOutputReference <a name="StatefulSetV1SpecVolumeClaimTemplateSpecSelectorOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecVolumeClaimTemplateSpecSelectorOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1SpecVolumeClaimTemplateSpecSelectorOutputReference.Initializer"></a>
 
 ```typescript
@@ -109566,6 +110182,8 @@ public readonly internalValue: StatefulSetV1SpecVolumeClaimTemplateSpecSelector;
 
 
 ### StatefulSetV1TimeoutsOutputReference <a name="StatefulSetV1TimeoutsOutputReference" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1TimeoutsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.statefulSetV1.StatefulSetV1TimeoutsOutputReference.Initializer"></a>
 

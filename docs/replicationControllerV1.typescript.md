@@ -4,7 +4,9 @@
 
 ### ReplicationControllerV1 <a name="ReplicationControllerV1" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1 kubernetes_replication_controller_v1}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1 | kubernetes_replication_controller_v1}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1.Initializer"></a>
 
@@ -577,7 +579,7 @@ The construct id used in the generated config for the ReplicationControllerV1 to
 
 The id of the existing ReplicationControllerV1 that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -883,7 +885,7 @@ const replicationControllerV1Config: replicationControllerV1.ReplicationControll
 | <code><a href="#@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1Config.property.provisioners">provisioners</a></code> | <code>cdktn.FileProvisioner \| cdktn.LocalExecProvisioner \| cdktn.RemoteExecProvisioner[]</code> | *No description.* |
 | <code><a href="#@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1Config.property.metadata">metadata</a></code> | <code><a href="#@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1Metadata">ReplicationControllerV1Metadata</a></code> | metadata block. |
 | <code><a href="#@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1Config.property.spec">spec</a></code> | <code><a href="#@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1Spec">ReplicationControllerV1Spec</a></code> | spec block. |
-| <code><a href="#@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1Config.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#id ReplicationControllerV1#id}. |
+| <code><a href="#@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1Config.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#id \| ReplicationControllerV1#id}. |
 | <code><a href="#@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1Config.property.timeouts">timeouts</a></code> | <code><a href="#@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1Timeouts">ReplicationControllerV1Timeouts</a></code> | timeouts block. |
 
 ---
@@ -968,7 +970,7 @@ public readonly metadata: ReplicationControllerV1Metadata;
 
 metadata block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#metadata ReplicationControllerV1#metadata}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#metadata | ReplicationControllerV1#metadata}
 
 ---
 
@@ -982,7 +984,7 @@ public readonly spec: ReplicationControllerV1Spec;
 
 spec block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#spec ReplicationControllerV1#spec}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#spec | ReplicationControllerV1#spec}
 
 ---
 
@@ -994,7 +996,7 @@ public readonly id: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#id ReplicationControllerV1#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#id | ReplicationControllerV1#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1011,7 +1013,7 @@ public readonly timeouts: ReplicationControllerV1Timeouts;
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#timeouts ReplicationControllerV1#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#timeouts | ReplicationControllerV1#timeouts}
 
 ---
 
@@ -1049,7 +1051,7 @@ An unstructured key value map stored with the replication controller that may be
 
 More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/annotations/
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#annotations ReplicationControllerV1#annotations}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#annotations | ReplicationControllerV1#annotations}
 
 ---
 
@@ -1065,7 +1067,7 @@ Prefix, used by the server, to generate a unique name ONLY IF the `name` field h
 
 This value will also be combined with a unique suffix. More info: https://github.com/kubernetes/community/blob/master/contributors/devel/sig-architecture/api-conventions.md#idempotency
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#generate_name ReplicationControllerV1#generate_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#generate_name | ReplicationControllerV1#generate_name}
 
 ---
 
@@ -1081,7 +1083,7 @@ Map of string keys and values that can be used to organize and categorize (scope
 
 May match selectors of replication controllers and services. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/labels/
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#labels ReplicationControllerV1#labels}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#labels | ReplicationControllerV1#labels}
 
 ---
 
@@ -1095,7 +1097,7 @@ public readonly name: string;
 
 Name of the replication controller, must be unique. Cannot be updated. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#name ReplicationControllerV1#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#name | ReplicationControllerV1#name}
 
 ---
 
@@ -1109,7 +1111,7 @@ public readonly namespace: string;
 
 Namespace defines the space within which name of the replication controller must be unique.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#namespace ReplicationControllerV1#namespace}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#namespace | ReplicationControllerV1#namespace}
 
 ---
 
@@ -1146,7 +1148,7 @@ A label query over pods that should match the Replicas count.
 
 If Selector is empty, it is defaulted to the labels present on the Pod template. Label keys and values that must match in order to be controlled by this replication controller, if empty defaulted to labels on Pod template. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/labels/#label-selectors
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#selector ReplicationControllerV1#selector}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#selector | ReplicationControllerV1#selector}
 
 ---
 
@@ -1160,7 +1162,7 @@ public readonly template: ReplicationControllerV1SpecTemplate;
 
 template block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#template ReplicationControllerV1#template}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#template | ReplicationControllerV1#template}
 
 ---
 
@@ -1176,7 +1178,7 @@ Minimum number of seconds for which a newly created pod should be ready without 
 
 Defaults to 0 (pod will be considered available as soon as it is ready)
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#min_ready_seconds ReplicationControllerV1#min_ready_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#min_ready_seconds | ReplicationControllerV1#min_ready_seconds}
 
 ---
 
@@ -1190,7 +1192,7 @@ public readonly replicas: number;
 
 The number of desired replicas. Defaults to 1. More info: https://kubernetes.io/docs/concepts/workloads/controllers/replicationcontroller#what-is-a-replicationcontroller.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#replicas ReplicationControllerV1#replicas}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#replicas | ReplicationControllerV1#replicas}
 
 ---
 
@@ -1223,7 +1225,7 @@ public readonly metadata: ReplicationControllerV1SpecTemplateMetadata;
 
 metadata block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#metadata ReplicationControllerV1#metadata}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#metadata | ReplicationControllerV1#metadata}
 
 ---
 
@@ -1237,7 +1239,7 @@ public readonly spec: ReplicationControllerV1SpecTemplateSpec;
 
 spec block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#spec ReplicationControllerV1#spec}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#spec | ReplicationControllerV1#spec}
 
 ---
 
@@ -1275,7 +1277,7 @@ An unstructured key value map stored with the replication controller's template 
 
 More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/annotations/
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#annotations ReplicationControllerV1#annotations}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#annotations | ReplicationControllerV1#annotations}
 
 ---
 
@@ -1291,7 +1293,7 @@ Prefix, used by the server, to generate a unique name ONLY IF the `name` field h
 
 This value will also be combined with a unique suffix. More info: https://github.com/kubernetes/community/blob/master/contributors/devel/sig-architecture/api-conventions.md#idempotency
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#generate_name ReplicationControllerV1#generate_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#generate_name | ReplicationControllerV1#generate_name}
 
 ---
 
@@ -1307,7 +1309,7 @@ Map of string keys and values that can be used to organize and categorize (scope
 
 May match selectors of replication controllers and services. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/labels/
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#labels ReplicationControllerV1#labels}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#labels | ReplicationControllerV1#labels}
 
 ---
 
@@ -1321,7 +1323,7 @@ public readonly name: string;
 
 Name of the replication controller's template, must be unique. Cannot be updated. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#name ReplicationControllerV1#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#name | ReplicationControllerV1#name}
 
 ---
 
@@ -1335,7 +1337,7 @@ public readonly namespace: string;
 
 Namespace defines the space within which name of the replication controller's template must be unique.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#namespace ReplicationControllerV1#namespace}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#namespace | ReplicationControllerV1#namespace}
 
 ---
 
@@ -1398,7 +1400,7 @@ Optional duration in seconds the pod may be active on the node relative to Start
 
 Value must be a positive integer.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#active_deadline_seconds ReplicationControllerV1#active_deadline_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#active_deadline_seconds | ReplicationControllerV1#active_deadline_seconds}
 
 ---
 
@@ -1412,7 +1414,7 @@ public readonly affinity: ReplicationControllerV1SpecTemplateSpecAffinity;
 
 affinity block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#affinity ReplicationControllerV1#affinity}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#affinity | ReplicationControllerV1#affinity}
 
 ---
 
@@ -1426,7 +1428,7 @@ public readonly automountServiceAccountToken: boolean | IResolvable;
 
 AutomountServiceAccountToken indicates whether a service account token should be automatically mounted.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#automount_service_account_token ReplicationControllerV1#automount_service_account_token}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#automount_service_account_token | ReplicationControllerV1#automount_service_account_token}
 
 ---
 
@@ -1440,7 +1442,7 @@ public readonly container: IResolvable | ReplicationControllerV1SpecTemplateSpec
 
 container block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#container ReplicationControllerV1#container}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#container | ReplicationControllerV1#container}
 
 ---
 
@@ -1454,7 +1456,7 @@ public readonly dnsConfig: ReplicationControllerV1SpecTemplateSpecDnsConfig;
 
 dns_config block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#dns_config ReplicationControllerV1#dns_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#dns_config | ReplicationControllerV1#dns_config}
 
 ---
 
@@ -1470,7 +1472,7 @@ Set DNS policy for containers within the pod.
 
 Valid values are 'ClusterFirstWithHostNet', 'ClusterFirst', 'Default' or 'None'. DNS parameters given in DNSConfig will be merged with the policy selected with DNSPolicy. To have DNS options set along with hostNetwork, you have to specify DNS policy explicitly to 'ClusterFirstWithHostNet'. Defaults to 'ClusterFirst'. More info: https://kubernetes.io/docs/concepts/services-networking/dns-pod-service/#pod-s-dns-policy
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#dns_policy ReplicationControllerV1#dns_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#dns_policy | ReplicationControllerV1#dns_policy}
 
 ---
 
@@ -1484,7 +1486,7 @@ public readonly enableServiceLinks: boolean | IResolvable;
 
 Enables generating environment variables for service discovery. Defaults to true.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#enable_service_links ReplicationControllerV1#enable_service_links}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#enable_service_links | ReplicationControllerV1#enable_service_links}
 
 ---
 
@@ -1498,7 +1500,7 @@ public readonly hostAliases: IResolvable | ReplicationControllerV1SpecTemplateSp
 
 host_aliases block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#host_aliases ReplicationControllerV1#host_aliases}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#host_aliases | ReplicationControllerV1#host_aliases}
 
 ---
 
@@ -1512,7 +1514,7 @@ public readonly hostIpc: boolean | IResolvable;
 
 Use the host's ipc namespace. Optional: Defaults to false.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#host_ipc ReplicationControllerV1#host_ipc}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#host_ipc | ReplicationControllerV1#host_ipc}
 
 ---
 
@@ -1526,7 +1528,7 @@ public readonly hostname: string;
 
 Specifies the hostname of the Pod If not specified, the pod's hostname will be set to a system-defined value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#hostname ReplicationControllerV1#hostname}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#hostname | ReplicationControllerV1#hostname}
 
 ---
 
@@ -1542,7 +1544,7 @@ Host networking requested for this pod.
 
 Use the host's network namespace. If this option is set, the ports that will be used must be specified.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#host_network ReplicationControllerV1#host_network}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#host_network | ReplicationControllerV1#host_network}
 
 ---
 
@@ -1556,7 +1558,7 @@ public readonly hostPid: boolean | IResolvable;
 
 Use the host's pid namespace.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#host_pid ReplicationControllerV1#host_pid}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#host_pid | ReplicationControllerV1#host_pid}
 
 ---
 
@@ -1570,7 +1572,7 @@ public readonly imagePullSecrets: IResolvable | ReplicationControllerV1SpecTempl
 
 image_pull_secrets block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#image_pull_secrets ReplicationControllerV1#image_pull_secrets}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#image_pull_secrets | ReplicationControllerV1#image_pull_secrets}
 
 ---
 
@@ -1584,7 +1586,7 @@ public readonly initContainer: IResolvable | ReplicationControllerV1SpecTemplate
 
 init_container block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#init_container ReplicationControllerV1#init_container}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#init_container | ReplicationControllerV1#init_container}
 
 ---
 
@@ -1600,7 +1602,7 @@ NodeName is a request to schedule this pod onto a specific node.
 
 If it is non-empty, the scheduler simply schedules this pod onto that node, assuming that it fits resource requirements.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#node_name ReplicationControllerV1#node_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#node_name | ReplicationControllerV1#node_name}
 
 ---
 
@@ -1616,7 +1618,7 @@ NodeSelector is a selector which must be true for the pod to fit on a node.
 
 Selector which must match a node's labels for the pod to be scheduled on that node. More info: https://kubernetes.io/docs/concepts/configuration/assign-pod-node/.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#node_selector ReplicationControllerV1#node_selector}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#node_selector | ReplicationControllerV1#node_selector}
 
 ---
 
@@ -1630,7 +1632,7 @@ public readonly os: ReplicationControllerV1SpecTemplateSpecOs;
 
 os block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#os ReplicationControllerV1#os}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#os | ReplicationControllerV1#os}
 
 ---
 
@@ -1646,7 +1648,7 @@ If specified, indicates the pod's priority.
 
 "system-node-critical" and "system-cluster-critical" are two special keywords which indicate the highest priorities with the former being the highest priority. Any other name must be defined by creating a PriorityClass object with that name. If not specified, the pod priority will be default or zero if there is no default.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#priority_class_name ReplicationControllerV1#priority_class_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#priority_class_name | ReplicationControllerV1#priority_class_name}
 
 ---
 
@@ -1660,7 +1662,7 @@ public readonly readinessGate: IResolvable | ReplicationControllerV1SpecTemplate
 
 readiness_gate block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#readiness_gate ReplicationControllerV1#readiness_gate}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#readiness_gate | ReplicationControllerV1#readiness_gate}
 
 ---
 
@@ -1674,7 +1676,7 @@ public readonly restartPolicy: string;
 
 Restart policy for all containers within the pod. One of Always, OnFailure, Never. More info: https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/#restart-policy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#restart_policy ReplicationControllerV1#restart_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#restart_policy | ReplicationControllerV1#restart_policy}
 
 ---
 
@@ -1690,7 +1692,7 @@ RuntimeClassName is a feature for selecting the container runtime configuration.
 
 The container runtime configuration is used to run a Pod's containers. More info: https://kubernetes.io/docs/concepts/containers/runtime-class
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#runtime_class_name ReplicationControllerV1#runtime_class_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#runtime_class_name | ReplicationControllerV1#runtime_class_name}
 
 ---
 
@@ -1706,7 +1708,7 @@ If specified, the pod will be dispatched by specified scheduler.
 
 If not specified, the pod will be dispatched by default scheduler.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#scheduler_name ReplicationControllerV1#scheduler_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#scheduler_name | ReplicationControllerV1#scheduler_name}
 
 ---
 
@@ -1720,7 +1722,7 @@ public readonly securityContext: ReplicationControllerV1SpecTemplateSpecSecurity
 
 security_context block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#security_context ReplicationControllerV1#security_context}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#security_context | ReplicationControllerV1#security_context}
 
 ---
 
@@ -1734,7 +1736,7 @@ public readonly serviceAccountName: string;
 
 ServiceAccountName is the name of the ServiceAccount to use to run this pod. More info: http://releases.k8s.io/HEAD/docs/design/service_accounts.md.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#service_account_name ReplicationControllerV1#service_account_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#service_account_name | ReplicationControllerV1#service_account_name}
 
 ---
 
@@ -1750,7 +1752,7 @@ Share a single process namespace between all of the containers in a pod.
 
 When this is set containers will be able to view and signal processes from other containers in the same pod, and the first process in each container will not be assigned PID 1. HostPID and ShareProcessNamespace cannot both be set. Optional: Defaults to false.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#share_process_namespace ReplicationControllerV1#share_process_namespace}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#share_process_namespace | ReplicationControllerV1#share_process_namespace}
 
 ---
 
@@ -1764,7 +1766,7 @@ public readonly subdomain: string;
 
 If specified, the fully qualified Pod hostname will be "...svc.". If not specified, the pod will not have a domainname at all..
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#subdomain ReplicationControllerV1#subdomain}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#subdomain | ReplicationControllerV1#subdomain}
 
 ---
 
@@ -1780,7 +1782,7 @@ Optional duration in seconds the pod needs to terminate gracefully.
 
 May be decreased in delete request. Value must be non-negative integer. The value zero indicates delete immediately. If this value is nil, the default grace period will be used instead. The grace period is the duration in seconds after the processes running in the pod are sent a termination signal and the time when the processes are forcibly halted with a kill signal. Set this value longer than the expected cleanup time for your process.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#termination_grace_period_seconds ReplicationControllerV1#termination_grace_period_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#termination_grace_period_seconds | ReplicationControllerV1#termination_grace_period_seconds}
 
 ---
 
@@ -1794,7 +1796,7 @@ public readonly toleration: IResolvable | ReplicationControllerV1SpecTemplateSpe
 
 toleration block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#toleration ReplicationControllerV1#toleration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#toleration | ReplicationControllerV1#toleration}
 
 ---
 
@@ -1808,7 +1810,7 @@ public readonly topologySpreadConstraint: IResolvable | ReplicationControllerV1S
 
 topology_spread_constraint block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#topology_spread_constraint ReplicationControllerV1#topology_spread_constraint}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#topology_spread_constraint | ReplicationControllerV1#topology_spread_constraint}
 
 ---
 
@@ -1822,7 +1824,7 @@ public readonly volume: IResolvable | ReplicationControllerV1SpecTemplateSpecVol
 
 volume block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#volume ReplicationControllerV1#volume}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#volume | ReplicationControllerV1#volume}
 
 ---
 
@@ -1856,7 +1858,7 @@ public readonly nodeAffinity: ReplicationControllerV1SpecTemplateSpecAffinityNod
 
 node_affinity block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#node_affinity ReplicationControllerV1#node_affinity}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#node_affinity | ReplicationControllerV1#node_affinity}
 
 ---
 
@@ -1870,7 +1872,7 @@ public readonly podAffinity: ReplicationControllerV1SpecTemplateSpecAffinityPodA
 
 pod_affinity block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#pod_affinity ReplicationControllerV1#pod_affinity}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#pod_affinity | ReplicationControllerV1#pod_affinity}
 
 ---
 
@@ -1884,7 +1886,7 @@ public readonly podAntiAffinity: ReplicationControllerV1SpecTemplateSpecAffinity
 
 pod_anti_affinity block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#pod_anti_affinity ReplicationControllerV1#pod_anti_affinity}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#pod_anti_affinity | ReplicationControllerV1#pod_anti_affinity}
 
 ---
 
@@ -1917,7 +1919,7 @@ public readonly preferredDuringSchedulingIgnoredDuringExecution: IResolvable | R
 
 preferred_during_scheduling_ignored_during_execution block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#preferred_during_scheduling_ignored_during_execution ReplicationControllerV1#preferred_during_scheduling_ignored_during_execution}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#preferred_during_scheduling_ignored_during_execution | ReplicationControllerV1#preferred_during_scheduling_ignored_during_execution}
 
 ---
 
@@ -1931,7 +1933,7 @@ public readonly requiredDuringSchedulingIgnoredDuringExecution: ReplicationContr
 
 required_during_scheduling_ignored_during_execution block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#required_during_scheduling_ignored_during_execution ReplicationControllerV1#required_during_scheduling_ignored_during_execution}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#required_during_scheduling_ignored_during_execution | ReplicationControllerV1#required_during_scheduling_ignored_during_execution}
 
 ---
 
@@ -1964,7 +1966,7 @@ public readonly preference: ReplicationControllerV1SpecTemplateSpecAffinityNodeA
 
 preference block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#preference ReplicationControllerV1#preference}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#preference | ReplicationControllerV1#preference}
 
 ---
 
@@ -1978,7 +1980,7 @@ public readonly weight: number;
 
 weight is in the range 1-100.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#weight ReplicationControllerV1#weight}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#weight | ReplicationControllerV1#weight}
 
 ---
 
@@ -2011,7 +2013,7 @@ public readonly matchExpressions: IResolvable | ReplicationControllerV1SpecTempl
 
 match_expressions block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#match_expressions ReplicationControllerV1#match_expressions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#match_expressions | ReplicationControllerV1#match_expressions}
 
 ---
 
@@ -2025,7 +2027,7 @@ public readonly matchFields: IResolvable | ReplicationControllerV1SpecTemplateSp
 
 match_fields block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#match_fields ReplicationControllerV1#match_fields}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#match_fields | ReplicationControllerV1#match_fields}
 
 ---
 
@@ -2059,7 +2061,7 @@ public readonly key: string;
 
 The label key that the selector applies to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#key ReplicationControllerV1#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#key | ReplicationControllerV1#key}
 
 ---
 
@@ -2075,7 +2077,7 @@ Operator represents a key's relationship to a set of values.
 
 Valid operators are In, NotIn, Exists, DoesNotExist. Gt, and Lt.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#operator ReplicationControllerV1#operator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#operator | ReplicationControllerV1#operator}
 
 ---
 
@@ -2091,7 +2093,7 @@ Values is an array of string values.
 
 If the operator is In or NotIn, the values array must be non-empty. If the operator is Exists or DoesNotExist, the values array must be empty. If the operator is Gt or Lt, the values array must have a single element, which will be interpreted as an integer. This array is replaced during a strategic merge patch.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#values ReplicationControllerV1#values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#values | ReplicationControllerV1#values}
 
 ---
 
@@ -2125,7 +2127,7 @@ public readonly key: string;
 
 The label key that the selector applies to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#key ReplicationControllerV1#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#key | ReplicationControllerV1#key}
 
 ---
 
@@ -2139,7 +2141,7 @@ public readonly operator: string;
 
 A key's relationship to a set of values. Valid operators ard `In`, `NotIn`, `Exists`, `DoesNotExist`, `Gt`, and `Lt`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#operator ReplicationControllerV1#operator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#operator | ReplicationControllerV1#operator}
 
 ---
 
@@ -2155,7 +2157,7 @@ An array of string values.
 
 If the operator is `In` or `NotIn`, the values array must be non-empty. If the operator is `Exists` or `DoesNotExist`, the values array must be empty. This array is replaced during a strategic merge patch.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#values ReplicationControllerV1#values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#values | ReplicationControllerV1#values}
 
 ---
 
@@ -2187,7 +2189,7 @@ public readonly nodeSelectorTerm: IResolvable | ReplicationControllerV1SpecTempl
 
 node_selector_term block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#node_selector_term ReplicationControllerV1#node_selector_term}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#node_selector_term | ReplicationControllerV1#node_selector_term}
 
 ---
 
@@ -2220,7 +2222,7 @@ public readonly matchExpressions: IResolvable | ReplicationControllerV1SpecTempl
 
 match_expressions block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#match_expressions ReplicationControllerV1#match_expressions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#match_expressions | ReplicationControllerV1#match_expressions}
 
 ---
 
@@ -2234,7 +2236,7 @@ public readonly matchFields: IResolvable | ReplicationControllerV1SpecTemplateSp
 
 match_fields block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#match_fields ReplicationControllerV1#match_fields}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#match_fields | ReplicationControllerV1#match_fields}
 
 ---
 
@@ -2268,7 +2270,7 @@ public readonly key: string;
 
 The label key that the selector applies to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#key ReplicationControllerV1#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#key | ReplicationControllerV1#key}
 
 ---
 
@@ -2284,7 +2286,7 @@ Operator represents a key's relationship to a set of values.
 
 Valid operators are In, NotIn, Exists, DoesNotExist. Gt, and Lt.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#operator ReplicationControllerV1#operator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#operator | ReplicationControllerV1#operator}
 
 ---
 
@@ -2300,7 +2302,7 @@ Values is an array of string values.
 
 If the operator is In or NotIn, the values array must be non-empty. If the operator is Exists or DoesNotExist, the values array must be empty. If the operator is Gt or Lt, the values array must have a single element, which will be interpreted as an integer. This array is replaced during a strategic merge patch.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#values ReplicationControllerV1#values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#values | ReplicationControllerV1#values}
 
 ---
 
@@ -2334,7 +2336,7 @@ public readonly key: string;
 
 The label key that the selector applies to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#key ReplicationControllerV1#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#key | ReplicationControllerV1#key}
 
 ---
 
@@ -2348,7 +2350,7 @@ public readonly operator: string;
 
 A key's relationship to a set of values. Valid operators ard `In`, `NotIn`, `Exists`, `DoesNotExist`, `Gt`, and `Lt`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#operator ReplicationControllerV1#operator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#operator | ReplicationControllerV1#operator}
 
 ---
 
@@ -2364,7 +2366,7 @@ An array of string values.
 
 If the operator is `In` or `NotIn`, the values array must be non-empty. If the operator is `Exists` or `DoesNotExist`, the values array must be empty. This array is replaced during a strategic merge patch.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#values ReplicationControllerV1#values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#values | ReplicationControllerV1#values}
 
 ---
 
@@ -2397,7 +2399,7 @@ public readonly preferredDuringSchedulingIgnoredDuringExecution: IResolvable | R
 
 preferred_during_scheduling_ignored_during_execution block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#preferred_during_scheduling_ignored_during_execution ReplicationControllerV1#preferred_during_scheduling_ignored_during_execution}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#preferred_during_scheduling_ignored_during_execution | ReplicationControllerV1#preferred_during_scheduling_ignored_during_execution}
 
 ---
 
@@ -2411,7 +2413,7 @@ public readonly requiredDuringSchedulingIgnoredDuringExecution: IResolvable | Re
 
 required_during_scheduling_ignored_during_execution block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#required_during_scheduling_ignored_during_execution ReplicationControllerV1#required_during_scheduling_ignored_during_execution}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#required_during_scheduling_ignored_during_execution | ReplicationControllerV1#required_during_scheduling_ignored_during_execution}
 
 ---
 
@@ -2444,7 +2446,7 @@ public readonly podAffinityTerm: ReplicationControllerV1SpecTemplateSpecAffinity
 
 pod_affinity_term block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#pod_affinity_term ReplicationControllerV1#pod_affinity_term}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#pod_affinity_term | ReplicationControllerV1#pod_affinity_term}
 
 ---
 
@@ -2458,7 +2460,7 @@ public readonly weight: number;
 
 weight associated with matching the corresponding podAffinityTerm, in the range 1-100.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#weight ReplicationControllerV1#weight}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#weight | ReplicationControllerV1#weight}
 
 ---
 
@@ -2493,7 +2495,7 @@ public readonly topologyKey: string;
 
 empty topology key is interpreted by the scheduler as 'all topologies'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#topology_key ReplicationControllerV1#topology_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#topology_key | ReplicationControllerV1#topology_key}
 
 ---
 
@@ -2507,7 +2509,7 @@ public readonly labelSelector: IResolvable | ReplicationControllerV1SpecTemplate
 
 label_selector block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#label_selector ReplicationControllerV1#label_selector}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#label_selector | ReplicationControllerV1#label_selector}
 
 ---
 
@@ -2521,7 +2523,7 @@ public readonly namespaces: string[];
 
 namespaces specifies which namespaces the labelSelector applies to (matches against); null or empty list means 'this pod's namespace'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#namespaces ReplicationControllerV1#namespaces}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#namespaces | ReplicationControllerV1#namespaces}
 
 ---
 
@@ -2535,7 +2537,7 @@ public readonly namespaceSelector: IResolvable | ReplicationControllerV1SpecTemp
 
 namespace_selector block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#namespace_selector ReplicationControllerV1#namespace_selector}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#namespace_selector | ReplicationControllerV1#namespace_selector}
 
 ---
 
@@ -2568,7 +2570,7 @@ public readonly matchExpressions: IResolvable | ReplicationControllerV1SpecTempl
 
 match_expressions block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#match_expressions ReplicationControllerV1#match_expressions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#match_expressions | ReplicationControllerV1#match_expressions}
 
 ---
 
@@ -2584,7 +2586,7 @@ A map of {key,value} pairs.
 
 A single {key,value} in the matchLabels map is equivalent to an element of `match_expressions`, whose key field is "key", the operator is "In", and the values array contains only "value". The requirements are ANDed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#match_labels ReplicationControllerV1#match_labels}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#match_labels | ReplicationControllerV1#match_labels}
 
 ---
 
@@ -2618,7 +2620,7 @@ public readonly key: string;
 
 The label key that the selector applies to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#key ReplicationControllerV1#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#key | ReplicationControllerV1#key}
 
 ---
 
@@ -2632,7 +2634,7 @@ public readonly operator: string;
 
 A key's relationship to a set of values. Valid operators ard `In`, `NotIn`, `Exists` and `DoesNotExist`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#operator ReplicationControllerV1#operator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#operator | ReplicationControllerV1#operator}
 
 ---
 
@@ -2648,7 +2650,7 @@ An array of string values.
 
 If the operator is `In` or `NotIn`, the values array must be non-empty. If the operator is `Exists` or `DoesNotExist`, the values array must be empty. This array is replaced during a strategic merge patch.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#values ReplicationControllerV1#values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#values | ReplicationControllerV1#values}
 
 ---
 
@@ -2681,7 +2683,7 @@ public readonly matchExpressions: IResolvable | ReplicationControllerV1SpecTempl
 
 match_expressions block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#match_expressions ReplicationControllerV1#match_expressions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#match_expressions | ReplicationControllerV1#match_expressions}
 
 ---
 
@@ -2697,7 +2699,7 @@ A map of {key,value} pairs.
 
 A single {key,value} in the matchLabels map is equivalent to an element of `match_expressions`, whose key field is "key", the operator is "In", and the values array contains only "value". The requirements are ANDed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#match_labels ReplicationControllerV1#match_labels}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#match_labels | ReplicationControllerV1#match_labels}
 
 ---
 
@@ -2731,7 +2733,7 @@ public readonly key: string;
 
 The label key that the selector applies to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#key ReplicationControllerV1#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#key | ReplicationControllerV1#key}
 
 ---
 
@@ -2745,7 +2747,7 @@ public readonly operator: string;
 
 A key's relationship to a set of values. Valid operators ard `In`, `NotIn`, `Exists` and `DoesNotExist`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#operator ReplicationControllerV1#operator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#operator | ReplicationControllerV1#operator}
 
 ---
 
@@ -2761,7 +2763,7 @@ An array of string values.
 
 If the operator is `In` or `NotIn`, the values array must be non-empty. If the operator is `Exists` or `DoesNotExist`, the values array must be empty. This array is replaced during a strategic merge patch.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#values ReplicationControllerV1#values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#values | ReplicationControllerV1#values}
 
 ---
 
@@ -2796,7 +2798,7 @@ public readonly topologyKey: string;
 
 empty topology key is interpreted by the scheduler as 'all topologies'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#topology_key ReplicationControllerV1#topology_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#topology_key | ReplicationControllerV1#topology_key}
 
 ---
 
@@ -2810,7 +2812,7 @@ public readonly labelSelector: IResolvable | ReplicationControllerV1SpecTemplate
 
 label_selector block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#label_selector ReplicationControllerV1#label_selector}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#label_selector | ReplicationControllerV1#label_selector}
 
 ---
 
@@ -2824,7 +2826,7 @@ public readonly namespaces: string[];
 
 namespaces specifies which namespaces the labelSelector applies to (matches against); null or empty list means 'this pod's namespace'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#namespaces ReplicationControllerV1#namespaces}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#namespaces | ReplicationControllerV1#namespaces}
 
 ---
 
@@ -2838,7 +2840,7 @@ public readonly namespaceSelector: IResolvable | ReplicationControllerV1SpecTemp
 
 namespace_selector block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#namespace_selector ReplicationControllerV1#namespace_selector}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#namespace_selector | ReplicationControllerV1#namespace_selector}
 
 ---
 
@@ -2871,7 +2873,7 @@ public readonly matchExpressions: IResolvable | ReplicationControllerV1SpecTempl
 
 match_expressions block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#match_expressions ReplicationControllerV1#match_expressions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#match_expressions | ReplicationControllerV1#match_expressions}
 
 ---
 
@@ -2887,7 +2889,7 @@ A map of {key,value} pairs.
 
 A single {key,value} in the matchLabels map is equivalent to an element of `match_expressions`, whose key field is "key", the operator is "In", and the values array contains only "value". The requirements are ANDed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#match_labels ReplicationControllerV1#match_labels}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#match_labels | ReplicationControllerV1#match_labels}
 
 ---
 
@@ -2921,7 +2923,7 @@ public readonly key: string;
 
 The label key that the selector applies to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#key ReplicationControllerV1#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#key | ReplicationControllerV1#key}
 
 ---
 
@@ -2935,7 +2937,7 @@ public readonly operator: string;
 
 A key's relationship to a set of values. Valid operators ard `In`, `NotIn`, `Exists` and `DoesNotExist`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#operator ReplicationControllerV1#operator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#operator | ReplicationControllerV1#operator}
 
 ---
 
@@ -2951,7 +2953,7 @@ An array of string values.
 
 If the operator is `In` or `NotIn`, the values array must be non-empty. If the operator is `Exists` or `DoesNotExist`, the values array must be empty. This array is replaced during a strategic merge patch.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#values ReplicationControllerV1#values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#values | ReplicationControllerV1#values}
 
 ---
 
@@ -2984,7 +2986,7 @@ public readonly matchExpressions: IResolvable | ReplicationControllerV1SpecTempl
 
 match_expressions block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#match_expressions ReplicationControllerV1#match_expressions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#match_expressions | ReplicationControllerV1#match_expressions}
 
 ---
 
@@ -3000,7 +3002,7 @@ A map of {key,value} pairs.
 
 A single {key,value} in the matchLabels map is equivalent to an element of `match_expressions`, whose key field is "key", the operator is "In", and the values array contains only "value". The requirements are ANDed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#match_labels ReplicationControllerV1#match_labels}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#match_labels | ReplicationControllerV1#match_labels}
 
 ---
 
@@ -3034,7 +3036,7 @@ public readonly key: string;
 
 The label key that the selector applies to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#key ReplicationControllerV1#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#key | ReplicationControllerV1#key}
 
 ---
 
@@ -3048,7 +3050,7 @@ public readonly operator: string;
 
 A key's relationship to a set of values. Valid operators ard `In`, `NotIn`, `Exists` and `DoesNotExist`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#operator ReplicationControllerV1#operator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#operator | ReplicationControllerV1#operator}
 
 ---
 
@@ -3064,7 +3066,7 @@ An array of string values.
 
 If the operator is `In` or `NotIn`, the values array must be non-empty. If the operator is `Exists` or `DoesNotExist`, the values array must be empty. This array is replaced during a strategic merge patch.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#values ReplicationControllerV1#values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#values | ReplicationControllerV1#values}
 
 ---
 
@@ -3097,7 +3099,7 @@ public readonly preferredDuringSchedulingIgnoredDuringExecution: IResolvable | R
 
 preferred_during_scheduling_ignored_during_execution block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#preferred_during_scheduling_ignored_during_execution ReplicationControllerV1#preferred_during_scheduling_ignored_during_execution}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#preferred_during_scheduling_ignored_during_execution | ReplicationControllerV1#preferred_during_scheduling_ignored_during_execution}
 
 ---
 
@@ -3111,7 +3113,7 @@ public readonly requiredDuringSchedulingIgnoredDuringExecution: IResolvable | Re
 
 required_during_scheduling_ignored_during_execution block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#required_during_scheduling_ignored_during_execution ReplicationControllerV1#required_during_scheduling_ignored_during_execution}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#required_during_scheduling_ignored_during_execution | ReplicationControllerV1#required_during_scheduling_ignored_during_execution}
 
 ---
 
@@ -3144,7 +3146,7 @@ public readonly podAffinityTerm: ReplicationControllerV1SpecTemplateSpecAffinity
 
 pod_affinity_term block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#pod_affinity_term ReplicationControllerV1#pod_affinity_term}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#pod_affinity_term | ReplicationControllerV1#pod_affinity_term}
 
 ---
 
@@ -3158,7 +3160,7 @@ public readonly weight: number;
 
 weight associated with matching the corresponding podAffinityTerm, in the range 1-100.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#weight ReplicationControllerV1#weight}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#weight | ReplicationControllerV1#weight}
 
 ---
 
@@ -3193,7 +3195,7 @@ public readonly topologyKey: string;
 
 empty topology key is interpreted by the scheduler as 'all topologies'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#topology_key ReplicationControllerV1#topology_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#topology_key | ReplicationControllerV1#topology_key}
 
 ---
 
@@ -3207,7 +3209,7 @@ public readonly labelSelector: IResolvable | ReplicationControllerV1SpecTemplate
 
 label_selector block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#label_selector ReplicationControllerV1#label_selector}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#label_selector | ReplicationControllerV1#label_selector}
 
 ---
 
@@ -3221,7 +3223,7 @@ public readonly namespaces: string[];
 
 namespaces specifies which namespaces the labelSelector applies to (matches against); null or empty list means 'this pod's namespace'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#namespaces ReplicationControllerV1#namespaces}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#namespaces | ReplicationControllerV1#namespaces}
 
 ---
 
@@ -3235,7 +3237,7 @@ public readonly namespaceSelector: IResolvable | ReplicationControllerV1SpecTemp
 
 namespace_selector block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#namespace_selector ReplicationControllerV1#namespace_selector}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#namespace_selector | ReplicationControllerV1#namespace_selector}
 
 ---
 
@@ -3268,7 +3270,7 @@ public readonly matchExpressions: IResolvable | ReplicationControllerV1SpecTempl
 
 match_expressions block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#match_expressions ReplicationControllerV1#match_expressions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#match_expressions | ReplicationControllerV1#match_expressions}
 
 ---
 
@@ -3284,7 +3286,7 @@ A map of {key,value} pairs.
 
 A single {key,value} in the matchLabels map is equivalent to an element of `match_expressions`, whose key field is "key", the operator is "In", and the values array contains only "value". The requirements are ANDed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#match_labels ReplicationControllerV1#match_labels}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#match_labels | ReplicationControllerV1#match_labels}
 
 ---
 
@@ -3318,7 +3320,7 @@ public readonly key: string;
 
 The label key that the selector applies to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#key ReplicationControllerV1#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#key | ReplicationControllerV1#key}
 
 ---
 
@@ -3332,7 +3334,7 @@ public readonly operator: string;
 
 A key's relationship to a set of values. Valid operators ard `In`, `NotIn`, `Exists` and `DoesNotExist`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#operator ReplicationControllerV1#operator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#operator | ReplicationControllerV1#operator}
 
 ---
 
@@ -3348,7 +3350,7 @@ An array of string values.
 
 If the operator is `In` or `NotIn`, the values array must be non-empty. If the operator is `Exists` or `DoesNotExist`, the values array must be empty. This array is replaced during a strategic merge patch.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#values ReplicationControllerV1#values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#values | ReplicationControllerV1#values}
 
 ---
 
@@ -3381,7 +3383,7 @@ public readonly matchExpressions: IResolvable | ReplicationControllerV1SpecTempl
 
 match_expressions block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#match_expressions ReplicationControllerV1#match_expressions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#match_expressions | ReplicationControllerV1#match_expressions}
 
 ---
 
@@ -3397,7 +3399,7 @@ A map of {key,value} pairs.
 
 A single {key,value} in the matchLabels map is equivalent to an element of `match_expressions`, whose key field is "key", the operator is "In", and the values array contains only "value". The requirements are ANDed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#match_labels ReplicationControllerV1#match_labels}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#match_labels | ReplicationControllerV1#match_labels}
 
 ---
 
@@ -3431,7 +3433,7 @@ public readonly key: string;
 
 The label key that the selector applies to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#key ReplicationControllerV1#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#key | ReplicationControllerV1#key}
 
 ---
 
@@ -3445,7 +3447,7 @@ public readonly operator: string;
 
 A key's relationship to a set of values. Valid operators ard `In`, `NotIn`, `Exists` and `DoesNotExist`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#operator ReplicationControllerV1#operator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#operator | ReplicationControllerV1#operator}
 
 ---
 
@@ -3461,7 +3463,7 @@ An array of string values.
 
 If the operator is `In` or `NotIn`, the values array must be non-empty. If the operator is `Exists` or `DoesNotExist`, the values array must be empty. This array is replaced during a strategic merge patch.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#values ReplicationControllerV1#values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#values | ReplicationControllerV1#values}
 
 ---
 
@@ -3496,7 +3498,7 @@ public readonly topologyKey: string;
 
 empty topology key is interpreted by the scheduler as 'all topologies'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#topology_key ReplicationControllerV1#topology_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#topology_key | ReplicationControllerV1#topology_key}
 
 ---
 
@@ -3510,7 +3512,7 @@ public readonly labelSelector: IResolvable | ReplicationControllerV1SpecTemplate
 
 label_selector block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#label_selector ReplicationControllerV1#label_selector}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#label_selector | ReplicationControllerV1#label_selector}
 
 ---
 
@@ -3524,7 +3526,7 @@ public readonly namespaces: string[];
 
 namespaces specifies which namespaces the labelSelector applies to (matches against); null or empty list means 'this pod's namespace'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#namespaces ReplicationControllerV1#namespaces}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#namespaces | ReplicationControllerV1#namespaces}
 
 ---
 
@@ -3538,7 +3540,7 @@ public readonly namespaceSelector: IResolvable | ReplicationControllerV1SpecTemp
 
 namespace_selector block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#namespace_selector ReplicationControllerV1#namespace_selector}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#namespace_selector | ReplicationControllerV1#namespace_selector}
 
 ---
 
@@ -3571,7 +3573,7 @@ public readonly matchExpressions: IResolvable | ReplicationControllerV1SpecTempl
 
 match_expressions block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#match_expressions ReplicationControllerV1#match_expressions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#match_expressions | ReplicationControllerV1#match_expressions}
 
 ---
 
@@ -3587,7 +3589,7 @@ A map of {key,value} pairs.
 
 A single {key,value} in the matchLabels map is equivalent to an element of `match_expressions`, whose key field is "key", the operator is "In", and the values array contains only "value". The requirements are ANDed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#match_labels ReplicationControllerV1#match_labels}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#match_labels | ReplicationControllerV1#match_labels}
 
 ---
 
@@ -3621,7 +3623,7 @@ public readonly key: string;
 
 The label key that the selector applies to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#key ReplicationControllerV1#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#key | ReplicationControllerV1#key}
 
 ---
 
@@ -3635,7 +3637,7 @@ public readonly operator: string;
 
 A key's relationship to a set of values. Valid operators ard `In`, `NotIn`, `Exists` and `DoesNotExist`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#operator ReplicationControllerV1#operator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#operator | ReplicationControllerV1#operator}
 
 ---
 
@@ -3651,7 +3653,7 @@ An array of string values.
 
 If the operator is `In` or `NotIn`, the values array must be non-empty. If the operator is `Exists` or `DoesNotExist`, the values array must be empty. This array is replaced during a strategic merge patch.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#values ReplicationControllerV1#values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#values | ReplicationControllerV1#values}
 
 ---
 
@@ -3684,7 +3686,7 @@ public readonly matchExpressions: IResolvable | ReplicationControllerV1SpecTempl
 
 match_expressions block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#match_expressions ReplicationControllerV1#match_expressions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#match_expressions | ReplicationControllerV1#match_expressions}
 
 ---
 
@@ -3700,7 +3702,7 @@ A map of {key,value} pairs.
 
 A single {key,value} in the matchLabels map is equivalent to an element of `match_expressions`, whose key field is "key", the operator is "In", and the values array contains only "value". The requirements are ANDed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#match_labels ReplicationControllerV1#match_labels}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#match_labels | ReplicationControllerV1#match_labels}
 
 ---
 
@@ -3734,7 +3736,7 @@ public readonly key: string;
 
 The label key that the selector applies to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#key ReplicationControllerV1#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#key | ReplicationControllerV1#key}
 
 ---
 
@@ -3748,7 +3750,7 @@ public readonly operator: string;
 
 A key's relationship to a set of values. Valid operators ard `In`, `NotIn`, `Exists` and `DoesNotExist`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#operator ReplicationControllerV1#operator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#operator | ReplicationControllerV1#operator}
 
 ---
 
@@ -3764,7 +3766,7 @@ An array of string values.
 
 If the operator is `In` or `NotIn`, the values array must be non-empty. If the operator is `Exists` or `DoesNotExist`, the values array must be empty. This array is replaced during a strategic merge patch.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#values ReplicationControllerV1#values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#values | ReplicationControllerV1#values}
 
 ---
 
@@ -3820,7 +3822,7 @@ Name of the container specified as a DNS_LABEL.
 
 Each container in a pod must have a unique name (DNS_LABEL). Cannot be updated.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#name ReplicationControllerV1#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#name | ReplicationControllerV1#name}
 
 ---
 
@@ -3836,7 +3838,7 @@ Arguments to the entrypoint.
 
 The docker image's CMD is used if this is not provided. Variable references $(VAR_NAME) are expanded using the container's environment. If a variable cannot be resolved, the reference in the input string will be unchanged. The $(VAR_NAME) syntax can be escaped with a double $$, ie: $$(VAR_NAME). Escaped references will never be expanded, regardless of whether the variable exists or not. Cannot be updated. More info: https://kubernetes.io/docs/tasks/inject-data-application/define-command-argument-container/#running-a-command-in-a-shell
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#args ReplicationControllerV1#args}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#args | ReplicationControllerV1#args}
 
 ---
 
@@ -3852,7 +3854,7 @@ Entrypoint array.
 
 Not executed within a shell. The docker image's ENTRYPOINT is used if this is not provided. Variable references $(VAR_NAME) are expanded using the container's environment. If a variable cannot be resolved, the reference in the input string will be unchanged. The $(VAR_NAME) syntax can be escaped with a double $$, ie: $$(VAR_NAME). Escaped references will never be expanded, regardless of whether the variable exists or not. Cannot be updated. More info: https://kubernetes.io/docs/tasks/inject-data-application/define-command-argument-container/#running-a-command-in-a-shell
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#command ReplicationControllerV1#command}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#command | ReplicationControllerV1#command}
 
 ---
 
@@ -3866,7 +3868,7 @@ public readonly env: IResolvable | ReplicationControllerV1SpecTemplateSpecContai
 
 env block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#env ReplicationControllerV1#env}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#env | ReplicationControllerV1#env}
 
 ---
 
@@ -3880,7 +3882,7 @@ public readonly envFrom: IResolvable | ReplicationControllerV1SpecTemplateSpecCo
 
 env_from block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#env_from ReplicationControllerV1#env_from}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#env_from | ReplicationControllerV1#env_from}
 
 ---
 
@@ -3894,7 +3896,7 @@ public readonly image: string;
 
 Docker image name. More info: https://kubernetes.io/docs/concepts/containers/images/.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#image ReplicationControllerV1#image}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#image | ReplicationControllerV1#image}
 
 ---
 
@@ -3910,7 +3912,7 @@ Image pull policy.
 
 One of Always, Never, IfNotPresent. Defaults to Always if :latest tag is specified, or IfNotPresent otherwise. Cannot be updated. More info: https://kubernetes.io/docs/concepts/containers/images/#updating-images
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#image_pull_policy ReplicationControllerV1#image_pull_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#image_pull_policy | ReplicationControllerV1#image_pull_policy}
 
 ---
 
@@ -3924,7 +3926,7 @@ public readonly lifecycle: ReplicationControllerV1SpecTemplateSpecContainerLifec
 
 lifecycle block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#lifecycle ReplicationControllerV1#lifecycle}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#lifecycle | ReplicationControllerV1#lifecycle}
 
 ---
 
@@ -3938,7 +3940,7 @@ public readonly livenessProbe: ReplicationControllerV1SpecTemplateSpecContainerL
 
 liveness_probe block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#liveness_probe ReplicationControllerV1#liveness_probe}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#liveness_probe | ReplicationControllerV1#liveness_probe}
 
 ---
 
@@ -3952,7 +3954,7 @@ public readonly port: IResolvable | ReplicationControllerV1SpecTemplateSpecConta
 
 port block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#port ReplicationControllerV1#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#port | ReplicationControllerV1#port}
 
 ---
 
@@ -3966,7 +3968,7 @@ public readonly readinessProbe: ReplicationControllerV1SpecTemplateSpecContainer
 
 readiness_probe block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#readiness_probe ReplicationControllerV1#readiness_probe}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#readiness_probe | ReplicationControllerV1#readiness_probe}
 
 ---
 
@@ -3980,7 +3982,7 @@ public readonly resources: ReplicationControllerV1SpecTemplateSpecContainerResou
 
 resources block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#resources ReplicationControllerV1#resources}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#resources | ReplicationControllerV1#resources}
 
 ---
 
@@ -3994,7 +3996,7 @@ public readonly restartPolicy: string;
 
 Restart policy for designating init container as a sidecar. Can only be `Always`. More info: https://kubernetes.io/docs/concepts/workloads/pods/sidecar-containers/#pod-sidecar-containers.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#restart_policy ReplicationControllerV1#restart_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#restart_policy | ReplicationControllerV1#restart_policy}
 
 ---
 
@@ -4008,7 +4010,7 @@ public readonly securityContext: ReplicationControllerV1SpecTemplateSpecContaine
 
 security_context block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#security_context ReplicationControllerV1#security_context}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#security_context | ReplicationControllerV1#security_context}
 
 ---
 
@@ -4022,7 +4024,7 @@ public readonly startupProbe: ReplicationControllerV1SpecTemplateSpecContainerSt
 
 startup_probe block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#startup_probe ReplicationControllerV1#startup_probe}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#startup_probe | ReplicationControllerV1#startup_probe}
 
 ---
 
@@ -4038,7 +4040,7 @@ Whether this container should allocate a buffer for stdin in the container runti
 
 If this is not set, reads from stdin in the container will always result in EOF. 
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#stdin ReplicationControllerV1#stdin}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#stdin | ReplicationControllerV1#stdin}
 
 ---
 
@@ -4054,7 +4056,7 @@ Whether the container runtime should close the stdin channel after it has been o
 
 When stdin is true the stdin stream will remain open across multiple attach sessions. If stdinOnce is set to true, stdin is opened on container start, is empty until the first client attaches to stdin, and then remains open and accepts data until the client disconnects, at which time stdin is closed and remains closed until the container is restarted. If this flag is false, a container processes that reads from stdin will never receive an EOF.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#stdin_once ReplicationControllerV1#stdin_once}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#stdin_once | ReplicationControllerV1#stdin_once}
 
 ---
 
@@ -4070,7 +4072,7 @@ Optional: Path at which the file to which the container's termination message wi
 
 Message written is intended to be brief final status, such as an assertion failure message. Defaults to /dev/termination-log. Cannot be updated.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#termination_message_path ReplicationControllerV1#termination_message_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#termination_message_path | ReplicationControllerV1#termination_message_path}
 
 ---
 
@@ -4086,7 +4088,7 @@ Optional: Indicate how the termination message should be populated.
 
 File will use the contents of terminationMessagePath to populate the container status message on both success and failure. FallbackToLogsOnError will use the last chunk of container log output if the termination message file is empty and the container exited with an error. The log output is limited to 2048 bytes or 80 lines, whichever is smaller. Defaults to File. Cannot be updated.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#termination_message_policy ReplicationControllerV1#termination_message_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#termination_message_policy | ReplicationControllerV1#termination_message_policy}
 
 ---
 
@@ -4100,7 +4102,7 @@ public readonly tty: boolean | IResolvable;
 
 Whether this container should allocate a TTY for itself.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#tty ReplicationControllerV1#tty}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#tty | ReplicationControllerV1#tty}
 
 ---
 
@@ -4114,7 +4116,7 @@ public readonly volumeDevice: IResolvable | ReplicationControllerV1SpecTemplateS
 
 volume_device block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#volume_device ReplicationControllerV1#volume_device}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#volume_device | ReplicationControllerV1#volume_device}
 
 ---
 
@@ -4128,7 +4130,7 @@ public readonly volumeMount: IResolvable | ReplicationControllerV1SpecTemplateSp
 
 volume_mount block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#volume_mount ReplicationControllerV1#volume_mount}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#volume_mount | ReplicationControllerV1#volume_mount}
 
 ---
 
@@ -4144,7 +4146,7 @@ Container's working directory.
 
 If not specified, the container runtime's default will be used, which might be configured in the container image. Cannot be updated.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#working_dir ReplicationControllerV1#working_dir}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#working_dir | ReplicationControllerV1#working_dir}
 
 ---
 
@@ -4178,7 +4180,7 @@ public readonly name: string;
 
 Name of the environment variable. Must be a C_IDENTIFIER.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#name ReplicationControllerV1#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#name | ReplicationControllerV1#name}
 
 ---
 
@@ -4194,7 +4196,7 @@ Variable references $(VAR_NAME) are expanded using the previous defined environm
 
 If a variable cannot be resolved, the reference in the input string will be unchanged. The $(VAR_NAME) syntax can be escaped with a double $$, ie: $$(VAR_NAME). Escaped references will never be expanded, regardless of whether the variable exists or not. Defaults to "".
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#value ReplicationControllerV1#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#value | ReplicationControllerV1#value}
 
 ---
 
@@ -4208,7 +4210,7 @@ public readonly valueFrom: ReplicationControllerV1SpecTemplateSpecContainerEnvVa
 
 value_from block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#value_from ReplicationControllerV1#value_from}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#value_from | ReplicationControllerV1#value_from}
 
 ---
 
@@ -4242,7 +4244,7 @@ public readonly configMapRef: ReplicationControllerV1SpecTemplateSpecContainerEn
 
 config_map_ref block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#config_map_ref ReplicationControllerV1#config_map_ref}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#config_map_ref | ReplicationControllerV1#config_map_ref}
 
 ---
 
@@ -4256,7 +4258,7 @@ public readonly prefix: string;
 
 An optional identifer to prepend to each key in the ConfigMap. Must be a C_IDENTIFIER.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#prefix ReplicationControllerV1#prefix}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#prefix | ReplicationControllerV1#prefix}
 
 ---
 
@@ -4270,7 +4272,7 @@ public readonly secretRef: ReplicationControllerV1SpecTemplateSpecContainerEnvFr
 
 secret_ref block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#secret_ref ReplicationControllerV1#secret_ref}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#secret_ref | ReplicationControllerV1#secret_ref}
 
 ---
 
@@ -4303,7 +4305,7 @@ public readonly name: string;
 
 Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#name ReplicationControllerV1#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#name | ReplicationControllerV1#name}
 
 ---
 
@@ -4317,7 +4319,7 @@ public readonly optional: boolean | IResolvable;
 
 Specify whether the ConfigMap must be defined.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#optional ReplicationControllerV1#optional}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#optional | ReplicationControllerV1#optional}
 
 ---
 
@@ -4350,7 +4352,7 @@ public readonly name: string;
 
 Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#name ReplicationControllerV1#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#name | ReplicationControllerV1#name}
 
 ---
 
@@ -4364,7 +4366,7 @@ public readonly optional: boolean | IResolvable;
 
 Specify whether the Secret must be defined.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#optional ReplicationControllerV1#optional}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#optional | ReplicationControllerV1#optional}
 
 ---
 
@@ -4399,7 +4401,7 @@ public readonly configMapKeyRef: ReplicationControllerV1SpecTemplateSpecContaine
 
 config_map_key_ref block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#config_map_key_ref ReplicationControllerV1#config_map_key_ref}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#config_map_key_ref | ReplicationControllerV1#config_map_key_ref}
 
 ---
 
@@ -4413,7 +4415,7 @@ public readonly fieldRef: ReplicationControllerV1SpecTemplateSpecContainerEnvVal
 
 field_ref block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#field_ref ReplicationControllerV1#field_ref}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#field_ref | ReplicationControllerV1#field_ref}
 
 ---
 
@@ -4427,7 +4429,7 @@ public readonly resourceFieldRef: ReplicationControllerV1SpecTemplateSpecContain
 
 resource_field_ref block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#resource_field_ref ReplicationControllerV1#resource_field_ref}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#resource_field_ref | ReplicationControllerV1#resource_field_ref}
 
 ---
 
@@ -4441,7 +4443,7 @@ public readonly secretKeyRef: ReplicationControllerV1SpecTemplateSpecContainerEn
 
 secret_key_ref block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#secret_key_ref ReplicationControllerV1#secret_key_ref}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#secret_key_ref | ReplicationControllerV1#secret_key_ref}
 
 ---
 
@@ -4475,7 +4477,7 @@ public readonly key: string;
 
 The key to select.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#key ReplicationControllerV1#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#key | ReplicationControllerV1#key}
 
 ---
 
@@ -4489,7 +4491,7 @@ public readonly name: string;
 
 Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#name ReplicationControllerV1#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#name | ReplicationControllerV1#name}
 
 ---
 
@@ -4503,7 +4505,7 @@ public readonly optional: boolean | IResolvable;
 
 Specify whether the ConfigMap or its key must be defined.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#optional ReplicationControllerV1#optional}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#optional | ReplicationControllerV1#optional}
 
 ---
 
@@ -4536,7 +4538,7 @@ public readonly apiVersion: string;
 
 Version of the schema the FieldPath is written in terms of, defaults to "v1".
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#api_version ReplicationControllerV1#api_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#api_version | ReplicationControllerV1#api_version}
 
 ---
 
@@ -4550,7 +4552,7 @@ public readonly fieldPath: string;
 
 Path of the field to select in the specified API version.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#field_path ReplicationControllerV1#field_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#field_path | ReplicationControllerV1#field_path}
 
 ---
 
@@ -4569,8 +4571,8 @@ const replicationControllerV1SpecTemplateSpecContainerEnvValueFromResourceFieldR
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
 | <code><a href="#@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerEnvValueFromResourceFieldRef.property.resource">resource</a></code> | <code>string</code> | Resource to select. |
-| <code><a href="#@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerEnvValueFromResourceFieldRef.property.containerName">containerName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#container_name ReplicationControllerV1#container_name}. |
-| <code><a href="#@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerEnvValueFromResourceFieldRef.property.divisor">divisor</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#divisor ReplicationControllerV1#divisor}. |
+| <code><a href="#@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerEnvValueFromResourceFieldRef.property.containerName">containerName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#container_name \| ReplicationControllerV1#container_name}. |
+| <code><a href="#@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerEnvValueFromResourceFieldRef.property.divisor">divisor</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#divisor \| ReplicationControllerV1#divisor}. |
 
 ---
 
@@ -4584,7 +4586,7 @@ public readonly resource: string;
 
 Resource to select.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#resource ReplicationControllerV1#resource}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#resource | ReplicationControllerV1#resource}
 
 ---
 
@@ -4596,7 +4598,7 @@ public readonly containerName: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#container_name ReplicationControllerV1#container_name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#container_name | ReplicationControllerV1#container_name}.
 
 ---
 
@@ -4608,7 +4610,7 @@ public readonly divisor: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#divisor ReplicationControllerV1#divisor}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#divisor | ReplicationControllerV1#divisor}.
 
 ---
 
@@ -4642,7 +4644,7 @@ public readonly key: string;
 
 The key of the secret to select from. Must be a valid secret key.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#key ReplicationControllerV1#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#key | ReplicationControllerV1#key}
 
 ---
 
@@ -4656,7 +4658,7 @@ public readonly name: string;
 
 Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#name ReplicationControllerV1#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#name | ReplicationControllerV1#name}
 
 ---
 
@@ -4670,7 +4672,7 @@ public readonly optional: boolean | IResolvable;
 
 Specify whether the Secret or its key must be defined.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#optional ReplicationControllerV1#optional}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#optional | ReplicationControllerV1#optional}
 
 ---
 
@@ -4703,7 +4705,7 @@ public readonly postStart: IResolvable | ReplicationControllerV1SpecTemplateSpec
 
 post_start block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#post_start ReplicationControllerV1#post_start}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#post_start | ReplicationControllerV1#post_start}
 
 ---
 
@@ -4717,7 +4719,7 @@ public readonly preStop: IResolvable | ReplicationControllerV1SpecTemplateSpecCo
 
 pre_stop block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#pre_stop ReplicationControllerV1#pre_stop}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#pre_stop | ReplicationControllerV1#pre_stop}
 
 ---
 
@@ -4751,7 +4753,7 @@ public readonly exec: ReplicationControllerV1SpecTemplateSpecContainerLifecycleP
 
 exec block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#exec ReplicationControllerV1#exec}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#exec | ReplicationControllerV1#exec}
 
 ---
 
@@ -4765,7 +4767,7 @@ public readonly httpGet: ReplicationControllerV1SpecTemplateSpecContainerLifecyc
 
 http_get block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#http_get ReplicationControllerV1#http_get}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#http_get | ReplicationControllerV1#http_get}
 
 ---
 
@@ -4779,7 +4781,7 @@ public readonly tcpSocket: IResolvable | ReplicationControllerV1SpecTemplateSpec
 
 tcp_socket block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#tcp_socket ReplicationControllerV1#tcp_socket}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#tcp_socket | ReplicationControllerV1#tcp_socket}
 
 ---
 
@@ -4813,7 +4815,7 @@ Command is the command line to execute inside the container, the working directo
 
 The command is simply exec'd, it is not run inside a shell, so traditional shell instructions. To use a shell, you need to explicitly call out to that shell. Exit status of 0 is treated as live/healthy and non-zero is unhealthy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#command ReplicationControllerV1#command}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#command | ReplicationControllerV1#command}
 
 ---
 
@@ -4849,7 +4851,7 @@ public readonly host: string;
 
 Host name to connect to, defaults to the pod IP. You probably want to set "Host" in httpHeaders instead.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#host ReplicationControllerV1#host}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#host | ReplicationControllerV1#host}
 
 ---
 
@@ -4863,7 +4865,7 @@ public readonly httpHeader: IResolvable | ReplicationControllerV1SpecTemplateSpe
 
 http_header block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#http_header ReplicationControllerV1#http_header}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#http_header | ReplicationControllerV1#http_header}
 
 ---
 
@@ -4877,7 +4879,7 @@ public readonly path: string;
 
 Path to access on the HTTP server.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#path ReplicationControllerV1#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#path | ReplicationControllerV1#path}
 
 ---
 
@@ -4893,7 +4895,7 @@ Name or number of the port to access on the container.
 
 Number must be in the range 1 to 65535. Name must be an IANA_SVC_NAME.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#port ReplicationControllerV1#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#port | ReplicationControllerV1#port}
 
 ---
 
@@ -4907,7 +4909,7 @@ public readonly scheme: string;
 
 Scheme to use for connecting to the host.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#scheme ReplicationControllerV1#scheme}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#scheme | ReplicationControllerV1#scheme}
 
 ---
 
@@ -4940,7 +4942,7 @@ public readonly name: string;
 
 The header field name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#name ReplicationControllerV1#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#name | ReplicationControllerV1#name}
 
 ---
 
@@ -4954,7 +4956,7 @@ public readonly value: string;
 
 The header field value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#value ReplicationControllerV1#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#value | ReplicationControllerV1#value}
 
 ---
 
@@ -4988,7 +4990,7 @@ Number or name of the port to access on the container.
 
 Number must be in the range 1 to 65535. Name must be an IANA_SVC_NAME.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#port ReplicationControllerV1#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#port | ReplicationControllerV1#port}
 
 ---
 
@@ -5022,7 +5024,7 @@ public readonly exec: ReplicationControllerV1SpecTemplateSpecContainerLifecycleP
 
 exec block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#exec ReplicationControllerV1#exec}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#exec | ReplicationControllerV1#exec}
 
 ---
 
@@ -5036,7 +5038,7 @@ public readonly httpGet: ReplicationControllerV1SpecTemplateSpecContainerLifecyc
 
 http_get block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#http_get ReplicationControllerV1#http_get}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#http_get | ReplicationControllerV1#http_get}
 
 ---
 
@@ -5050,7 +5052,7 @@ public readonly tcpSocket: IResolvable | ReplicationControllerV1SpecTemplateSpec
 
 tcp_socket block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#tcp_socket ReplicationControllerV1#tcp_socket}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#tcp_socket | ReplicationControllerV1#tcp_socket}
 
 ---
 
@@ -5084,7 +5086,7 @@ Command is the command line to execute inside the container, the working directo
 
 The command is simply exec'd, it is not run inside a shell, so traditional shell instructions. To use a shell, you need to explicitly call out to that shell. Exit status of 0 is treated as live/healthy and non-zero is unhealthy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#command ReplicationControllerV1#command}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#command | ReplicationControllerV1#command}
 
 ---
 
@@ -5120,7 +5122,7 @@ public readonly host: string;
 
 Host name to connect to, defaults to the pod IP. You probably want to set "Host" in httpHeaders instead.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#host ReplicationControllerV1#host}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#host | ReplicationControllerV1#host}
 
 ---
 
@@ -5134,7 +5136,7 @@ public readonly httpHeader: IResolvable | ReplicationControllerV1SpecTemplateSpe
 
 http_header block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#http_header ReplicationControllerV1#http_header}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#http_header | ReplicationControllerV1#http_header}
 
 ---
 
@@ -5148,7 +5150,7 @@ public readonly path: string;
 
 Path to access on the HTTP server.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#path ReplicationControllerV1#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#path | ReplicationControllerV1#path}
 
 ---
 
@@ -5164,7 +5166,7 @@ Name or number of the port to access on the container.
 
 Number must be in the range 1 to 65535. Name must be an IANA_SVC_NAME.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#port ReplicationControllerV1#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#port | ReplicationControllerV1#port}
 
 ---
 
@@ -5178,7 +5180,7 @@ public readonly scheme: string;
 
 Scheme to use for connecting to the host.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#scheme ReplicationControllerV1#scheme}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#scheme | ReplicationControllerV1#scheme}
 
 ---
 
@@ -5211,7 +5213,7 @@ public readonly name: string;
 
 The header field name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#name ReplicationControllerV1#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#name | ReplicationControllerV1#name}
 
 ---
 
@@ -5225,7 +5227,7 @@ public readonly value: string;
 
 The header field value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#value ReplicationControllerV1#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#value | ReplicationControllerV1#value}
 
 ---
 
@@ -5259,7 +5261,7 @@ Number or name of the port to access on the container.
 
 Number must be in the range 1 to 65535. Name must be an IANA_SVC_NAME.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#port ReplicationControllerV1#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#port | ReplicationControllerV1#port}
 
 ---
 
@@ -5299,7 +5301,7 @@ public readonly exec: ReplicationControllerV1SpecTemplateSpecContainerLivenessPr
 
 exec block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#exec ReplicationControllerV1#exec}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#exec | ReplicationControllerV1#exec}
 
 ---
 
@@ -5313,7 +5315,7 @@ public readonly failureThreshold: number;
 
 Minimum consecutive failures for the probe to be considered failed after having succeeded.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#failure_threshold ReplicationControllerV1#failure_threshold}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#failure_threshold | ReplicationControllerV1#failure_threshold}
 
 ---
 
@@ -5327,7 +5329,7 @@ public readonly grpc: IResolvable | ReplicationControllerV1SpecTemplateSpecConta
 
 grpc block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#grpc ReplicationControllerV1#grpc}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#grpc | ReplicationControllerV1#grpc}
 
 ---
 
@@ -5341,7 +5343,7 @@ public readonly httpGet: ReplicationControllerV1SpecTemplateSpecContainerLivenes
 
 http_get block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#http_get ReplicationControllerV1#http_get}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#http_get | ReplicationControllerV1#http_get}
 
 ---
 
@@ -5355,7 +5357,7 @@ public readonly initialDelaySeconds: number;
 
 Number of seconds after the container has started before liveness probes are initiated. More info: https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/#container-probes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#initial_delay_seconds ReplicationControllerV1#initial_delay_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#initial_delay_seconds | ReplicationControllerV1#initial_delay_seconds}
 
 ---
 
@@ -5369,7 +5371,7 @@ public readonly periodSeconds: number;
 
 How often (in seconds) to perform the probe.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#period_seconds ReplicationControllerV1#period_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#period_seconds | ReplicationControllerV1#period_seconds}
 
 ---
 
@@ -5383,7 +5385,7 @@ public readonly successThreshold: number;
 
 Minimum consecutive successes for the probe to be considered successful after having failed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#success_threshold ReplicationControllerV1#success_threshold}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#success_threshold | ReplicationControllerV1#success_threshold}
 
 ---
 
@@ -5397,7 +5399,7 @@ public readonly tcpSocket: IResolvable | ReplicationControllerV1SpecTemplateSpec
 
 tcp_socket block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#tcp_socket ReplicationControllerV1#tcp_socket}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#tcp_socket | ReplicationControllerV1#tcp_socket}
 
 ---
 
@@ -5411,7 +5413,7 @@ public readonly timeoutSeconds: number;
 
 Number of seconds after which the probe times out. More info: https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/#container-probes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#timeout_seconds ReplicationControllerV1#timeout_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#timeout_seconds | ReplicationControllerV1#timeout_seconds}
 
 ---
 
@@ -5445,7 +5447,7 @@ Command is the command line to execute inside the container, the working directo
 
 The command is simply exec'd, it is not run inside a shell, so traditional shell instructions. To use a shell, you need to explicitly call out to that shell. Exit status of 0 is treated as live/healthy and non-zero is unhealthy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#command ReplicationControllerV1#command}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#command | ReplicationControllerV1#command}
 
 ---
 
@@ -5478,7 +5480,7 @@ public readonly port: number;
 
 Number of the port to access on the container. Number must be in the range 1 to 65535.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#port ReplicationControllerV1#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#port | ReplicationControllerV1#port}
 
 ---
 
@@ -5492,7 +5494,7 @@ public readonly service: string;
 
 Name of the service to place in the gRPC HealthCheckRequest (see https://github.com/grpc/grpc/blob/master/doc/health-checking.md). If this is not specified, the default behavior is defined by gRPC.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#service ReplicationControllerV1#service}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#service | ReplicationControllerV1#service}
 
 ---
 
@@ -5528,7 +5530,7 @@ public readonly host: string;
 
 Host name to connect to, defaults to the pod IP. You probably want to set "Host" in httpHeaders instead.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#host ReplicationControllerV1#host}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#host | ReplicationControllerV1#host}
 
 ---
 
@@ -5542,7 +5544,7 @@ public readonly httpHeader: IResolvable | ReplicationControllerV1SpecTemplateSpe
 
 http_header block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#http_header ReplicationControllerV1#http_header}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#http_header | ReplicationControllerV1#http_header}
 
 ---
 
@@ -5556,7 +5558,7 @@ public readonly path: string;
 
 Path to access on the HTTP server.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#path ReplicationControllerV1#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#path | ReplicationControllerV1#path}
 
 ---
 
@@ -5572,7 +5574,7 @@ Name or number of the port to access on the container.
 
 Number must be in the range 1 to 65535. Name must be an IANA_SVC_NAME.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#port ReplicationControllerV1#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#port | ReplicationControllerV1#port}
 
 ---
 
@@ -5586,7 +5588,7 @@ public readonly scheme: string;
 
 Scheme to use for connecting to the host.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#scheme ReplicationControllerV1#scheme}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#scheme | ReplicationControllerV1#scheme}
 
 ---
 
@@ -5619,7 +5621,7 @@ public readonly name: string;
 
 The header field name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#name ReplicationControllerV1#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#name | ReplicationControllerV1#name}
 
 ---
 
@@ -5633,7 +5635,7 @@ public readonly value: string;
 
 The header field value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#value ReplicationControllerV1#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#value | ReplicationControllerV1#value}
 
 ---
 
@@ -5667,7 +5669,7 @@ Number or name of the port to access on the container.
 
 Number must be in the range 1 to 65535. Name must be an IANA_SVC_NAME.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#port ReplicationControllerV1#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#port | ReplicationControllerV1#port}
 
 ---
 
@@ -5705,7 +5707,7 @@ Number of port to expose on the pod's IP address.
 
 This must be a valid port number, 0 < x < 65536.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#container_port ReplicationControllerV1#container_port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#container_port | ReplicationControllerV1#container_port}
 
 ---
 
@@ -5719,7 +5721,7 @@ public readonly hostIp: string;
 
 What host IP to bind the external port to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#host_ip ReplicationControllerV1#host_ip}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#host_ip | ReplicationControllerV1#host_ip}
 
 ---
 
@@ -5735,7 +5737,7 @@ Number of port to expose on the host.
 
 If specified, this must be a valid port number, 0 < x < 65536. If HostNetwork is specified, this must match ContainerPort. Most containers do not need this.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#host_port ReplicationControllerV1#host_port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#host_port | ReplicationControllerV1#host_port}
 
 ---
 
@@ -5751,7 +5753,7 @@ If specified, this must be an IANA_SVC_NAME and unique within the pod.
 
 Each named port in a pod must have a unique name. Name for the port that can be referred to by services
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#name ReplicationControllerV1#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#name | ReplicationControllerV1#name}
 
 ---
 
@@ -5765,7 +5767,7 @@ public readonly protocol: string;
 
 Protocol for port. Must be UDP or TCP. Defaults to "TCP".
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#protocol ReplicationControllerV1#protocol}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#protocol | ReplicationControllerV1#protocol}
 
 ---
 
@@ -5805,7 +5807,7 @@ public readonly exec: ReplicationControllerV1SpecTemplateSpecContainerReadinessP
 
 exec block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#exec ReplicationControllerV1#exec}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#exec | ReplicationControllerV1#exec}
 
 ---
 
@@ -5819,7 +5821,7 @@ public readonly failureThreshold: number;
 
 Minimum consecutive failures for the probe to be considered failed after having succeeded.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#failure_threshold ReplicationControllerV1#failure_threshold}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#failure_threshold | ReplicationControllerV1#failure_threshold}
 
 ---
 
@@ -5833,7 +5835,7 @@ public readonly grpc: IResolvable | ReplicationControllerV1SpecTemplateSpecConta
 
 grpc block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#grpc ReplicationControllerV1#grpc}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#grpc | ReplicationControllerV1#grpc}
 
 ---
 
@@ -5847,7 +5849,7 @@ public readonly httpGet: ReplicationControllerV1SpecTemplateSpecContainerReadine
 
 http_get block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#http_get ReplicationControllerV1#http_get}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#http_get | ReplicationControllerV1#http_get}
 
 ---
 
@@ -5861,7 +5863,7 @@ public readonly initialDelaySeconds: number;
 
 Number of seconds after the container has started before liveness probes are initiated. More info: https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/#container-probes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#initial_delay_seconds ReplicationControllerV1#initial_delay_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#initial_delay_seconds | ReplicationControllerV1#initial_delay_seconds}
 
 ---
 
@@ -5875,7 +5877,7 @@ public readonly periodSeconds: number;
 
 How often (in seconds) to perform the probe.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#period_seconds ReplicationControllerV1#period_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#period_seconds | ReplicationControllerV1#period_seconds}
 
 ---
 
@@ -5889,7 +5891,7 @@ public readonly successThreshold: number;
 
 Minimum consecutive successes for the probe to be considered successful after having failed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#success_threshold ReplicationControllerV1#success_threshold}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#success_threshold | ReplicationControllerV1#success_threshold}
 
 ---
 
@@ -5903,7 +5905,7 @@ public readonly tcpSocket: IResolvable | ReplicationControllerV1SpecTemplateSpec
 
 tcp_socket block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#tcp_socket ReplicationControllerV1#tcp_socket}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#tcp_socket | ReplicationControllerV1#tcp_socket}
 
 ---
 
@@ -5917,7 +5919,7 @@ public readonly timeoutSeconds: number;
 
 Number of seconds after which the probe times out. More info: https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/#container-probes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#timeout_seconds ReplicationControllerV1#timeout_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#timeout_seconds | ReplicationControllerV1#timeout_seconds}
 
 ---
 
@@ -5951,7 +5953,7 @@ Command is the command line to execute inside the container, the working directo
 
 The command is simply exec'd, it is not run inside a shell, so traditional shell instructions. To use a shell, you need to explicitly call out to that shell. Exit status of 0 is treated as live/healthy and non-zero is unhealthy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#command ReplicationControllerV1#command}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#command | ReplicationControllerV1#command}
 
 ---
 
@@ -5984,7 +5986,7 @@ public readonly port: number;
 
 Number of the port to access on the container. Number must be in the range 1 to 65535.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#port ReplicationControllerV1#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#port | ReplicationControllerV1#port}
 
 ---
 
@@ -5998,7 +6000,7 @@ public readonly service: string;
 
 Name of the service to place in the gRPC HealthCheckRequest (see https://github.com/grpc/grpc/blob/master/doc/health-checking.md). If this is not specified, the default behavior is defined by gRPC.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#service ReplicationControllerV1#service}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#service | ReplicationControllerV1#service}
 
 ---
 
@@ -6034,7 +6036,7 @@ public readonly host: string;
 
 Host name to connect to, defaults to the pod IP. You probably want to set "Host" in httpHeaders instead.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#host ReplicationControllerV1#host}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#host | ReplicationControllerV1#host}
 
 ---
 
@@ -6048,7 +6050,7 @@ public readonly httpHeader: IResolvable | ReplicationControllerV1SpecTemplateSpe
 
 http_header block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#http_header ReplicationControllerV1#http_header}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#http_header | ReplicationControllerV1#http_header}
 
 ---
 
@@ -6062,7 +6064,7 @@ public readonly path: string;
 
 Path to access on the HTTP server.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#path ReplicationControllerV1#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#path | ReplicationControllerV1#path}
 
 ---
 
@@ -6078,7 +6080,7 @@ Name or number of the port to access on the container.
 
 Number must be in the range 1 to 65535. Name must be an IANA_SVC_NAME.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#port ReplicationControllerV1#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#port | ReplicationControllerV1#port}
 
 ---
 
@@ -6092,7 +6094,7 @@ public readonly scheme: string;
 
 Scheme to use for connecting to the host.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#scheme ReplicationControllerV1#scheme}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#scheme | ReplicationControllerV1#scheme}
 
 ---
 
@@ -6125,7 +6127,7 @@ public readonly name: string;
 
 The header field name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#name ReplicationControllerV1#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#name | ReplicationControllerV1#name}
 
 ---
 
@@ -6139,7 +6141,7 @@ public readonly value: string;
 
 The header field value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#value ReplicationControllerV1#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#value | ReplicationControllerV1#value}
 
 ---
 
@@ -6173,7 +6175,7 @@ Number or name of the port to access on the container.
 
 Number must be in the range 1 to 65535. Name must be an IANA_SVC_NAME.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#port ReplicationControllerV1#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#port | ReplicationControllerV1#port}
 
 ---
 
@@ -6206,7 +6208,7 @@ public readonly limits: {[ key: string ]: string};
 
 Describes the maximum amount of compute resources allowed. More info: https://kubernetes.io/docs/concepts/configuration/manage-resources-containers/.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#limits ReplicationControllerV1#limits}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#limits | ReplicationControllerV1#limits}
 
 ---
 
@@ -6222,7 +6224,7 @@ Requests describes the minimum amount of compute resources required.
 
 If Requests is omitted for a container, it defaults to Limits if that is explicitly specified, otherwise to an implementation-defined value. More info: https://kubernetes.io/docs/concepts/configuration/manage-compute-resources-container/
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#requests ReplicationControllerV1#requests}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#requests | ReplicationControllerV1#requests}
 
 ---
 
@@ -6264,7 +6266,7 @@ AllowPrivilegeEscalation controls whether a process can gain more privileges tha
 
 This bool directly controls if the no_new_privs flag will be set on the container process. AllowPrivilegeEscalation is true always when the container is: 1) run as Privileged 2) has CAP_SYS_ADMIN
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#allow_privilege_escalation ReplicationControllerV1#allow_privilege_escalation}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#allow_privilege_escalation | ReplicationControllerV1#allow_privilege_escalation}
 
 ---
 
@@ -6278,7 +6280,7 @@ public readonly capabilities: ReplicationControllerV1SpecTemplateSpecContainerSe
 
 capabilities block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#capabilities ReplicationControllerV1#capabilities}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#capabilities | ReplicationControllerV1#capabilities}
 
 ---
 
@@ -6294,7 +6296,7 @@ Run container in privileged mode.
 
 Processes in privileged containers are essentially equivalent to root on the host. Defaults to false.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#privileged ReplicationControllerV1#privileged}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#privileged | ReplicationControllerV1#privileged}
 
 ---
 
@@ -6308,7 +6310,7 @@ public readonly readOnlyRootFilesystem: boolean | IResolvable;
 
 Whether this container has a read-only root filesystem. Default is false.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#read_only_root_filesystem ReplicationControllerV1#read_only_root_filesystem}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#read_only_root_filesystem | ReplicationControllerV1#read_only_root_filesystem}
 
 ---
 
@@ -6324,7 +6326,7 @@ The GID to run the entrypoint of the container process.
 
 Uses runtime default if unset. May also be set in PodSecurityContext. If set in both SecurityContext and PodSecurityContext, the value specified in SecurityContext takes precedence.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#run_as_group ReplicationControllerV1#run_as_group}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#run_as_group | ReplicationControllerV1#run_as_group}
 
 ---
 
@@ -6340,7 +6342,7 @@ Indicates that the container must run as a non-root user.
 
 If true, the Kubelet will validate the image at runtime to ensure that it does not run as UID 0 (root) and fail to start the container if it does. If unset or false, no such validation will be performed. May also be set in PodSecurityContext. If set in both SecurityContext and PodSecurityContext, the value specified in SecurityContext takes precedence.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#run_as_non_root ReplicationControllerV1#run_as_non_root}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#run_as_non_root | ReplicationControllerV1#run_as_non_root}
 
 ---
 
@@ -6356,7 +6358,7 @@ The UID to run the entrypoint of the container process.
 
 Defaults to user specified in image metadata if unspecified. May also be set in PodSecurityContext. If set in both SecurityContext and PodSecurityContext, the value specified in SecurityContext takes precedence.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#run_as_user ReplicationControllerV1#run_as_user}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#run_as_user | ReplicationControllerV1#run_as_user}
 
 ---
 
@@ -6370,7 +6372,7 @@ public readonly seccompProfile: ReplicationControllerV1SpecTemplateSpecContainer
 
 seccomp_profile block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#seccomp_profile ReplicationControllerV1#seccomp_profile}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#seccomp_profile | ReplicationControllerV1#seccomp_profile}
 
 ---
 
@@ -6384,7 +6386,7 @@ public readonly seLinuxOptions: ReplicationControllerV1SpecTemplateSpecContainer
 
 se_linux_options block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#se_linux_options ReplicationControllerV1#se_linux_options}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#se_linux_options | ReplicationControllerV1#se_linux_options}
 
 ---
 
@@ -6417,7 +6419,7 @@ public readonly add: string[];
 
 Added capabilities.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#add ReplicationControllerV1#add}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#add | ReplicationControllerV1#add}
 
 ---
 
@@ -6431,7 +6433,7 @@ public readonly drop: string[];
 
 Removed capabilities.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#drop ReplicationControllerV1#drop}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#drop | ReplicationControllerV1#drop}
 
 ---
 
@@ -6466,7 +6468,7 @@ Localhost Profile indicates a profile defined in a file on the node should be us
 
 The profile must be preconfigured on the node to work.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#localhost_profile ReplicationControllerV1#localhost_profile}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#localhost_profile | ReplicationControllerV1#localhost_profile}
 
 ---
 
@@ -6480,7 +6482,7 @@ public readonly type: string;
 
 Type indicates which kind of seccomp profile will be applied. Valid options are: Localhost, RuntimeDefault, Unconfined.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#type ReplicationControllerV1#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#type | ReplicationControllerV1#type}
 
 ---
 
@@ -6515,7 +6517,7 @@ public readonly level: string;
 
 Level is SELinux level label that applies to the container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#level ReplicationControllerV1#level}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#level | ReplicationControllerV1#level}
 
 ---
 
@@ -6529,7 +6531,7 @@ public readonly role: string;
 
 Role is a SELinux role label that applies to the container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#role ReplicationControllerV1#role}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#role | ReplicationControllerV1#role}
 
 ---
 
@@ -6543,7 +6545,7 @@ public readonly type: string;
 
 Type is a SELinux type label that applies to the container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#type ReplicationControllerV1#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#type | ReplicationControllerV1#type}
 
 ---
 
@@ -6557,7 +6559,7 @@ public readonly user: string;
 
 User is a SELinux user label that applies to the container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#user ReplicationControllerV1#user}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#user | ReplicationControllerV1#user}
 
 ---
 
@@ -6597,7 +6599,7 @@ public readonly exec: ReplicationControllerV1SpecTemplateSpecContainerStartupPro
 
 exec block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#exec ReplicationControllerV1#exec}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#exec | ReplicationControllerV1#exec}
 
 ---
 
@@ -6611,7 +6613,7 @@ public readonly failureThreshold: number;
 
 Minimum consecutive failures for the probe to be considered failed after having succeeded.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#failure_threshold ReplicationControllerV1#failure_threshold}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#failure_threshold | ReplicationControllerV1#failure_threshold}
 
 ---
 
@@ -6625,7 +6627,7 @@ public readonly grpc: IResolvable | ReplicationControllerV1SpecTemplateSpecConta
 
 grpc block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#grpc ReplicationControllerV1#grpc}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#grpc | ReplicationControllerV1#grpc}
 
 ---
 
@@ -6639,7 +6641,7 @@ public readonly httpGet: ReplicationControllerV1SpecTemplateSpecContainerStartup
 
 http_get block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#http_get ReplicationControllerV1#http_get}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#http_get | ReplicationControllerV1#http_get}
 
 ---
 
@@ -6653,7 +6655,7 @@ public readonly initialDelaySeconds: number;
 
 Number of seconds after the container has started before liveness probes are initiated. More info: https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/#container-probes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#initial_delay_seconds ReplicationControllerV1#initial_delay_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#initial_delay_seconds | ReplicationControllerV1#initial_delay_seconds}
 
 ---
 
@@ -6667,7 +6669,7 @@ public readonly periodSeconds: number;
 
 How often (in seconds) to perform the probe.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#period_seconds ReplicationControllerV1#period_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#period_seconds | ReplicationControllerV1#period_seconds}
 
 ---
 
@@ -6681,7 +6683,7 @@ public readonly successThreshold: number;
 
 Minimum consecutive successes for the probe to be considered successful after having failed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#success_threshold ReplicationControllerV1#success_threshold}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#success_threshold | ReplicationControllerV1#success_threshold}
 
 ---
 
@@ -6695,7 +6697,7 @@ public readonly tcpSocket: IResolvable | ReplicationControllerV1SpecTemplateSpec
 
 tcp_socket block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#tcp_socket ReplicationControllerV1#tcp_socket}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#tcp_socket | ReplicationControllerV1#tcp_socket}
 
 ---
 
@@ -6709,7 +6711,7 @@ public readonly timeoutSeconds: number;
 
 Number of seconds after which the probe times out. More info: https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/#container-probes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#timeout_seconds ReplicationControllerV1#timeout_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#timeout_seconds | ReplicationControllerV1#timeout_seconds}
 
 ---
 
@@ -6743,7 +6745,7 @@ Command is the command line to execute inside the container, the working directo
 
 The command is simply exec'd, it is not run inside a shell, so traditional shell instructions. To use a shell, you need to explicitly call out to that shell. Exit status of 0 is treated as live/healthy and non-zero is unhealthy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#command ReplicationControllerV1#command}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#command | ReplicationControllerV1#command}
 
 ---
 
@@ -6776,7 +6778,7 @@ public readonly port: number;
 
 Number of the port to access on the container. Number must be in the range 1 to 65535.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#port ReplicationControllerV1#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#port | ReplicationControllerV1#port}
 
 ---
 
@@ -6790,7 +6792,7 @@ public readonly service: string;
 
 Name of the service to place in the gRPC HealthCheckRequest (see https://github.com/grpc/grpc/blob/master/doc/health-checking.md). If this is not specified, the default behavior is defined by gRPC.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#service ReplicationControllerV1#service}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#service | ReplicationControllerV1#service}
 
 ---
 
@@ -6826,7 +6828,7 @@ public readonly host: string;
 
 Host name to connect to, defaults to the pod IP. You probably want to set "Host" in httpHeaders instead.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#host ReplicationControllerV1#host}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#host | ReplicationControllerV1#host}
 
 ---
 
@@ -6840,7 +6842,7 @@ public readonly httpHeader: IResolvable | ReplicationControllerV1SpecTemplateSpe
 
 http_header block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#http_header ReplicationControllerV1#http_header}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#http_header | ReplicationControllerV1#http_header}
 
 ---
 
@@ -6854,7 +6856,7 @@ public readonly path: string;
 
 Path to access on the HTTP server.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#path ReplicationControllerV1#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#path | ReplicationControllerV1#path}
 
 ---
 
@@ -6870,7 +6872,7 @@ Name or number of the port to access on the container.
 
 Number must be in the range 1 to 65535. Name must be an IANA_SVC_NAME.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#port ReplicationControllerV1#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#port | ReplicationControllerV1#port}
 
 ---
 
@@ -6884,7 +6886,7 @@ public readonly scheme: string;
 
 Scheme to use for connecting to the host.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#scheme ReplicationControllerV1#scheme}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#scheme | ReplicationControllerV1#scheme}
 
 ---
 
@@ -6917,7 +6919,7 @@ public readonly name: string;
 
 The header field name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#name ReplicationControllerV1#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#name | ReplicationControllerV1#name}
 
 ---
 
@@ -6931,7 +6933,7 @@ public readonly value: string;
 
 The header field value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#value ReplicationControllerV1#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#value | ReplicationControllerV1#value}
 
 ---
 
@@ -6965,7 +6967,7 @@ Number or name of the port to access on the container.
 
 Number must be in the range 1 to 65535. Name must be an IANA_SVC_NAME.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#port ReplicationControllerV1#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#port | ReplicationControllerV1#port}
 
 ---
 
@@ -6998,7 +7000,7 @@ public readonly devicePath: string;
 
 Path within the container at which the volume device should be attached. For example '/dev/xvda'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#device_path ReplicationControllerV1#device_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#device_path | ReplicationControllerV1#device_path}
 
 ---
 
@@ -7012,7 +7014,7 @@ public readonly name: string;
 
 This must match the Name of a PersistentVolumeClaim.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#name ReplicationControllerV1#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#name | ReplicationControllerV1#name}
 
 ---
 
@@ -7049,7 +7051,7 @@ public readonly mountPath: string;
 
 Path within the container at which the volume should be mounted. Must not contain ':'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#mount_path ReplicationControllerV1#mount_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#mount_path | ReplicationControllerV1#mount_path}
 
 ---
 
@@ -7063,7 +7065,7 @@ public readonly name: string;
 
 This must match the Name of a Volume.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#name ReplicationControllerV1#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#name | ReplicationControllerV1#name}
 
 ---
 
@@ -7079,7 +7081,7 @@ Mount propagation mode.
 
 mount_propagation determines how mounts are propagated from the host to container and the other way around. Valid values are None (default), HostToContainer and Bidirectional.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#mount_propagation ReplicationControllerV1#mount_propagation}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#mount_propagation | ReplicationControllerV1#mount_propagation}
 
 ---
 
@@ -7093,7 +7095,7 @@ public readonly readOnly: boolean | IResolvable;
 
 Mounted read-only if true, read-write otherwise (false or unspecified). Defaults to false.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#read_only ReplicationControllerV1#read_only}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#read_only | ReplicationControllerV1#read_only}
 
 ---
 
@@ -7107,7 +7109,7 @@ public readonly subPath: string;
 
 Path within the volume from which the container's volume should be mounted. Defaults to "" (volume's root).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#sub_path ReplicationControllerV1#sub_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#sub_path | ReplicationControllerV1#sub_path}
 
 ---
 
@@ -7121,7 +7123,7 @@ public readonly subPathExpr: string;
 
 Dynamic path within the volume from which the container's volume should be mounted. Defaults to "" (volume's root).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#sub_path_expr ReplicationControllerV1#sub_path_expr}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#sub_path_expr | ReplicationControllerV1#sub_path_expr}
 
 ---
 
@@ -7157,7 +7159,7 @@ A list of DNS name server IP addresses.
 
 This will be appended to the base nameservers generated from DNSPolicy. Duplicated nameservers will be removed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#nameservers ReplicationControllerV1#nameservers}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#nameservers | ReplicationControllerV1#nameservers}
 
 ---
 
@@ -7171,7 +7173,7 @@ public readonly option: IResolvable | ReplicationControllerV1SpecTemplateSpecDns
 
 option block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#option ReplicationControllerV1#option}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#option | ReplicationControllerV1#option}
 
 ---
 
@@ -7187,7 +7189,7 @@ A list of DNS search domains for host-name lookup.
 
 This will be appended to the base search paths generated from DNSPolicy. Duplicated search paths will be removed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#searches ReplicationControllerV1#searches}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#searches | ReplicationControllerV1#searches}
 
 ---
 
@@ -7220,7 +7222,7 @@ public readonly name: string;
 
 Name of the option.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#name ReplicationControllerV1#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#name | ReplicationControllerV1#name}
 
 ---
 
@@ -7234,7 +7236,7 @@ public readonly value: string;
 
 Value of the option. Optional: Defaults to empty.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#value ReplicationControllerV1#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#value | ReplicationControllerV1#value}
 
 ---
 
@@ -7267,7 +7269,7 @@ public readonly hostnames: string[];
 
 Hostnames for the IP address.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#hostnames ReplicationControllerV1#hostnames}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#hostnames | ReplicationControllerV1#hostnames}
 
 ---
 
@@ -7281,7 +7283,7 @@ public readonly ip: string;
 
 IP address of the host file entry.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#ip ReplicationControllerV1#ip}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#ip | ReplicationControllerV1#ip}
 
 ---
 
@@ -7313,7 +7315,7 @@ public readonly name: string;
 
 Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#name ReplicationControllerV1#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#name | ReplicationControllerV1#name}
 
 ---
 
@@ -7369,7 +7371,7 @@ Name of the container specified as a DNS_LABEL.
 
 Each container in a pod must have a unique name (DNS_LABEL). Cannot be updated.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#name ReplicationControllerV1#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#name | ReplicationControllerV1#name}
 
 ---
 
@@ -7385,7 +7387,7 @@ Arguments to the entrypoint.
 
 The docker image's CMD is used if this is not provided. Variable references $(VAR_NAME) are expanded using the container's environment. If a variable cannot be resolved, the reference in the input string will be unchanged. The $(VAR_NAME) syntax can be escaped with a double $$, ie: $$(VAR_NAME). Escaped references will never be expanded, regardless of whether the variable exists or not. Cannot be updated. More info: https://kubernetes.io/docs/tasks/inject-data-application/define-command-argument-container/#running-a-command-in-a-shell
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#args ReplicationControllerV1#args}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#args | ReplicationControllerV1#args}
 
 ---
 
@@ -7401,7 +7403,7 @@ Entrypoint array.
 
 Not executed within a shell. The docker image's ENTRYPOINT is used if this is not provided. Variable references $(VAR_NAME) are expanded using the container's environment. If a variable cannot be resolved, the reference in the input string will be unchanged. The $(VAR_NAME) syntax can be escaped with a double $$, ie: $$(VAR_NAME). Escaped references will never be expanded, regardless of whether the variable exists or not. Cannot be updated. More info: https://kubernetes.io/docs/tasks/inject-data-application/define-command-argument-container/#running-a-command-in-a-shell
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#command ReplicationControllerV1#command}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#command | ReplicationControllerV1#command}
 
 ---
 
@@ -7415,7 +7417,7 @@ public readonly env: IResolvable | ReplicationControllerV1SpecTemplateSpecInitCo
 
 env block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#env ReplicationControllerV1#env}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#env | ReplicationControllerV1#env}
 
 ---
 
@@ -7429,7 +7431,7 @@ public readonly envFrom: IResolvable | ReplicationControllerV1SpecTemplateSpecIn
 
 env_from block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#env_from ReplicationControllerV1#env_from}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#env_from | ReplicationControllerV1#env_from}
 
 ---
 
@@ -7443,7 +7445,7 @@ public readonly image: string;
 
 Docker image name. More info: https://kubernetes.io/docs/concepts/containers/images/.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#image ReplicationControllerV1#image}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#image | ReplicationControllerV1#image}
 
 ---
 
@@ -7459,7 +7461,7 @@ Image pull policy.
 
 One of Always, Never, IfNotPresent. Defaults to Always if :latest tag is specified, or IfNotPresent otherwise. Cannot be updated. More info: https://kubernetes.io/docs/concepts/containers/images/#updating-images
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#image_pull_policy ReplicationControllerV1#image_pull_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#image_pull_policy | ReplicationControllerV1#image_pull_policy}
 
 ---
 
@@ -7473,7 +7475,7 @@ public readonly lifecycle: ReplicationControllerV1SpecTemplateSpecInitContainerL
 
 lifecycle block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#lifecycle ReplicationControllerV1#lifecycle}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#lifecycle | ReplicationControllerV1#lifecycle}
 
 ---
 
@@ -7487,7 +7489,7 @@ public readonly livenessProbe: ReplicationControllerV1SpecTemplateSpecInitContai
 
 liveness_probe block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#liveness_probe ReplicationControllerV1#liveness_probe}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#liveness_probe | ReplicationControllerV1#liveness_probe}
 
 ---
 
@@ -7501,7 +7503,7 @@ public readonly port: IResolvable | ReplicationControllerV1SpecTemplateSpecInitC
 
 port block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#port ReplicationControllerV1#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#port | ReplicationControllerV1#port}
 
 ---
 
@@ -7515,7 +7517,7 @@ public readonly readinessProbe: ReplicationControllerV1SpecTemplateSpecInitConta
 
 readiness_probe block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#readiness_probe ReplicationControllerV1#readiness_probe}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#readiness_probe | ReplicationControllerV1#readiness_probe}
 
 ---
 
@@ -7529,7 +7531,7 @@ public readonly resources: ReplicationControllerV1SpecTemplateSpecInitContainerR
 
 resources block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#resources ReplicationControllerV1#resources}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#resources | ReplicationControllerV1#resources}
 
 ---
 
@@ -7543,7 +7545,7 @@ public readonly restartPolicy: string;
 
 Restart policy for designating init container as a sidecar. Can only be `Always`. More info: https://kubernetes.io/docs/concepts/workloads/pods/sidecar-containers/#pod-sidecar-containers.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#restart_policy ReplicationControllerV1#restart_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#restart_policy | ReplicationControllerV1#restart_policy}
 
 ---
 
@@ -7557,7 +7559,7 @@ public readonly securityContext: ReplicationControllerV1SpecTemplateSpecInitCont
 
 security_context block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#security_context ReplicationControllerV1#security_context}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#security_context | ReplicationControllerV1#security_context}
 
 ---
 
@@ -7571,7 +7573,7 @@ public readonly startupProbe: ReplicationControllerV1SpecTemplateSpecInitContain
 
 startup_probe block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#startup_probe ReplicationControllerV1#startup_probe}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#startup_probe | ReplicationControllerV1#startup_probe}
 
 ---
 
@@ -7587,7 +7589,7 @@ Whether this container should allocate a buffer for stdin in the container runti
 
 If this is not set, reads from stdin in the container will always result in EOF. 
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#stdin ReplicationControllerV1#stdin}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#stdin | ReplicationControllerV1#stdin}
 
 ---
 
@@ -7603,7 +7605,7 @@ Whether the container runtime should close the stdin channel after it has been o
 
 When stdin is true the stdin stream will remain open across multiple attach sessions. If stdinOnce is set to true, stdin is opened on container start, is empty until the first client attaches to stdin, and then remains open and accepts data until the client disconnects, at which time stdin is closed and remains closed until the container is restarted. If this flag is false, a container processes that reads from stdin will never receive an EOF.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#stdin_once ReplicationControllerV1#stdin_once}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#stdin_once | ReplicationControllerV1#stdin_once}
 
 ---
 
@@ -7619,7 +7621,7 @@ Optional: Path at which the file to which the container's termination message wi
 
 Message written is intended to be brief final status, such as an assertion failure message. Defaults to /dev/termination-log. Cannot be updated.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#termination_message_path ReplicationControllerV1#termination_message_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#termination_message_path | ReplicationControllerV1#termination_message_path}
 
 ---
 
@@ -7635,7 +7637,7 @@ Optional: Indicate how the termination message should be populated.
 
 File will use the contents of terminationMessagePath to populate the container status message on both success and failure. FallbackToLogsOnError will use the last chunk of container log output if the termination message file is empty and the container exited with an error. The log output is limited to 2048 bytes or 80 lines, whichever is smaller. Defaults to File. Cannot be updated.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#termination_message_policy ReplicationControllerV1#termination_message_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#termination_message_policy | ReplicationControllerV1#termination_message_policy}
 
 ---
 
@@ -7649,7 +7651,7 @@ public readonly tty: boolean | IResolvable;
 
 Whether this container should allocate a TTY for itself.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#tty ReplicationControllerV1#tty}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#tty | ReplicationControllerV1#tty}
 
 ---
 
@@ -7663,7 +7665,7 @@ public readonly volumeDevice: IResolvable | ReplicationControllerV1SpecTemplateS
 
 volume_device block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#volume_device ReplicationControllerV1#volume_device}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#volume_device | ReplicationControllerV1#volume_device}
 
 ---
 
@@ -7677,7 +7679,7 @@ public readonly volumeMount: IResolvable | ReplicationControllerV1SpecTemplateSp
 
 volume_mount block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#volume_mount ReplicationControllerV1#volume_mount}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#volume_mount | ReplicationControllerV1#volume_mount}
 
 ---
 
@@ -7693,7 +7695,7 @@ Container's working directory.
 
 If not specified, the container runtime's default will be used, which might be configured in the container image. Cannot be updated.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#working_dir ReplicationControllerV1#working_dir}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#working_dir | ReplicationControllerV1#working_dir}
 
 ---
 
@@ -7727,7 +7729,7 @@ public readonly name: string;
 
 Name of the environment variable. Must be a C_IDENTIFIER.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#name ReplicationControllerV1#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#name | ReplicationControllerV1#name}
 
 ---
 
@@ -7743,7 +7745,7 @@ Variable references $(VAR_NAME) are expanded using the previous defined environm
 
 If a variable cannot be resolved, the reference in the input string will be unchanged. The $(VAR_NAME) syntax can be escaped with a double $$, ie: $$(VAR_NAME). Escaped references will never be expanded, regardless of whether the variable exists or not. Defaults to "".
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#value ReplicationControllerV1#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#value | ReplicationControllerV1#value}
 
 ---
 
@@ -7757,7 +7759,7 @@ public readonly valueFrom: ReplicationControllerV1SpecTemplateSpecInitContainerE
 
 value_from block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#value_from ReplicationControllerV1#value_from}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#value_from | ReplicationControllerV1#value_from}
 
 ---
 
@@ -7791,7 +7793,7 @@ public readonly configMapRef: ReplicationControllerV1SpecTemplateSpecInitContain
 
 config_map_ref block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#config_map_ref ReplicationControllerV1#config_map_ref}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#config_map_ref | ReplicationControllerV1#config_map_ref}
 
 ---
 
@@ -7805,7 +7807,7 @@ public readonly prefix: string;
 
 An optional identifer to prepend to each key in the ConfigMap. Must be a C_IDENTIFIER.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#prefix ReplicationControllerV1#prefix}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#prefix | ReplicationControllerV1#prefix}
 
 ---
 
@@ -7819,7 +7821,7 @@ public readonly secretRef: ReplicationControllerV1SpecTemplateSpecInitContainerE
 
 secret_ref block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#secret_ref ReplicationControllerV1#secret_ref}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#secret_ref | ReplicationControllerV1#secret_ref}
 
 ---
 
@@ -7852,7 +7854,7 @@ public readonly name: string;
 
 Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#name ReplicationControllerV1#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#name | ReplicationControllerV1#name}
 
 ---
 
@@ -7866,7 +7868,7 @@ public readonly optional: boolean | IResolvable;
 
 Specify whether the ConfigMap must be defined.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#optional ReplicationControllerV1#optional}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#optional | ReplicationControllerV1#optional}
 
 ---
 
@@ -7899,7 +7901,7 @@ public readonly name: string;
 
 Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#name ReplicationControllerV1#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#name | ReplicationControllerV1#name}
 
 ---
 
@@ -7913,7 +7915,7 @@ public readonly optional: boolean | IResolvable;
 
 Specify whether the Secret must be defined.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#optional ReplicationControllerV1#optional}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#optional | ReplicationControllerV1#optional}
 
 ---
 
@@ -7948,7 +7950,7 @@ public readonly configMapKeyRef: ReplicationControllerV1SpecTemplateSpecInitCont
 
 config_map_key_ref block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#config_map_key_ref ReplicationControllerV1#config_map_key_ref}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#config_map_key_ref | ReplicationControllerV1#config_map_key_ref}
 
 ---
 
@@ -7962,7 +7964,7 @@ public readonly fieldRef: ReplicationControllerV1SpecTemplateSpecInitContainerEn
 
 field_ref block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#field_ref ReplicationControllerV1#field_ref}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#field_ref | ReplicationControllerV1#field_ref}
 
 ---
 
@@ -7976,7 +7978,7 @@ public readonly resourceFieldRef: ReplicationControllerV1SpecTemplateSpecInitCon
 
 resource_field_ref block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#resource_field_ref ReplicationControllerV1#resource_field_ref}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#resource_field_ref | ReplicationControllerV1#resource_field_ref}
 
 ---
 
@@ -7990,7 +7992,7 @@ public readonly secretKeyRef: ReplicationControllerV1SpecTemplateSpecInitContain
 
 secret_key_ref block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#secret_key_ref ReplicationControllerV1#secret_key_ref}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#secret_key_ref | ReplicationControllerV1#secret_key_ref}
 
 ---
 
@@ -8024,7 +8026,7 @@ public readonly key: string;
 
 The key to select.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#key ReplicationControllerV1#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#key | ReplicationControllerV1#key}
 
 ---
 
@@ -8038,7 +8040,7 @@ public readonly name: string;
 
 Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#name ReplicationControllerV1#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#name | ReplicationControllerV1#name}
 
 ---
 
@@ -8052,7 +8054,7 @@ public readonly optional: boolean | IResolvable;
 
 Specify whether the ConfigMap or its key must be defined.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#optional ReplicationControllerV1#optional}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#optional | ReplicationControllerV1#optional}
 
 ---
 
@@ -8085,7 +8087,7 @@ public readonly apiVersion: string;
 
 Version of the schema the FieldPath is written in terms of, defaults to "v1".
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#api_version ReplicationControllerV1#api_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#api_version | ReplicationControllerV1#api_version}
 
 ---
 
@@ -8099,7 +8101,7 @@ public readonly fieldPath: string;
 
 Path of the field to select in the specified API version.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#field_path ReplicationControllerV1#field_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#field_path | ReplicationControllerV1#field_path}
 
 ---
 
@@ -8118,8 +8120,8 @@ const replicationControllerV1SpecTemplateSpecInitContainerEnvValueFromResourceFi
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
 | <code><a href="#@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerEnvValueFromResourceFieldRef.property.resource">resource</a></code> | <code>string</code> | Resource to select. |
-| <code><a href="#@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerEnvValueFromResourceFieldRef.property.containerName">containerName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#container_name ReplicationControllerV1#container_name}. |
-| <code><a href="#@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerEnvValueFromResourceFieldRef.property.divisor">divisor</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#divisor ReplicationControllerV1#divisor}. |
+| <code><a href="#@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerEnvValueFromResourceFieldRef.property.containerName">containerName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#container_name \| ReplicationControllerV1#container_name}. |
+| <code><a href="#@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerEnvValueFromResourceFieldRef.property.divisor">divisor</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#divisor \| ReplicationControllerV1#divisor}. |
 
 ---
 
@@ -8133,7 +8135,7 @@ public readonly resource: string;
 
 Resource to select.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#resource ReplicationControllerV1#resource}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#resource | ReplicationControllerV1#resource}
 
 ---
 
@@ -8145,7 +8147,7 @@ public readonly containerName: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#container_name ReplicationControllerV1#container_name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#container_name | ReplicationControllerV1#container_name}.
 
 ---
 
@@ -8157,7 +8159,7 @@ public readonly divisor: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#divisor ReplicationControllerV1#divisor}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#divisor | ReplicationControllerV1#divisor}.
 
 ---
 
@@ -8191,7 +8193,7 @@ public readonly key: string;
 
 The key of the secret to select from. Must be a valid secret key.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#key ReplicationControllerV1#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#key | ReplicationControllerV1#key}
 
 ---
 
@@ -8205,7 +8207,7 @@ public readonly name: string;
 
 Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#name ReplicationControllerV1#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#name | ReplicationControllerV1#name}
 
 ---
 
@@ -8219,7 +8221,7 @@ public readonly optional: boolean | IResolvable;
 
 Specify whether the Secret or its key must be defined.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#optional ReplicationControllerV1#optional}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#optional | ReplicationControllerV1#optional}
 
 ---
 
@@ -8252,7 +8254,7 @@ public readonly postStart: IResolvable | ReplicationControllerV1SpecTemplateSpec
 
 post_start block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#post_start ReplicationControllerV1#post_start}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#post_start | ReplicationControllerV1#post_start}
 
 ---
 
@@ -8266,7 +8268,7 @@ public readonly preStop: IResolvable | ReplicationControllerV1SpecTemplateSpecIn
 
 pre_stop block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#pre_stop ReplicationControllerV1#pre_stop}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#pre_stop | ReplicationControllerV1#pre_stop}
 
 ---
 
@@ -8300,7 +8302,7 @@ public readonly exec: ReplicationControllerV1SpecTemplateSpecInitContainerLifecy
 
 exec block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#exec ReplicationControllerV1#exec}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#exec | ReplicationControllerV1#exec}
 
 ---
 
@@ -8314,7 +8316,7 @@ public readonly httpGet: ReplicationControllerV1SpecTemplateSpecInitContainerLif
 
 http_get block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#http_get ReplicationControllerV1#http_get}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#http_get | ReplicationControllerV1#http_get}
 
 ---
 
@@ -8328,7 +8330,7 @@ public readonly tcpSocket: IResolvable | ReplicationControllerV1SpecTemplateSpec
 
 tcp_socket block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#tcp_socket ReplicationControllerV1#tcp_socket}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#tcp_socket | ReplicationControllerV1#tcp_socket}
 
 ---
 
@@ -8362,7 +8364,7 @@ Command is the command line to execute inside the container, the working directo
 
 The command is simply exec'd, it is not run inside a shell, so traditional shell instructions. To use a shell, you need to explicitly call out to that shell. Exit status of 0 is treated as live/healthy and non-zero is unhealthy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#command ReplicationControllerV1#command}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#command | ReplicationControllerV1#command}
 
 ---
 
@@ -8398,7 +8400,7 @@ public readonly host: string;
 
 Host name to connect to, defaults to the pod IP. You probably want to set "Host" in httpHeaders instead.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#host ReplicationControllerV1#host}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#host | ReplicationControllerV1#host}
 
 ---
 
@@ -8412,7 +8414,7 @@ public readonly httpHeader: IResolvable | ReplicationControllerV1SpecTemplateSpe
 
 http_header block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#http_header ReplicationControllerV1#http_header}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#http_header | ReplicationControllerV1#http_header}
 
 ---
 
@@ -8426,7 +8428,7 @@ public readonly path: string;
 
 Path to access on the HTTP server.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#path ReplicationControllerV1#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#path | ReplicationControllerV1#path}
 
 ---
 
@@ -8442,7 +8444,7 @@ Name or number of the port to access on the container.
 
 Number must be in the range 1 to 65535. Name must be an IANA_SVC_NAME.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#port ReplicationControllerV1#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#port | ReplicationControllerV1#port}
 
 ---
 
@@ -8456,7 +8458,7 @@ public readonly scheme: string;
 
 Scheme to use for connecting to the host.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#scheme ReplicationControllerV1#scheme}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#scheme | ReplicationControllerV1#scheme}
 
 ---
 
@@ -8489,7 +8491,7 @@ public readonly name: string;
 
 The header field name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#name ReplicationControllerV1#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#name | ReplicationControllerV1#name}
 
 ---
 
@@ -8503,7 +8505,7 @@ public readonly value: string;
 
 The header field value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#value ReplicationControllerV1#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#value | ReplicationControllerV1#value}
 
 ---
 
@@ -8537,7 +8539,7 @@ Number or name of the port to access on the container.
 
 Number must be in the range 1 to 65535. Name must be an IANA_SVC_NAME.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#port ReplicationControllerV1#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#port | ReplicationControllerV1#port}
 
 ---
 
@@ -8571,7 +8573,7 @@ public readonly exec: ReplicationControllerV1SpecTemplateSpecInitContainerLifecy
 
 exec block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#exec ReplicationControllerV1#exec}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#exec | ReplicationControllerV1#exec}
 
 ---
 
@@ -8585,7 +8587,7 @@ public readonly httpGet: ReplicationControllerV1SpecTemplateSpecInitContainerLif
 
 http_get block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#http_get ReplicationControllerV1#http_get}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#http_get | ReplicationControllerV1#http_get}
 
 ---
 
@@ -8599,7 +8601,7 @@ public readonly tcpSocket: IResolvable | ReplicationControllerV1SpecTemplateSpec
 
 tcp_socket block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#tcp_socket ReplicationControllerV1#tcp_socket}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#tcp_socket | ReplicationControllerV1#tcp_socket}
 
 ---
 
@@ -8633,7 +8635,7 @@ Command is the command line to execute inside the container, the working directo
 
 The command is simply exec'd, it is not run inside a shell, so traditional shell instructions. To use a shell, you need to explicitly call out to that shell. Exit status of 0 is treated as live/healthy and non-zero is unhealthy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#command ReplicationControllerV1#command}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#command | ReplicationControllerV1#command}
 
 ---
 
@@ -8669,7 +8671,7 @@ public readonly host: string;
 
 Host name to connect to, defaults to the pod IP. You probably want to set "Host" in httpHeaders instead.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#host ReplicationControllerV1#host}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#host | ReplicationControllerV1#host}
 
 ---
 
@@ -8683,7 +8685,7 @@ public readonly httpHeader: IResolvable | ReplicationControllerV1SpecTemplateSpe
 
 http_header block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#http_header ReplicationControllerV1#http_header}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#http_header | ReplicationControllerV1#http_header}
 
 ---
 
@@ -8697,7 +8699,7 @@ public readonly path: string;
 
 Path to access on the HTTP server.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#path ReplicationControllerV1#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#path | ReplicationControllerV1#path}
 
 ---
 
@@ -8713,7 +8715,7 @@ Name or number of the port to access on the container.
 
 Number must be in the range 1 to 65535. Name must be an IANA_SVC_NAME.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#port ReplicationControllerV1#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#port | ReplicationControllerV1#port}
 
 ---
 
@@ -8727,7 +8729,7 @@ public readonly scheme: string;
 
 Scheme to use for connecting to the host.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#scheme ReplicationControllerV1#scheme}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#scheme | ReplicationControllerV1#scheme}
 
 ---
 
@@ -8760,7 +8762,7 @@ public readonly name: string;
 
 The header field name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#name ReplicationControllerV1#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#name | ReplicationControllerV1#name}
 
 ---
 
@@ -8774,7 +8776,7 @@ public readonly value: string;
 
 The header field value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#value ReplicationControllerV1#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#value | ReplicationControllerV1#value}
 
 ---
 
@@ -8808,7 +8810,7 @@ Number or name of the port to access on the container.
 
 Number must be in the range 1 to 65535. Name must be an IANA_SVC_NAME.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#port ReplicationControllerV1#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#port | ReplicationControllerV1#port}
 
 ---
 
@@ -8848,7 +8850,7 @@ public readonly exec: ReplicationControllerV1SpecTemplateSpecInitContainerLivene
 
 exec block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#exec ReplicationControllerV1#exec}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#exec | ReplicationControllerV1#exec}
 
 ---
 
@@ -8862,7 +8864,7 @@ public readonly failureThreshold: number;
 
 Minimum consecutive failures for the probe to be considered failed after having succeeded.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#failure_threshold ReplicationControllerV1#failure_threshold}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#failure_threshold | ReplicationControllerV1#failure_threshold}
 
 ---
 
@@ -8876,7 +8878,7 @@ public readonly grpc: IResolvable | ReplicationControllerV1SpecTemplateSpecInitC
 
 grpc block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#grpc ReplicationControllerV1#grpc}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#grpc | ReplicationControllerV1#grpc}
 
 ---
 
@@ -8890,7 +8892,7 @@ public readonly httpGet: ReplicationControllerV1SpecTemplateSpecInitContainerLiv
 
 http_get block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#http_get ReplicationControllerV1#http_get}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#http_get | ReplicationControllerV1#http_get}
 
 ---
 
@@ -8904,7 +8906,7 @@ public readonly initialDelaySeconds: number;
 
 Number of seconds after the container has started before liveness probes are initiated. More info: https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/#container-probes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#initial_delay_seconds ReplicationControllerV1#initial_delay_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#initial_delay_seconds | ReplicationControllerV1#initial_delay_seconds}
 
 ---
 
@@ -8918,7 +8920,7 @@ public readonly periodSeconds: number;
 
 How often (in seconds) to perform the probe.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#period_seconds ReplicationControllerV1#period_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#period_seconds | ReplicationControllerV1#period_seconds}
 
 ---
 
@@ -8932,7 +8934,7 @@ public readonly successThreshold: number;
 
 Minimum consecutive successes for the probe to be considered successful after having failed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#success_threshold ReplicationControllerV1#success_threshold}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#success_threshold | ReplicationControllerV1#success_threshold}
 
 ---
 
@@ -8946,7 +8948,7 @@ public readonly tcpSocket: IResolvable | ReplicationControllerV1SpecTemplateSpec
 
 tcp_socket block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#tcp_socket ReplicationControllerV1#tcp_socket}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#tcp_socket | ReplicationControllerV1#tcp_socket}
 
 ---
 
@@ -8960,7 +8962,7 @@ public readonly timeoutSeconds: number;
 
 Number of seconds after which the probe times out. More info: https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/#container-probes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#timeout_seconds ReplicationControllerV1#timeout_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#timeout_seconds | ReplicationControllerV1#timeout_seconds}
 
 ---
 
@@ -8994,7 +8996,7 @@ Command is the command line to execute inside the container, the working directo
 
 The command is simply exec'd, it is not run inside a shell, so traditional shell instructions. To use a shell, you need to explicitly call out to that shell. Exit status of 0 is treated as live/healthy and non-zero is unhealthy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#command ReplicationControllerV1#command}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#command | ReplicationControllerV1#command}
 
 ---
 
@@ -9027,7 +9029,7 @@ public readonly port: number;
 
 Number of the port to access on the container. Number must be in the range 1 to 65535.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#port ReplicationControllerV1#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#port | ReplicationControllerV1#port}
 
 ---
 
@@ -9041,7 +9043,7 @@ public readonly service: string;
 
 Name of the service to place in the gRPC HealthCheckRequest (see https://github.com/grpc/grpc/blob/master/doc/health-checking.md). If this is not specified, the default behavior is defined by gRPC.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#service ReplicationControllerV1#service}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#service | ReplicationControllerV1#service}
 
 ---
 
@@ -9077,7 +9079,7 @@ public readonly host: string;
 
 Host name to connect to, defaults to the pod IP. You probably want to set "Host" in httpHeaders instead.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#host ReplicationControllerV1#host}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#host | ReplicationControllerV1#host}
 
 ---
 
@@ -9091,7 +9093,7 @@ public readonly httpHeader: IResolvable | ReplicationControllerV1SpecTemplateSpe
 
 http_header block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#http_header ReplicationControllerV1#http_header}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#http_header | ReplicationControllerV1#http_header}
 
 ---
 
@@ -9105,7 +9107,7 @@ public readonly path: string;
 
 Path to access on the HTTP server.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#path ReplicationControllerV1#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#path | ReplicationControllerV1#path}
 
 ---
 
@@ -9121,7 +9123,7 @@ Name or number of the port to access on the container.
 
 Number must be in the range 1 to 65535. Name must be an IANA_SVC_NAME.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#port ReplicationControllerV1#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#port | ReplicationControllerV1#port}
 
 ---
 
@@ -9135,7 +9137,7 @@ public readonly scheme: string;
 
 Scheme to use for connecting to the host.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#scheme ReplicationControllerV1#scheme}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#scheme | ReplicationControllerV1#scheme}
 
 ---
 
@@ -9168,7 +9170,7 @@ public readonly name: string;
 
 The header field name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#name ReplicationControllerV1#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#name | ReplicationControllerV1#name}
 
 ---
 
@@ -9182,7 +9184,7 @@ public readonly value: string;
 
 The header field value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#value ReplicationControllerV1#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#value | ReplicationControllerV1#value}
 
 ---
 
@@ -9216,7 +9218,7 @@ Number or name of the port to access on the container.
 
 Number must be in the range 1 to 65535. Name must be an IANA_SVC_NAME.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#port ReplicationControllerV1#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#port | ReplicationControllerV1#port}
 
 ---
 
@@ -9254,7 +9256,7 @@ Number of port to expose on the pod's IP address.
 
 This must be a valid port number, 0 < x < 65536.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#container_port ReplicationControllerV1#container_port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#container_port | ReplicationControllerV1#container_port}
 
 ---
 
@@ -9268,7 +9270,7 @@ public readonly hostIp: string;
 
 What host IP to bind the external port to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#host_ip ReplicationControllerV1#host_ip}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#host_ip | ReplicationControllerV1#host_ip}
 
 ---
 
@@ -9284,7 +9286,7 @@ Number of port to expose on the host.
 
 If specified, this must be a valid port number, 0 < x < 65536. If HostNetwork is specified, this must match ContainerPort. Most containers do not need this.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#host_port ReplicationControllerV1#host_port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#host_port | ReplicationControllerV1#host_port}
 
 ---
 
@@ -9300,7 +9302,7 @@ If specified, this must be an IANA_SVC_NAME and unique within the pod.
 
 Each named port in a pod must have a unique name. Name for the port that can be referred to by services
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#name ReplicationControllerV1#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#name | ReplicationControllerV1#name}
 
 ---
 
@@ -9314,7 +9316,7 @@ public readonly protocol: string;
 
 Protocol for port. Must be UDP or TCP. Defaults to "TCP".
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#protocol ReplicationControllerV1#protocol}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#protocol | ReplicationControllerV1#protocol}
 
 ---
 
@@ -9354,7 +9356,7 @@ public readonly exec: ReplicationControllerV1SpecTemplateSpecInitContainerReadin
 
 exec block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#exec ReplicationControllerV1#exec}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#exec | ReplicationControllerV1#exec}
 
 ---
 
@@ -9368,7 +9370,7 @@ public readonly failureThreshold: number;
 
 Minimum consecutive failures for the probe to be considered failed after having succeeded.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#failure_threshold ReplicationControllerV1#failure_threshold}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#failure_threshold | ReplicationControllerV1#failure_threshold}
 
 ---
 
@@ -9382,7 +9384,7 @@ public readonly grpc: IResolvable | ReplicationControllerV1SpecTemplateSpecInitC
 
 grpc block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#grpc ReplicationControllerV1#grpc}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#grpc | ReplicationControllerV1#grpc}
 
 ---
 
@@ -9396,7 +9398,7 @@ public readonly httpGet: ReplicationControllerV1SpecTemplateSpecInitContainerRea
 
 http_get block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#http_get ReplicationControllerV1#http_get}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#http_get | ReplicationControllerV1#http_get}
 
 ---
 
@@ -9410,7 +9412,7 @@ public readonly initialDelaySeconds: number;
 
 Number of seconds after the container has started before liveness probes are initiated. More info: https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/#container-probes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#initial_delay_seconds ReplicationControllerV1#initial_delay_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#initial_delay_seconds | ReplicationControllerV1#initial_delay_seconds}
 
 ---
 
@@ -9424,7 +9426,7 @@ public readonly periodSeconds: number;
 
 How often (in seconds) to perform the probe.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#period_seconds ReplicationControllerV1#period_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#period_seconds | ReplicationControllerV1#period_seconds}
 
 ---
 
@@ -9438,7 +9440,7 @@ public readonly successThreshold: number;
 
 Minimum consecutive successes for the probe to be considered successful after having failed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#success_threshold ReplicationControllerV1#success_threshold}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#success_threshold | ReplicationControllerV1#success_threshold}
 
 ---
 
@@ -9452,7 +9454,7 @@ public readonly tcpSocket: IResolvable | ReplicationControllerV1SpecTemplateSpec
 
 tcp_socket block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#tcp_socket ReplicationControllerV1#tcp_socket}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#tcp_socket | ReplicationControllerV1#tcp_socket}
 
 ---
 
@@ -9466,7 +9468,7 @@ public readonly timeoutSeconds: number;
 
 Number of seconds after which the probe times out. More info: https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/#container-probes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#timeout_seconds ReplicationControllerV1#timeout_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#timeout_seconds | ReplicationControllerV1#timeout_seconds}
 
 ---
 
@@ -9500,7 +9502,7 @@ Command is the command line to execute inside the container, the working directo
 
 The command is simply exec'd, it is not run inside a shell, so traditional shell instructions. To use a shell, you need to explicitly call out to that shell. Exit status of 0 is treated as live/healthy and non-zero is unhealthy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#command ReplicationControllerV1#command}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#command | ReplicationControllerV1#command}
 
 ---
 
@@ -9533,7 +9535,7 @@ public readonly port: number;
 
 Number of the port to access on the container. Number must be in the range 1 to 65535.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#port ReplicationControllerV1#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#port | ReplicationControllerV1#port}
 
 ---
 
@@ -9547,7 +9549,7 @@ public readonly service: string;
 
 Name of the service to place in the gRPC HealthCheckRequest (see https://github.com/grpc/grpc/blob/master/doc/health-checking.md). If this is not specified, the default behavior is defined by gRPC.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#service ReplicationControllerV1#service}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#service | ReplicationControllerV1#service}
 
 ---
 
@@ -9583,7 +9585,7 @@ public readonly host: string;
 
 Host name to connect to, defaults to the pod IP. You probably want to set "Host" in httpHeaders instead.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#host ReplicationControllerV1#host}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#host | ReplicationControllerV1#host}
 
 ---
 
@@ -9597,7 +9599,7 @@ public readonly httpHeader: IResolvable | ReplicationControllerV1SpecTemplateSpe
 
 http_header block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#http_header ReplicationControllerV1#http_header}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#http_header | ReplicationControllerV1#http_header}
 
 ---
 
@@ -9611,7 +9613,7 @@ public readonly path: string;
 
 Path to access on the HTTP server.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#path ReplicationControllerV1#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#path | ReplicationControllerV1#path}
 
 ---
 
@@ -9627,7 +9629,7 @@ Name or number of the port to access on the container.
 
 Number must be in the range 1 to 65535. Name must be an IANA_SVC_NAME.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#port ReplicationControllerV1#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#port | ReplicationControllerV1#port}
 
 ---
 
@@ -9641,7 +9643,7 @@ public readonly scheme: string;
 
 Scheme to use for connecting to the host.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#scheme ReplicationControllerV1#scheme}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#scheme | ReplicationControllerV1#scheme}
 
 ---
 
@@ -9674,7 +9676,7 @@ public readonly name: string;
 
 The header field name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#name ReplicationControllerV1#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#name | ReplicationControllerV1#name}
 
 ---
 
@@ -9688,7 +9690,7 @@ public readonly value: string;
 
 The header field value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#value ReplicationControllerV1#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#value | ReplicationControllerV1#value}
 
 ---
 
@@ -9722,7 +9724,7 @@ Number or name of the port to access on the container.
 
 Number must be in the range 1 to 65535. Name must be an IANA_SVC_NAME.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#port ReplicationControllerV1#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#port | ReplicationControllerV1#port}
 
 ---
 
@@ -9755,7 +9757,7 @@ public readonly limits: {[ key: string ]: string};
 
 Describes the maximum amount of compute resources allowed. More info: https://kubernetes.io/docs/concepts/configuration/manage-resources-containers/.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#limits ReplicationControllerV1#limits}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#limits | ReplicationControllerV1#limits}
 
 ---
 
@@ -9771,7 +9773,7 @@ Requests describes the minimum amount of compute resources required.
 
 If Requests is omitted for a container, it defaults to Limits if that is explicitly specified, otherwise to an implementation-defined value. More info: https://kubernetes.io/docs/concepts/configuration/manage-compute-resources-container/
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#requests ReplicationControllerV1#requests}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#requests | ReplicationControllerV1#requests}
 
 ---
 
@@ -9813,7 +9815,7 @@ AllowPrivilegeEscalation controls whether a process can gain more privileges tha
 
 This bool directly controls if the no_new_privs flag will be set on the container process. AllowPrivilegeEscalation is true always when the container is: 1) run as Privileged 2) has CAP_SYS_ADMIN
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#allow_privilege_escalation ReplicationControllerV1#allow_privilege_escalation}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#allow_privilege_escalation | ReplicationControllerV1#allow_privilege_escalation}
 
 ---
 
@@ -9827,7 +9829,7 @@ public readonly capabilities: ReplicationControllerV1SpecTemplateSpecInitContain
 
 capabilities block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#capabilities ReplicationControllerV1#capabilities}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#capabilities | ReplicationControllerV1#capabilities}
 
 ---
 
@@ -9843,7 +9845,7 @@ Run container in privileged mode.
 
 Processes in privileged containers are essentially equivalent to root on the host. Defaults to false.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#privileged ReplicationControllerV1#privileged}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#privileged | ReplicationControllerV1#privileged}
 
 ---
 
@@ -9857,7 +9859,7 @@ public readonly readOnlyRootFilesystem: boolean | IResolvable;
 
 Whether this container has a read-only root filesystem. Default is false.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#read_only_root_filesystem ReplicationControllerV1#read_only_root_filesystem}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#read_only_root_filesystem | ReplicationControllerV1#read_only_root_filesystem}
 
 ---
 
@@ -9873,7 +9875,7 @@ The GID to run the entrypoint of the container process.
 
 Uses runtime default if unset. May also be set in PodSecurityContext. If set in both SecurityContext and PodSecurityContext, the value specified in SecurityContext takes precedence.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#run_as_group ReplicationControllerV1#run_as_group}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#run_as_group | ReplicationControllerV1#run_as_group}
 
 ---
 
@@ -9889,7 +9891,7 @@ Indicates that the container must run as a non-root user.
 
 If true, the Kubelet will validate the image at runtime to ensure that it does not run as UID 0 (root) and fail to start the container if it does. If unset or false, no such validation will be performed. May also be set in PodSecurityContext. If set in both SecurityContext and PodSecurityContext, the value specified in SecurityContext takes precedence.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#run_as_non_root ReplicationControllerV1#run_as_non_root}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#run_as_non_root | ReplicationControllerV1#run_as_non_root}
 
 ---
 
@@ -9905,7 +9907,7 @@ The UID to run the entrypoint of the container process.
 
 Defaults to user specified in image metadata if unspecified. May also be set in PodSecurityContext. If set in both SecurityContext and PodSecurityContext, the value specified in SecurityContext takes precedence.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#run_as_user ReplicationControllerV1#run_as_user}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#run_as_user | ReplicationControllerV1#run_as_user}
 
 ---
 
@@ -9919,7 +9921,7 @@ public readonly seccompProfile: ReplicationControllerV1SpecTemplateSpecInitConta
 
 seccomp_profile block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#seccomp_profile ReplicationControllerV1#seccomp_profile}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#seccomp_profile | ReplicationControllerV1#seccomp_profile}
 
 ---
 
@@ -9933,7 +9935,7 @@ public readonly seLinuxOptions: ReplicationControllerV1SpecTemplateSpecInitConta
 
 se_linux_options block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#se_linux_options ReplicationControllerV1#se_linux_options}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#se_linux_options | ReplicationControllerV1#se_linux_options}
 
 ---
 
@@ -9966,7 +9968,7 @@ public readonly add: string[];
 
 Added capabilities.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#add ReplicationControllerV1#add}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#add | ReplicationControllerV1#add}
 
 ---
 
@@ -9980,7 +9982,7 @@ public readonly drop: string[];
 
 Removed capabilities.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#drop ReplicationControllerV1#drop}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#drop | ReplicationControllerV1#drop}
 
 ---
 
@@ -10015,7 +10017,7 @@ Localhost Profile indicates a profile defined in a file on the node should be us
 
 The profile must be preconfigured on the node to work.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#localhost_profile ReplicationControllerV1#localhost_profile}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#localhost_profile | ReplicationControllerV1#localhost_profile}
 
 ---
 
@@ -10029,7 +10031,7 @@ public readonly type: string;
 
 Type indicates which kind of seccomp profile will be applied. Valid options are: Localhost, RuntimeDefault, Unconfined.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#type ReplicationControllerV1#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#type | ReplicationControllerV1#type}
 
 ---
 
@@ -10064,7 +10066,7 @@ public readonly level: string;
 
 Level is SELinux level label that applies to the container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#level ReplicationControllerV1#level}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#level | ReplicationControllerV1#level}
 
 ---
 
@@ -10078,7 +10080,7 @@ public readonly role: string;
 
 Role is a SELinux role label that applies to the container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#role ReplicationControllerV1#role}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#role | ReplicationControllerV1#role}
 
 ---
 
@@ -10092,7 +10094,7 @@ public readonly type: string;
 
 Type is a SELinux type label that applies to the container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#type ReplicationControllerV1#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#type | ReplicationControllerV1#type}
 
 ---
 
@@ -10106,7 +10108,7 @@ public readonly user: string;
 
 User is a SELinux user label that applies to the container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#user ReplicationControllerV1#user}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#user | ReplicationControllerV1#user}
 
 ---
 
@@ -10146,7 +10148,7 @@ public readonly exec: ReplicationControllerV1SpecTemplateSpecInitContainerStartu
 
 exec block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#exec ReplicationControllerV1#exec}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#exec | ReplicationControllerV1#exec}
 
 ---
 
@@ -10160,7 +10162,7 @@ public readonly failureThreshold: number;
 
 Minimum consecutive failures for the probe to be considered failed after having succeeded.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#failure_threshold ReplicationControllerV1#failure_threshold}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#failure_threshold | ReplicationControllerV1#failure_threshold}
 
 ---
 
@@ -10174,7 +10176,7 @@ public readonly grpc: IResolvable | ReplicationControllerV1SpecTemplateSpecInitC
 
 grpc block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#grpc ReplicationControllerV1#grpc}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#grpc | ReplicationControllerV1#grpc}
 
 ---
 
@@ -10188,7 +10190,7 @@ public readonly httpGet: ReplicationControllerV1SpecTemplateSpecInitContainerSta
 
 http_get block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#http_get ReplicationControllerV1#http_get}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#http_get | ReplicationControllerV1#http_get}
 
 ---
 
@@ -10202,7 +10204,7 @@ public readonly initialDelaySeconds: number;
 
 Number of seconds after the container has started before liveness probes are initiated. More info: https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/#container-probes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#initial_delay_seconds ReplicationControllerV1#initial_delay_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#initial_delay_seconds | ReplicationControllerV1#initial_delay_seconds}
 
 ---
 
@@ -10216,7 +10218,7 @@ public readonly periodSeconds: number;
 
 How often (in seconds) to perform the probe.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#period_seconds ReplicationControllerV1#period_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#period_seconds | ReplicationControllerV1#period_seconds}
 
 ---
 
@@ -10230,7 +10232,7 @@ public readonly successThreshold: number;
 
 Minimum consecutive successes for the probe to be considered successful after having failed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#success_threshold ReplicationControllerV1#success_threshold}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#success_threshold | ReplicationControllerV1#success_threshold}
 
 ---
 
@@ -10244,7 +10246,7 @@ public readonly tcpSocket: IResolvable | ReplicationControllerV1SpecTemplateSpec
 
 tcp_socket block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#tcp_socket ReplicationControllerV1#tcp_socket}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#tcp_socket | ReplicationControllerV1#tcp_socket}
 
 ---
 
@@ -10258,7 +10260,7 @@ public readonly timeoutSeconds: number;
 
 Number of seconds after which the probe times out. More info: https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/#container-probes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#timeout_seconds ReplicationControllerV1#timeout_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#timeout_seconds | ReplicationControllerV1#timeout_seconds}
 
 ---
 
@@ -10292,7 +10294,7 @@ Command is the command line to execute inside the container, the working directo
 
 The command is simply exec'd, it is not run inside a shell, so traditional shell instructions. To use a shell, you need to explicitly call out to that shell. Exit status of 0 is treated as live/healthy and non-zero is unhealthy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#command ReplicationControllerV1#command}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#command | ReplicationControllerV1#command}
 
 ---
 
@@ -10325,7 +10327,7 @@ public readonly port: number;
 
 Number of the port to access on the container. Number must be in the range 1 to 65535.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#port ReplicationControllerV1#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#port | ReplicationControllerV1#port}
 
 ---
 
@@ -10339,7 +10341,7 @@ public readonly service: string;
 
 Name of the service to place in the gRPC HealthCheckRequest (see https://github.com/grpc/grpc/blob/master/doc/health-checking.md). If this is not specified, the default behavior is defined by gRPC.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#service ReplicationControllerV1#service}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#service | ReplicationControllerV1#service}
 
 ---
 
@@ -10375,7 +10377,7 @@ public readonly host: string;
 
 Host name to connect to, defaults to the pod IP. You probably want to set "Host" in httpHeaders instead.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#host ReplicationControllerV1#host}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#host | ReplicationControllerV1#host}
 
 ---
 
@@ -10389,7 +10391,7 @@ public readonly httpHeader: IResolvable | ReplicationControllerV1SpecTemplateSpe
 
 http_header block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#http_header ReplicationControllerV1#http_header}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#http_header | ReplicationControllerV1#http_header}
 
 ---
 
@@ -10403,7 +10405,7 @@ public readonly path: string;
 
 Path to access on the HTTP server.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#path ReplicationControllerV1#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#path | ReplicationControllerV1#path}
 
 ---
 
@@ -10419,7 +10421,7 @@ Name or number of the port to access on the container.
 
 Number must be in the range 1 to 65535. Name must be an IANA_SVC_NAME.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#port ReplicationControllerV1#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#port | ReplicationControllerV1#port}
 
 ---
 
@@ -10433,7 +10435,7 @@ public readonly scheme: string;
 
 Scheme to use for connecting to the host.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#scheme ReplicationControllerV1#scheme}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#scheme | ReplicationControllerV1#scheme}
 
 ---
 
@@ -10466,7 +10468,7 @@ public readonly name: string;
 
 The header field name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#name ReplicationControllerV1#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#name | ReplicationControllerV1#name}
 
 ---
 
@@ -10480,7 +10482,7 @@ public readonly value: string;
 
 The header field value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#value ReplicationControllerV1#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#value | ReplicationControllerV1#value}
 
 ---
 
@@ -10514,7 +10516,7 @@ Number or name of the port to access on the container.
 
 Number must be in the range 1 to 65535. Name must be an IANA_SVC_NAME.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#port ReplicationControllerV1#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#port | ReplicationControllerV1#port}
 
 ---
 
@@ -10547,7 +10549,7 @@ public readonly devicePath: string;
 
 Path within the container at which the volume device should be attached. For example '/dev/xvda'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#device_path ReplicationControllerV1#device_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#device_path | ReplicationControllerV1#device_path}
 
 ---
 
@@ -10561,7 +10563,7 @@ public readonly name: string;
 
 This must match the Name of a PersistentVolumeClaim.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#name ReplicationControllerV1#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#name | ReplicationControllerV1#name}
 
 ---
 
@@ -10598,7 +10600,7 @@ public readonly mountPath: string;
 
 Path within the container at which the volume should be mounted. Must not contain ':'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#mount_path ReplicationControllerV1#mount_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#mount_path | ReplicationControllerV1#mount_path}
 
 ---
 
@@ -10612,7 +10614,7 @@ public readonly name: string;
 
 This must match the Name of a Volume.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#name ReplicationControllerV1#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#name | ReplicationControllerV1#name}
 
 ---
 
@@ -10628,7 +10630,7 @@ Mount propagation mode.
 
 mount_propagation determines how mounts are propagated from the host to container and the other way around. Valid values are None (default), HostToContainer and Bidirectional.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#mount_propagation ReplicationControllerV1#mount_propagation}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#mount_propagation | ReplicationControllerV1#mount_propagation}
 
 ---
 
@@ -10642,7 +10644,7 @@ public readonly readOnly: boolean | IResolvable;
 
 Mounted read-only if true, read-write otherwise (false or unspecified). Defaults to false.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#read_only ReplicationControllerV1#read_only}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#read_only | ReplicationControllerV1#read_only}
 
 ---
 
@@ -10656,7 +10658,7 @@ public readonly subPath: string;
 
 Path within the volume from which the container's volume should be mounted. Defaults to "" (volume's root).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#sub_path ReplicationControllerV1#sub_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#sub_path | ReplicationControllerV1#sub_path}
 
 ---
 
@@ -10670,7 +10672,7 @@ public readonly subPathExpr: string;
 
 Dynamic path within the volume from which the container's volume should be mounted. Defaults to "" (volume's root).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#sub_path_expr ReplicationControllerV1#sub_path_expr}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#sub_path_expr | ReplicationControllerV1#sub_path_expr}
 
 ---
 
@@ -10702,7 +10704,7 @@ public readonly name: string;
 
 Name is the name of the operating system. The currently supported values are linux and windows.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#name ReplicationControllerV1#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#name | ReplicationControllerV1#name}
 
 ---
 
@@ -10734,7 +10736,7 @@ public readonly conditionType: string;
 
 refers to a condition in the pod's condition list with matching type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#condition_type ReplicationControllerV1#condition_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#condition_type | ReplicationControllerV1#condition_type}
 
 ---
 
@@ -10777,7 +10779,7 @@ A special supplemental group that applies to all containers in a pod.
 
 Some volume types allow the Kubelet to change the ownership of that volume to be owned by the pod: 1. The owning GID will be the FSGroup 2. The setgid bit is set (new files created in the volume will be owned by FSGroup) 3. The permission bits are OR'd with rw-rw---- If unset, the Kubelet will not modify the ownership and permissions of any volume.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#fs_group ReplicationControllerV1#fs_group}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#fs_group | ReplicationControllerV1#fs_group}
 
 ---
 
@@ -10793,7 +10795,7 @@ fsGroupChangePolicy defines behavior of changing ownership and permission of the
 
 This field will only apply to volume types which support fsGroup based ownership(and permissions). It will have no effect on ephemeral volume types such as: secret, configmaps and emptydir.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#fs_group_change_policy ReplicationControllerV1#fs_group_change_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#fs_group_change_policy | ReplicationControllerV1#fs_group_change_policy}
 
 ---
 
@@ -10809,7 +10811,7 @@ The GID to run the entrypoint of the container process.
 
 Uses runtime default if unset. May also be set in SecurityContext. If set in both SecurityContext and PodSecurityContext, the value specified in SecurityContext takes precedence for that container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#run_as_group ReplicationControllerV1#run_as_group}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#run_as_group | ReplicationControllerV1#run_as_group}
 
 ---
 
@@ -10825,7 +10827,7 @@ Indicates that the container must run as a non-root user.
 
 If true, the Kubelet will validate the image at runtime to ensure that it does not run as UID 0 (root) and fail to start the container if it does. If unset or false, no such validation will be performed. May also be set in SecurityContext. If set in both SecurityContext and PodSecurityContext, the value specified in SecurityContext takes precedence.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#run_as_non_root ReplicationControllerV1#run_as_non_root}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#run_as_non_root | ReplicationControllerV1#run_as_non_root}
 
 ---
 
@@ -10841,7 +10843,7 @@ The UID to run the entrypoint of the container process.
 
 Defaults to user specified in image metadata if unspecified. May also be set in SecurityContext. If set in both SecurityContext and PodSecurityContext, the value specified in SecurityContext takes precedence for that container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#run_as_user ReplicationControllerV1#run_as_user}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#run_as_user | ReplicationControllerV1#run_as_user}
 
 ---
 
@@ -10855,7 +10857,7 @@ public readonly seccompProfile: ReplicationControllerV1SpecTemplateSpecSecurityC
 
 seccomp_profile block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#seccomp_profile ReplicationControllerV1#seccomp_profile}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#seccomp_profile | ReplicationControllerV1#seccomp_profile}
 
 ---
 
@@ -10869,7 +10871,7 @@ public readonly seLinuxOptions: ReplicationControllerV1SpecTemplateSpecSecurityC
 
 se_linux_options block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#se_linux_options ReplicationControllerV1#se_linux_options}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#se_linux_options | ReplicationControllerV1#se_linux_options}
 
 ---
 
@@ -10885,7 +10887,7 @@ A list of groups applied to the first process run in each container, in addition
 
 If unspecified, no groups will be added to any container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#supplemental_groups ReplicationControllerV1#supplemental_groups}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#supplemental_groups | ReplicationControllerV1#supplemental_groups}
 
 ---
 
@@ -10899,7 +10901,7 @@ public readonly sysctl: IResolvable | ReplicationControllerV1SpecTemplateSpecSec
 
 sysctl block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#sysctl ReplicationControllerV1#sysctl}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#sysctl | ReplicationControllerV1#sysctl}
 
 ---
 
@@ -10913,7 +10915,7 @@ public readonly windowsOptions: ReplicationControllerV1SpecTemplateSpecSecurityC
 
 windows_options block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#windows_options ReplicationControllerV1#windows_options}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#windows_options | ReplicationControllerV1#windows_options}
 
 ---
 
@@ -10948,7 +10950,7 @@ Localhost Profile indicates a profile defined in a file on the node should be us
 
 The profile must be preconfigured on the node to work.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#localhost_profile ReplicationControllerV1#localhost_profile}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#localhost_profile | ReplicationControllerV1#localhost_profile}
 
 ---
 
@@ -10962,7 +10964,7 @@ public readonly type: string;
 
 Type indicates which kind of seccomp profile will be applied. Valid options are: Localhost, RuntimeDefault, Unconfined.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#type ReplicationControllerV1#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#type | ReplicationControllerV1#type}
 
 ---
 
@@ -10997,7 +10999,7 @@ public readonly level: string;
 
 Level is SELinux level label that applies to the container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#level ReplicationControllerV1#level}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#level | ReplicationControllerV1#level}
 
 ---
 
@@ -11011,7 +11013,7 @@ public readonly role: string;
 
 Role is a SELinux role label that applies to the container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#role ReplicationControllerV1#role}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#role | ReplicationControllerV1#role}
 
 ---
 
@@ -11025,7 +11027,7 @@ public readonly type: string;
 
 Type is a SELinux type label that applies to the container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#type ReplicationControllerV1#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#type | ReplicationControllerV1#type}
 
 ---
 
@@ -11039,7 +11041,7 @@ public readonly user: string;
 
 User is a SELinux user label that applies to the container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#user ReplicationControllerV1#user}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#user | ReplicationControllerV1#user}
 
 ---
 
@@ -11072,7 +11074,7 @@ public readonly name: string;
 
 Name of a property to set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#name ReplicationControllerV1#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#name | ReplicationControllerV1#name}
 
 ---
 
@@ -11086,7 +11088,7 @@ public readonly value: string;
 
 Value of a property to set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#value ReplicationControllerV1#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#value | ReplicationControllerV1#value}
 
 ---
 
@@ -11121,7 +11123,7 @@ public readonly gmsaCredentialSpec: string;
 
 GMSACredentialSpec is where the GMSA admission webhook inlines the contents of the GMSA credential spec named by the GMSACredentialSpecName field.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#gmsa_credential_spec ReplicationControllerV1#gmsa_credential_spec}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#gmsa_credential_spec | ReplicationControllerV1#gmsa_credential_spec}
 
 ---
 
@@ -11135,7 +11137,7 @@ public readonly gmsaCredentialSpecName: string;
 
 GMSACredentialSpecName is the name of the GMSA credential spec to use.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#gmsa_credential_spec_name ReplicationControllerV1#gmsa_credential_spec_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#gmsa_credential_spec_name | ReplicationControllerV1#gmsa_credential_spec_name}
 
 ---
 
@@ -11149,7 +11151,7 @@ public readonly hostProcess: boolean | IResolvable;
 
 HostProcess determines if a container should be run as a 'Host Process' container. Default value is false.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#host_process ReplicationControllerV1#host_process}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#host_process | ReplicationControllerV1#host_process}
 
 ---
 
@@ -11165,7 +11167,7 @@ The UserName in Windows to run the entrypoint of the container process.
 
 Defaults to the user specified in image metadata if unspecified. May also be set in PodSecurityContext. If set in both SecurityContext and PodSecurityContext, the value specified in SecurityContext takes precedence.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#run_as_username ReplicationControllerV1#run_as_username}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#run_as_username | ReplicationControllerV1#run_as_username}
 
 ---
 
@@ -11203,7 +11205,7 @@ Effect indicates the taint effect to match.
 
 Empty means match all taint effects. When specified, allowed values are NoSchedule, PreferNoSchedule and NoExecute.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#effect ReplicationControllerV1#effect}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#effect | ReplicationControllerV1#effect}
 
 ---
 
@@ -11219,7 +11221,7 @@ Key is the taint key that the toleration applies to.
 
 Empty means match all taint keys. If the key is empty, operator must be Exists; this combination means to match all values and all keys.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#key ReplicationControllerV1#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#key | ReplicationControllerV1#key}
 
 ---
 
@@ -11235,7 +11237,7 @@ Operator represents a key's relationship to the value.
 
 Valid operators are Exists and Equal. Defaults to Equal. Exists is equivalent to wildcard for value, so that a pod can tolerate all taints of a particular category.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#operator ReplicationControllerV1#operator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#operator | ReplicationControllerV1#operator}
 
 ---
 
@@ -11251,7 +11253,7 @@ TolerationSeconds represents the period of time the toleration (which must be of
 
 By default, it is not set, which means tolerate the taint forever (do not evict). Zero and negative values will be treated as 0 (evict immediately) by the system.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#toleration_seconds ReplicationControllerV1#toleration_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#toleration_seconds | ReplicationControllerV1#toleration_seconds}
 
 ---
 
@@ -11267,7 +11269,7 @@ Value is the taint value the toleration matches to.
 
 If the operator is Exists, the value should be empty, otherwise just a regular string.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#value ReplicationControllerV1#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#value | ReplicationControllerV1#value}
 
 ---
 
@@ -11306,7 +11308,7 @@ public readonly labelSelector: IResolvable | ReplicationControllerV1SpecTemplate
 
 label_selector block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#label_selector ReplicationControllerV1#label_selector}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#label_selector | ReplicationControllerV1#label_selector}
 
 ---
 
@@ -11320,7 +11322,7 @@ public readonly matchLabelKeys: string[];
 
 is a set of pod label keys to select the pods over which spreading will be calculated.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#match_label_keys ReplicationControllerV1#match_label_keys}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#match_label_keys | ReplicationControllerV1#match_label_keys}
 
 ---
 
@@ -11334,7 +11336,7 @@ public readonly maxSkew: number;
 
 describes the degree to which pods may be unevenly distributed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#max_skew ReplicationControllerV1#max_skew}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#max_skew | ReplicationControllerV1#max_skew}
 
 ---
 
@@ -11348,7 +11350,7 @@ public readonly minDomains: number;
 
 indicates a minimum number of eligible domains.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#min_domains ReplicationControllerV1#min_domains}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#min_domains | ReplicationControllerV1#min_domains}
 
 ---
 
@@ -11362,7 +11364,7 @@ public readonly nodeAffinityPolicy: string;
 
 indicates how we will treat Pod's nodeAffinity/nodeSelector when calculating pod topology spread skew.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#node_affinity_policy ReplicationControllerV1#node_affinity_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#node_affinity_policy | ReplicationControllerV1#node_affinity_policy}
 
 ---
 
@@ -11376,7 +11378,7 @@ public readonly nodeTaintsPolicy: string;
 
 indicates how we will treat node taints when calculating pod topology spread skew.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#node_taints_policy ReplicationControllerV1#node_taints_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#node_taints_policy | ReplicationControllerV1#node_taints_policy}
 
 ---
 
@@ -11392,7 +11394,7 @@ the key of node labels.
 
 Nodes that have a label with this key and identical values are considered to be in the same topology.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#topology_key ReplicationControllerV1#topology_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#topology_key | ReplicationControllerV1#topology_key}
 
 ---
 
@@ -11406,7 +11408,7 @@ public readonly whenUnsatisfiable: string;
 
 indicates how to deal with a pod if it doesn't satisfy the spread constraint.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#when_unsatisfiable ReplicationControllerV1#when_unsatisfiable}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#when_unsatisfiable | ReplicationControllerV1#when_unsatisfiable}
 
 ---
 
@@ -11439,7 +11441,7 @@ public readonly matchExpressions: IResolvable | ReplicationControllerV1SpecTempl
 
 match_expressions block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#match_expressions ReplicationControllerV1#match_expressions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#match_expressions | ReplicationControllerV1#match_expressions}
 
 ---
 
@@ -11455,7 +11457,7 @@ A map of {key,value} pairs.
 
 A single {key,value} in the matchLabels map is equivalent to an element of `match_expressions`, whose key field is "key", the operator is "In", and the values array contains only "value". The requirements are ANDed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#match_labels ReplicationControllerV1#match_labels}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#match_labels | ReplicationControllerV1#match_labels}
 
 ---
 
@@ -11489,7 +11491,7 @@ public readonly key: string;
 
 The label key that the selector applies to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#key ReplicationControllerV1#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#key | ReplicationControllerV1#key}
 
 ---
 
@@ -11503,7 +11505,7 @@ public readonly operator: string;
 
 A key's relationship to a set of values. Valid operators ard `In`, `NotIn`, `Exists` and `DoesNotExist`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#operator ReplicationControllerV1#operator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#operator | ReplicationControllerV1#operator}
 
 ---
 
@@ -11519,7 +11521,7 @@ An array of string values.
 
 If the operator is `In` or `NotIn`, the values array must be non-empty. If the operator is `Exists` or `DoesNotExist`, the values array must be empty. This array is replaced during a strategic merge patch.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#values ReplicationControllerV1#values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#values | ReplicationControllerV1#values}
 
 ---
 
@@ -11578,7 +11580,7 @@ public readonly awsElasticBlockStore: ReplicationControllerV1SpecTemplateSpecVol
 
 aws_elastic_block_store block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#aws_elastic_block_store ReplicationControllerV1#aws_elastic_block_store}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#aws_elastic_block_store | ReplicationControllerV1#aws_elastic_block_store}
 
 ---
 
@@ -11592,7 +11594,7 @@ public readonly azureDisk: ReplicationControllerV1SpecTemplateSpecVolumeAzureDis
 
 azure_disk block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#azure_disk ReplicationControllerV1#azure_disk}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#azure_disk | ReplicationControllerV1#azure_disk}
 
 ---
 
@@ -11606,7 +11608,7 @@ public readonly azureFile: ReplicationControllerV1SpecTemplateSpecVolumeAzureFil
 
 azure_file block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#azure_file ReplicationControllerV1#azure_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#azure_file | ReplicationControllerV1#azure_file}
 
 ---
 
@@ -11620,7 +11622,7 @@ public readonly cephFs: ReplicationControllerV1SpecTemplateSpecVolumeCephFs;
 
 ceph_fs block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#ceph_fs ReplicationControllerV1#ceph_fs}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#ceph_fs | ReplicationControllerV1#ceph_fs}
 
 ---
 
@@ -11634,7 +11636,7 @@ public readonly cinder: ReplicationControllerV1SpecTemplateSpecVolumeCinder;
 
 cinder block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#cinder ReplicationControllerV1#cinder}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#cinder | ReplicationControllerV1#cinder}
 
 ---
 
@@ -11648,7 +11650,7 @@ public readonly configMap: ReplicationControllerV1SpecTemplateSpecVolumeConfigMa
 
 config_map block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#config_map ReplicationControllerV1#config_map}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#config_map | ReplicationControllerV1#config_map}
 
 ---
 
@@ -11662,7 +11664,7 @@ public readonly csi: ReplicationControllerV1SpecTemplateSpecVolumeCsi;
 
 csi block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#csi ReplicationControllerV1#csi}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#csi | ReplicationControllerV1#csi}
 
 ---
 
@@ -11676,7 +11678,7 @@ public readonly downwardApi: ReplicationControllerV1SpecTemplateSpecVolumeDownwa
 
 downward_api block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#downward_api ReplicationControllerV1#downward_api}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#downward_api | ReplicationControllerV1#downward_api}
 
 ---
 
@@ -11690,7 +11692,7 @@ public readonly emptyDir: ReplicationControllerV1SpecTemplateSpecVolumeEmptyDir;
 
 empty_dir block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#empty_dir ReplicationControllerV1#empty_dir}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#empty_dir | ReplicationControllerV1#empty_dir}
 
 ---
 
@@ -11704,7 +11706,7 @@ public readonly ephemeral: ReplicationControllerV1SpecTemplateSpecVolumeEphemera
 
 ephemeral block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#ephemeral ReplicationControllerV1#ephemeral}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#ephemeral | ReplicationControllerV1#ephemeral}
 
 ---
 
@@ -11718,7 +11720,7 @@ public readonly fc: ReplicationControllerV1SpecTemplateSpecVolumeFc;
 
 fc block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#fc ReplicationControllerV1#fc}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#fc | ReplicationControllerV1#fc}
 
 ---
 
@@ -11732,7 +11734,7 @@ public readonly flexVolume: ReplicationControllerV1SpecTemplateSpecVolumeFlexVol
 
 flex_volume block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#flex_volume ReplicationControllerV1#flex_volume}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#flex_volume | ReplicationControllerV1#flex_volume}
 
 ---
 
@@ -11746,7 +11748,7 @@ public readonly flocker: ReplicationControllerV1SpecTemplateSpecVolumeFlocker;
 
 flocker block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#flocker ReplicationControllerV1#flocker}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#flocker | ReplicationControllerV1#flocker}
 
 ---
 
@@ -11760,7 +11762,7 @@ public readonly gcePersistentDisk: ReplicationControllerV1SpecTemplateSpecVolume
 
 gce_persistent_disk block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#gce_persistent_disk ReplicationControllerV1#gce_persistent_disk}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#gce_persistent_disk | ReplicationControllerV1#gce_persistent_disk}
 
 ---
 
@@ -11774,7 +11776,7 @@ public readonly gitRepo: ReplicationControllerV1SpecTemplateSpecVolumeGitRepo;
 
 git_repo block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#git_repo ReplicationControllerV1#git_repo}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#git_repo | ReplicationControllerV1#git_repo}
 
 ---
 
@@ -11788,7 +11790,7 @@ public readonly glusterfs: ReplicationControllerV1SpecTemplateSpecVolumeGlusterf
 
 glusterfs block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#glusterfs ReplicationControllerV1#glusterfs}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#glusterfs | ReplicationControllerV1#glusterfs}
 
 ---
 
@@ -11802,7 +11804,7 @@ public readonly hostPath: ReplicationControllerV1SpecTemplateSpecVolumeHostPath;
 
 host_path block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#host_path ReplicationControllerV1#host_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#host_path | ReplicationControllerV1#host_path}
 
 ---
 
@@ -11816,7 +11818,7 @@ public readonly iscsi: ReplicationControllerV1SpecTemplateSpecVolumeIscsi;
 
 iscsi block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#iscsi ReplicationControllerV1#iscsi}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#iscsi | ReplicationControllerV1#iscsi}
 
 ---
 
@@ -11830,7 +11832,7 @@ public readonly local: ReplicationControllerV1SpecTemplateSpecVolumeLocal;
 
 local block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#local ReplicationControllerV1#local}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#local | ReplicationControllerV1#local}
 
 ---
 
@@ -11844,7 +11846,7 @@ public readonly name: string;
 
 Volume's name. Must be a DNS_LABEL and unique within the pod. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#name ReplicationControllerV1#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#name | ReplicationControllerV1#name}
 
 ---
 
@@ -11858,7 +11860,7 @@ public readonly nfs: ReplicationControllerV1SpecTemplateSpecVolumeNfs;
 
 nfs block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#nfs ReplicationControllerV1#nfs}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#nfs | ReplicationControllerV1#nfs}
 
 ---
 
@@ -11872,7 +11874,7 @@ public readonly persistentVolumeClaim: ReplicationControllerV1SpecTemplateSpecVo
 
 persistent_volume_claim block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#persistent_volume_claim ReplicationControllerV1#persistent_volume_claim}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#persistent_volume_claim | ReplicationControllerV1#persistent_volume_claim}
 
 ---
 
@@ -11886,7 +11888,7 @@ public readonly photonPersistentDisk: ReplicationControllerV1SpecTemplateSpecVol
 
 photon_persistent_disk block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#photon_persistent_disk ReplicationControllerV1#photon_persistent_disk}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#photon_persistent_disk | ReplicationControllerV1#photon_persistent_disk}
 
 ---
 
@@ -11900,7 +11902,7 @@ public readonly projected: IResolvable | ReplicationControllerV1SpecTemplateSpec
 
 projected block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#projected ReplicationControllerV1#projected}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#projected | ReplicationControllerV1#projected}
 
 ---
 
@@ -11914,7 +11916,7 @@ public readonly quobyte: ReplicationControllerV1SpecTemplateSpecVolumeQuobyte;
 
 quobyte block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#quobyte ReplicationControllerV1#quobyte}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#quobyte | ReplicationControllerV1#quobyte}
 
 ---
 
@@ -11928,7 +11930,7 @@ public readonly rbd: ReplicationControllerV1SpecTemplateSpecVolumeRbd;
 
 rbd block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#rbd ReplicationControllerV1#rbd}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#rbd | ReplicationControllerV1#rbd}
 
 ---
 
@@ -11942,7 +11944,7 @@ public readonly secret: ReplicationControllerV1SpecTemplateSpecVolumeSecret;
 
 secret block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#secret ReplicationControllerV1#secret}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#secret | ReplicationControllerV1#secret}
 
 ---
 
@@ -11956,7 +11958,7 @@ public readonly vsphereVolume: ReplicationControllerV1SpecTemplateSpecVolumeVsph
 
 vsphere_volume block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#vsphere_volume ReplicationControllerV1#vsphere_volume}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#vsphere_volume | ReplicationControllerV1#vsphere_volume}
 
 ---
 
@@ -11991,7 +11993,7 @@ public readonly volumeId: string;
 
 Unique ID of the persistent disk resource in AWS (Amazon EBS volume). More info: https://kubernetes.io/docs/concepts/storage/volumes#awselasticblockstore.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#volume_id ReplicationControllerV1#volume_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#volume_id | ReplicationControllerV1#volume_id}
 
 ---
 
@@ -12007,7 +12009,7 @@ Filesystem type of the volume that you want to mount.
 
 Tip: Ensure that the filesystem type is supported by the host operating system. Examples: "ext4", "xfs", "ntfs". Implicitly inferred to be "ext4" if unspecified. More info: https://kubernetes.io/docs/concepts/storage/volumes#awselasticblockstore
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#fs_type ReplicationControllerV1#fs_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#fs_type | ReplicationControllerV1#fs_type}
 
 ---
 
@@ -12023,7 +12025,7 @@ The partition in the volume that you want to mount.
 
 If omitted, the default is to mount by volume name. Examples: For volume /dev/sda1, you specify the partition as "1". Similarly, the volume partition for /dev/sda is "0" (or you can leave the property empty).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#partition ReplicationControllerV1#partition}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#partition | ReplicationControllerV1#partition}
 
 ---
 
@@ -12037,7 +12039,7 @@ public readonly readOnly: boolean | IResolvable;
 
 Whether to set the read-only property in VolumeMounts to "true". If omitted, the default is "false". More info: https://kubernetes.io/docs/concepts/storage/volumes#awselasticblockstore.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#read_only ReplicationControllerV1#read_only}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#read_only | ReplicationControllerV1#read_only}
 
 ---
 
@@ -12074,7 +12076,7 @@ public readonly cachingMode: string;
 
 Host Caching mode: None, Read Only, Read Write.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#caching_mode ReplicationControllerV1#caching_mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#caching_mode | ReplicationControllerV1#caching_mode}
 
 ---
 
@@ -12088,7 +12090,7 @@ public readonly dataDiskUri: string;
 
 The URI the data disk in the blob storage.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#data_disk_uri ReplicationControllerV1#data_disk_uri}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#data_disk_uri | ReplicationControllerV1#data_disk_uri}
 
 ---
 
@@ -12102,7 +12104,7 @@ public readonly diskName: string;
 
 The Name of the data disk in the blob storage.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#disk_name ReplicationControllerV1#disk_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#disk_name | ReplicationControllerV1#disk_name}
 
 ---
 
@@ -12118,7 +12120,7 @@ Filesystem type to mount.
 
 Must be a filesystem type supported by the host operating system. Ex. "ext4", "xfs", "ntfs". Implicitly inferred to be "ext4" if unspecified.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#fs_type ReplicationControllerV1#fs_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#fs_type | ReplicationControllerV1#fs_type}
 
 ---
 
@@ -12132,7 +12134,7 @@ public readonly kind: string;
 
 The type for the data disk. Expected values: Shared, Dedicated, Managed. Defaults to Shared.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#kind ReplicationControllerV1#kind}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#kind | ReplicationControllerV1#kind}
 
 ---
 
@@ -12146,7 +12148,7 @@ public readonly readOnly: boolean | IResolvable;
 
 Whether to force the read-only setting in VolumeMounts. Defaults to false (read/write).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#read_only ReplicationControllerV1#read_only}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#read_only | ReplicationControllerV1#read_only}
 
 ---
 
@@ -12181,7 +12183,7 @@ public readonly secretName: string;
 
 The name of secret that contains Azure Storage Account Name and Key.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#secret_name ReplicationControllerV1#secret_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#secret_name | ReplicationControllerV1#secret_name}
 
 ---
 
@@ -12195,7 +12197,7 @@ public readonly shareName: string;
 
 Share Name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#share_name ReplicationControllerV1#share_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#share_name | ReplicationControllerV1#share_name}
 
 ---
 
@@ -12209,7 +12211,7 @@ public readonly readOnly: boolean | IResolvable;
 
 Whether to force the read-only setting in VolumeMounts. Defaults to false (read/write).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#read_only ReplicationControllerV1#read_only}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#read_only | ReplicationControllerV1#read_only}
 
 ---
 
@@ -12225,7 +12227,7 @@ The namespace of the secret that contains Azure Storage Account Name and Key.
 
 For Kubernetes up to 1.18.x the default is the same as the Pod. For Kubernetes 1.19.x and later the default is "default" namespace.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#secret_namespace ReplicationControllerV1#secret_namespace}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#secret_namespace | ReplicationControllerV1#secret_namespace}
 
 ---
 
@@ -12262,7 +12264,7 @@ public readonly monitors: string[];
 
 Monitors is a collection of Ceph monitors. More info: https://examples.k8s.io/volumes/cephfs/README.md#how-to-use-it.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#monitors ReplicationControllerV1#monitors}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#monitors | ReplicationControllerV1#monitors}
 
 ---
 
@@ -12276,7 +12278,7 @@ public readonly path: string;
 
 Used as the mounted root, rather than the full Ceph tree, default is /.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#path ReplicationControllerV1#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#path | ReplicationControllerV1#path}
 
 ---
 
@@ -12290,7 +12292,7 @@ public readonly readOnly: boolean | IResolvable;
 
 Whether to force the read-only setting in VolumeMounts. Defaults to `false` (read/write). More info: https://examples.k8s.io/volumes/cephfs/README.md#how-to-use-it.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#read_only ReplicationControllerV1#read_only}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#read_only | ReplicationControllerV1#read_only}
 
 ---
 
@@ -12304,7 +12306,7 @@ public readonly secretFile: string;
 
 The path to key ring for User, default is `/etc/ceph/user.secret`. More info: https://examples.k8s.io/volumes/cephfs/README.md#how-to-use-it.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#secret_file ReplicationControllerV1#secret_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#secret_file | ReplicationControllerV1#secret_file}
 
 ---
 
@@ -12318,7 +12320,7 @@ public readonly secretRef: ReplicationControllerV1SpecTemplateSpecVolumeCephFsSe
 
 secret_ref block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#secret_ref ReplicationControllerV1#secret_ref}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#secret_ref | ReplicationControllerV1#secret_ref}
 
 ---
 
@@ -12332,7 +12334,7 @@ public readonly user: string;
 
 User is the rados user name, default is admin. More info: https://examples.k8s.io/volumes/cephfs/README.md#how-to-use-it.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#user ReplicationControllerV1#user}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#user | ReplicationControllerV1#user}
 
 ---
 
@@ -12365,7 +12367,7 @@ public readonly name: string;
 
 Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#name ReplicationControllerV1#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#name | ReplicationControllerV1#name}
 
 ---
 
@@ -12379,7 +12381,7 @@ public readonly namespace: string;
 
 Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#namespace ReplicationControllerV1#namespace}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#namespace | ReplicationControllerV1#namespace}
 
 ---
 
@@ -12413,7 +12415,7 @@ public readonly volumeId: string;
 
 Volume ID used to identify the volume in Cinder. More info: https://examples.k8s.io/mysql-cinder-pd/README.md.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#volume_id ReplicationControllerV1#volume_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#volume_id | ReplicationControllerV1#volume_id}
 
 ---
 
@@ -12429,7 +12431,7 @@ Filesystem type to mount.
 
 Must be a filesystem type supported by the host operating system. Examples: "ext4", "xfs", "ntfs". Implicitly inferred to be "ext4" if unspecified. More info: https://examples.k8s.io/mysql-cinder-pd/README.md
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#fs_type ReplicationControllerV1#fs_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#fs_type | ReplicationControllerV1#fs_type}
 
 ---
 
@@ -12443,7 +12445,7 @@ public readonly readOnly: boolean | IResolvable;
 
 Whether to force the read-only setting in VolumeMounts. Defaults to false (read/write). More info: https://examples.k8s.io/mysql-cinder-pd/README.md.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#read_only ReplicationControllerV1#read_only}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#read_only | ReplicationControllerV1#read_only}
 
 ---
 
@@ -12480,7 +12482,7 @@ Optional: mode bits to use on created files by default.
 
 Must be a value between 0 and 0777. Defaults to 0644. Directories within the path are not affected by this setting. This might be in conflict with other options that affect the file mode, like fsGroup, and the result can be other mode bits set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#default_mode ReplicationControllerV1#default_mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#default_mode | ReplicationControllerV1#default_mode}
 
 ---
 
@@ -12494,7 +12496,7 @@ public readonly items: IResolvable | ReplicationControllerV1SpecTemplateSpecVolu
 
 items block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#items ReplicationControllerV1#items}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#items | ReplicationControllerV1#items}
 
 ---
 
@@ -12508,7 +12510,7 @@ public readonly name: string;
 
 Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#name ReplicationControllerV1#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#name | ReplicationControllerV1#name}
 
 ---
 
@@ -12522,7 +12524,7 @@ public readonly optional: boolean | IResolvable;
 
 Optional: Specify whether the ConfigMap or its keys must be defined.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#optional ReplicationControllerV1#optional}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#optional | ReplicationControllerV1#optional}
 
 ---
 
@@ -12556,7 +12558,7 @@ public readonly key: string;
 
 The key to project.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#key ReplicationControllerV1#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#key | ReplicationControllerV1#key}
 
 ---
 
@@ -12572,7 +12574,7 @@ Optional: mode bits to use on this file, must be a value between 0 and 0777.
 
 If not specified, the volume defaultMode will be used. This might be in conflict with other options that affect the file mode, like fsGroup, and the result can be other mode bits set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#mode ReplicationControllerV1#mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#mode | ReplicationControllerV1#mode}
 
 ---
 
@@ -12588,7 +12590,7 @@ The relative path of the file to map the key to.
 
 May not be an absolute path. May not contain the path element '..'. May not start with the string '..'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#path ReplicationControllerV1#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#path | ReplicationControllerV1#path}
 
 ---
 
@@ -12624,7 +12626,7 @@ public readonly driver: string;
 
 the name of the volume driver to use. More info: https://kubernetes.io/docs/concepts/storage/volumes/#csi.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#driver ReplicationControllerV1#driver}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#driver | ReplicationControllerV1#driver}
 
 ---
 
@@ -12640,7 +12642,7 @@ Filesystem type to mount.
 
 Must be a filesystem type supported by the host operating system. Ex. "ext4", "xfs", "ntfs". Implicitly inferred to be "ext4" if unspecified.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#fs_type ReplicationControllerV1#fs_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#fs_type | ReplicationControllerV1#fs_type}
 
 ---
 
@@ -12654,7 +12656,7 @@ public readonly nodePublishSecretRef: ReplicationControllerV1SpecTemplateSpecVol
 
 node_publish_secret_ref block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#node_publish_secret_ref ReplicationControllerV1#node_publish_secret_ref}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#node_publish_secret_ref | ReplicationControllerV1#node_publish_secret_ref}
 
 ---
 
@@ -12668,7 +12670,7 @@ public readonly readOnly: boolean | IResolvable;
 
 Whether to set the read-only property in VolumeMounts to "true". If omitted, the default is "false". More info: https://kubernetes.io/docs/concepts/storage/volumes#csi.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#read_only ReplicationControllerV1#read_only}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#read_only | ReplicationControllerV1#read_only}
 
 ---
 
@@ -12682,7 +12684,7 @@ public readonly volumeAttributes: {[ key: string ]: string};
 
 Attributes of the volume to publish.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#volume_attributes ReplicationControllerV1#volume_attributes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#volume_attributes | ReplicationControllerV1#volume_attributes}
 
 ---
 
@@ -12714,7 +12716,7 @@ public readonly name: string;
 
 Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#name ReplicationControllerV1#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#name | ReplicationControllerV1#name}
 
 ---
 
@@ -12749,7 +12751,7 @@ Optional: mode bits to use on created files by default.
 
 Must be a value between 0 and 0777. Defaults to 0644. Directories within the path are not affected by this setting. This might be in conflict with other options that affect the file mode, like fsGroup, and the result can be other mode bits set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#default_mode ReplicationControllerV1#default_mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#default_mode | ReplicationControllerV1#default_mode}
 
 ---
 
@@ -12763,7 +12765,7 @@ public readonly items: IResolvable | ReplicationControllerV1SpecTemplateSpecVolu
 
 items block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#items ReplicationControllerV1#items}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#items | ReplicationControllerV1#items}
 
 ---
 
@@ -12798,7 +12800,7 @@ public readonly fieldRef: ReplicationControllerV1SpecTemplateSpecVolumeDownwardA
 
 field_ref block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#field_ref ReplicationControllerV1#field_ref}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#field_ref | ReplicationControllerV1#field_ref}
 
 ---
 
@@ -12814,7 +12816,7 @@ Path is the relative path name of the file to be created.
 
 Must not be absolute or contain the '..' path. Must be utf-8 encoded. The first item of the relative path must not start with '..'
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#path ReplicationControllerV1#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#path | ReplicationControllerV1#path}
 
 ---
 
@@ -12830,7 +12832,7 @@ Optional: mode bits to use on this file, must be a value between 0 and 0777.
 
 If not specified, the volume defaultMode will be used. This might be in conflict with other options that affect the file mode, like fsGroup, and the result can be other mode bits set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#mode ReplicationControllerV1#mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#mode | ReplicationControllerV1#mode}
 
 ---
 
@@ -12844,7 +12846,7 @@ public readonly resourceFieldRef: ReplicationControllerV1SpecTemplateSpecVolumeD
 
 resource_field_ref block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#resource_field_ref ReplicationControllerV1#resource_field_ref}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#resource_field_ref | ReplicationControllerV1#resource_field_ref}
 
 ---
 
@@ -12877,7 +12879,7 @@ public readonly apiVersion: string;
 
 Version of the schema the FieldPath is written in terms of, defaults to "v1".
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#api_version ReplicationControllerV1#api_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#api_version | ReplicationControllerV1#api_version}
 
 ---
 
@@ -12891,7 +12893,7 @@ public readonly fieldPath: string;
 
 Path of the field to select in the specified API version.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#field_path ReplicationControllerV1#field_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#field_path | ReplicationControllerV1#field_path}
 
 ---
 
@@ -12909,9 +12911,9 @@ const replicationControllerV1SpecTemplateSpecVolumeDownwardApiItemsResourceField
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecVolumeDownwardApiItemsResourceFieldRef.property.containerName">containerName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#container_name ReplicationControllerV1#container_name}. |
+| <code><a href="#@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecVolumeDownwardApiItemsResourceFieldRef.property.containerName">containerName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#container_name \| ReplicationControllerV1#container_name}. |
 | <code><a href="#@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecVolumeDownwardApiItemsResourceFieldRef.property.resource">resource</a></code> | <code>string</code> | Resource to select. |
-| <code><a href="#@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecVolumeDownwardApiItemsResourceFieldRef.property.divisor">divisor</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#divisor ReplicationControllerV1#divisor}. |
+| <code><a href="#@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecVolumeDownwardApiItemsResourceFieldRef.property.divisor">divisor</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#divisor \| ReplicationControllerV1#divisor}. |
 
 ---
 
@@ -12923,7 +12925,7 @@ public readonly containerName: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#container_name ReplicationControllerV1#container_name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#container_name | ReplicationControllerV1#container_name}.
 
 ---
 
@@ -12937,7 +12939,7 @@ public readonly resource: string;
 
 Resource to select.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#resource ReplicationControllerV1#resource}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#resource | ReplicationControllerV1#resource}
 
 ---
 
@@ -12949,7 +12951,7 @@ public readonly divisor: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#divisor ReplicationControllerV1#divisor}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#divisor | ReplicationControllerV1#divisor}.
 
 ---
 
@@ -12984,7 +12986,7 @@ What type of storage medium should back this directory.
 
 The default is "" which means to use the node's default medium. Must be one of ["" "Memory" "HugePages" "HugePages-2Mi" "HugePages-1Gi"]. More info: https://kubernetes.io/docs/concepts/storage/volumes#emptydir
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#medium ReplicationControllerV1#medium}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#medium | ReplicationControllerV1#medium}
 
 ---
 
@@ -12998,7 +13000,7 @@ public readonly sizeLimit: string;
 
 Total amount of local storage required for this EmptyDir volume.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#size_limit ReplicationControllerV1#size_limit}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#size_limit | ReplicationControllerV1#size_limit}
 
 ---
 
@@ -13030,7 +13032,7 @@ public readonly volumeClaimTemplate: ReplicationControllerV1SpecTemplateSpecVolu
 
 volume_claim_template block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#volume_claim_template ReplicationControllerV1#volume_claim_template}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#volume_claim_template | ReplicationControllerV1#volume_claim_template}
 
 ---
 
@@ -13063,7 +13065,7 @@ public readonly spec: ReplicationControllerV1SpecTemplateSpecVolumeEphemeralVolu
 
 spec block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#spec ReplicationControllerV1#spec}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#spec | ReplicationControllerV1#spec}
 
 ---
 
@@ -13077,7 +13079,7 @@ public readonly metadata: ReplicationControllerV1SpecTemplateSpecVolumeEphemeral
 
 metadata block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#metadata ReplicationControllerV1#metadata}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#metadata | ReplicationControllerV1#metadata}
 
 ---
 
@@ -13112,7 +13114,7 @@ An unstructured key value map stored with the persistent volume claim that may b
 
 More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/annotations/
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#annotations ReplicationControllerV1#annotations}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#annotations | ReplicationControllerV1#annotations}
 
 ---
 
@@ -13128,7 +13130,7 @@ Map of string keys and values that can be used to organize and categorize (scope
 
 May match selectors of replication controllers and services. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/labels/
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#labels ReplicationControllerV1#labels}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#labels | ReplicationControllerV1#labels}
 
 ---
 
@@ -13165,7 +13167,7 @@ public readonly accessModes: string[];
 
 A set of the desired access modes the volume should have. More info: https://kubernetes.io/docs/concepts/storage/persistent-volumes#access-modes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#access_modes ReplicationControllerV1#access_modes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#access_modes | ReplicationControllerV1#access_modes}
 
 ---
 
@@ -13179,7 +13181,7 @@ public readonly resources: ReplicationControllerV1SpecTemplateSpecVolumeEphemera
 
 resources block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#resources ReplicationControllerV1#resources}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#resources | ReplicationControllerV1#resources}
 
 ---
 
@@ -13193,7 +13195,7 @@ public readonly selector: ReplicationControllerV1SpecTemplateSpecVolumeEphemeral
 
 selector block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#selector ReplicationControllerV1#selector}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#selector | ReplicationControllerV1#selector}
 
 ---
 
@@ -13207,7 +13209,7 @@ public readonly storageClassName: string;
 
 Name of the storage class requested by the claim.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#storage_class_name ReplicationControllerV1#storage_class_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#storage_class_name | ReplicationControllerV1#storage_class_name}
 
 ---
 
@@ -13221,7 +13223,7 @@ public readonly volumeMode: string;
 
 Defines what type of volume is required by the claim.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#volume_mode ReplicationControllerV1#volume_mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#volume_mode | ReplicationControllerV1#volume_mode}
 
 ---
 
@@ -13235,7 +13237,7 @@ public readonly volumeName: string;
 
 The binding reference to the PersistentVolume backing this claim.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#volume_name ReplicationControllerV1#volume_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#volume_name | ReplicationControllerV1#volume_name}
 
 ---
 
@@ -13268,7 +13270,7 @@ public readonly limits: {[ key: string ]: string};
 
 Map describing the maximum amount of compute resources allowed. More info: https://kubernetes.io/docs/concepts/configuration/manage-resources-containers/.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#limits ReplicationControllerV1#limits}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#limits | ReplicationControllerV1#limits}
 
 ---
 
@@ -13284,7 +13286,7 @@ Map describing the minimum amount of compute resources required.
 
 If this is omitted for a container, it defaults to `limits` if that is explicitly specified, otherwise to an implementation-defined value. More info: https://kubernetes.io/docs/concepts/configuration/manage-resources-containers/
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#requests ReplicationControllerV1#requests}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#requests | ReplicationControllerV1#requests}
 
 ---
 
@@ -13317,7 +13319,7 @@ public readonly matchExpressions: IResolvable | ReplicationControllerV1SpecTempl
 
 match_expressions block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#match_expressions ReplicationControllerV1#match_expressions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#match_expressions | ReplicationControllerV1#match_expressions}
 
 ---
 
@@ -13333,7 +13335,7 @@ A map of {key,value} pairs.
 
 A single {key,value} in the matchLabels map is equivalent to an element of `match_expressions`, whose key field is "key", the operator is "In", and the values array contains only "value". The requirements are ANDed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#match_labels ReplicationControllerV1#match_labels}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#match_labels | ReplicationControllerV1#match_labels}
 
 ---
 
@@ -13367,7 +13369,7 @@ public readonly key: string;
 
 The label key that the selector applies to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#key ReplicationControllerV1#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#key | ReplicationControllerV1#key}
 
 ---
 
@@ -13381,7 +13383,7 @@ public readonly operator: string;
 
 A key's relationship to a set of values. Valid operators ard `In`, `NotIn`, `Exists` and `DoesNotExist`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#operator ReplicationControllerV1#operator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#operator | ReplicationControllerV1#operator}
 
 ---
 
@@ -13397,7 +13399,7 @@ An array of string values.
 
 If the operator is `In` or `NotIn`, the values array must be non-empty. If the operator is `Exists` or `DoesNotExist`, the values array must be empty. This array is replaced during a strategic merge patch.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#values ReplicationControllerV1#values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#values | ReplicationControllerV1#values}
 
 ---
 
@@ -13432,7 +13434,7 @@ public readonly lun: number;
 
 FC target lun number.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#lun ReplicationControllerV1#lun}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#lun | ReplicationControllerV1#lun}
 
 ---
 
@@ -13446,7 +13448,7 @@ public readonly targetWwNs: string[];
 
 FC target worldwide names (WWNs).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#target_ww_ns ReplicationControllerV1#target_ww_ns}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#target_ww_ns | ReplicationControllerV1#target_ww_ns}
 
 ---
 
@@ -13462,7 +13464,7 @@ Filesystem type to mount.
 
 Must be a filesystem type supported by the host operating system. Ex. "ext4", "xfs", "ntfs". Implicitly inferred to be "ext4" if unspecified.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#fs_type ReplicationControllerV1#fs_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#fs_type | ReplicationControllerV1#fs_type}
 
 ---
 
@@ -13476,7 +13478,7 @@ public readonly readOnly: boolean | IResolvable;
 
 Whether to force the read-only setting in VolumeMounts. Defaults to false (read/write).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#read_only ReplicationControllerV1#read_only}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#read_only | ReplicationControllerV1#read_only}
 
 ---
 
@@ -13512,7 +13514,7 @@ public readonly driver: string;
 
 Driver is the name of the driver to use for this volume.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#driver ReplicationControllerV1#driver}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#driver | ReplicationControllerV1#driver}
 
 ---
 
@@ -13528,7 +13530,7 @@ Filesystem type to mount.
 
 Must be a filesystem type supported by the host operating system. Ex. "ext4", "xfs", "ntfs". The default filesystem depends on FlexVolume script.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#fs_type ReplicationControllerV1#fs_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#fs_type | ReplicationControllerV1#fs_type}
 
 ---
 
@@ -13542,7 +13544,7 @@ public readonly options: {[ key: string ]: string};
 
 Extra command options if any.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#options ReplicationControllerV1#options}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#options | ReplicationControllerV1#options}
 
 ---
 
@@ -13556,7 +13558,7 @@ public readonly readOnly: boolean | IResolvable;
 
 Whether to force the ReadOnly setting in VolumeMounts. Defaults to false (read/write).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#read_only ReplicationControllerV1#read_only}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#read_only | ReplicationControllerV1#read_only}
 
 ---
 
@@ -13570,7 +13572,7 @@ public readonly secretRef: ReplicationControllerV1SpecTemplateSpecVolumeFlexVolu
 
 secret_ref block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#secret_ref ReplicationControllerV1#secret_ref}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#secret_ref | ReplicationControllerV1#secret_ref}
 
 ---
 
@@ -13603,7 +13605,7 @@ public readonly name: string;
 
 Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#name ReplicationControllerV1#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#name | ReplicationControllerV1#name}
 
 ---
 
@@ -13617,7 +13619,7 @@ public readonly namespace: string;
 
 Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#namespace ReplicationControllerV1#namespace}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#namespace | ReplicationControllerV1#namespace}
 
 ---
 
@@ -13650,7 +13652,7 @@ public readonly datasetName: string;
 
 Name of the dataset stored as metadata -> name on the dataset for Flocker should be considered as deprecated.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#dataset_name ReplicationControllerV1#dataset_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#dataset_name | ReplicationControllerV1#dataset_name}
 
 ---
 
@@ -13664,7 +13666,7 @@ public readonly datasetUuid: string;
 
 UUID of the dataset. This is unique identifier of a Flocker dataset.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#dataset_uuid ReplicationControllerV1#dataset_uuid}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#dataset_uuid | ReplicationControllerV1#dataset_uuid}
 
 ---
 
@@ -13699,7 +13701,7 @@ public readonly pdName: string;
 
 Unique name of the PD resource in GCE. Used to identify the disk in GCE. More info: https://kubernetes.io/docs/concepts/storage/volumes#gcepersistentdisk.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#pd_name ReplicationControllerV1#pd_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#pd_name | ReplicationControllerV1#pd_name}
 
 ---
 
@@ -13715,7 +13717,7 @@ Filesystem type of the volume that you want to mount.
 
 Tip: Ensure that the filesystem type is supported by the host operating system. Examples: "ext4", "xfs", "ntfs". Implicitly inferred to be "ext4" if unspecified. More info: https://kubernetes.io/docs/concepts/storage/volumes#gcepersistentdisk
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#fs_type ReplicationControllerV1#fs_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#fs_type | ReplicationControllerV1#fs_type}
 
 ---
 
@@ -13731,7 +13733,7 @@ The partition in the volume that you want to mount.
 
 If omitted, the default is to mount by volume name. Examples: For volume /dev/sda1, you specify the partition as "1". Similarly, the volume partition for /dev/sda is "0" (or you can leave the property empty). More info: https://kubernetes.io/docs/concepts/storage/volumes#gcepersistentdisk
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#partition ReplicationControllerV1#partition}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#partition | ReplicationControllerV1#partition}
 
 ---
 
@@ -13745,7 +13747,7 @@ public readonly readOnly: boolean | IResolvable;
 
 Whether to force the ReadOnly setting in VolumeMounts. Defaults to false. More info: https://kubernetes.io/docs/concepts/storage/volumes#gcepersistentdisk.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#read_only ReplicationControllerV1#read_only}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#read_only | ReplicationControllerV1#read_only}
 
 ---
 
@@ -13781,7 +13783,7 @@ Target directory name.
 
 Must not contain or start with '..'. If '.' is supplied, the volume directory will be the git repository. Otherwise, if specified, the volume will contain the git repository in the subdirectory with the given name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#directory ReplicationControllerV1#directory}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#directory | ReplicationControllerV1#directory}
 
 ---
 
@@ -13795,7 +13797,7 @@ public readonly repository: string;
 
 Repository URL.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#repository ReplicationControllerV1#repository}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#repository | ReplicationControllerV1#repository}
 
 ---
 
@@ -13809,7 +13811,7 @@ public readonly revision: string;
 
 Commit hash for the specified revision.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#revision ReplicationControllerV1#revision}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#revision | ReplicationControllerV1#revision}
 
 ---
 
@@ -13843,7 +13845,7 @@ public readonly endpointsName: string;
 
 The endpoint name that details Glusterfs topology. More info: https://examples.k8s.io/volumes/glusterfs/README.md#create-a-pod.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#endpoints_name ReplicationControllerV1#endpoints_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#endpoints_name | ReplicationControllerV1#endpoints_name}
 
 ---
 
@@ -13857,7 +13859,7 @@ public readonly path: string;
 
 The Glusterfs volume path. More info: https://examples.k8s.io/volumes/glusterfs/README.md#create-a-pod.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#path ReplicationControllerV1#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#path | ReplicationControllerV1#path}
 
 ---
 
@@ -13871,7 +13873,7 @@ public readonly readOnly: boolean | IResolvable;
 
 Whether to force the Glusterfs volume to be mounted with read-only permissions. Defaults to false. More info: https://examples.k8s.io/volumes/glusterfs/README.md#create-a-pod.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#read_only ReplicationControllerV1#read_only}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#read_only | ReplicationControllerV1#read_only}
 
 ---
 
@@ -13904,7 +13906,7 @@ public readonly path: string;
 
 Path of the directory on the host. More info: https://kubernetes.io/docs/concepts/storage/volumes#hostpath.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#path ReplicationControllerV1#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#path | ReplicationControllerV1#path}
 
 ---
 
@@ -13918,7 +13920,7 @@ public readonly type: string;
 
 Type for HostPath volume. Allowed values are "" (default), DirectoryOrCreate, Directory, FileOrCreate, File, Socket, CharDevice and BlockDevice.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#type ReplicationControllerV1#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#type | ReplicationControllerV1#type}
 
 ---
 
@@ -13955,7 +13957,7 @@ public readonly iqn: string;
 
 Target iSCSI Qualified Name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#iqn ReplicationControllerV1#iqn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#iqn | ReplicationControllerV1#iqn}
 
 ---
 
@@ -13971,7 +13973,7 @@ iSCSI target portal.
 
 The portal is either an IP or ip_addr:port if the port is other than default (typically TCP ports 860 and 3260).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#target_portal ReplicationControllerV1#target_portal}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#target_portal | ReplicationControllerV1#target_portal}
 
 ---
 
@@ -13987,7 +13989,7 @@ Filesystem type of the volume that you want to mount.
 
 Tip: Ensure that the filesystem type is supported by the host operating system. Examples: "ext4", "xfs", "ntfs". Implicitly inferred to be "ext4" if unspecified. More info: https://kubernetes.io/docs/concepts/storage/volumes#iscsi
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#fs_type ReplicationControllerV1#fs_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#fs_type | ReplicationControllerV1#fs_type}
 
 ---
 
@@ -14001,7 +14003,7 @@ public readonly iscsiInterface: string;
 
 iSCSI interface name that uses an iSCSI transport. Defaults to 'default' (tcp).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#iscsi_interface ReplicationControllerV1#iscsi_interface}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#iscsi_interface | ReplicationControllerV1#iscsi_interface}
 
 ---
 
@@ -14015,7 +14017,7 @@ public readonly lun: number;
 
 iSCSI target lun number.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#lun ReplicationControllerV1#lun}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#lun | ReplicationControllerV1#lun}
 
 ---
 
@@ -14029,7 +14031,7 @@ public readonly readOnly: boolean | IResolvable;
 
 Whether to force the read-only setting in VolumeMounts. Defaults to false.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#read_only ReplicationControllerV1#read_only}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#read_only | ReplicationControllerV1#read_only}
 
 ---
 
@@ -14061,7 +14063,7 @@ public readonly path: string;
 
 Path of the directory on the host. More info: https://kubernetes.io/docs/concepts/storage/volumes#local.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#path ReplicationControllerV1#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#path | ReplicationControllerV1#path}
 
 ---
 
@@ -14095,7 +14097,7 @@ public readonly path: string;
 
 Path that is exported by the NFS server. More info: https://kubernetes.io/docs/concepts/storage/volumes#nfs.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#path ReplicationControllerV1#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#path | ReplicationControllerV1#path}
 
 ---
 
@@ -14109,7 +14111,7 @@ public readonly server: string;
 
 Server is the hostname or IP address of the NFS server. More info: https://kubernetes.io/docs/concepts/storage/volumes#nfs.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#server ReplicationControllerV1#server}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#server | ReplicationControllerV1#server}
 
 ---
 
@@ -14123,7 +14125,7 @@ public readonly readOnly: boolean | IResolvable;
 
 Whether to force the NFS export to be mounted with read-only permissions. Defaults to false. More info: https://kubernetes.io/docs/concepts/storage/volumes#nfs.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#read_only ReplicationControllerV1#read_only}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#read_only | ReplicationControllerV1#read_only}
 
 ---
 
@@ -14156,7 +14158,7 @@ public readonly claimName: string;
 
 ClaimName is the name of a PersistentVolumeClaim in the same.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#claim_name ReplicationControllerV1#claim_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#claim_name | ReplicationControllerV1#claim_name}
 
 ---
 
@@ -14170,7 +14172,7 @@ public readonly readOnly: boolean | IResolvable;
 
 Will force the ReadOnly setting in VolumeMounts.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#read_only ReplicationControllerV1#read_only}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#read_only | ReplicationControllerV1#read_only}
 
 ---
 
@@ -14203,7 +14205,7 @@ public readonly pdId: string;
 
 ID that identifies Photon Controller persistent disk.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#pd_id ReplicationControllerV1#pd_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#pd_id | ReplicationControllerV1#pd_id}
 
 ---
 
@@ -14219,7 +14221,7 @@ Filesystem type to mount.
 
 Must be a filesystem type supported by the host operating system. Ex. "ext4", "xfs", "ntfs". Implicitly inferred to be "ext4" if unspecified.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#fs_type ReplicationControllerV1#fs_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#fs_type | ReplicationControllerV1#fs_type}
 
 ---
 
@@ -14252,7 +14254,7 @@ public readonly sources: IResolvable | ReplicationControllerV1SpecTemplateSpecVo
 
 sources block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#sources ReplicationControllerV1#sources}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#sources | ReplicationControllerV1#sources}
 
 ---
 
@@ -14268,7 +14270,7 @@ Optional: mode bits to use on created files by default.
 
 Must be a value between 0 and 0777. Defaults to 0644. Directories within the path are not affected by this setting. This might be in conflict with other options that affect the file mode, like fsGroup, and the result can be other mode bits set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#default_mode ReplicationControllerV1#default_mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#default_mode | ReplicationControllerV1#default_mode}
 
 ---
 
@@ -14303,7 +14305,7 @@ public readonly configMap: IResolvable | ReplicationControllerV1SpecTemplateSpec
 
 config_map block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#config_map ReplicationControllerV1#config_map}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#config_map | ReplicationControllerV1#config_map}
 
 ---
 
@@ -14317,7 +14319,7 @@ public readonly downwardApi: ReplicationControllerV1SpecTemplateSpecVolumeProjec
 
 downward_api block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#downward_api ReplicationControllerV1#downward_api}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#downward_api | ReplicationControllerV1#downward_api}
 
 ---
 
@@ -14331,7 +14333,7 @@ public readonly secret: IResolvable | ReplicationControllerV1SpecTemplateSpecVol
 
 secret block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#secret ReplicationControllerV1#secret}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#secret | ReplicationControllerV1#secret}
 
 ---
 
@@ -14345,7 +14347,7 @@ public readonly serviceAccountToken: ReplicationControllerV1SpecTemplateSpecVolu
 
 service_account_token block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#service_account_token ReplicationControllerV1#service_account_token}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#service_account_token | ReplicationControllerV1#service_account_token}
 
 ---
 
@@ -14379,7 +14381,7 @@ public readonly items: IResolvable | ReplicationControllerV1SpecTemplateSpecVolu
 
 items block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#items ReplicationControllerV1#items}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#items | ReplicationControllerV1#items}
 
 ---
 
@@ -14393,7 +14395,7 @@ public readonly name: string;
 
 Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#name ReplicationControllerV1#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#name | ReplicationControllerV1#name}
 
 ---
 
@@ -14407,7 +14409,7 @@ public readonly optional: boolean | IResolvable;
 
 Optional: Specify whether the ConfigMap or it's keys must be defined.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#optional ReplicationControllerV1#optional}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#optional | ReplicationControllerV1#optional}
 
 ---
 
@@ -14441,7 +14443,7 @@ public readonly key: string;
 
 The key to project.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#key ReplicationControllerV1#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#key | ReplicationControllerV1#key}
 
 ---
 
@@ -14457,7 +14459,7 @@ Optional: mode bits to use on this file, must be a value between 0 and 0777.
 
 If not specified, the volume defaultMode will be used. This might be in conflict with other options that affect the file mode, like fsGroup, and the result can be other mode bits set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#mode ReplicationControllerV1#mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#mode | ReplicationControllerV1#mode}
 
 ---
 
@@ -14473,7 +14475,7 @@ The relative path of the file to map the key to.
 
 May not be an absolute path. May not contain the path element '..'. May not start with the string '..'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#path ReplicationControllerV1#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#path | ReplicationControllerV1#path}
 
 ---
 
@@ -14505,7 +14507,7 @@ public readonly items: IResolvable | ReplicationControllerV1SpecTemplateSpecVolu
 
 items block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#items ReplicationControllerV1#items}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#items | ReplicationControllerV1#items}
 
 ---
 
@@ -14542,7 +14544,7 @@ Path is the relative path name of the file to be created.
 
 Must not be absolute or contain the '..' path. Must be utf-8 encoded. The first item of the relative path must not start with '..'
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#path ReplicationControllerV1#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#path | ReplicationControllerV1#path}
 
 ---
 
@@ -14556,7 +14558,7 @@ public readonly fieldRef: ReplicationControllerV1SpecTemplateSpecVolumeProjected
 
 field_ref block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#field_ref ReplicationControllerV1#field_ref}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#field_ref | ReplicationControllerV1#field_ref}
 
 ---
 
@@ -14572,7 +14574,7 @@ Mode bits to use on this file, must be a value between 0 and 0777.
 
 If not specified, the volume defaultMode will be used. This might be in conflict with other options that affect the file mode, like fsGroup, and the result can be other mode bits set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#mode ReplicationControllerV1#mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#mode | ReplicationControllerV1#mode}
 
 ---
 
@@ -14586,7 +14588,7 @@ public readonly resourceFieldRef: ReplicationControllerV1SpecTemplateSpecVolumeP
 
 resource_field_ref block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#resource_field_ref ReplicationControllerV1#resource_field_ref}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#resource_field_ref | ReplicationControllerV1#resource_field_ref}
 
 ---
 
@@ -14619,7 +14621,7 @@ public readonly apiVersion: string;
 
 Version of the schema the FieldPath is written in terms of, defaults to 'v1'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#api_version ReplicationControllerV1#api_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#api_version | ReplicationControllerV1#api_version}
 
 ---
 
@@ -14633,7 +14635,7 @@ public readonly fieldPath: string;
 
 Path of the field to select in the specified API version.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#field_path ReplicationControllerV1#field_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#field_path | ReplicationControllerV1#field_path}
 
 ---
 
@@ -14651,9 +14653,9 @@ const replicationControllerV1SpecTemplateSpecVolumeProjectedSourcesDownwardApiIt
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecVolumeProjectedSourcesDownwardApiItemsResourceFieldRef.property.containerName">containerName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#container_name ReplicationControllerV1#container_name}. |
+| <code><a href="#@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecVolumeProjectedSourcesDownwardApiItemsResourceFieldRef.property.containerName">containerName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#container_name \| ReplicationControllerV1#container_name}. |
 | <code><a href="#@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecVolumeProjectedSourcesDownwardApiItemsResourceFieldRef.property.resource">resource</a></code> | <code>string</code> | Resource to select. |
-| <code><a href="#@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecVolumeProjectedSourcesDownwardApiItemsResourceFieldRef.property.divisor">divisor</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#divisor ReplicationControllerV1#divisor}. |
+| <code><a href="#@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecVolumeProjectedSourcesDownwardApiItemsResourceFieldRef.property.divisor">divisor</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#divisor \| ReplicationControllerV1#divisor}. |
 
 ---
 
@@ -14665,7 +14667,7 @@ public readonly containerName: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#container_name ReplicationControllerV1#container_name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#container_name | ReplicationControllerV1#container_name}.
 
 ---
 
@@ -14679,7 +14681,7 @@ public readonly resource: string;
 
 Resource to select.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#resource ReplicationControllerV1#resource}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#resource | ReplicationControllerV1#resource}
 
 ---
 
@@ -14691,7 +14693,7 @@ public readonly divisor: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#divisor ReplicationControllerV1#divisor}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#divisor | ReplicationControllerV1#divisor}.
 
 ---
 
@@ -14725,7 +14727,7 @@ public readonly items: IResolvable | ReplicationControllerV1SpecTemplateSpecVolu
 
 items block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#items ReplicationControllerV1#items}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#items | ReplicationControllerV1#items}
 
 ---
 
@@ -14739,7 +14741,7 @@ public readonly name: string;
 
 Name of the secret in the pod's namespace to use. More info: https://kubernetes.io/docs/concepts/storage/volumes#secrets.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#name ReplicationControllerV1#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#name | ReplicationControllerV1#name}
 
 ---
 
@@ -14753,7 +14755,7 @@ public readonly optional: boolean | IResolvable;
 
 Optional: Specify whether the Secret or it's keys must be defined.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#optional ReplicationControllerV1#optional}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#optional | ReplicationControllerV1#optional}
 
 ---
 
@@ -14787,7 +14789,7 @@ public readonly key: string;
 
 The key to project.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#key ReplicationControllerV1#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#key | ReplicationControllerV1#key}
 
 ---
 
@@ -14803,7 +14805,7 @@ Optional: mode bits to use on this file, must be a value between 0 and 0777.
 
 If not specified, the volume defaultMode will be used. This might be in conflict with other options that affect the file mode, like fsGroup, and the result can be other mode bits set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#mode ReplicationControllerV1#mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#mode | ReplicationControllerV1#mode}
 
 ---
 
@@ -14819,7 +14821,7 @@ The relative path of the file to map the key to.
 
 May not be an absolute path. May not contain the path element '..'. May not start with the string '..'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#path ReplicationControllerV1#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#path | ReplicationControllerV1#path}
 
 ---
 
@@ -14853,7 +14855,7 @@ public readonly path: string;
 
 Path specifies a relative path to the mount point of the projected volume.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#path ReplicationControllerV1#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#path | ReplicationControllerV1#path}
 
 ---
 
@@ -14867,7 +14869,7 @@ public readonly audience: string;
 
 Audience is the intended audience of the token.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#audience ReplicationControllerV1#audience}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#audience | ReplicationControllerV1#audience}
 
 ---
 
@@ -14883,7 +14885,7 @@ ExpirationSeconds is the expected duration of validity of the service account to
 
 It defaults to 1 hour and must be at least 10 minutes (600 seconds).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#expiration_seconds ReplicationControllerV1#expiration_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#expiration_seconds | ReplicationControllerV1#expiration_seconds}
 
 ---
 
@@ -14919,7 +14921,7 @@ public readonly registry: string;
 
 Registry represents a single or multiple Quobyte Registry services specified as a string as host:port pair (multiple entries are separated with commas) which acts as the central registry for volumes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#registry ReplicationControllerV1#registry}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#registry | ReplicationControllerV1#registry}
 
 ---
 
@@ -14933,7 +14935,7 @@ public readonly volume: string;
 
 Volume is a string that references an already created Quobyte volume by name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#volume ReplicationControllerV1#volume}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#volume | ReplicationControllerV1#volume}
 
 ---
 
@@ -14947,7 +14949,7 @@ public readonly group: string;
 
 Group to map volume access to Default is no group.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#group ReplicationControllerV1#group}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#group | ReplicationControllerV1#group}
 
 ---
 
@@ -14961,7 +14963,7 @@ public readonly readOnly: boolean | IResolvable;
 
 Whether to force the Quobyte volume to be mounted with read-only permissions. Defaults to false.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#read_only ReplicationControllerV1#read_only}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#read_only | ReplicationControllerV1#read_only}
 
 ---
 
@@ -14975,7 +14977,7 @@ public readonly user: string;
 
 User to map volume access to Defaults to serivceaccount user.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#user ReplicationControllerV1#user}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#user | ReplicationControllerV1#user}
 
 ---
 
@@ -15014,7 +15016,7 @@ public readonly cephMonitors: string[];
 
 A collection of Ceph monitors. More info: https://examples.k8s.io/volumes/rbd/README.md#how-to-use-it.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#ceph_monitors ReplicationControllerV1#ceph_monitors}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#ceph_monitors | ReplicationControllerV1#ceph_monitors}
 
 ---
 
@@ -15028,7 +15030,7 @@ public readonly rbdImage: string;
 
 The rados image name. More info: https://examples.k8s.io/volumes/rbd/README.md#how-to-use-it.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#rbd_image ReplicationControllerV1#rbd_image}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#rbd_image | ReplicationControllerV1#rbd_image}
 
 ---
 
@@ -15044,7 +15046,7 @@ Filesystem type of the volume that you want to mount.
 
 Tip: Ensure that the filesystem type is supported by the host operating system. Examples: "ext4", "xfs", "ntfs". Implicitly inferred to be "ext4" if unspecified. More info: https://kubernetes.io/docs/concepts/storage/volumes#rbd
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#fs_type ReplicationControllerV1#fs_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#fs_type | ReplicationControllerV1#fs_type}
 
 ---
 
@@ -15058,7 +15060,7 @@ public readonly keyring: string;
 
 Keyring is the path to key ring for RBDUser. Default is /etc/ceph/keyring. More info: https://examples.k8s.io/volumes/rbd/README.md#how-to-use-it.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#keyring ReplicationControllerV1#keyring}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#keyring | ReplicationControllerV1#keyring}
 
 ---
 
@@ -15072,7 +15074,7 @@ public readonly radosUser: string;
 
 The rados user name. Default is admin. More info: https://examples.k8s.io/volumes/rbd/README.md#how-to-use-it.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#rados_user ReplicationControllerV1#rados_user}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#rados_user | ReplicationControllerV1#rados_user}
 
 ---
 
@@ -15086,7 +15088,7 @@ public readonly rbdPool: string;
 
 The rados pool name. Default is rbd. More info: https://examples.k8s.io/volumes/rbd/README.md#how-to-use-it.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#rbd_pool ReplicationControllerV1#rbd_pool}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#rbd_pool | ReplicationControllerV1#rbd_pool}
 
 ---
 
@@ -15100,7 +15102,7 @@ public readonly readOnly: boolean | IResolvable;
 
 Whether to force the read-only setting in VolumeMounts. Defaults to false. More info: https://examples.k8s.io/volumes/rbd/README.md#how-to-use-it.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#read_only ReplicationControllerV1#read_only}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#read_only | ReplicationControllerV1#read_only}
 
 ---
 
@@ -15114,7 +15116,7 @@ public readonly secretRef: ReplicationControllerV1SpecTemplateSpecVolumeRbdSecre
 
 secret_ref block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#secret_ref ReplicationControllerV1#secret_ref}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#secret_ref | ReplicationControllerV1#secret_ref}
 
 ---
 
@@ -15147,7 +15149,7 @@ public readonly name: string;
 
 Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#name ReplicationControllerV1#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#name | ReplicationControllerV1#name}
 
 ---
 
@@ -15161,7 +15163,7 @@ public readonly namespace: string;
 
 Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#namespace ReplicationControllerV1#namespace}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#namespace | ReplicationControllerV1#namespace}
 
 ---
 
@@ -15198,7 +15200,7 @@ Optional: mode bits to use on created files by default.
 
 Must be a value between 0 and 0777. Defaults to 0644. Directories within the path are not affected by this setting. This might be in conflict with other options that affect the file mode, like fsGroup, and the result can be other mode bits set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#default_mode ReplicationControllerV1#default_mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#default_mode | ReplicationControllerV1#default_mode}
 
 ---
 
@@ -15212,7 +15214,7 @@ public readonly items: IResolvable | ReplicationControllerV1SpecTemplateSpecVolu
 
 items block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#items ReplicationControllerV1#items}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#items | ReplicationControllerV1#items}
 
 ---
 
@@ -15226,7 +15228,7 @@ public readonly optional: boolean | IResolvable;
 
 Optional: Specify whether the Secret or its keys must be defined.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#optional ReplicationControllerV1#optional}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#optional | ReplicationControllerV1#optional}
 
 ---
 
@@ -15240,7 +15242,7 @@ public readonly secretName: string;
 
 Name of the secret in the pod's namespace to use. More info: https://kubernetes.io/docs/concepts/storage/volumes#secrets.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#secret_name ReplicationControllerV1#secret_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#secret_name | ReplicationControllerV1#secret_name}
 
 ---
 
@@ -15274,7 +15276,7 @@ public readonly key: string;
 
 The key to project.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#key ReplicationControllerV1#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#key | ReplicationControllerV1#key}
 
 ---
 
@@ -15290,7 +15292,7 @@ Optional: mode bits to use on this file, must be a value between 0 and 0777.
 
 If not specified, the volume defaultMode will be used. This might be in conflict with other options that affect the file mode, like fsGroup, and the result can be other mode bits set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#mode ReplicationControllerV1#mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#mode | ReplicationControllerV1#mode}
 
 ---
 
@@ -15306,7 +15308,7 @@ The relative path of the file to map the key to.
 
 May not be an absolute path. May not contain the path element '..'. May not start with the string '..'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#path ReplicationControllerV1#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#path | ReplicationControllerV1#path}
 
 ---
 
@@ -15339,7 +15341,7 @@ public readonly volumePath: string;
 
 Path that identifies vSphere volume vmdk.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#volume_path ReplicationControllerV1#volume_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#volume_path | ReplicationControllerV1#volume_path}
 
 ---
 
@@ -15355,7 +15357,7 @@ Filesystem type to mount.
 
 Must be a filesystem type supported by the host operating system. Ex. "ext4", "xfs", "ntfs". Implicitly inferred to be "ext4" if unspecified.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#fs_type ReplicationControllerV1#fs_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#fs_type | ReplicationControllerV1#fs_type}
 
 ---
 
@@ -15373,9 +15375,9 @@ const replicationControllerV1Timeouts: replicationControllerV1.ReplicationContro
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1Timeouts.property.create">create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#create ReplicationControllerV1#create}. |
-| <code><a href="#@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1Timeouts.property.delete">delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#delete ReplicationControllerV1#delete}. |
-| <code><a href="#@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1Timeouts.property.update">update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#update ReplicationControllerV1#update}. |
+| <code><a href="#@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1Timeouts.property.create">create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#create \| ReplicationControllerV1#create}. |
+| <code><a href="#@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1Timeouts.property.delete">delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#delete \| ReplicationControllerV1#delete}. |
+| <code><a href="#@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1Timeouts.property.update">update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#update \| ReplicationControllerV1#update}. |
 
 ---
 
@@ -15387,7 +15389,7 @@ public readonly create: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#create ReplicationControllerV1#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#create | ReplicationControllerV1#create}.
 
 ---
 
@@ -15399,7 +15401,7 @@ public readonly delete: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#delete ReplicationControllerV1#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#delete | ReplicationControllerV1#delete}.
 
 ---
 
@@ -15411,13 +15413,15 @@ public readonly update: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#update ReplicationControllerV1#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/kubernetes/3.6.0/docs/resources/replication_controller_v1#update | ReplicationControllerV1#update}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### ReplicationControllerV1MetadataOutputReference <a name="ReplicationControllerV1MetadataOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1MetadataOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1MetadataOutputReference.Initializer"></a>
 
@@ -15846,6 +15850,8 @@ public readonly internalValue: ReplicationControllerV1Metadata;
 
 ### ReplicationControllerV1SpecOutputReference <a name="ReplicationControllerV1SpecOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecOutputReference.Initializer"></a>
 
 ```typescript
@@ -16209,6 +16215,8 @@ public readonly internalValue: ReplicationControllerV1Spec;
 
 
 ### ReplicationControllerV1SpecTemplateMetadataOutputReference <a name="ReplicationControllerV1SpecTemplateMetadataOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateMetadataOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateMetadataOutputReference.Initializer"></a>
 
@@ -16637,6 +16645,8 @@ public readonly internalValue: ReplicationControllerV1SpecTemplateMetadata;
 
 ### ReplicationControllerV1SpecTemplateOutputReference <a name="ReplicationControllerV1SpecTemplateOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateOutputReference.Initializer"></a>
 
 ```typescript
@@ -16955,6 +16965,8 @@ public readonly internalValue: ReplicationControllerV1SpecTemplate;
 
 
 ### ReplicationControllerV1SpecTemplateSpecAffinityNodeAffinityOutputReference <a name="ReplicationControllerV1SpecTemplateSpecAffinityNodeAffinityOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecAffinityNodeAffinityOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecAffinityNodeAffinityOutputReference.Initializer"></a>
 
@@ -17289,6 +17301,8 @@ public readonly internalValue: ReplicationControllerV1SpecTemplateSpecAffinityNo
 
 ### ReplicationControllerV1SpecTemplateSpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionList <a name="ReplicationControllerV1SpecTemplateSpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionList" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionList.Initializer"></a>
 
 ```typescript
@@ -17448,6 +17462,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 
 ### ReplicationControllerV1SpecTemplateSpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionOutputReference <a name="ReplicationControllerV1SpecTemplateSpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionOutputReference.Initializer"></a>
 
@@ -17773,6 +17789,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 ### ReplicationControllerV1SpecTemplateSpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceMatchExpressionsList <a name="ReplicationControllerV1SpecTemplateSpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceMatchExpressionsList" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceMatchExpressionsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceMatchExpressionsList.Initializer"></a>
 
 ```typescript
@@ -17932,6 +17950,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 
 ### ReplicationControllerV1SpecTemplateSpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceMatchExpressionsOutputReference <a name="ReplicationControllerV1SpecTemplateSpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceMatchExpressionsOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceMatchExpressionsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceMatchExpressionsOutputReference.Initializer"></a>
 
@@ -18287,6 +18307,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 ### ReplicationControllerV1SpecTemplateSpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceMatchFieldsList <a name="ReplicationControllerV1SpecTemplateSpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceMatchFieldsList" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceMatchFieldsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceMatchFieldsList.Initializer"></a>
 
 ```typescript
@@ -18446,6 +18468,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 
 ### ReplicationControllerV1SpecTemplateSpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceMatchFieldsOutputReference <a name="ReplicationControllerV1SpecTemplateSpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceMatchFieldsOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceMatchFieldsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceMatchFieldsOutputReference.Initializer"></a>
 
@@ -18787,6 +18811,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 ### ReplicationControllerV1SpecTemplateSpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceOutputReference <a name="ReplicationControllerV1SpecTemplateSpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecAffinityNodeAffinityPreferredDuringSchedulingIgnoredDuringExecutionPreferenceOutputReference.Initializer"></a>
 
 ```typescript
@@ -19120,6 +19146,8 @@ public readonly internalValue: ReplicationControllerV1SpecTemplateSpecAffinityNo
 
 ### ReplicationControllerV1SpecTemplateSpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermList <a name="ReplicationControllerV1SpecTemplateSpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermList" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermList.Initializer"></a>
 
 ```typescript
@@ -19280,6 +19308,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 ### ReplicationControllerV1SpecTemplateSpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermMatchExpressionsList <a name="ReplicationControllerV1SpecTemplateSpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermMatchExpressionsList" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermMatchExpressionsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermMatchExpressionsList.Initializer"></a>
 
 ```typescript
@@ -19439,6 +19469,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 
 ### ReplicationControllerV1SpecTemplateSpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermMatchExpressionsOutputReference <a name="ReplicationControllerV1SpecTemplateSpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermMatchExpressionsOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermMatchExpressionsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermMatchExpressionsOutputReference.Initializer"></a>
 
@@ -19794,6 +19826,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 ### ReplicationControllerV1SpecTemplateSpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermMatchFieldsList <a name="ReplicationControllerV1SpecTemplateSpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermMatchFieldsList" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermMatchFieldsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermMatchFieldsList.Initializer"></a>
 
 ```typescript
@@ -19953,6 +19987,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 
 ### ReplicationControllerV1SpecTemplateSpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermMatchFieldsOutputReference <a name="ReplicationControllerV1SpecTemplateSpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermMatchFieldsOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermMatchFieldsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermMatchFieldsOutputReference.Initializer"></a>
 
@@ -20293,6 +20329,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 
 ### ReplicationControllerV1SpecTemplateSpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermOutputReference <a name="ReplicationControllerV1SpecTemplateSpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionNodeSelectorTermOutputReference.Initializer"></a>
 
@@ -20645,6 +20683,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 ### ReplicationControllerV1SpecTemplateSpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionOutputReference <a name="ReplicationControllerV1SpecTemplateSpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecAffinityNodeAffinityRequiredDuringSchedulingIgnoredDuringExecutionOutputReference.Initializer"></a>
 
 ```typescript
@@ -20935,6 +20975,8 @@ public readonly internalValue: ReplicationControllerV1SpecTemplateSpecAffinityNo
 
 
 ### ReplicationControllerV1SpecTemplateSpecAffinityOutputReference <a name="ReplicationControllerV1SpecTemplateSpecAffinityOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecAffinityOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecAffinityOutputReference.Initializer"></a>
 
@@ -21311,6 +21353,8 @@ public readonly internalValue: ReplicationControllerV1SpecTemplateSpecAffinity;
 
 ### ReplicationControllerV1SpecTemplateSpecAffinityPodAffinityOutputReference <a name="ReplicationControllerV1SpecTemplateSpecAffinityPodAffinityOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecAffinityPodAffinityOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecAffinityPodAffinityOutputReference.Initializer"></a>
 
 ```typescript
@@ -21644,6 +21688,8 @@ public readonly internalValue: ReplicationControllerV1SpecTemplateSpecAffinityPo
 
 ### ReplicationControllerV1SpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionList <a name="ReplicationControllerV1SpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionList" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionList.Initializer"></a>
 
 ```typescript
@@ -21803,6 +21849,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 
 ### ReplicationControllerV1SpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionOutputReference <a name="ReplicationControllerV1SpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionOutputReference.Initializer"></a>
 
@@ -22128,6 +22176,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 ### ReplicationControllerV1SpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorList <a name="ReplicationControllerV1SpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorList" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorList.Initializer"></a>
 
 ```typescript
@@ -22288,6 +22338,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 ### ReplicationControllerV1SpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorMatchExpressionsList <a name="ReplicationControllerV1SpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorMatchExpressionsList" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorMatchExpressionsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorMatchExpressionsList.Initializer"></a>
 
 ```typescript
@@ -22447,6 +22499,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 
 ### ReplicationControllerV1SpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorMatchExpressionsOutputReference <a name="ReplicationControllerV1SpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorMatchExpressionsOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorMatchExpressionsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorMatchExpressionsOutputReference.Initializer"></a>
 
@@ -22802,6 +22856,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 ### ReplicationControllerV1SpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorOutputReference <a name="ReplicationControllerV1SpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorOutputReference.Initializer"></a>
 
 ```typescript
@@ -23140,6 +23196,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 ### ReplicationControllerV1SpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorList <a name="ReplicationControllerV1SpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorList" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorList.Initializer"></a>
 
 ```typescript
@@ -23300,6 +23358,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 ### ReplicationControllerV1SpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorMatchExpressionsList <a name="ReplicationControllerV1SpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorMatchExpressionsList" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorMatchExpressionsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorMatchExpressionsList.Initializer"></a>
 
 ```typescript
@@ -23459,6 +23519,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 
 ### ReplicationControllerV1SpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorMatchExpressionsOutputReference <a name="ReplicationControllerV1SpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorMatchExpressionsOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorMatchExpressionsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorMatchExpressionsOutputReference.Initializer"></a>
 
@@ -23814,6 +23876,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 ### ReplicationControllerV1SpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorOutputReference <a name="ReplicationControllerV1SpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorOutputReference.Initializer"></a>
 
 ```typescript
@@ -24151,6 +24215,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 
 ### ReplicationControllerV1SpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermOutputReference <a name="ReplicationControllerV1SpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecAffinityPodAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermOutputReference.Initializer"></a>
 
@@ -24536,6 +24602,8 @@ public readonly internalValue: ReplicationControllerV1SpecTemplateSpecAffinityPo
 
 ### ReplicationControllerV1SpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorList <a name="ReplicationControllerV1SpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorList" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorList.Initializer"></a>
 
 ```typescript
@@ -24696,6 +24764,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 ### ReplicationControllerV1SpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorMatchExpressionsList <a name="ReplicationControllerV1SpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorMatchExpressionsList" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorMatchExpressionsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorMatchExpressionsList.Initializer"></a>
 
 ```typescript
@@ -24855,6 +24925,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 
 ### ReplicationControllerV1SpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorMatchExpressionsOutputReference <a name="ReplicationControllerV1SpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorMatchExpressionsOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorMatchExpressionsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorMatchExpressionsOutputReference.Initializer"></a>
 
@@ -25210,6 +25282,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 ### ReplicationControllerV1SpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorOutputReference <a name="ReplicationControllerV1SpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorOutputReference.Initializer"></a>
 
 ```typescript
@@ -25548,6 +25622,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 ### ReplicationControllerV1SpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionList <a name="ReplicationControllerV1SpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionList" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionList.Initializer"></a>
 
 ```typescript
@@ -25707,6 +25783,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 
 ### ReplicationControllerV1SpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorList <a name="ReplicationControllerV1SpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorList" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorList.Initializer"></a>
 
@@ -25868,6 +25946,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 ### ReplicationControllerV1SpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorMatchExpressionsList <a name="ReplicationControllerV1SpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorMatchExpressionsList" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorMatchExpressionsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorMatchExpressionsList.Initializer"></a>
 
 ```typescript
@@ -26027,6 +26107,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 
 ### ReplicationControllerV1SpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorMatchExpressionsOutputReference <a name="ReplicationControllerV1SpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorMatchExpressionsOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorMatchExpressionsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorMatchExpressionsOutputReference.Initializer"></a>
 
@@ -26382,6 +26464,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 ### ReplicationControllerV1SpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorOutputReference <a name="ReplicationControllerV1SpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorOutputReference.Initializer"></a>
 
 ```typescript
@@ -26719,6 +26803,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 
 ### ReplicationControllerV1SpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionOutputReference <a name="ReplicationControllerV1SpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecAffinityPodAffinityRequiredDuringSchedulingIgnoredDuringExecutionOutputReference.Initializer"></a>
 
@@ -27122,6 +27208,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 ### ReplicationControllerV1SpecTemplateSpecAffinityPodAntiAffinityOutputReference <a name="ReplicationControllerV1SpecTemplateSpecAffinityPodAntiAffinityOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecAffinityPodAntiAffinityOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecAffinityPodAntiAffinityOutputReference.Initializer"></a>
 
 ```typescript
@@ -27455,6 +27543,8 @@ public readonly internalValue: ReplicationControllerV1SpecTemplateSpecAffinityPo
 
 ### ReplicationControllerV1SpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionList <a name="ReplicationControllerV1SpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionList" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionList.Initializer"></a>
 
 ```typescript
@@ -27614,6 +27704,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 
 ### ReplicationControllerV1SpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionOutputReference <a name="ReplicationControllerV1SpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionOutputReference.Initializer"></a>
 
@@ -27939,6 +28031,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 ### ReplicationControllerV1SpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorList <a name="ReplicationControllerV1SpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorList" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorList.Initializer"></a>
 
 ```typescript
@@ -28099,6 +28193,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 ### ReplicationControllerV1SpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorMatchExpressionsList <a name="ReplicationControllerV1SpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorMatchExpressionsList" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorMatchExpressionsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorMatchExpressionsList.Initializer"></a>
 
 ```typescript
@@ -28258,6 +28354,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 
 ### ReplicationControllerV1SpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorMatchExpressionsOutputReference <a name="ReplicationControllerV1SpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorMatchExpressionsOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorMatchExpressionsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorMatchExpressionsOutputReference.Initializer"></a>
 
@@ -28613,6 +28711,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 ### ReplicationControllerV1SpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorOutputReference <a name="ReplicationControllerV1SpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermLabelSelectorOutputReference.Initializer"></a>
 
 ```typescript
@@ -28951,6 +29051,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 ### ReplicationControllerV1SpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorList <a name="ReplicationControllerV1SpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorList" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorList.Initializer"></a>
 
 ```typescript
@@ -29111,6 +29213,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 ### ReplicationControllerV1SpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorMatchExpressionsList <a name="ReplicationControllerV1SpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorMatchExpressionsList" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorMatchExpressionsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorMatchExpressionsList.Initializer"></a>
 
 ```typescript
@@ -29270,6 +29374,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 
 ### ReplicationControllerV1SpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorMatchExpressionsOutputReference <a name="ReplicationControllerV1SpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorMatchExpressionsOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorMatchExpressionsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorMatchExpressionsOutputReference.Initializer"></a>
 
@@ -29625,6 +29731,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 ### ReplicationControllerV1SpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorOutputReference <a name="ReplicationControllerV1SpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermNamespaceSelectorOutputReference.Initializer"></a>
 
 ```typescript
@@ -29962,6 +30070,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 
 ### ReplicationControllerV1SpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermOutputReference <a name="ReplicationControllerV1SpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecAffinityPodAntiAffinityPreferredDuringSchedulingIgnoredDuringExecutionPodAffinityTermOutputReference.Initializer"></a>
 
@@ -30347,6 +30457,8 @@ public readonly internalValue: ReplicationControllerV1SpecTemplateSpecAffinityPo
 
 ### ReplicationControllerV1SpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorList <a name="ReplicationControllerV1SpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorList" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorList.Initializer"></a>
 
 ```typescript
@@ -30507,6 +30619,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 ### ReplicationControllerV1SpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorMatchExpressionsList <a name="ReplicationControllerV1SpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorMatchExpressionsList" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorMatchExpressionsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorMatchExpressionsList.Initializer"></a>
 
 ```typescript
@@ -30666,6 +30780,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 
 ### ReplicationControllerV1SpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorMatchExpressionsOutputReference <a name="ReplicationControllerV1SpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorMatchExpressionsOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorMatchExpressionsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorMatchExpressionsOutputReference.Initializer"></a>
 
@@ -31021,6 +31137,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 ### ReplicationControllerV1SpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorOutputReference <a name="ReplicationControllerV1SpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionLabelSelectorOutputReference.Initializer"></a>
 
 ```typescript
@@ -31359,6 +31477,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 ### ReplicationControllerV1SpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionList <a name="ReplicationControllerV1SpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionList" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionList.Initializer"></a>
 
 ```typescript
@@ -31518,6 +31638,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 
 ### ReplicationControllerV1SpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorList <a name="ReplicationControllerV1SpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorList" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorList.Initializer"></a>
 
@@ -31679,6 +31801,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 ### ReplicationControllerV1SpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorMatchExpressionsList <a name="ReplicationControllerV1SpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorMatchExpressionsList" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorMatchExpressionsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorMatchExpressionsList.Initializer"></a>
 
 ```typescript
@@ -31838,6 +31962,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 
 ### ReplicationControllerV1SpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorMatchExpressionsOutputReference <a name="ReplicationControllerV1SpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorMatchExpressionsOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorMatchExpressionsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorMatchExpressionsOutputReference.Initializer"></a>
 
@@ -32193,6 +32319,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 ### ReplicationControllerV1SpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorOutputReference <a name="ReplicationControllerV1SpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionNamespaceSelectorOutputReference.Initializer"></a>
 
 ```typescript
@@ -32530,6 +32658,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 
 ### ReplicationControllerV1SpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionOutputReference <a name="ReplicationControllerV1SpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecAffinityPodAntiAffinityRequiredDuringSchedulingIgnoredDuringExecutionOutputReference.Initializer"></a>
 
@@ -32933,6 +33063,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 ### ReplicationControllerV1SpecTemplateSpecContainerEnvFromConfigMapRefOutputReference <a name="ReplicationControllerV1SpecTemplateSpecContainerEnvFromConfigMapRefOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerEnvFromConfigMapRefOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerEnvFromConfigMapRefOutputReference.Initializer"></a>
 
 ```typescript
@@ -33233,6 +33365,8 @@ public readonly internalValue: ReplicationControllerV1SpecTemplateSpecContainerE
 
 ### ReplicationControllerV1SpecTemplateSpecContainerEnvFromList <a name="ReplicationControllerV1SpecTemplateSpecContainerEnvFromList" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerEnvFromList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerEnvFromList.Initializer"></a>
 
 ```typescript
@@ -33392,6 +33526,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 
 ### ReplicationControllerV1SpecTemplateSpecContainerEnvFromOutputReference <a name="ReplicationControllerV1SpecTemplateSpecContainerEnvFromOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerEnvFromOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerEnvFromOutputReference.Initializer"></a>
 
@@ -33773,6 +33909,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 ### ReplicationControllerV1SpecTemplateSpecContainerEnvFromSecretRefOutputReference <a name="ReplicationControllerV1SpecTemplateSpecContainerEnvFromSecretRefOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerEnvFromSecretRefOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerEnvFromSecretRefOutputReference.Initializer"></a>
 
 ```typescript
@@ -34073,6 +34211,8 @@ public readonly internalValue: ReplicationControllerV1SpecTemplateSpecContainerE
 
 ### ReplicationControllerV1SpecTemplateSpecContainerEnvList <a name="ReplicationControllerV1SpecTemplateSpecContainerEnvList" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerEnvList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerEnvList.Initializer"></a>
 
 ```typescript
@@ -34232,6 +34372,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 
 ### ReplicationControllerV1SpecTemplateSpecContainerEnvOutputReference <a name="ReplicationControllerV1SpecTemplateSpecContainerEnvOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerEnvOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerEnvOutputReference.Initializer"></a>
 
@@ -34593,6 +34735,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 ### ReplicationControllerV1SpecTemplateSpecContainerEnvValueFromConfigMapKeyRefOutputReference <a name="ReplicationControllerV1SpecTemplateSpecContainerEnvValueFromConfigMapKeyRefOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerEnvValueFromConfigMapKeyRefOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerEnvValueFromConfigMapKeyRefOutputReference.Initializer"></a>
 
 ```typescript
@@ -34929,6 +35073,8 @@ public readonly internalValue: ReplicationControllerV1SpecTemplateSpecContainerE
 
 ### ReplicationControllerV1SpecTemplateSpecContainerEnvValueFromFieldRefOutputReference <a name="ReplicationControllerV1SpecTemplateSpecContainerEnvValueFromFieldRefOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerEnvValueFromFieldRefOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerEnvValueFromFieldRefOutputReference.Initializer"></a>
 
 ```typescript
@@ -35235,6 +35381,8 @@ public readonly internalValue: ReplicationControllerV1SpecTemplateSpecContainerE
 
 
 ### ReplicationControllerV1SpecTemplateSpecContainerEnvValueFromOutputReference <a name="ReplicationControllerV1SpecTemplateSpecContainerEnvValueFromOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerEnvValueFromOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerEnvValueFromOutputReference.Initializer"></a>
 
@@ -35653,6 +35801,8 @@ public readonly internalValue: ReplicationControllerV1SpecTemplateSpecContainerE
 
 ### ReplicationControllerV1SpecTemplateSpecContainerEnvValueFromResourceFieldRefOutputReference <a name="ReplicationControllerV1SpecTemplateSpecContainerEnvValueFromResourceFieldRefOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerEnvValueFromResourceFieldRefOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerEnvValueFromResourceFieldRefOutputReference.Initializer"></a>
 
 ```typescript
@@ -35981,6 +36131,8 @@ public readonly internalValue: ReplicationControllerV1SpecTemplateSpecContainerE
 
 
 ### ReplicationControllerV1SpecTemplateSpecContainerEnvValueFromSecretKeyRefOutputReference <a name="ReplicationControllerV1SpecTemplateSpecContainerEnvValueFromSecretKeyRefOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerEnvValueFromSecretKeyRefOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerEnvValueFromSecretKeyRefOutputReference.Initializer"></a>
 
@@ -36318,6 +36470,8 @@ public readonly internalValue: ReplicationControllerV1SpecTemplateSpecContainerE
 
 ### ReplicationControllerV1SpecTemplateSpecContainerLifecycleOutputReference <a name="ReplicationControllerV1SpecTemplateSpecContainerLifecycleOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerLifecycleOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerLifecycleOutputReference.Initializer"></a>
 
 ```typescript
@@ -36651,6 +36805,8 @@ public readonly internalValue: ReplicationControllerV1SpecTemplateSpecContainerL
 
 ### ReplicationControllerV1SpecTemplateSpecContainerLifecyclePostStartExecOutputReference <a name="ReplicationControllerV1SpecTemplateSpecContainerLifecyclePostStartExecOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerLifecyclePostStartExecOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerLifecyclePostStartExecOutputReference.Initializer"></a>
 
 ```typescript
@@ -36929,6 +37085,8 @@ public readonly internalValue: ReplicationControllerV1SpecTemplateSpecContainerL
 
 ### ReplicationControllerV1SpecTemplateSpecContainerLifecyclePostStartHttpGetHttpHeaderList <a name="ReplicationControllerV1SpecTemplateSpecContainerLifecyclePostStartHttpGetHttpHeaderList" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerLifecyclePostStartHttpGetHttpHeaderList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerLifecyclePostStartHttpGetHttpHeaderList.Initializer"></a>
 
 ```typescript
@@ -37088,6 +37246,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 
 ### ReplicationControllerV1SpecTemplateSpecContainerLifecyclePostStartHttpGetHttpHeaderOutputReference <a name="ReplicationControllerV1SpecTemplateSpecContainerLifecyclePostStartHttpGetHttpHeaderOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerLifecyclePostStartHttpGetHttpHeaderOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerLifecyclePostStartHttpGetHttpHeaderOutputReference.Initializer"></a>
 
@@ -37413,6 +37573,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 
 ### ReplicationControllerV1SpecTemplateSpecContainerLifecyclePostStartHttpGetOutputReference <a name="ReplicationControllerV1SpecTemplateSpecContainerLifecyclePostStartHttpGetOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerLifecyclePostStartHttpGetOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerLifecyclePostStartHttpGetOutputReference.Initializer"></a>
 
@@ -37821,6 +37983,8 @@ public readonly internalValue: ReplicationControllerV1SpecTemplateSpecContainerL
 
 ### ReplicationControllerV1SpecTemplateSpecContainerLifecyclePostStartList <a name="ReplicationControllerV1SpecTemplateSpecContainerLifecyclePostStartList" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerLifecyclePostStartList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerLifecyclePostStartList.Initializer"></a>
 
 ```typescript
@@ -37980,6 +38144,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 
 ### ReplicationControllerV1SpecTemplateSpecContainerLifecyclePostStartOutputReference <a name="ReplicationControllerV1SpecTemplateSpecContainerLifecyclePostStartOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerLifecyclePostStartOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerLifecyclePostStartOutputReference.Initializer"></a>
 
@@ -38374,6 +38540,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 ### ReplicationControllerV1SpecTemplateSpecContainerLifecyclePostStartTcpSocketList <a name="ReplicationControllerV1SpecTemplateSpecContainerLifecyclePostStartTcpSocketList" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerLifecyclePostStartTcpSocketList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerLifecyclePostStartTcpSocketList.Initializer"></a>
 
 ```typescript
@@ -38533,6 +38701,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 
 ### ReplicationControllerV1SpecTemplateSpecContainerLifecyclePostStartTcpSocketOutputReference <a name="ReplicationControllerV1SpecTemplateSpecContainerLifecyclePostStartTcpSocketOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerLifecyclePostStartTcpSocketOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerLifecyclePostStartTcpSocketOutputReference.Initializer"></a>
 
@@ -38823,6 +38993,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 ### ReplicationControllerV1SpecTemplateSpecContainerLifecyclePreStopExecOutputReference <a name="ReplicationControllerV1SpecTemplateSpecContainerLifecyclePreStopExecOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerLifecyclePreStopExecOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerLifecyclePreStopExecOutputReference.Initializer"></a>
 
 ```typescript
@@ -39101,6 +39273,8 @@ public readonly internalValue: ReplicationControllerV1SpecTemplateSpecContainerL
 
 ### ReplicationControllerV1SpecTemplateSpecContainerLifecyclePreStopHttpGetHttpHeaderList <a name="ReplicationControllerV1SpecTemplateSpecContainerLifecyclePreStopHttpGetHttpHeaderList" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerLifecyclePreStopHttpGetHttpHeaderList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerLifecyclePreStopHttpGetHttpHeaderList.Initializer"></a>
 
 ```typescript
@@ -39260,6 +39434,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 
 ### ReplicationControllerV1SpecTemplateSpecContainerLifecyclePreStopHttpGetHttpHeaderOutputReference <a name="ReplicationControllerV1SpecTemplateSpecContainerLifecyclePreStopHttpGetHttpHeaderOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerLifecyclePreStopHttpGetHttpHeaderOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerLifecyclePreStopHttpGetHttpHeaderOutputReference.Initializer"></a>
 
@@ -39585,6 +39761,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 
 ### ReplicationControllerV1SpecTemplateSpecContainerLifecyclePreStopHttpGetOutputReference <a name="ReplicationControllerV1SpecTemplateSpecContainerLifecyclePreStopHttpGetOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerLifecyclePreStopHttpGetOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerLifecyclePreStopHttpGetOutputReference.Initializer"></a>
 
@@ -39993,6 +40171,8 @@ public readonly internalValue: ReplicationControllerV1SpecTemplateSpecContainerL
 
 ### ReplicationControllerV1SpecTemplateSpecContainerLifecyclePreStopList <a name="ReplicationControllerV1SpecTemplateSpecContainerLifecyclePreStopList" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerLifecyclePreStopList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerLifecyclePreStopList.Initializer"></a>
 
 ```typescript
@@ -40152,6 +40332,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 
 ### ReplicationControllerV1SpecTemplateSpecContainerLifecyclePreStopOutputReference <a name="ReplicationControllerV1SpecTemplateSpecContainerLifecyclePreStopOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerLifecyclePreStopOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerLifecyclePreStopOutputReference.Initializer"></a>
 
@@ -40546,6 +40728,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 ### ReplicationControllerV1SpecTemplateSpecContainerLifecyclePreStopTcpSocketList <a name="ReplicationControllerV1SpecTemplateSpecContainerLifecyclePreStopTcpSocketList" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerLifecyclePreStopTcpSocketList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerLifecyclePreStopTcpSocketList.Initializer"></a>
 
 ```typescript
@@ -40705,6 +40889,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 
 ### ReplicationControllerV1SpecTemplateSpecContainerLifecyclePreStopTcpSocketOutputReference <a name="ReplicationControllerV1SpecTemplateSpecContainerLifecyclePreStopTcpSocketOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerLifecyclePreStopTcpSocketOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerLifecyclePreStopTcpSocketOutputReference.Initializer"></a>
 
@@ -40995,6 +41181,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 ### ReplicationControllerV1SpecTemplateSpecContainerList <a name="ReplicationControllerV1SpecTemplateSpecContainerList" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerList.Initializer"></a>
 
 ```typescript
@@ -41154,6 +41342,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 
 ### ReplicationControllerV1SpecTemplateSpecContainerLivenessProbeExecOutputReference <a name="ReplicationControllerV1SpecTemplateSpecContainerLivenessProbeExecOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerLivenessProbeExecOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerLivenessProbeExecOutputReference.Initializer"></a>
 
@@ -41433,6 +41623,8 @@ public readonly internalValue: ReplicationControllerV1SpecTemplateSpecContainerL
 
 ### ReplicationControllerV1SpecTemplateSpecContainerLivenessProbeGrpcList <a name="ReplicationControllerV1SpecTemplateSpecContainerLivenessProbeGrpcList" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerLivenessProbeGrpcList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerLivenessProbeGrpcList.Initializer"></a>
 
 ```typescript
@@ -41592,6 +41784,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 
 ### ReplicationControllerV1SpecTemplateSpecContainerLivenessProbeGrpcOutputReference <a name="ReplicationControllerV1SpecTemplateSpecContainerLivenessProbeGrpcOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerLivenessProbeGrpcOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerLivenessProbeGrpcOutputReference.Initializer"></a>
 
@@ -41911,6 +42105,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 ### ReplicationControllerV1SpecTemplateSpecContainerLivenessProbeHttpGetHttpHeaderList <a name="ReplicationControllerV1SpecTemplateSpecContainerLivenessProbeHttpGetHttpHeaderList" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerLivenessProbeHttpGetHttpHeaderList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerLivenessProbeHttpGetHttpHeaderList.Initializer"></a>
 
 ```typescript
@@ -42070,6 +42266,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 
 ### ReplicationControllerV1SpecTemplateSpecContainerLivenessProbeHttpGetHttpHeaderOutputReference <a name="ReplicationControllerV1SpecTemplateSpecContainerLivenessProbeHttpGetHttpHeaderOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerLivenessProbeHttpGetHttpHeaderOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerLivenessProbeHttpGetHttpHeaderOutputReference.Initializer"></a>
 
@@ -42395,6 +42593,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 
 ### ReplicationControllerV1SpecTemplateSpecContainerLivenessProbeHttpGetOutputReference <a name="ReplicationControllerV1SpecTemplateSpecContainerLivenessProbeHttpGetOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerLivenessProbeHttpGetOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerLivenessProbeHttpGetOutputReference.Initializer"></a>
 
@@ -42802,6 +43002,8 @@ public readonly internalValue: ReplicationControllerV1SpecTemplateSpecContainerL
 
 
 ### ReplicationControllerV1SpecTemplateSpecContainerLivenessProbeOutputReference <a name="ReplicationControllerV1SpecTemplateSpecContainerLivenessProbeOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerLivenessProbeOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerLivenessProbeOutputReference.Initializer"></a>
 
@@ -43365,6 +43567,8 @@ public readonly internalValue: ReplicationControllerV1SpecTemplateSpecContainerL
 
 ### ReplicationControllerV1SpecTemplateSpecContainerLivenessProbeTcpSocketList <a name="ReplicationControllerV1SpecTemplateSpecContainerLivenessProbeTcpSocketList" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerLivenessProbeTcpSocketList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerLivenessProbeTcpSocketList.Initializer"></a>
 
 ```typescript
@@ -43524,6 +43728,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 
 ### ReplicationControllerV1SpecTemplateSpecContainerLivenessProbeTcpSocketOutputReference <a name="ReplicationControllerV1SpecTemplateSpecContainerLivenessProbeTcpSocketOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerLivenessProbeTcpSocketOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerLivenessProbeTcpSocketOutputReference.Initializer"></a>
 
@@ -43813,6 +44019,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 
 ### ReplicationControllerV1SpecTemplateSpecContainerOutputReference <a name="ReplicationControllerV1SpecTemplateSpecContainerOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerOutputReference.Initializer"></a>
 
@@ -44884,6 +45092,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 ### ReplicationControllerV1SpecTemplateSpecContainerPortList <a name="ReplicationControllerV1SpecTemplateSpecContainerPortList" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerPortList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerPortList.Initializer"></a>
 
 ```typescript
@@ -45043,6 +45253,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 
 ### ReplicationControllerV1SpecTemplateSpecContainerPortOutputReference <a name="ReplicationControllerV1SpecTemplateSpecContainerPortOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerPortOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerPortOutputReference.Initializer"></a>
 
@@ -45449,6 +45661,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 ### ReplicationControllerV1SpecTemplateSpecContainerReadinessProbeExecOutputReference <a name="ReplicationControllerV1SpecTemplateSpecContainerReadinessProbeExecOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerReadinessProbeExecOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerReadinessProbeExecOutputReference.Initializer"></a>
 
 ```typescript
@@ -45727,6 +45941,8 @@ public readonly internalValue: ReplicationControllerV1SpecTemplateSpecContainerR
 
 ### ReplicationControllerV1SpecTemplateSpecContainerReadinessProbeGrpcList <a name="ReplicationControllerV1SpecTemplateSpecContainerReadinessProbeGrpcList" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerReadinessProbeGrpcList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerReadinessProbeGrpcList.Initializer"></a>
 
 ```typescript
@@ -45886,6 +46102,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 
 ### ReplicationControllerV1SpecTemplateSpecContainerReadinessProbeGrpcOutputReference <a name="ReplicationControllerV1SpecTemplateSpecContainerReadinessProbeGrpcOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerReadinessProbeGrpcOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerReadinessProbeGrpcOutputReference.Initializer"></a>
 
@@ -46205,6 +46423,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 ### ReplicationControllerV1SpecTemplateSpecContainerReadinessProbeHttpGetHttpHeaderList <a name="ReplicationControllerV1SpecTemplateSpecContainerReadinessProbeHttpGetHttpHeaderList" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerReadinessProbeHttpGetHttpHeaderList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerReadinessProbeHttpGetHttpHeaderList.Initializer"></a>
 
 ```typescript
@@ -46364,6 +46584,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 
 ### ReplicationControllerV1SpecTemplateSpecContainerReadinessProbeHttpGetHttpHeaderOutputReference <a name="ReplicationControllerV1SpecTemplateSpecContainerReadinessProbeHttpGetHttpHeaderOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerReadinessProbeHttpGetHttpHeaderOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerReadinessProbeHttpGetHttpHeaderOutputReference.Initializer"></a>
 
@@ -46689,6 +46911,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 
 ### ReplicationControllerV1SpecTemplateSpecContainerReadinessProbeHttpGetOutputReference <a name="ReplicationControllerV1SpecTemplateSpecContainerReadinessProbeHttpGetOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerReadinessProbeHttpGetOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerReadinessProbeHttpGetOutputReference.Initializer"></a>
 
@@ -47096,6 +47320,8 @@ public readonly internalValue: ReplicationControllerV1SpecTemplateSpecContainerR
 
 
 ### ReplicationControllerV1SpecTemplateSpecContainerReadinessProbeOutputReference <a name="ReplicationControllerV1SpecTemplateSpecContainerReadinessProbeOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerReadinessProbeOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerReadinessProbeOutputReference.Initializer"></a>
 
@@ -47659,6 +47885,8 @@ public readonly internalValue: ReplicationControllerV1SpecTemplateSpecContainerR
 
 ### ReplicationControllerV1SpecTemplateSpecContainerReadinessProbeTcpSocketList <a name="ReplicationControllerV1SpecTemplateSpecContainerReadinessProbeTcpSocketList" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerReadinessProbeTcpSocketList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerReadinessProbeTcpSocketList.Initializer"></a>
 
 ```typescript
@@ -47818,6 +48046,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 
 ### ReplicationControllerV1SpecTemplateSpecContainerReadinessProbeTcpSocketOutputReference <a name="ReplicationControllerV1SpecTemplateSpecContainerReadinessProbeTcpSocketOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerReadinessProbeTcpSocketOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerReadinessProbeTcpSocketOutputReference.Initializer"></a>
 
@@ -48107,6 +48337,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 
 ### ReplicationControllerV1SpecTemplateSpecContainerResourcesOutputReference <a name="ReplicationControllerV1SpecTemplateSpecContainerResourcesOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerResourcesOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerResourcesOutputReference.Initializer"></a>
 
@@ -48415,6 +48647,8 @@ public readonly internalValue: ReplicationControllerV1SpecTemplateSpecContainerR
 
 ### ReplicationControllerV1SpecTemplateSpecContainerSecurityContextCapabilitiesOutputReference <a name="ReplicationControllerV1SpecTemplateSpecContainerSecurityContextCapabilitiesOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerSecurityContextCapabilitiesOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerSecurityContextCapabilitiesOutputReference.Initializer"></a>
 
 ```typescript
@@ -48721,6 +48955,8 @@ public readonly internalValue: ReplicationControllerV1SpecTemplateSpecContainerS
 
 
 ### ReplicationControllerV1SpecTemplateSpecContainerSecurityContextOutputReference <a name="ReplicationControllerV1SpecTemplateSpecContainerSecurityContextOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerSecurityContextOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerSecurityContextOutputReference.Initializer"></a>
 
@@ -49271,6 +49507,8 @@ public readonly internalValue: ReplicationControllerV1SpecTemplateSpecContainerS
 
 ### ReplicationControllerV1SpecTemplateSpecContainerSecurityContextSeccompProfileOutputReference <a name="ReplicationControllerV1SpecTemplateSpecContainerSecurityContextSeccompProfileOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerSecurityContextSeccompProfileOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerSecurityContextSeccompProfileOutputReference.Initializer"></a>
 
 ```typescript
@@ -49577,6 +49815,8 @@ public readonly internalValue: ReplicationControllerV1SpecTemplateSpecContainerS
 
 
 ### ReplicationControllerV1SpecTemplateSpecContainerSecurityContextSeLinuxOptionsOutputReference <a name="ReplicationControllerV1SpecTemplateSpecContainerSecurityContextSeLinuxOptionsOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerSecurityContextSeLinuxOptionsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerSecurityContextSeLinuxOptionsOutputReference.Initializer"></a>
 
@@ -49943,6 +50183,8 @@ public readonly internalValue: ReplicationControllerV1SpecTemplateSpecContainerS
 
 ### ReplicationControllerV1SpecTemplateSpecContainerStartupProbeExecOutputReference <a name="ReplicationControllerV1SpecTemplateSpecContainerStartupProbeExecOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerStartupProbeExecOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerStartupProbeExecOutputReference.Initializer"></a>
 
 ```typescript
@@ -50221,6 +50463,8 @@ public readonly internalValue: ReplicationControllerV1SpecTemplateSpecContainerS
 
 ### ReplicationControllerV1SpecTemplateSpecContainerStartupProbeGrpcList <a name="ReplicationControllerV1SpecTemplateSpecContainerStartupProbeGrpcList" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerStartupProbeGrpcList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerStartupProbeGrpcList.Initializer"></a>
 
 ```typescript
@@ -50380,6 +50624,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 
 ### ReplicationControllerV1SpecTemplateSpecContainerStartupProbeGrpcOutputReference <a name="ReplicationControllerV1SpecTemplateSpecContainerStartupProbeGrpcOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerStartupProbeGrpcOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerStartupProbeGrpcOutputReference.Initializer"></a>
 
@@ -50699,6 +50945,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 ### ReplicationControllerV1SpecTemplateSpecContainerStartupProbeHttpGetHttpHeaderList <a name="ReplicationControllerV1SpecTemplateSpecContainerStartupProbeHttpGetHttpHeaderList" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerStartupProbeHttpGetHttpHeaderList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerStartupProbeHttpGetHttpHeaderList.Initializer"></a>
 
 ```typescript
@@ -50858,6 +51106,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 
 ### ReplicationControllerV1SpecTemplateSpecContainerStartupProbeHttpGetHttpHeaderOutputReference <a name="ReplicationControllerV1SpecTemplateSpecContainerStartupProbeHttpGetHttpHeaderOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerStartupProbeHttpGetHttpHeaderOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerStartupProbeHttpGetHttpHeaderOutputReference.Initializer"></a>
 
@@ -51183,6 +51433,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 
 ### ReplicationControllerV1SpecTemplateSpecContainerStartupProbeHttpGetOutputReference <a name="ReplicationControllerV1SpecTemplateSpecContainerStartupProbeHttpGetOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerStartupProbeHttpGetOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerStartupProbeHttpGetOutputReference.Initializer"></a>
 
@@ -51590,6 +51842,8 @@ public readonly internalValue: ReplicationControllerV1SpecTemplateSpecContainerS
 
 
 ### ReplicationControllerV1SpecTemplateSpecContainerStartupProbeOutputReference <a name="ReplicationControllerV1SpecTemplateSpecContainerStartupProbeOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerStartupProbeOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerStartupProbeOutputReference.Initializer"></a>
 
@@ -52153,6 +52407,8 @@ public readonly internalValue: ReplicationControllerV1SpecTemplateSpecContainerS
 
 ### ReplicationControllerV1SpecTemplateSpecContainerStartupProbeTcpSocketList <a name="ReplicationControllerV1SpecTemplateSpecContainerStartupProbeTcpSocketList" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerStartupProbeTcpSocketList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerStartupProbeTcpSocketList.Initializer"></a>
 
 ```typescript
@@ -52312,6 +52568,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 
 ### ReplicationControllerV1SpecTemplateSpecContainerStartupProbeTcpSocketOutputReference <a name="ReplicationControllerV1SpecTemplateSpecContainerStartupProbeTcpSocketOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerStartupProbeTcpSocketOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerStartupProbeTcpSocketOutputReference.Initializer"></a>
 
@@ -52602,6 +52860,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 ### ReplicationControllerV1SpecTemplateSpecContainerVolumeDeviceList <a name="ReplicationControllerV1SpecTemplateSpecContainerVolumeDeviceList" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerVolumeDeviceList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerVolumeDeviceList.Initializer"></a>
 
 ```typescript
@@ -52761,6 +53021,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 
 ### ReplicationControllerV1SpecTemplateSpecContainerVolumeDeviceOutputReference <a name="ReplicationControllerV1SpecTemplateSpecContainerVolumeDeviceOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerVolumeDeviceOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerVolumeDeviceOutputReference.Initializer"></a>
 
@@ -53073,6 +53335,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 ### ReplicationControllerV1SpecTemplateSpecContainerVolumeMountList <a name="ReplicationControllerV1SpecTemplateSpecContainerVolumeMountList" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerVolumeMountList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerVolumeMountList.Initializer"></a>
 
 ```typescript
@@ -53232,6 +53496,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 
 ### ReplicationControllerV1SpecTemplateSpecContainerVolumeMountOutputReference <a name="ReplicationControllerV1SpecTemplateSpecContainerVolumeMountOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerVolumeMountOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecContainerVolumeMountOutputReference.Initializer"></a>
 
@@ -53660,6 +53926,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 ### ReplicationControllerV1SpecTemplateSpecDnsConfigOptionList <a name="ReplicationControllerV1SpecTemplateSpecDnsConfigOptionList" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecDnsConfigOptionList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecDnsConfigOptionList.Initializer"></a>
 
 ```typescript
@@ -53819,6 +54087,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 
 ### ReplicationControllerV1SpecTemplateSpecDnsConfigOptionOutputReference <a name="ReplicationControllerV1SpecTemplateSpecDnsConfigOptionOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecDnsConfigOptionOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecDnsConfigOptionOutputReference.Initializer"></a>
 
@@ -54137,6 +54407,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 
 ### ReplicationControllerV1SpecTemplateSpecDnsConfigOutputReference <a name="ReplicationControllerV1SpecTemplateSpecDnsConfigOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecDnsConfigOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecDnsConfigOutputReference.Initializer"></a>
 
@@ -54487,6 +54759,8 @@ public readonly internalValue: ReplicationControllerV1SpecTemplateSpecDnsConfig;
 
 ### ReplicationControllerV1SpecTemplateSpecHostAliasesList <a name="ReplicationControllerV1SpecTemplateSpecHostAliasesList" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecHostAliasesList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecHostAliasesList.Initializer"></a>
 
 ```typescript
@@ -54646,6 +54920,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 
 ### ReplicationControllerV1SpecTemplateSpecHostAliasesOutputReference <a name="ReplicationControllerV1SpecTemplateSpecHostAliasesOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecHostAliasesOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecHostAliasesOutputReference.Initializer"></a>
 
@@ -54958,6 +55234,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 ### ReplicationControllerV1SpecTemplateSpecImagePullSecretsList <a name="ReplicationControllerV1SpecTemplateSpecImagePullSecretsList" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecImagePullSecretsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecImagePullSecretsList.Initializer"></a>
 
 ```typescript
@@ -55117,6 +55395,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 
 ### ReplicationControllerV1SpecTemplateSpecImagePullSecretsOutputReference <a name="ReplicationControllerV1SpecTemplateSpecImagePullSecretsOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecImagePullSecretsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecImagePullSecretsOutputReference.Initializer"></a>
 
@@ -55406,6 +55686,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 
 ### ReplicationControllerV1SpecTemplateSpecInitContainerEnvFromConfigMapRefOutputReference <a name="ReplicationControllerV1SpecTemplateSpecInitContainerEnvFromConfigMapRefOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerEnvFromConfigMapRefOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerEnvFromConfigMapRefOutputReference.Initializer"></a>
 
@@ -55707,6 +55989,8 @@ public readonly internalValue: ReplicationControllerV1SpecTemplateSpecInitContai
 
 ### ReplicationControllerV1SpecTemplateSpecInitContainerEnvFromList <a name="ReplicationControllerV1SpecTemplateSpecInitContainerEnvFromList" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerEnvFromList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerEnvFromList.Initializer"></a>
 
 ```typescript
@@ -55866,6 +56150,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 
 ### ReplicationControllerV1SpecTemplateSpecInitContainerEnvFromOutputReference <a name="ReplicationControllerV1SpecTemplateSpecInitContainerEnvFromOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerEnvFromOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerEnvFromOutputReference.Initializer"></a>
 
@@ -56247,6 +56533,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 ### ReplicationControllerV1SpecTemplateSpecInitContainerEnvFromSecretRefOutputReference <a name="ReplicationControllerV1SpecTemplateSpecInitContainerEnvFromSecretRefOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerEnvFromSecretRefOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerEnvFromSecretRefOutputReference.Initializer"></a>
 
 ```typescript
@@ -56547,6 +56835,8 @@ public readonly internalValue: ReplicationControllerV1SpecTemplateSpecInitContai
 
 ### ReplicationControllerV1SpecTemplateSpecInitContainerEnvList <a name="ReplicationControllerV1SpecTemplateSpecInitContainerEnvList" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerEnvList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerEnvList.Initializer"></a>
 
 ```typescript
@@ -56706,6 +56996,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 
 ### ReplicationControllerV1SpecTemplateSpecInitContainerEnvOutputReference <a name="ReplicationControllerV1SpecTemplateSpecInitContainerEnvOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerEnvOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerEnvOutputReference.Initializer"></a>
 
@@ -57067,6 +57359,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 ### ReplicationControllerV1SpecTemplateSpecInitContainerEnvValueFromConfigMapKeyRefOutputReference <a name="ReplicationControllerV1SpecTemplateSpecInitContainerEnvValueFromConfigMapKeyRefOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerEnvValueFromConfigMapKeyRefOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerEnvValueFromConfigMapKeyRefOutputReference.Initializer"></a>
 
 ```typescript
@@ -57403,6 +57697,8 @@ public readonly internalValue: ReplicationControllerV1SpecTemplateSpecInitContai
 
 ### ReplicationControllerV1SpecTemplateSpecInitContainerEnvValueFromFieldRefOutputReference <a name="ReplicationControllerV1SpecTemplateSpecInitContainerEnvValueFromFieldRefOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerEnvValueFromFieldRefOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerEnvValueFromFieldRefOutputReference.Initializer"></a>
 
 ```typescript
@@ -57709,6 +58005,8 @@ public readonly internalValue: ReplicationControllerV1SpecTemplateSpecInitContai
 
 
 ### ReplicationControllerV1SpecTemplateSpecInitContainerEnvValueFromOutputReference <a name="ReplicationControllerV1SpecTemplateSpecInitContainerEnvValueFromOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerEnvValueFromOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerEnvValueFromOutputReference.Initializer"></a>
 
@@ -58127,6 +58425,8 @@ public readonly internalValue: ReplicationControllerV1SpecTemplateSpecInitContai
 
 ### ReplicationControllerV1SpecTemplateSpecInitContainerEnvValueFromResourceFieldRefOutputReference <a name="ReplicationControllerV1SpecTemplateSpecInitContainerEnvValueFromResourceFieldRefOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerEnvValueFromResourceFieldRefOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerEnvValueFromResourceFieldRefOutputReference.Initializer"></a>
 
 ```typescript
@@ -58455,6 +58755,8 @@ public readonly internalValue: ReplicationControllerV1SpecTemplateSpecInitContai
 
 
 ### ReplicationControllerV1SpecTemplateSpecInitContainerEnvValueFromSecretKeyRefOutputReference <a name="ReplicationControllerV1SpecTemplateSpecInitContainerEnvValueFromSecretKeyRefOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerEnvValueFromSecretKeyRefOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerEnvValueFromSecretKeyRefOutputReference.Initializer"></a>
 
@@ -58792,6 +59094,8 @@ public readonly internalValue: ReplicationControllerV1SpecTemplateSpecInitContai
 
 ### ReplicationControllerV1SpecTemplateSpecInitContainerLifecycleOutputReference <a name="ReplicationControllerV1SpecTemplateSpecInitContainerLifecycleOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerLifecycleOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerLifecycleOutputReference.Initializer"></a>
 
 ```typescript
@@ -59125,6 +59429,8 @@ public readonly internalValue: ReplicationControllerV1SpecTemplateSpecInitContai
 
 ### ReplicationControllerV1SpecTemplateSpecInitContainerLifecyclePostStartExecOutputReference <a name="ReplicationControllerV1SpecTemplateSpecInitContainerLifecyclePostStartExecOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerLifecyclePostStartExecOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerLifecyclePostStartExecOutputReference.Initializer"></a>
 
 ```typescript
@@ -59403,6 +59709,8 @@ public readonly internalValue: ReplicationControllerV1SpecTemplateSpecInitContai
 
 ### ReplicationControllerV1SpecTemplateSpecInitContainerLifecyclePostStartHttpGetHttpHeaderList <a name="ReplicationControllerV1SpecTemplateSpecInitContainerLifecyclePostStartHttpGetHttpHeaderList" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerLifecyclePostStartHttpGetHttpHeaderList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerLifecyclePostStartHttpGetHttpHeaderList.Initializer"></a>
 
 ```typescript
@@ -59562,6 +59870,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 
 ### ReplicationControllerV1SpecTemplateSpecInitContainerLifecyclePostStartHttpGetHttpHeaderOutputReference <a name="ReplicationControllerV1SpecTemplateSpecInitContainerLifecyclePostStartHttpGetHttpHeaderOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerLifecyclePostStartHttpGetHttpHeaderOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerLifecyclePostStartHttpGetHttpHeaderOutputReference.Initializer"></a>
 
@@ -59887,6 +60197,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 
 ### ReplicationControllerV1SpecTemplateSpecInitContainerLifecyclePostStartHttpGetOutputReference <a name="ReplicationControllerV1SpecTemplateSpecInitContainerLifecyclePostStartHttpGetOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerLifecyclePostStartHttpGetOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerLifecyclePostStartHttpGetOutputReference.Initializer"></a>
 
@@ -60295,6 +60607,8 @@ public readonly internalValue: ReplicationControllerV1SpecTemplateSpecInitContai
 
 ### ReplicationControllerV1SpecTemplateSpecInitContainerLifecyclePostStartList <a name="ReplicationControllerV1SpecTemplateSpecInitContainerLifecyclePostStartList" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerLifecyclePostStartList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerLifecyclePostStartList.Initializer"></a>
 
 ```typescript
@@ -60454,6 +60768,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 
 ### ReplicationControllerV1SpecTemplateSpecInitContainerLifecyclePostStartOutputReference <a name="ReplicationControllerV1SpecTemplateSpecInitContainerLifecyclePostStartOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerLifecyclePostStartOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerLifecyclePostStartOutputReference.Initializer"></a>
 
@@ -60848,6 +61164,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 ### ReplicationControllerV1SpecTemplateSpecInitContainerLifecyclePostStartTcpSocketList <a name="ReplicationControllerV1SpecTemplateSpecInitContainerLifecyclePostStartTcpSocketList" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerLifecyclePostStartTcpSocketList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerLifecyclePostStartTcpSocketList.Initializer"></a>
 
 ```typescript
@@ -61007,6 +61325,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 
 ### ReplicationControllerV1SpecTemplateSpecInitContainerLifecyclePostStartTcpSocketOutputReference <a name="ReplicationControllerV1SpecTemplateSpecInitContainerLifecyclePostStartTcpSocketOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerLifecyclePostStartTcpSocketOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerLifecyclePostStartTcpSocketOutputReference.Initializer"></a>
 
@@ -61297,6 +61617,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 ### ReplicationControllerV1SpecTemplateSpecInitContainerLifecyclePreStopExecOutputReference <a name="ReplicationControllerV1SpecTemplateSpecInitContainerLifecyclePreStopExecOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerLifecyclePreStopExecOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerLifecyclePreStopExecOutputReference.Initializer"></a>
 
 ```typescript
@@ -61575,6 +61897,8 @@ public readonly internalValue: ReplicationControllerV1SpecTemplateSpecInitContai
 
 ### ReplicationControllerV1SpecTemplateSpecInitContainerLifecyclePreStopHttpGetHttpHeaderList <a name="ReplicationControllerV1SpecTemplateSpecInitContainerLifecyclePreStopHttpGetHttpHeaderList" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerLifecyclePreStopHttpGetHttpHeaderList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerLifecyclePreStopHttpGetHttpHeaderList.Initializer"></a>
 
 ```typescript
@@ -61734,6 +62058,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 
 ### ReplicationControllerV1SpecTemplateSpecInitContainerLifecyclePreStopHttpGetHttpHeaderOutputReference <a name="ReplicationControllerV1SpecTemplateSpecInitContainerLifecyclePreStopHttpGetHttpHeaderOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerLifecyclePreStopHttpGetHttpHeaderOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerLifecyclePreStopHttpGetHttpHeaderOutputReference.Initializer"></a>
 
@@ -62059,6 +62385,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 
 ### ReplicationControllerV1SpecTemplateSpecInitContainerLifecyclePreStopHttpGetOutputReference <a name="ReplicationControllerV1SpecTemplateSpecInitContainerLifecyclePreStopHttpGetOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerLifecyclePreStopHttpGetOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerLifecyclePreStopHttpGetOutputReference.Initializer"></a>
 
@@ -62467,6 +62795,8 @@ public readonly internalValue: ReplicationControllerV1SpecTemplateSpecInitContai
 
 ### ReplicationControllerV1SpecTemplateSpecInitContainerLifecyclePreStopList <a name="ReplicationControllerV1SpecTemplateSpecInitContainerLifecyclePreStopList" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerLifecyclePreStopList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerLifecyclePreStopList.Initializer"></a>
 
 ```typescript
@@ -62626,6 +62956,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 
 ### ReplicationControllerV1SpecTemplateSpecInitContainerLifecyclePreStopOutputReference <a name="ReplicationControllerV1SpecTemplateSpecInitContainerLifecyclePreStopOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerLifecyclePreStopOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerLifecyclePreStopOutputReference.Initializer"></a>
 
@@ -63020,6 +63352,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 ### ReplicationControllerV1SpecTemplateSpecInitContainerLifecyclePreStopTcpSocketList <a name="ReplicationControllerV1SpecTemplateSpecInitContainerLifecyclePreStopTcpSocketList" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerLifecyclePreStopTcpSocketList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerLifecyclePreStopTcpSocketList.Initializer"></a>
 
 ```typescript
@@ -63179,6 +63513,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 
 ### ReplicationControllerV1SpecTemplateSpecInitContainerLifecyclePreStopTcpSocketOutputReference <a name="ReplicationControllerV1SpecTemplateSpecInitContainerLifecyclePreStopTcpSocketOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerLifecyclePreStopTcpSocketOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerLifecyclePreStopTcpSocketOutputReference.Initializer"></a>
 
@@ -63469,6 +63805,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 ### ReplicationControllerV1SpecTemplateSpecInitContainerList <a name="ReplicationControllerV1SpecTemplateSpecInitContainerList" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerList.Initializer"></a>
 
 ```typescript
@@ -63628,6 +63966,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 
 ### ReplicationControllerV1SpecTemplateSpecInitContainerLivenessProbeExecOutputReference <a name="ReplicationControllerV1SpecTemplateSpecInitContainerLivenessProbeExecOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerLivenessProbeExecOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerLivenessProbeExecOutputReference.Initializer"></a>
 
@@ -63907,6 +64247,8 @@ public readonly internalValue: ReplicationControllerV1SpecTemplateSpecInitContai
 
 ### ReplicationControllerV1SpecTemplateSpecInitContainerLivenessProbeGrpcList <a name="ReplicationControllerV1SpecTemplateSpecInitContainerLivenessProbeGrpcList" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerLivenessProbeGrpcList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerLivenessProbeGrpcList.Initializer"></a>
 
 ```typescript
@@ -64066,6 +64408,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 
 ### ReplicationControllerV1SpecTemplateSpecInitContainerLivenessProbeGrpcOutputReference <a name="ReplicationControllerV1SpecTemplateSpecInitContainerLivenessProbeGrpcOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerLivenessProbeGrpcOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerLivenessProbeGrpcOutputReference.Initializer"></a>
 
@@ -64385,6 +64729,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 ### ReplicationControllerV1SpecTemplateSpecInitContainerLivenessProbeHttpGetHttpHeaderList <a name="ReplicationControllerV1SpecTemplateSpecInitContainerLivenessProbeHttpGetHttpHeaderList" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerLivenessProbeHttpGetHttpHeaderList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerLivenessProbeHttpGetHttpHeaderList.Initializer"></a>
 
 ```typescript
@@ -64544,6 +64890,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 
 ### ReplicationControllerV1SpecTemplateSpecInitContainerLivenessProbeHttpGetHttpHeaderOutputReference <a name="ReplicationControllerV1SpecTemplateSpecInitContainerLivenessProbeHttpGetHttpHeaderOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerLivenessProbeHttpGetHttpHeaderOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerLivenessProbeHttpGetHttpHeaderOutputReference.Initializer"></a>
 
@@ -64869,6 +65217,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 
 ### ReplicationControllerV1SpecTemplateSpecInitContainerLivenessProbeHttpGetOutputReference <a name="ReplicationControllerV1SpecTemplateSpecInitContainerLivenessProbeHttpGetOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerLivenessProbeHttpGetOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerLivenessProbeHttpGetOutputReference.Initializer"></a>
 
@@ -65276,6 +65626,8 @@ public readonly internalValue: ReplicationControllerV1SpecTemplateSpecInitContai
 
 
 ### ReplicationControllerV1SpecTemplateSpecInitContainerLivenessProbeOutputReference <a name="ReplicationControllerV1SpecTemplateSpecInitContainerLivenessProbeOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerLivenessProbeOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerLivenessProbeOutputReference.Initializer"></a>
 
@@ -65839,6 +66191,8 @@ public readonly internalValue: ReplicationControllerV1SpecTemplateSpecInitContai
 
 ### ReplicationControllerV1SpecTemplateSpecInitContainerLivenessProbeTcpSocketList <a name="ReplicationControllerV1SpecTemplateSpecInitContainerLivenessProbeTcpSocketList" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerLivenessProbeTcpSocketList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerLivenessProbeTcpSocketList.Initializer"></a>
 
 ```typescript
@@ -65998,6 +66352,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 
 ### ReplicationControllerV1SpecTemplateSpecInitContainerLivenessProbeTcpSocketOutputReference <a name="ReplicationControllerV1SpecTemplateSpecInitContainerLivenessProbeTcpSocketOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerLivenessProbeTcpSocketOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerLivenessProbeTcpSocketOutputReference.Initializer"></a>
 
@@ -66287,6 +66643,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 
 ### ReplicationControllerV1SpecTemplateSpecInitContainerOutputReference <a name="ReplicationControllerV1SpecTemplateSpecInitContainerOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerOutputReference.Initializer"></a>
 
@@ -67358,6 +67716,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 ### ReplicationControllerV1SpecTemplateSpecInitContainerPortList <a name="ReplicationControllerV1SpecTemplateSpecInitContainerPortList" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerPortList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerPortList.Initializer"></a>
 
 ```typescript
@@ -67517,6 +67877,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 
 ### ReplicationControllerV1SpecTemplateSpecInitContainerPortOutputReference <a name="ReplicationControllerV1SpecTemplateSpecInitContainerPortOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerPortOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerPortOutputReference.Initializer"></a>
 
@@ -67923,6 +68285,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 ### ReplicationControllerV1SpecTemplateSpecInitContainerReadinessProbeExecOutputReference <a name="ReplicationControllerV1SpecTemplateSpecInitContainerReadinessProbeExecOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerReadinessProbeExecOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerReadinessProbeExecOutputReference.Initializer"></a>
 
 ```typescript
@@ -68201,6 +68565,8 @@ public readonly internalValue: ReplicationControllerV1SpecTemplateSpecInitContai
 
 ### ReplicationControllerV1SpecTemplateSpecInitContainerReadinessProbeGrpcList <a name="ReplicationControllerV1SpecTemplateSpecInitContainerReadinessProbeGrpcList" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerReadinessProbeGrpcList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerReadinessProbeGrpcList.Initializer"></a>
 
 ```typescript
@@ -68360,6 +68726,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 
 ### ReplicationControllerV1SpecTemplateSpecInitContainerReadinessProbeGrpcOutputReference <a name="ReplicationControllerV1SpecTemplateSpecInitContainerReadinessProbeGrpcOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerReadinessProbeGrpcOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerReadinessProbeGrpcOutputReference.Initializer"></a>
 
@@ -68679,6 +69047,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 ### ReplicationControllerV1SpecTemplateSpecInitContainerReadinessProbeHttpGetHttpHeaderList <a name="ReplicationControllerV1SpecTemplateSpecInitContainerReadinessProbeHttpGetHttpHeaderList" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerReadinessProbeHttpGetHttpHeaderList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerReadinessProbeHttpGetHttpHeaderList.Initializer"></a>
 
 ```typescript
@@ -68838,6 +69208,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 
 ### ReplicationControllerV1SpecTemplateSpecInitContainerReadinessProbeHttpGetHttpHeaderOutputReference <a name="ReplicationControllerV1SpecTemplateSpecInitContainerReadinessProbeHttpGetHttpHeaderOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerReadinessProbeHttpGetHttpHeaderOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerReadinessProbeHttpGetHttpHeaderOutputReference.Initializer"></a>
 
@@ -69163,6 +69535,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 
 ### ReplicationControllerV1SpecTemplateSpecInitContainerReadinessProbeHttpGetOutputReference <a name="ReplicationControllerV1SpecTemplateSpecInitContainerReadinessProbeHttpGetOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerReadinessProbeHttpGetOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerReadinessProbeHttpGetOutputReference.Initializer"></a>
 
@@ -69570,6 +69944,8 @@ public readonly internalValue: ReplicationControllerV1SpecTemplateSpecInitContai
 
 
 ### ReplicationControllerV1SpecTemplateSpecInitContainerReadinessProbeOutputReference <a name="ReplicationControllerV1SpecTemplateSpecInitContainerReadinessProbeOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerReadinessProbeOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerReadinessProbeOutputReference.Initializer"></a>
 
@@ -70133,6 +70509,8 @@ public readonly internalValue: ReplicationControllerV1SpecTemplateSpecInitContai
 
 ### ReplicationControllerV1SpecTemplateSpecInitContainerReadinessProbeTcpSocketList <a name="ReplicationControllerV1SpecTemplateSpecInitContainerReadinessProbeTcpSocketList" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerReadinessProbeTcpSocketList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerReadinessProbeTcpSocketList.Initializer"></a>
 
 ```typescript
@@ -70292,6 +70670,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 
 ### ReplicationControllerV1SpecTemplateSpecInitContainerReadinessProbeTcpSocketOutputReference <a name="ReplicationControllerV1SpecTemplateSpecInitContainerReadinessProbeTcpSocketOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerReadinessProbeTcpSocketOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerReadinessProbeTcpSocketOutputReference.Initializer"></a>
 
@@ -70581,6 +70961,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 
 ### ReplicationControllerV1SpecTemplateSpecInitContainerResourcesOutputReference <a name="ReplicationControllerV1SpecTemplateSpecInitContainerResourcesOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerResourcesOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerResourcesOutputReference.Initializer"></a>
 
@@ -70889,6 +71271,8 @@ public readonly internalValue: ReplicationControllerV1SpecTemplateSpecInitContai
 
 ### ReplicationControllerV1SpecTemplateSpecInitContainerSecurityContextCapabilitiesOutputReference <a name="ReplicationControllerV1SpecTemplateSpecInitContainerSecurityContextCapabilitiesOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerSecurityContextCapabilitiesOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerSecurityContextCapabilitiesOutputReference.Initializer"></a>
 
 ```typescript
@@ -71195,6 +71579,8 @@ public readonly internalValue: ReplicationControllerV1SpecTemplateSpecInitContai
 
 
 ### ReplicationControllerV1SpecTemplateSpecInitContainerSecurityContextOutputReference <a name="ReplicationControllerV1SpecTemplateSpecInitContainerSecurityContextOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerSecurityContextOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerSecurityContextOutputReference.Initializer"></a>
 
@@ -71745,6 +72131,8 @@ public readonly internalValue: ReplicationControllerV1SpecTemplateSpecInitContai
 
 ### ReplicationControllerV1SpecTemplateSpecInitContainerSecurityContextSeccompProfileOutputReference <a name="ReplicationControllerV1SpecTemplateSpecInitContainerSecurityContextSeccompProfileOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerSecurityContextSeccompProfileOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerSecurityContextSeccompProfileOutputReference.Initializer"></a>
 
 ```typescript
@@ -72051,6 +72439,8 @@ public readonly internalValue: ReplicationControllerV1SpecTemplateSpecInitContai
 
 
 ### ReplicationControllerV1SpecTemplateSpecInitContainerSecurityContextSeLinuxOptionsOutputReference <a name="ReplicationControllerV1SpecTemplateSpecInitContainerSecurityContextSeLinuxOptionsOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerSecurityContextSeLinuxOptionsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerSecurityContextSeLinuxOptionsOutputReference.Initializer"></a>
 
@@ -72417,6 +72807,8 @@ public readonly internalValue: ReplicationControllerV1SpecTemplateSpecInitContai
 
 ### ReplicationControllerV1SpecTemplateSpecInitContainerStartupProbeExecOutputReference <a name="ReplicationControllerV1SpecTemplateSpecInitContainerStartupProbeExecOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerStartupProbeExecOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerStartupProbeExecOutputReference.Initializer"></a>
 
 ```typescript
@@ -72695,6 +73087,8 @@ public readonly internalValue: ReplicationControllerV1SpecTemplateSpecInitContai
 
 ### ReplicationControllerV1SpecTemplateSpecInitContainerStartupProbeGrpcList <a name="ReplicationControllerV1SpecTemplateSpecInitContainerStartupProbeGrpcList" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerStartupProbeGrpcList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerStartupProbeGrpcList.Initializer"></a>
 
 ```typescript
@@ -72854,6 +73248,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 
 ### ReplicationControllerV1SpecTemplateSpecInitContainerStartupProbeGrpcOutputReference <a name="ReplicationControllerV1SpecTemplateSpecInitContainerStartupProbeGrpcOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerStartupProbeGrpcOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerStartupProbeGrpcOutputReference.Initializer"></a>
 
@@ -73173,6 +73569,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 ### ReplicationControllerV1SpecTemplateSpecInitContainerStartupProbeHttpGetHttpHeaderList <a name="ReplicationControllerV1SpecTemplateSpecInitContainerStartupProbeHttpGetHttpHeaderList" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerStartupProbeHttpGetHttpHeaderList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerStartupProbeHttpGetHttpHeaderList.Initializer"></a>
 
 ```typescript
@@ -73332,6 +73730,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 
 ### ReplicationControllerV1SpecTemplateSpecInitContainerStartupProbeHttpGetHttpHeaderOutputReference <a name="ReplicationControllerV1SpecTemplateSpecInitContainerStartupProbeHttpGetHttpHeaderOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerStartupProbeHttpGetHttpHeaderOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerStartupProbeHttpGetHttpHeaderOutputReference.Initializer"></a>
 
@@ -73657,6 +74057,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 
 ### ReplicationControllerV1SpecTemplateSpecInitContainerStartupProbeHttpGetOutputReference <a name="ReplicationControllerV1SpecTemplateSpecInitContainerStartupProbeHttpGetOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerStartupProbeHttpGetOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerStartupProbeHttpGetOutputReference.Initializer"></a>
 
@@ -74064,6 +74466,8 @@ public readonly internalValue: ReplicationControllerV1SpecTemplateSpecInitContai
 
 
 ### ReplicationControllerV1SpecTemplateSpecInitContainerStartupProbeOutputReference <a name="ReplicationControllerV1SpecTemplateSpecInitContainerStartupProbeOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerStartupProbeOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerStartupProbeOutputReference.Initializer"></a>
 
@@ -74627,6 +75031,8 @@ public readonly internalValue: ReplicationControllerV1SpecTemplateSpecInitContai
 
 ### ReplicationControllerV1SpecTemplateSpecInitContainerStartupProbeTcpSocketList <a name="ReplicationControllerV1SpecTemplateSpecInitContainerStartupProbeTcpSocketList" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerStartupProbeTcpSocketList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerStartupProbeTcpSocketList.Initializer"></a>
 
 ```typescript
@@ -74786,6 +75192,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 
 ### ReplicationControllerV1SpecTemplateSpecInitContainerStartupProbeTcpSocketOutputReference <a name="ReplicationControllerV1SpecTemplateSpecInitContainerStartupProbeTcpSocketOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerStartupProbeTcpSocketOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerStartupProbeTcpSocketOutputReference.Initializer"></a>
 
@@ -75076,6 +75484,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 ### ReplicationControllerV1SpecTemplateSpecInitContainerVolumeDeviceList <a name="ReplicationControllerV1SpecTemplateSpecInitContainerVolumeDeviceList" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerVolumeDeviceList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerVolumeDeviceList.Initializer"></a>
 
 ```typescript
@@ -75235,6 +75645,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 
 ### ReplicationControllerV1SpecTemplateSpecInitContainerVolumeDeviceOutputReference <a name="ReplicationControllerV1SpecTemplateSpecInitContainerVolumeDeviceOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerVolumeDeviceOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerVolumeDeviceOutputReference.Initializer"></a>
 
@@ -75547,6 +75959,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 ### ReplicationControllerV1SpecTemplateSpecInitContainerVolumeMountList <a name="ReplicationControllerV1SpecTemplateSpecInitContainerVolumeMountList" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerVolumeMountList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerVolumeMountList.Initializer"></a>
 
 ```typescript
@@ -75706,6 +76120,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 
 ### ReplicationControllerV1SpecTemplateSpecInitContainerVolumeMountOutputReference <a name="ReplicationControllerV1SpecTemplateSpecInitContainerVolumeMountOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerVolumeMountOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecInitContainerVolumeMountOutputReference.Initializer"></a>
 
@@ -76134,6 +76550,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 ### ReplicationControllerV1SpecTemplateSpecOsOutputReference <a name="ReplicationControllerV1SpecTemplateSpecOsOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecOsOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecOsOutputReference.Initializer"></a>
 
 ```typescript
@@ -76404,6 +76822,8 @@ public readonly internalValue: ReplicationControllerV1SpecTemplateSpecOs;
 
 
 ### ReplicationControllerV1SpecTemplateSpecOutputReference <a name="ReplicationControllerV1SpecTemplateSpecOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecOutputReference.Initializer"></a>
 
@@ -77680,6 +78100,8 @@ public readonly internalValue: ReplicationControllerV1SpecTemplateSpec;
 
 ### ReplicationControllerV1SpecTemplateSpecReadinessGateList <a name="ReplicationControllerV1SpecTemplateSpecReadinessGateList" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecReadinessGateList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecReadinessGateList.Initializer"></a>
 
 ```typescript
@@ -77839,6 +78261,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 
 ### ReplicationControllerV1SpecTemplateSpecReadinessGateOutputReference <a name="ReplicationControllerV1SpecTemplateSpecReadinessGateOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecReadinessGateOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecReadinessGateOutputReference.Initializer"></a>
 
@@ -78128,6 +78552,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 
 ### ReplicationControllerV1SpecTemplateSpecSecurityContextOutputReference <a name="ReplicationControllerV1SpecTemplateSpecSecurityContextOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecSecurityContextOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecSecurityContextOutputReference.Initializer"></a>
 
@@ -78720,6 +79146,8 @@ public readonly internalValue: ReplicationControllerV1SpecTemplateSpecSecurityCo
 
 ### ReplicationControllerV1SpecTemplateSpecSecurityContextSeccompProfileOutputReference <a name="ReplicationControllerV1SpecTemplateSpecSecurityContextSeccompProfileOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecSecurityContextSeccompProfileOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecSecurityContextSeccompProfileOutputReference.Initializer"></a>
 
 ```typescript
@@ -79026,6 +79454,8 @@ public readonly internalValue: ReplicationControllerV1SpecTemplateSpecSecurityCo
 
 
 ### ReplicationControllerV1SpecTemplateSpecSecurityContextSeLinuxOptionsOutputReference <a name="ReplicationControllerV1SpecTemplateSpecSecurityContextSeLinuxOptionsOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecSecurityContextSeLinuxOptionsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecSecurityContextSeLinuxOptionsOutputReference.Initializer"></a>
 
@@ -79392,6 +79822,8 @@ public readonly internalValue: ReplicationControllerV1SpecTemplateSpecSecurityCo
 
 ### ReplicationControllerV1SpecTemplateSpecSecurityContextSysctlList <a name="ReplicationControllerV1SpecTemplateSpecSecurityContextSysctlList" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecSecurityContextSysctlList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecSecurityContextSysctlList.Initializer"></a>
 
 ```typescript
@@ -79551,6 +79983,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 
 ### ReplicationControllerV1SpecTemplateSpecSecurityContextSysctlOutputReference <a name="ReplicationControllerV1SpecTemplateSpecSecurityContextSysctlOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecSecurityContextSysctlOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecSecurityContextSysctlOutputReference.Initializer"></a>
 
@@ -79862,6 +80296,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 
 ### ReplicationControllerV1SpecTemplateSpecSecurityContextWindowsOptionsOutputReference <a name="ReplicationControllerV1SpecTemplateSpecSecurityContextWindowsOptionsOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecSecurityContextWindowsOptionsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecSecurityContextWindowsOptionsOutputReference.Initializer"></a>
 
@@ -80228,6 +80664,8 @@ public readonly internalValue: ReplicationControllerV1SpecTemplateSpecSecurityCo
 
 ### ReplicationControllerV1SpecTemplateSpecTolerationList <a name="ReplicationControllerV1SpecTemplateSpecTolerationList" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecTolerationList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecTolerationList.Initializer"></a>
 
 ```typescript
@@ -80387,6 +80825,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 
 ### ReplicationControllerV1SpecTemplateSpecTolerationOutputReference <a name="ReplicationControllerV1SpecTemplateSpecTolerationOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecTolerationOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecTolerationOutputReference.Initializer"></a>
 
@@ -80800,6 +81240,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 ### ReplicationControllerV1SpecTemplateSpecTopologySpreadConstraintLabelSelectorList <a name="ReplicationControllerV1SpecTemplateSpecTopologySpreadConstraintLabelSelectorList" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecTopologySpreadConstraintLabelSelectorList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecTopologySpreadConstraintLabelSelectorList.Initializer"></a>
 
 ```typescript
@@ -80960,6 +81402,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 ### ReplicationControllerV1SpecTemplateSpecTopologySpreadConstraintLabelSelectorMatchExpressionsList <a name="ReplicationControllerV1SpecTemplateSpecTopologySpreadConstraintLabelSelectorMatchExpressionsList" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecTopologySpreadConstraintLabelSelectorMatchExpressionsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecTopologySpreadConstraintLabelSelectorMatchExpressionsList.Initializer"></a>
 
 ```typescript
@@ -81119,6 +81563,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 
 ### ReplicationControllerV1SpecTemplateSpecTopologySpreadConstraintLabelSelectorMatchExpressionsOutputReference <a name="ReplicationControllerV1SpecTemplateSpecTopologySpreadConstraintLabelSelectorMatchExpressionsOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecTopologySpreadConstraintLabelSelectorMatchExpressionsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecTopologySpreadConstraintLabelSelectorMatchExpressionsOutputReference.Initializer"></a>
 
@@ -81474,6 +81920,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 ### ReplicationControllerV1SpecTemplateSpecTopologySpreadConstraintLabelSelectorOutputReference <a name="ReplicationControllerV1SpecTemplateSpecTopologySpreadConstraintLabelSelectorOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecTopologySpreadConstraintLabelSelectorOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecTopologySpreadConstraintLabelSelectorOutputReference.Initializer"></a>
 
 ```typescript
@@ -81812,6 +82260,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 ### ReplicationControllerV1SpecTemplateSpecTopologySpreadConstraintList <a name="ReplicationControllerV1SpecTemplateSpecTopologySpreadConstraintList" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecTopologySpreadConstraintList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecTopologySpreadConstraintList.Initializer"></a>
 
 ```typescript
@@ -81971,6 +82421,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 
 ### ReplicationControllerV1SpecTemplateSpecTopologySpreadConstraintOutputReference <a name="ReplicationControllerV1SpecTemplateSpecTopologySpreadConstraintOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecTopologySpreadConstraintOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecTopologySpreadConstraintOutputReference.Initializer"></a>
 
@@ -82484,6 +82936,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 ### ReplicationControllerV1SpecTemplateSpecVolumeAwsElasticBlockStoreOutputReference <a name="ReplicationControllerV1SpecTemplateSpecVolumeAwsElasticBlockStoreOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecVolumeAwsElasticBlockStoreOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecVolumeAwsElasticBlockStoreOutputReference.Initializer"></a>
 
 ```typescript
@@ -82841,6 +83295,8 @@ public readonly internalValue: ReplicationControllerV1SpecTemplateSpecVolumeAwsE
 
 
 ### ReplicationControllerV1SpecTemplateSpecVolumeAzureDiskOutputReference <a name="ReplicationControllerV1SpecTemplateSpecVolumeAzureDiskOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecVolumeAzureDiskOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecVolumeAzureDiskOutputReference.Initializer"></a>
 
@@ -83244,6 +83700,8 @@ public readonly internalValue: ReplicationControllerV1SpecTemplateSpecVolumeAzur
 
 ### ReplicationControllerV1SpecTemplateSpecVolumeAzureFileOutputReference <a name="ReplicationControllerV1SpecTemplateSpecVolumeAzureFileOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecVolumeAzureFileOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecVolumeAzureFileOutputReference.Initializer"></a>
 
 ```typescript
@@ -83594,6 +84052,8 @@ public readonly internalValue: ReplicationControllerV1SpecTemplateSpecVolumeAzur
 
 
 ### ReplicationControllerV1SpecTemplateSpecVolumeCephFsOutputReference <a name="ReplicationControllerV1SpecTemplateSpecVolumeCephFsOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecVolumeCephFsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecVolumeCephFsOutputReference.Initializer"></a>
 
@@ -84024,6 +84484,8 @@ public readonly internalValue: ReplicationControllerV1SpecTemplateSpecVolumeCeph
 
 ### ReplicationControllerV1SpecTemplateSpecVolumeCephFsSecretRefOutputReference <a name="ReplicationControllerV1SpecTemplateSpecVolumeCephFsSecretRefOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecVolumeCephFsSecretRefOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecVolumeCephFsSecretRefOutputReference.Initializer"></a>
 
 ```typescript
@@ -84330,6 +84792,8 @@ public readonly internalValue: ReplicationControllerV1SpecTemplateSpecVolumeCeph
 
 
 ### ReplicationControllerV1SpecTemplateSpecVolumeCinderOutputReference <a name="ReplicationControllerV1SpecTemplateSpecVolumeCinderOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecVolumeCinderOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecVolumeCinderOutputReference.Initializer"></a>
 
@@ -84660,6 +85124,8 @@ public readonly internalValue: ReplicationControllerV1SpecTemplateSpecVolumeCind
 
 ### ReplicationControllerV1SpecTemplateSpecVolumeConfigMapItemsList <a name="ReplicationControllerV1SpecTemplateSpecVolumeConfigMapItemsList" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecVolumeConfigMapItemsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecVolumeConfigMapItemsList.Initializer"></a>
 
 ```typescript
@@ -84819,6 +85285,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 
 ### ReplicationControllerV1SpecTemplateSpecVolumeConfigMapItemsOutputReference <a name="ReplicationControllerV1SpecTemplateSpecVolumeConfigMapItemsOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecVolumeConfigMapItemsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecVolumeConfigMapItemsOutputReference.Initializer"></a>
 
@@ -85173,6 +85641,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 
 ### ReplicationControllerV1SpecTemplateSpecVolumeConfigMapOutputReference <a name="ReplicationControllerV1SpecTemplateSpecVolumeConfigMapOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecVolumeConfigMapOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecVolumeConfigMapOutputReference.Initializer"></a>
 
@@ -85552,6 +86022,8 @@ public readonly internalValue: ReplicationControllerV1SpecTemplateSpecVolumeConf
 
 ### ReplicationControllerV1SpecTemplateSpecVolumeCsiNodePublishSecretRefOutputReference <a name="ReplicationControllerV1SpecTemplateSpecVolumeCsiNodePublishSecretRefOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecVolumeCsiNodePublishSecretRefOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecVolumeCsiNodePublishSecretRefOutputReference.Initializer"></a>
 
 ```typescript
@@ -85829,6 +86301,8 @@ public readonly internalValue: ReplicationControllerV1SpecTemplateSpecVolumeCsiN
 
 
 ### ReplicationControllerV1SpecTemplateSpecVolumeCsiOutputReference <a name="ReplicationControllerV1SpecTemplateSpecVolumeCsiOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecVolumeCsiOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecVolumeCsiOutputReference.Initializer"></a>
 
@@ -86230,6 +86704,8 @@ public readonly internalValue: ReplicationControllerV1SpecTemplateSpecVolumeCsi;
 
 ### ReplicationControllerV1SpecTemplateSpecVolumeDownwardApiItemsFieldRefOutputReference <a name="ReplicationControllerV1SpecTemplateSpecVolumeDownwardApiItemsFieldRefOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecVolumeDownwardApiItemsFieldRefOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecVolumeDownwardApiItemsFieldRefOutputReference.Initializer"></a>
 
 ```typescript
@@ -86537,6 +87013,8 @@ public readonly internalValue: ReplicationControllerV1SpecTemplateSpecVolumeDown
 
 ### ReplicationControllerV1SpecTemplateSpecVolumeDownwardApiItemsList <a name="ReplicationControllerV1SpecTemplateSpecVolumeDownwardApiItemsList" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecVolumeDownwardApiItemsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecVolumeDownwardApiItemsList.Initializer"></a>
 
 ```typescript
@@ -86696,6 +87174,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 
 ### ReplicationControllerV1SpecTemplateSpecVolumeDownwardApiItemsOutputReference <a name="ReplicationControllerV1SpecTemplateSpecVolumeDownwardApiItemsOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecVolumeDownwardApiItemsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecVolumeDownwardApiItemsOutputReference.Initializer"></a>
 
@@ -87092,6 +87572,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 ### ReplicationControllerV1SpecTemplateSpecVolumeDownwardApiItemsResourceFieldRefOutputReference <a name="ReplicationControllerV1SpecTemplateSpecVolumeDownwardApiItemsResourceFieldRefOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecVolumeDownwardApiItemsResourceFieldRefOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecVolumeDownwardApiItemsResourceFieldRefOutputReference.Initializer"></a>
 
 ```typescript
@@ -87414,6 +87896,8 @@ public readonly internalValue: ReplicationControllerV1SpecTemplateSpecVolumeDown
 
 ### ReplicationControllerV1SpecTemplateSpecVolumeDownwardApiOutputReference <a name="ReplicationControllerV1SpecTemplateSpecVolumeDownwardApiOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecVolumeDownwardApiOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecVolumeDownwardApiOutputReference.Initializer"></a>
 
 ```typescript
@@ -87734,6 +88218,8 @@ public readonly internalValue: ReplicationControllerV1SpecTemplateSpecVolumeDown
 
 ### ReplicationControllerV1SpecTemplateSpecVolumeEmptyDirOutputReference <a name="ReplicationControllerV1SpecTemplateSpecVolumeEmptyDirOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecVolumeEmptyDirOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecVolumeEmptyDirOutputReference.Initializer"></a>
 
 ```typescript
@@ -88041,6 +88527,8 @@ public readonly internalValue: ReplicationControllerV1SpecTemplateSpecVolumeEmpt
 
 ### ReplicationControllerV1SpecTemplateSpecVolumeEphemeralOutputReference <a name="ReplicationControllerV1SpecTemplateSpecVolumeEphemeralOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecVolumeEphemeralOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecVolumeEphemeralOutputReference.Initializer"></a>
 
 ```typescript
@@ -88324,6 +88812,8 @@ public readonly internalValue: ReplicationControllerV1SpecTemplateSpecVolumeEphe
 
 
 ### ReplicationControllerV1SpecTemplateSpecVolumeEphemeralVolumeClaimTemplateMetadataOutputReference <a name="ReplicationControllerV1SpecTemplateSpecVolumeEphemeralVolumeClaimTemplateMetadataOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecVolumeEphemeralVolumeClaimTemplateMetadataOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecVolumeEphemeralVolumeClaimTemplateMetadataOutputReference.Initializer"></a>
 
@@ -88631,6 +89121,8 @@ public readonly internalValue: ReplicationControllerV1SpecTemplateSpecVolumeEphe
 
 
 ### ReplicationControllerV1SpecTemplateSpecVolumeEphemeralVolumeClaimTemplateOutputReference <a name="ReplicationControllerV1SpecTemplateSpecVolumeEphemeralVolumeClaimTemplateOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecVolumeEphemeralVolumeClaimTemplateOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecVolumeEphemeralVolumeClaimTemplateOutputReference.Initializer"></a>
 
@@ -88957,6 +89449,8 @@ public readonly internalValue: ReplicationControllerV1SpecTemplateSpecVolumeEphe
 
 
 ### ReplicationControllerV1SpecTemplateSpecVolumeEphemeralVolumeClaimTemplateSpecOutputReference <a name="ReplicationControllerV1SpecTemplateSpecVolumeEphemeralVolumeClaimTemplateSpecOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecVolumeEphemeralVolumeClaimTemplateSpecOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecVolumeEphemeralVolumeClaimTemplateSpecOutputReference.Initializer"></a>
 
@@ -89393,6 +89887,8 @@ public readonly internalValue: ReplicationControllerV1SpecTemplateSpecVolumeEphe
 
 ### ReplicationControllerV1SpecTemplateSpecVolumeEphemeralVolumeClaimTemplateSpecResourcesOutputReference <a name="ReplicationControllerV1SpecTemplateSpecVolumeEphemeralVolumeClaimTemplateSpecResourcesOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecVolumeEphemeralVolumeClaimTemplateSpecResourcesOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecVolumeEphemeralVolumeClaimTemplateSpecResourcesOutputReference.Initializer"></a>
 
 ```typescript
@@ -89700,6 +90196,8 @@ public readonly internalValue: ReplicationControllerV1SpecTemplateSpecVolumeEphe
 
 ### ReplicationControllerV1SpecTemplateSpecVolumeEphemeralVolumeClaimTemplateSpecSelectorMatchExpressionsList <a name="ReplicationControllerV1SpecTemplateSpecVolumeEphemeralVolumeClaimTemplateSpecSelectorMatchExpressionsList" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecVolumeEphemeralVolumeClaimTemplateSpecSelectorMatchExpressionsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecVolumeEphemeralVolumeClaimTemplateSpecSelectorMatchExpressionsList.Initializer"></a>
 
 ```typescript
@@ -89859,6 +90357,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 
 ### ReplicationControllerV1SpecTemplateSpecVolumeEphemeralVolumeClaimTemplateSpecSelectorMatchExpressionsOutputReference <a name="ReplicationControllerV1SpecTemplateSpecVolumeEphemeralVolumeClaimTemplateSpecSelectorMatchExpressionsOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecVolumeEphemeralVolumeClaimTemplateSpecSelectorMatchExpressionsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecVolumeEphemeralVolumeClaimTemplateSpecSelectorMatchExpressionsOutputReference.Initializer"></a>
 
@@ -90214,6 +90714,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 ### ReplicationControllerV1SpecTemplateSpecVolumeEphemeralVolumeClaimTemplateSpecSelectorOutputReference <a name="ReplicationControllerV1SpecTemplateSpecVolumeEphemeralVolumeClaimTemplateSpecSelectorOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecVolumeEphemeralVolumeClaimTemplateSpecSelectorOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecVolumeEphemeralVolumeClaimTemplateSpecSelectorOutputReference.Initializer"></a>
 
 ```typescript
@@ -90533,6 +91035,8 @@ public readonly internalValue: ReplicationControllerV1SpecTemplateSpecVolumeEphe
 
 
 ### ReplicationControllerV1SpecTemplateSpecVolumeFcOutputReference <a name="ReplicationControllerV1SpecTemplateSpecVolumeFcOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecVolumeFcOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecVolumeFcOutputReference.Initializer"></a>
 
@@ -90884,6 +91388,8 @@ public readonly internalValue: ReplicationControllerV1SpecTemplateSpecVolumeFc;
 
 
 ### ReplicationControllerV1SpecTemplateSpecVolumeFlexVolumeOutputReference <a name="ReplicationControllerV1SpecTemplateSpecVolumeFlexVolumeOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecVolumeFlexVolumeOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecVolumeFlexVolumeOutputReference.Initializer"></a>
 
@@ -91285,6 +91791,8 @@ public readonly internalValue: ReplicationControllerV1SpecTemplateSpecVolumeFlex
 
 ### ReplicationControllerV1SpecTemplateSpecVolumeFlexVolumeSecretRefOutputReference <a name="ReplicationControllerV1SpecTemplateSpecVolumeFlexVolumeSecretRefOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecVolumeFlexVolumeSecretRefOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecVolumeFlexVolumeSecretRefOutputReference.Initializer"></a>
 
 ```typescript
@@ -91592,6 +92100,8 @@ public readonly internalValue: ReplicationControllerV1SpecTemplateSpecVolumeFlex
 
 ### ReplicationControllerV1SpecTemplateSpecVolumeFlockerOutputReference <a name="ReplicationControllerV1SpecTemplateSpecVolumeFlockerOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecVolumeFlockerOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecVolumeFlockerOutputReference.Initializer"></a>
 
 ```typescript
@@ -91898,6 +92408,8 @@ public readonly internalValue: ReplicationControllerV1SpecTemplateSpecVolumeFloc
 
 
 ### ReplicationControllerV1SpecTemplateSpecVolumeGcePersistentDiskOutputReference <a name="ReplicationControllerV1SpecTemplateSpecVolumeGcePersistentDiskOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecVolumeGcePersistentDiskOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecVolumeGcePersistentDiskOutputReference.Initializer"></a>
 
@@ -92257,6 +92769,8 @@ public readonly internalValue: ReplicationControllerV1SpecTemplateSpecVolumeGceP
 
 ### ReplicationControllerV1SpecTemplateSpecVolumeGitRepoOutputReference <a name="ReplicationControllerV1SpecTemplateSpecVolumeGitRepoOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecVolumeGitRepoOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecVolumeGitRepoOutputReference.Initializer"></a>
 
 ```typescript
@@ -92593,6 +93107,8 @@ public readonly internalValue: ReplicationControllerV1SpecTemplateSpecVolumeGitR
 
 ### ReplicationControllerV1SpecTemplateSpecVolumeGlusterfsOutputReference <a name="ReplicationControllerV1SpecTemplateSpecVolumeGlusterfsOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecVolumeGlusterfsOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecVolumeGlusterfsOutputReference.Initializer"></a>
 
 ```typescript
@@ -92915,6 +93431,8 @@ public readonly internalValue: ReplicationControllerV1SpecTemplateSpecVolumeGlus
 
 ### ReplicationControllerV1SpecTemplateSpecVolumeHostPathOutputReference <a name="ReplicationControllerV1SpecTemplateSpecVolumeHostPathOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecVolumeHostPathOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecVolumeHostPathOutputReference.Initializer"></a>
 
 ```typescript
@@ -93221,6 +93739,8 @@ public readonly internalValue: ReplicationControllerV1SpecTemplateSpecVolumeHost
 
 
 ### ReplicationControllerV1SpecTemplateSpecVolumeIscsiOutputReference <a name="ReplicationControllerV1SpecTemplateSpecVolumeIscsiOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecVolumeIscsiOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecVolumeIscsiOutputReference.Initializer"></a>
 
@@ -93631,6 +94151,8 @@ public readonly internalValue: ReplicationControllerV1SpecTemplateSpecVolumeIscs
 
 ### ReplicationControllerV1SpecTemplateSpecVolumeList <a name="ReplicationControllerV1SpecTemplateSpecVolumeList" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecVolumeList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecVolumeList.Initializer"></a>
 
 ```typescript
@@ -93790,6 +94312,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 
 ### ReplicationControllerV1SpecTemplateSpecVolumeLocalOutputReference <a name="ReplicationControllerV1SpecTemplateSpecVolumeLocalOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecVolumeLocalOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecVolumeLocalOutputReference.Initializer"></a>
 
@@ -94068,6 +94592,8 @@ public readonly internalValue: ReplicationControllerV1SpecTemplateSpecVolumeLoca
 
 
 ### ReplicationControllerV1SpecTemplateSpecVolumeNfsOutputReference <a name="ReplicationControllerV1SpecTemplateSpecVolumeNfsOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecVolumeNfsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecVolumeNfsOutputReference.Initializer"></a>
 
@@ -94390,6 +94916,8 @@ public readonly internalValue: ReplicationControllerV1SpecTemplateSpecVolumeNfs;
 
 
 ### ReplicationControllerV1SpecTemplateSpecVolumeOutputReference <a name="ReplicationControllerV1SpecTemplateSpecVolumeOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecVolumeOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecVolumeOutputReference.Initializer"></a>
 
@@ -95821,6 +96349,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 ### ReplicationControllerV1SpecTemplateSpecVolumePersistentVolumeClaimOutputReference <a name="ReplicationControllerV1SpecTemplateSpecVolumePersistentVolumeClaimOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecVolumePersistentVolumeClaimOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecVolumePersistentVolumeClaimOutputReference.Initializer"></a>
 
 ```typescript
@@ -96128,6 +96658,8 @@ public readonly internalValue: ReplicationControllerV1SpecTemplateSpecVolumePers
 
 ### ReplicationControllerV1SpecTemplateSpecVolumePhotonPersistentDiskOutputReference <a name="ReplicationControllerV1SpecTemplateSpecVolumePhotonPersistentDiskOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecVolumePhotonPersistentDiskOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecVolumePhotonPersistentDiskOutputReference.Initializer"></a>
 
 ```typescript
@@ -96428,6 +96960,8 @@ public readonly internalValue: ReplicationControllerV1SpecTemplateSpecVolumePhot
 
 ### ReplicationControllerV1SpecTemplateSpecVolumeProjectedList <a name="ReplicationControllerV1SpecTemplateSpecVolumeProjectedList" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecVolumeProjectedList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecVolumeProjectedList.Initializer"></a>
 
 ```typescript
@@ -96587,6 +97121,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 
 ### ReplicationControllerV1SpecTemplateSpecVolumeProjectedOutputReference <a name="ReplicationControllerV1SpecTemplateSpecVolumeProjectedOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecVolumeProjectedOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecVolumeProjectedOutputReference.Initializer"></a>
 
@@ -96919,6 +97455,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 ### ReplicationControllerV1SpecTemplateSpecVolumeProjectedSourcesConfigMapItemsList <a name="ReplicationControllerV1SpecTemplateSpecVolumeProjectedSourcesConfigMapItemsList" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecVolumeProjectedSourcesConfigMapItemsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecVolumeProjectedSourcesConfigMapItemsList.Initializer"></a>
 
 ```typescript
@@ -97078,6 +97616,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 
 ### ReplicationControllerV1SpecTemplateSpecVolumeProjectedSourcesConfigMapItemsOutputReference <a name="ReplicationControllerV1SpecTemplateSpecVolumeProjectedSourcesConfigMapItemsOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecVolumeProjectedSourcesConfigMapItemsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecVolumeProjectedSourcesConfigMapItemsOutputReference.Initializer"></a>
 
@@ -97433,6 +97973,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 ### ReplicationControllerV1SpecTemplateSpecVolumeProjectedSourcesConfigMapList <a name="ReplicationControllerV1SpecTemplateSpecVolumeProjectedSourcesConfigMapList" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecVolumeProjectedSourcesConfigMapList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecVolumeProjectedSourcesConfigMapList.Initializer"></a>
 
 ```typescript
@@ -97592,6 +98134,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 
 ### ReplicationControllerV1SpecTemplateSpecVolumeProjectedSourcesConfigMapOutputReference <a name="ReplicationControllerV1SpecTemplateSpecVolumeProjectedSourcesConfigMapOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecVolumeProjectedSourcesConfigMapOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecVolumeProjectedSourcesConfigMapOutputReference.Initializer"></a>
 
@@ -97960,6 +98504,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 ### ReplicationControllerV1SpecTemplateSpecVolumeProjectedSourcesDownwardApiItemsFieldRefOutputReference <a name="ReplicationControllerV1SpecTemplateSpecVolumeProjectedSourcesDownwardApiItemsFieldRefOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecVolumeProjectedSourcesDownwardApiItemsFieldRefOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecVolumeProjectedSourcesDownwardApiItemsFieldRefOutputReference.Initializer"></a>
 
 ```typescript
@@ -98267,6 +98813,8 @@ public readonly internalValue: ReplicationControllerV1SpecTemplateSpecVolumeProj
 
 ### ReplicationControllerV1SpecTemplateSpecVolumeProjectedSourcesDownwardApiItemsList <a name="ReplicationControllerV1SpecTemplateSpecVolumeProjectedSourcesDownwardApiItemsList" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecVolumeProjectedSourcesDownwardApiItemsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecVolumeProjectedSourcesDownwardApiItemsList.Initializer"></a>
 
 ```typescript
@@ -98426,6 +98974,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 
 ### ReplicationControllerV1SpecTemplateSpecVolumeProjectedSourcesDownwardApiItemsOutputReference <a name="ReplicationControllerV1SpecTemplateSpecVolumeProjectedSourcesDownwardApiItemsOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecVolumeProjectedSourcesDownwardApiItemsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecVolumeProjectedSourcesDownwardApiItemsOutputReference.Initializer"></a>
 
@@ -98829,6 +99379,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 ### ReplicationControllerV1SpecTemplateSpecVolumeProjectedSourcesDownwardApiItemsResourceFieldRefOutputReference <a name="ReplicationControllerV1SpecTemplateSpecVolumeProjectedSourcesDownwardApiItemsResourceFieldRefOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecVolumeProjectedSourcesDownwardApiItemsResourceFieldRefOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecVolumeProjectedSourcesDownwardApiItemsResourceFieldRefOutputReference.Initializer"></a>
 
 ```typescript
@@ -99151,6 +99703,8 @@ public readonly internalValue: ReplicationControllerV1SpecTemplateSpecVolumeProj
 
 ### ReplicationControllerV1SpecTemplateSpecVolumeProjectedSourcesDownwardApiOutputReference <a name="ReplicationControllerV1SpecTemplateSpecVolumeProjectedSourcesDownwardApiOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecVolumeProjectedSourcesDownwardApiOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecVolumeProjectedSourcesDownwardApiOutputReference.Initializer"></a>
 
 ```typescript
@@ -99442,6 +99996,8 @@ public readonly internalValue: ReplicationControllerV1SpecTemplateSpecVolumeProj
 
 ### ReplicationControllerV1SpecTemplateSpecVolumeProjectedSourcesList <a name="ReplicationControllerV1SpecTemplateSpecVolumeProjectedSourcesList" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecVolumeProjectedSourcesList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecVolumeProjectedSourcesList.Initializer"></a>
 
 ```typescript
@@ -99601,6 +100157,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 
 ### ReplicationControllerV1SpecTemplateSpecVolumeProjectedSourcesOutputReference <a name="ReplicationControllerV1SpecTemplateSpecVolumeProjectedSourcesOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecVolumeProjectedSourcesOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecVolumeProjectedSourcesOutputReference.Initializer"></a>
 
@@ -100037,6 +100595,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 ### ReplicationControllerV1SpecTemplateSpecVolumeProjectedSourcesSecretItemsList <a name="ReplicationControllerV1SpecTemplateSpecVolumeProjectedSourcesSecretItemsList" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecVolumeProjectedSourcesSecretItemsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecVolumeProjectedSourcesSecretItemsList.Initializer"></a>
 
 ```typescript
@@ -100196,6 +100756,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 
 ### ReplicationControllerV1SpecTemplateSpecVolumeProjectedSourcesSecretItemsOutputReference <a name="ReplicationControllerV1SpecTemplateSpecVolumeProjectedSourcesSecretItemsOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecVolumeProjectedSourcesSecretItemsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecVolumeProjectedSourcesSecretItemsOutputReference.Initializer"></a>
 
@@ -100551,6 +101113,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 ### ReplicationControllerV1SpecTemplateSpecVolumeProjectedSourcesSecretList <a name="ReplicationControllerV1SpecTemplateSpecVolumeProjectedSourcesSecretList" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecVolumeProjectedSourcesSecretList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecVolumeProjectedSourcesSecretList.Initializer"></a>
 
 ```typescript
@@ -100710,6 +101274,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 
 ### ReplicationControllerV1SpecTemplateSpecVolumeProjectedSourcesSecretOutputReference <a name="ReplicationControllerV1SpecTemplateSpecVolumeProjectedSourcesSecretOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecVolumeProjectedSourcesSecretOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecVolumeProjectedSourcesSecretOutputReference.Initializer"></a>
 
@@ -101078,6 +101644,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 ### ReplicationControllerV1SpecTemplateSpecVolumeProjectedSourcesServiceAccountTokenOutputReference <a name="ReplicationControllerV1SpecTemplateSpecVolumeProjectedSourcesServiceAccountTokenOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecVolumeProjectedSourcesServiceAccountTokenOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecVolumeProjectedSourcesServiceAccountTokenOutputReference.Initializer"></a>
 
 ```typescript
@@ -101406,6 +101974,8 @@ public readonly internalValue: ReplicationControllerV1SpecTemplateSpecVolumeProj
 
 
 ### ReplicationControllerV1SpecTemplateSpecVolumeQuobyteOutputReference <a name="ReplicationControllerV1SpecTemplateSpecVolumeQuobyteOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecVolumeQuobyteOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecVolumeQuobyteOutputReference.Initializer"></a>
 
@@ -101786,6 +102356,8 @@ public readonly internalValue: ReplicationControllerV1SpecTemplateSpecVolumeQuob
 
 
 ### ReplicationControllerV1SpecTemplateSpecVolumeRbdOutputReference <a name="ReplicationControllerV1SpecTemplateSpecVolumeRbdOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecVolumeRbdOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecVolumeRbdOutputReference.Initializer"></a>
 
@@ -102267,6 +102839,8 @@ public readonly internalValue: ReplicationControllerV1SpecTemplateSpecVolumeRbd;
 
 ### ReplicationControllerV1SpecTemplateSpecVolumeRbdSecretRefOutputReference <a name="ReplicationControllerV1SpecTemplateSpecVolumeRbdSecretRefOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecVolumeRbdSecretRefOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecVolumeRbdSecretRefOutputReference.Initializer"></a>
 
 ```typescript
@@ -102574,6 +103148,8 @@ public readonly internalValue: ReplicationControllerV1SpecTemplateSpecVolumeRbdS
 
 ### ReplicationControllerV1SpecTemplateSpecVolumeSecretItemsList <a name="ReplicationControllerV1SpecTemplateSpecVolumeSecretItemsList" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecVolumeSecretItemsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecVolumeSecretItemsList.Initializer"></a>
 
 ```typescript
@@ -102733,6 +103309,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 
 ### ReplicationControllerV1SpecTemplateSpecVolumeSecretItemsOutputReference <a name="ReplicationControllerV1SpecTemplateSpecVolumeSecretItemsOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecVolumeSecretItemsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecVolumeSecretItemsOutputReference.Initializer"></a>
 
@@ -103087,6 +103665,8 @@ public readonly internalValue: IResolvable | ReplicationControllerV1SpecTemplate
 
 
 ### ReplicationControllerV1SpecTemplateSpecVolumeSecretOutputReference <a name="ReplicationControllerV1SpecTemplateSpecVolumeSecretOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecVolumeSecretOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecVolumeSecretOutputReference.Initializer"></a>
 
@@ -103466,6 +104046,8 @@ public readonly internalValue: ReplicationControllerV1SpecTemplateSpecVolumeSecr
 
 ### ReplicationControllerV1SpecTemplateSpecVolumeVsphereVolumeOutputReference <a name="ReplicationControllerV1SpecTemplateSpecVolumeVsphereVolumeOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecVolumeVsphereVolumeOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1SpecTemplateSpecVolumeVsphereVolumeOutputReference.Initializer"></a>
 
 ```typescript
@@ -103765,6 +104347,8 @@ public readonly internalValue: ReplicationControllerV1SpecTemplateSpecVolumeVsph
 
 
 ### ReplicationControllerV1TimeoutsOutputReference <a name="ReplicationControllerV1TimeoutsOutputReference" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1TimeoutsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-kubernetes.replicationControllerV1.ReplicationControllerV1TimeoutsOutputReference.Initializer"></a>
 
